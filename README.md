@@ -1,8 +1,10 @@
 # FoveaFinch · 帧雀
 
-[Apache-2.0](LICENSE) · [Empirical benchmark data](docs/benchmark.json) · [Experiment boundaries](SECURITY.md)
+[v0.1 research preview and experiment index](RESEARCH_PREVIEW.md) · [Apache-2.0](LICENSE) · [Safety](SECURITY.md)
 
 **Pick the moment, not just the next frame.** A local-first experiment in combining a revisable high-level decision with a fast, bounded, screen-only action loop. A roughly 13-second paper-bird photography scene is the first test, not a claim of general-purpose desktop intelligence.
+
+**Research preview results:** in the controlled Garden Dispatch skill, the same full-thinking 8B modes achieved 4/6 strict success each. Four matched successes consumed 41.76s vs 346.38s and 1,886 vs 16,014 output tokens. On independently authored MiniWoB++, both modes scored 0/4 at the original 10s deadline. One separately relaxed pair showed transferable execution but no equal-quality comparison. [Start with the evidence and its boundaries](RESEARCH_PREVIEW.md).
 
 **只拍这一瞬。** 先告诉摄影师拍谁；红鸟穿过光带才按快门。半途改主意，旧动作票立即作废，新指令接管。相机只在这个页面里按，不会动你的系统鼠标。
 
