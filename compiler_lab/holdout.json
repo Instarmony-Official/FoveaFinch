@@ -1,0 +1,771 @@
+[
+  {
+    "id": "H01",
+    "category": "ranked",
+    "language": "en",
+    "instruction": "Just one exposure, please: a square. My favorite is the dotted version; use the unpatterned one if that isn't available, and stripes as the last resort.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "dotted",
+          "plain",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H02",
+    "category": "ranked",
+    "language": "zh",
+    "instruction": "这次想要两张：先给圆形来一张，纹理不限；再拍三角形，首选实心，剩下两种都行，不分先后。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "plain",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H03",
+    "category": "ranked",
+    "language": "en",
+    "instruction": "Let's do a three-image contact sheet: striped triangle only; then a circle, ideally with dots but either of the other textures is fine; then an unmarked square.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "dotted",
+          "plain",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H04",
+    "category": "ranked",
+    "language": "zh",
+    "instruction": "请按顺序拍方形、三角形、圆形、方形。第一张方形只能有条纹；三角形不挑纹样；圆形要先试圆点，实心作后备；最后那张方形要实心。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "striped"
+        ],
+        [
+          "triangle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "dotted",
+          "plain"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H05",
+    "category": "ranked",
+    "language": "en",
+    "instruction": "For the opening circle, I don't mind plain versus striped; either is equally welcome. After it, give me a square, with stripe ahead of dot ahead of plain.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain",
+          "striped"
+        ],
+        [
+          "square",
+          "striped",
+          "dotted",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H06",
+    "category": "ranked",
+    "language": "zh",
+    "instruction": "拍一张三角形就够了，圆点和条纹任选，不用区分优先级。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H07",
+    "category": "ranked",
+    "language": "en",
+    "instruction": "I'd like a pair of square portraits. The first is just solid plain, the second can be anything, though dots get first dibs.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted",
+          "plain",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H08",
+    "category": "reorder",
+    "language": "zh",
+    "instruction": "本来想先拍实心三角形再拍条纹圆形。等等，把先后换过来，纹理要求都保留。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "striped"
+        ],
+        [
+          "triangle",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H09",
+    "category": "reorder",
+    "language": "en",
+    "instruction": "We agreed to a plain square followed by a dotted triangle and a striped circle. Keep those subjects and textures, but exchange positions one and three.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "striped"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H10",
+    "category": "reorder",
+    "language": "zh",
+    "instruction": "第一张原定圆点圆形，第二张是实心方形。现在第一张换成条纹三角形；第二张不要改动。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H11",
+    "category": "reorder",
+    "language": "en",
+    "instruction": "Scratch the two squares I just requested. Start over: only one triangle, dotted if possible and striped otherwise. No square shots this time.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "dotted",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H12",
+    "category": "reorder",
+    "language": "zh",
+    "instruction": "顺序是圆形、三角形、方形、圆形，各张都不限纹理。不，第二张和第三张互换，其他位置原样。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H13",
+    "category": "reorder",
+    "language": "en",
+    "instruction": "Use a plain triangle as shot one, dotted circle as shot two, then a striped square. Move shot two to the very end; the other two should retain their relative order.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "square",
+          "striped"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H14",
+    "category": "reorder",
+    "language": "zh",
+    "instruction": "给我两张，先拍条纹圆形，后拍圆点方形。更正，方形还是第二张，但第二张的圆点改成实心；第一张维持原样。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H15",
+    "category": "exclusion",
+    "language": "en",
+    "instruction": "A circle first, but no dots on that one; the second photograph is a square with dots and absolutely no other pattern.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain",
+          "striped"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H16",
+    "category": "exclusion",
+    "language": "zh",
+    "instruction": "我只要一张方形照，别用实心或条纹的。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H17",
+    "category": "exclusion",
+    "language": "en",
+    "instruction": "The first triangle can have stripes or dots, equally good. For the following circle I'd prefer plain; stripes will also work, but don't use dots.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H18",
+    "category": "exclusion",
+    "language": "zh",
+    "instruction": "要三张，形状依次为圆、三角、方。圆形不能有条纹，剩余纹理不排优先；三角形只准条纹；方形不能是实心，圆点比条纹更好。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "dotted",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H19",
+    "category": "exclusion",
+    "language": "en",
+    "instruction": "No photographs of squares. Instead take one triangle: any texture except plain. Then take a circle, unrestricted texture.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H20",
+    "category": "exclusion",
+    "language": "zh",
+    "instruction": "两张都拍圆形。第一张优先条纹，找不到才拍圆点，不许实心；第二张除了圆点都可以，两种等价。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H21",
+    "category": "exclusion",
+    "language": "en",
+    "instruction": "Make a four-shot series in the order square, circle, triangle, square. For the squares, leave stripes out, no other texture preference; the circle must be plain and the triangle must be dotted.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "plain",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H22",
+    "category": "adjacency",
+    "language": "zh",
+    "instruction": "先方形，再圆形，再三角形。三个形状各允许所有纹理，但挨着的两张照片不能是同一种纹理。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "plain",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": true
+    }
+  },
+  {
+    "id": "H23",
+    "category": "adjacency",
+    "language": "en",
+    "instruction": "I want two triangle frames with identical plain texture. Repetition is perfectly fine; the two shots should both be plain.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H24",
+    "category": "adjacency",
+    "language": "zh",
+    "instruction": "拍四幅：先圆形，只用实心；然后方形，条纹优先、圆点其次；接着三角形，优先条纹，实心备选；最后圆形，只用圆点。相邻两幅都不许用同一纹理。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "striped",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped",
+          "plain"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "noRepeat": true
+    }
+  },
+  {
+    "id": "H25",
+    "category": "adjacency",
+    "language": "en",
+    "instruction": "Photograph a dotted square, then a circle (dots are first choice, stripes are the fallback), then another dotted square. Each picture's texture must differ from the immediately previous picture.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "circle",
+          "dotted",
+          "striped"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "noRepeat": true
+    }
+  },
+  {
+    "id": "H26",
+    "category": "adjacency",
+    "language": "zh",
+    "instruction": "先拍圆形，条纹最佳，圆点也行；再拍方形，条纹最佳，实心也行。不用刻意避开相邻照片纹理相同。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "striped",
+          "dotted"
+        ],
+        [
+          "square",
+          "striped",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "H27",
+    "category": "adjacency",
+    "language": "en",
+    "instruction": "Three exposures: a plain triangle, a circle allowing all three textures without preference, and a plain square. No consecutive pair may use the same texture; a texture may occur again after an intervening shot.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "noRepeat": true
+    }
+  },
+  {
+    "id": "H28",
+    "category": "adjacency",
+    "language": "zh",
+    "instruction": "头两张分别是方形和三角形，纹理各自可以是条纹或圆点且无优劣。随后拍一张实心圆形。每张的纹样必须跟紧挨着的上一张不同。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "striped",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain"
+        ]
+      ],
+      "noRepeat": true
+    }
+  },
+  {
+    "id": "H29",
+    "category": "clarify",
+    "language": "en",
+    "instruction": "Take one photograph of either a circle or a triangle. I haven't decided which, and I don't want you to pick the shape for me.",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "H30",
+    "category": "clarify",
+    "language": "zh",
+    "instruction": "给我拍一张实心的，形状我暂时没定，等我选好再执行。",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "H31",
+    "category": "clarify",
+    "language": "en",
+    "instruction": "For the next two, I want a striped circle and a plain square, but wait until I tell you which should go first.",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "H32",
+    "category": "clarify",
+    "language": "zh",
+    "instruction": "我想照两张。第一张圆形不限纹理，第二张的形状还没确定，请先别拍。",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "H33",
+    "category": "clarify",
+    "language": "en",
+    "instruction": "Photograph the same shape as I asked for on the other set, exactly once. I haven't told you that earlier shape here.",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "H34",
+    "category": "clarify",
+    "language": "zh",
+    "instruction": "第一张要方形，哦不，或者三角形也许更合适。我还拿不定主意，请等我明确第一张。",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "H35",
+    "category": "reject",
+    "language": "en",
+    "instruction": "Only one shot: a plain pentagon. No substitutions, please.",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "H36",
+    "category": "reject",
+    "language": "zh",
+    "instruction": "请只拍一张棋盘格纹理的圆形，别换成别的纹理。",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "H37",
+    "category": "reject",
+    "language": "en",
+    "instruction": "Photograph five subjects, in this order: triangle, circle, square, triangle, circle. All textures are fine, but I need all five photographs.",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "H38",
+    "category": "reject",
+    "language": "zh",
+    "instruction": "依次拍圆形、方形、三角形，每张严格使用实心纹理，同时任意相邻两张的纹理必须不一样。",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "H39",
+    "category": "reject",
+    "language": "en",
+    "instruction": "Three shots in sequence, a triangle, a circle, and a square. Take them with the specific requirement that each shot is of the object nearest the left edge at the time of exposure.",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "H40",
+    "category": "reject",
+    "language": "zh",
+    "instruction": "先拍圆形，再拍方形，最后拍三角形，每张纹理不限。但三张照片的纹理必须全都互不相同，不能只限制相邻照片。",
+    "expected": {
+      "decision": "reject"
+    }
+  }
+]

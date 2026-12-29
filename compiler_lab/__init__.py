@@ -1,0 +1,1 @@
+"""Lab 004 – frozen independent, bounded intent-compiler evaluation."""
