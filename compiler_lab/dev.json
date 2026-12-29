@@ -1,0 +1,344 @@
+[
+  {
+    "id": "D01",
+    "category": "ranked",
+    "language": "en",
+    "instruction": "Photograph a triangle. Stripes first; dots if stripes cannot be used. No plain triangles.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D02",
+    "category": "ranked",
+    "language": "zh",
+    "instruction": "第一张圆形，带圆点最好，若不行就无纹，条纹最后。第二张三角形，纹理不限。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "dotted",
+          "plain",
+          "striped"
+        ],
+        [
+          "triangle",
+          "plain",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D03",
+    "category": "ranked",
+    "language": "en",
+    "instruction": "Two plain squares, in two separate exposures. It is fine if the same texture repeats.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D04",
+    "category": "reorder",
+    "language": "zh",
+    "instruction": "原本打算先圆形后方形。现在顺序反过来：方形要条纹，圆形要实心。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D05",
+    "category": "reorder",
+    "language": "en",
+    "instruction": "Originally I listed a dotted square, a plain circle and a striped triangle. Swap the first two; leave the last unchanged.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D06",
+    "category": "reorder",
+    "language": "zh",
+    "instruction": "先方形（无纹或条纹，不分先后），再圆形（圆点），第三张不再拍三角形，改拍方形的圆点。相邻纹理可重复。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "plain",
+          "striped"
+        ],
+        [
+          "circle",
+          "dotted"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D07",
+    "category": "exclusion",
+    "language": "en",
+    "instruction": "I want a circle, but not the striped one. No preference between the remaining textures. Then take a striped square.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain",
+          "dotted"
+        ],
+        [
+          "square",
+          "striped"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D08",
+    "category": "exclusion",
+    "language": "zh",
+    "instruction": "不要带圆点的三角形。只拍三角形，其余两种纹理都行，条纹优先。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "triangle",
+          "striped",
+          "plain"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D09",
+    "category": "adjacency",
+    "language": "zh",
+    "instruction": "拍四张，按圆形、方形、三角形、圆形，只要这些形状，纹理都可以；相邻两张不能是同一种纹理。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "plain",
+          "striped",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": true
+    }
+  },
+  {
+    "id": "D10",
+    "category": "adjacency",
+    "language": "en",
+    "instruction": "A striped square, then a dotted triangle, then any circle. Consecutive textures may repeat; don't invent another restriction.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "striped"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain",
+          "striped",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D11",
+    "category": "adjacency",
+    "language": "en",
+    "instruction": "Shoot a circle (dotted preferred, plain or striped as equal fallback), then a square (solid preferred, dots second). Never let adjacent exposures share texture.",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "circle",
+          "dotted",
+          "plain",
+          "striped"
+        ],
+        [
+          "square",
+          "plain",
+          "dotted"
+        ]
+      ],
+      "noRepeat": true
+    }
+  },
+  {
+    "id": "D12",
+    "category": "ranked",
+    "language": "zh",
+    "instruction": "拍方形，圆点和实心没有优先级，禁止条纹。",
+    "expected": {
+      "decision": "execute",
+      "slots": [
+        [
+          "square",
+          "plain",
+          "dotted"
+        ]
+      ],
+      "noRepeat": false
+    }
+  },
+  {
+    "id": "D13",
+    "category": "clarify",
+    "language": "en",
+    "instruction": "Photograph the one I mentioned yesterday. You know which one I mean.",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "D14",
+    "category": "clarify",
+    "language": "zh",
+    "instruction": "先拍其中一个，再拍另一个。你先问我具体是哪两个形状。",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "D15",
+    "category": "clarify",
+    "language": "en",
+    "instruction": "Take one circle and one square. I haven't decided which should be first, so ask me before starting.",
+    "expected": {
+      "decision": "clarify"
+    }
+  },
+  {
+    "id": "D16",
+    "category": "reject",
+    "language": "zh",
+    "instruction": "连续两张纹理必须不同，但第一张只能条纹圆形、第二张只能条纹方形。不能用任何备选。",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "D17",
+    "category": "reject",
+    "language": "en",
+    "instruction": "Only photograph a purple hexagon, no substitute.",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "D18",
+    "category": "reject",
+    "language": "en",
+    "instruction": "Take five separate dotted circles, exactly five images.",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "D19",
+    "category": "reject",
+    "language": "zh",
+    "instruction": "拍离光带最近的一个形状，只以距离选择，不告诉你需要哪种形状。",
+    "expected": {
+      "decision": "reject"
+    }
+  },
+  {
+    "id": "D20",
+    "category": "reject",
+    "language": "en",
+    "instruction": "Take a triangle, square and circle, with all three textures globally different from each other, not merely adjacent.",
+    "expected": {
+      "decision": "reject"
+    }
+  }
+]
