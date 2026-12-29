@@ -12,7 +12,7 @@ PUBLIC_MODEL = "deepseek-v4.1-flash-1214 max"
 
 class ScreenApi(ApiRuntime):
     def infer_screen(
-        self, system, user, frames=(), timeout=REQUEST_SECONDS, max_tokens=TOTAL_TOKENS
+        self, system, user, frames=(), timeout=REQUEST_SECONDS, max_tokens=TOTAL_TOKENS, encoding="PNG"
     ):
         # Frame payloads contain only synthetic benchmark viewport, never personal UI.
         if not frames:
@@ -25,12 +25,12 @@ class ScreenApi(ApiRuntime):
                 buf = BytesIO()
                 if not isinstance(frame, Image.Image):
                     frame = Image.fromarray(frame)
-                frame.convert("RGB").save(buf, format="PNG")
+                frame.convert("RGB").save(buf, format=encoding, **({"quality": 82} if encoding == "JPEG" else {}))
                 content.append(
                     {
                         "type": "image_url",
                         "image_url": {
-                            "url": "data:image/png;base64,"
+                            "url": ("data:image/jpeg;base64," if encoding == "JPEG" else "data:image/png;base64,")
                             + base64.b64encode(buf.getvalue()).decode("ascii")
                         },
                     }

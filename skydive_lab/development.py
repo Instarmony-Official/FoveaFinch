@@ -10,6 +10,6 @@ def run_api(rt,label):
     with sync_playwright() as p:
         browser=open_browser(p)
         try:
-            for n,c in enumerate(DEV):
-                play(rt,browser,c,"persistent",out/f"dev-{n+1:02}",cap_calls=2,cap_seconds=60)
+            for n,c in enumerate(DEV[:1] if label=="dev02" else DEV):
+                play(rt,browser,c,"persistent",out/f"dev-{n+1:02}",cap_calls=2,cap_seconds=(180 if label=="dev02" else 60))
         finally:browser.close()

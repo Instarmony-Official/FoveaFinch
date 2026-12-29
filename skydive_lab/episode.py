@@ -10,6 +10,8 @@ from PIL import Image
 from .calibrate import make_page,navigate,ROOT
 from .vision import Perception,describe,COLORS,BOUNDS
 from .control import Ticket,Transport,validate
+from .screen import ScreenStream
+from .cases import VISIBLE_RULES
 
 SYSTEM="""You are interacting with the original independent local browser game, from only current screenshots and pixel-derived components. You're authorized only the visible game objective in its visible rules. Time is live. The components are generic overlapping HSV masks, not semantic objects; bbox sizes in original viewport pixels, area in pixels, fill ratio, dx/dy estimated screen velocity per second. Use image and components to select meaningful visual features. Coordinates are 1280 x 900. Top header is read-only. No game code, DOM, or hidden state. Do not invent targets. Only output one JSON dictionary typed ticket, no markdown or extra keys. A guarded controller matches the ticket freshly on each screen; if it cannot identify a safe current target, it does nothing.
 
@@ -41,19 +43,22 @@ def capture(page):
     return img,t,(t-start)*1000
 def write_json(path,data):
     path.write_text(json.dumps(data,indent=2),encoding="utf8")
-def model_turn(rt,mode,img,prior,features,history,remaining):
+def model_turn(rt,mode,img,prior,features,history,remaining,case):
     role=("DIRECT: choose exactly one immediate input; the controller terminates ticket after first actual legal input. You may use a selector that is freshly resolved at response arrival. Think globally if useful but only one input executes."
       if mode=="direct" else
       "PERSISTENT: choose a bounded feedback ticket that may continue executing safe fresh visual matches while you think asynchronously. Choose a strategy valid as the scene evolves, not a screenshot-only coordinate. Next model update replaces the old ticket only when typed validation succeeds.")
-    user=role+"\nActual visible rules and progress are in the top header. Real seconds remaining in harness: "+str(round(remaining,1))+".\nRecent actual input events: "+json.dumps(history[-6:])+"\nCurrent generic pixel-derived features: "+json.dumps(describe(features))+"\nFirst (if present) image is the previous real observation; last image current actual screen. Return one JSON."
-    frames=[prior,img] if prior is not None else [img]
-    return rt.infer_screen(SYSTEM,user,frames,timeout=100)
+    compact=[[p["color"],p["x"],p["y"],p["w"],p["h"],p["area"],p["fill"],p["dx"],p["dy"]] for p in describe(features)]
+    user=role+"\nVisible rules (transcribed from original UI): "+VISIBLE_RULES.get(case["name"], "Read the original top header in the screenshot.")+"\nHarness seconds remaining: "+str(round(remaining,1))+".\nPixel feature columns [color,x,y,w,h,area,fill,dx,dy]: "+json.dumps(compact,separators=(",",":"))+"\nRecent ordinary input: "+json.dumps(history[-3:])+"\nImages are real downscaled frames (previous then current). Feature coordinates are full viewport. Return one JSON."
+    frames=[im.resize((960,675),Image.Resampling.LANCZOS) for im in ([prior,img] if prior is not None else [img])]
+    return rt.infer_screen(SYSTEM,user,frames,timeout=min(100,max(3,remaining+1)),encoding="JPEG")
 
 def play(rt,browser,case,mode,where,cap_calls=2,cap_seconds=None,record=True):
     where.mkdir(parents=True,exist_ok=False)
     budget=case["limit"] if cap_seconds is None else min(case["limit"],cap_seconds)
     context,page=make_page(browser,where/"video" if record else None)
-    guard=Transport(page)
+    guard=Transport(page); stream=None
+    page.on("close",lambda *_:setattr(guard,"focus",False))
+    page.on("crash",lambda *_:setattr(guard,"focus",False))
     vision=Perception(); future=None; ticket=None; req_count=0; replies=[]; traces=[]; captures=[]; samples=[]
     pool=ThreadPoolExecutor(max_workers=1)
     try:
@@ -61,9 +66,10 @@ def play(rt,browser,case,mode,where,cap_calls=2,cap_seconds=None,record=True):
         rule,_,_=capture(page); rule.save(where/"rule.png")
         # Original UI shows 3-second rule countdown; do not intercept, slow or pause.
         page.wait_for_timeout(3100)
-        t0=time.perf_counter(); next_request=t0; prev=None; header=None; last_checkpoint=-1; last_event=0; last_plan=None; final=None; termination="native_timer_or_registered_harness_cutoff"
+        stream=ScreenStream(context,page); seq=-1
+        t0=time.perf_counter(); next_request=t0+1.3; prev=None; header=None; last_checkpoint=-1; last_event=0; last_plan=None; final=None; termination="native_timer_or_registered_harness_cutoff"
         while time.perf_counter()-t0<budget+.4:
-            im,ft,cap_ms=capture(page)
+            im,ft,cap_ms,seq=stream.capture(seq)
             elapsed=ft-t0
             rgb=np.asarray(im)
             # Verify the prominent visible left title before any action. Do not inspect DOM.
@@ -86,7 +92,7 @@ def play(rt,browser,case,mode,where,cap_calls=2,cap_seconds=None,record=True):
                 print(case["name"],mode,"response",req_count,"s",round(response.get("elapsedMs",0)/1000,2),"valid",valid,"ticket",raw,flush=True)
                 if valid:
                     ticket=Ticket(raw,time.perf_counter(),mode!="direct");last_plan=elapsed
-                else:ticket=None
+                elif mode=="direct":ticket=None
                 next_request=elapsed+.35+t0
             if req_count<cap_calls and future is None:
                 # Same budget and prompts across conditions, only lifetime differs. The
@@ -99,17 +105,17 @@ def play(rt,browser,case,mode,where,cap_calls=2,cap_seconds=None,record=True):
                     if prev is not None:prev.save(where/f"request-{req_count}-previous.png")
                     write_json(where/f"request-{req_count}-features.json",describe(fs))
                     # No browser calls in worker thread; fresh RGB/control loop remains running.
-                    future=pool.submit(model_turn,rt,mode,im.copy(),prev.copy() if prev else None,fs.copy(),guard.events.copy(),max(0,budget-elapsed))
+                    future=pool.submit(model_turn,rt,mode,im.copy(),prev.copy() if prev else None,fs.copy(),guard.events.copy(),max(0,budget-elapsed),case)
                     print(case["name"],mode,"request",req_count,"at",round(elapsed,2),flush=True)
             if ticket is not None:
                 if ticket.step(fs,guard,ft,time.perf_counter()):
                     last_event=time.perf_counter()-t0
             traces.append({"elapsedSeconds":round(elapsed,4),"captureMs":round(cap_ms,2),"perceptionMs":round(perception_ms,2),"features":len(fs),"modelInFlight":future is not None,"events":len(guard.events)})
             captures.append(im)
-            if len(captures)>2:captures.pop(0)
+            if len(captures)>10:captures.pop(0)
             if len(captures)>1:prev=captures[0]
             final=im
-            time.sleep(max(0,.085-(time.perf_counter()-ft)))
+            time.sleep(max(0,.040-(time.perf_counter()-ft)))
         if final is not None:final.save(where/"final.png")
         game_end=time.perf_counter()-t0
         guard.stop()
@@ -124,5 +130,6 @@ def play(rt,browser,case,mode,where,cap_calls=2,cap_seconds=None,record=True):
         return result
     finally:
         guard.stop()
+        if stream is not None:stream.close()
         pool.shutdown(wait=True,cancel_futures=True)
         context.close()
