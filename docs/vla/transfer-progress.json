@@ -1,5 +1,5 @@
 {
-  "status": "partial_local_transfer_in_progress",
+  "status": "recovered_verified_official_cloud_source_local_transfer_in_progress",
   "model": "THUSI-Lab/GameScaling-0.8B-S3",
   "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
   "officialWeightBytes": 2214590296,
@@ -34,5 +34,22 @@
   "localFullCheckpointVerified": false,
   "actualModelInferenceRequests": 0,
   "actualGameInputs": 0,
-  "scope": "Private authorized transfer in progress. No full local model or latency/accuracy claim. No Library identifiers or weight bytes published."
+  "scope": "Private authorized transfer in progress. No full local model or latency/accuracy claim. No Library identifiers or weight bytes published.",
+  "cloudScratchLifecycleLoss": {
+    "firstCompleteCloudSourceAndSegmentsLostAfterCloudWorkerTurnEnded": true,
+    "localVerifiedPart01Survived": true,
+    "additionalRecoveryAuthorizedOnce": true,
+    "noDuplicatePart01Upload": true
+  },
+  "recovery": {
+    "restoredExistingVerifiedPart01Bytes": 134217728,
+    "downloadedOfficialMissingSuffixBytes": 2080372568,
+    "suffixDownloadSeconds": 324.007,
+    "hashSeconds": 3.846,
+    "fullOfficialSHA256Matched": true,
+    "all17FrozenSegmentHashesMatched": true,
+    "segmentAndRehashSeconds": 11.956,
+    "noRetry": true
+  },
+  "totalStage15OfficialNetworkDownloadedBytes": 4290768560
 }
