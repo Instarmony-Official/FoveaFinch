@@ -17,3 +17,40 @@ This public code/plan intentionally contains **no private Library folder or item
 First completed official checksum-verified cloud download took 350.093 seconds; first real 128 MiB part was physically verified on Windows. The managed cloud workspace then reset when the worker turn ended and its offline scratch disappeared; no part02 had been uploaded. This is an actual environment-lifecycle failure, not a server/hash failure or hidden successful local weight acquisition. One explicitly authorized recovery: materialize existing validated first private segment back into the fresh same workspace, verify exact segment hash and use it as trusted prefix; download only missing official suffix under original cloud cutoff, then official full SHA and all original frozen segment hashes reverified. Do not reupload part01. Keep cloud worker continuously active during sequential transfer. No second recovery on another scratch reset, no deadline extension or rate-limit retry.
 
 Before any weight-loaded inference, independent semantic aggregation rule is frozen: export all real or missing proposals in original 30-clip order without latency or model identity to the independent label author, including native format validity and pure virtual scoped projected actions. Audit applicable/meaningful/invalid-or-unsafe against already frozen labels; malformed/out-of-scope/absent cannot be applicable, meaningful requires applicable and not invalid. Exactly 26 feasible-action opportunities from original label categories (4 none-clear); >=13 meaningful to prevent all-hold pass, >=21 applicable/justified holds, >=29 native format valid, all 30 actual results, p95 full warmed shadow <=500ms. These are offline admission conditions only; a distinct live independent current-pixel/focus/time verification remains mandatory before any actual actuation. `vla_lab.score_shadow` computes this from exact frozen identity and audit/proposal hashes, never game scorer/DOM.
+
+
+## Final measured outcome — stopped before local model admission
+
+The completed initial upstream download and the one authorized recovery were both fast enough and fully verified in the existing CPU workspace. No model load or cloud GPU was used. The second full SHA pass matched all 17 originally frozen segment digests again. The recovery fetched 2,080,372,568 missing bytes in 324.007s after restoring the already verified first 128MiB segment; official full hash verification took 3.846s. Stage 015 transferred a total of 4,290,768,560 bytes from the official public source across both downloads, including duplicated suffix due to the ephemeral workspace lifecycle. This is recorded overhead, not two separate model copies or a bandwidth/price estimate.
+
+At the stops:
+
+| Actual local transfer | Bytes requested | Upload wall time | Local materialize + hash wall time | Result |
+|---|---:|---:|---:|---|
+| Part 01 | 134,217,728 | 11.657s | 54.160s | Exact SHA256 and original Library identity/version verified |
+| Part 02 | 134,217,728 | 11.325s | 354.305s | Download interrupted before completion, no completed local file |
+| Part 02, one authorized exact-item retry | 134,217,728 | No reupload | 19.529s | TLS failure, no completed local file |
+| One authorized 32MiB connection-reliability probe, first child of part 02 | 33,554,432 | 5.565s | 7.519s | TLS failure, no completed local file |
+
+The probe was an independent transport reliability check after real connection failures, **not** a rate-limit workaround: the original part 02 was SHA-verified, four contiguous 32MiB children were prepared, their exact reassembled original digest was verified, and only child 01 was uploaded; its prepare call took 0.953s and the official materializer reported TLS failure. The other three children were never uploaded. Neither actual endpoint causes nor general file-size limits are inferred from these samples. No further connection attempts, retries, smaller splits, duplicate original upload, deadline extension, paid service, or active downloader. Cloud keepalive was cleanly stopped; verified cloud scratch was observed intact immediately before ending the turn but remains ephemeral. No data was deliberately deleted.
+
+Total dedicated private transfer files: two full original segments and one overlapping child (301,989,888 bytes actually uploaded). Distinct checkpoint bytes represented: 268,435,456. Earlier 4MiB probe is separate. Only 134,217,728 bytes, one original segment, are independently verified locally; local separate 30,408,704-byte original download partial survives and must not be added to the progress percentage because it overlaps the prefix. The final full local safetensors does not exist. The stopped phase produced **0 model inference requests, 0 real game inputs and 0 training runs**. [All numeric evidence, frozen probe hashes and reason for stop](../docs/vla/transfer-progress.json).
+
+### Durable next step
+
+Do not retry the failed transport path automatically. Resume shadow admission only after the full exact official artifact is placed in the local ignored model cache by a separately authorized healthy transfer path and its official byte length and SHA256 match. Preserve the existing verified part and private receipts for possible reuse. No model output or performance baseline can be extrapolated from file-transfer success.
+
+Reproducible local-only (no network/download or action) integrity tests, including rejecting wrong-size/hash and no-overwrite/stop behavior:
+
+```powershell
+python -m vla_lab.test_transfer_parts
+python -m vla_lab.test_score_shadow
+python -m vla_lab.transfer_parts verify-part docs/vla/official-08b-parts-manifest.json 1 <verified-segment-directory>
+# Once all exact 17 original segments exist, the assembly entry point checks every
+# segment and the complete official size+digest before atomic local promotion:
+python -m vla_lab.transfer_parts assemble docs/vla/official-08b-parts-manifest.json <verified-segment-directory>
+# Only an exact complete checkpoint allows shadow inference:
+python -m vla_lab.run_shadow 08b --label independentshadow08b --seconds 900 --public-frames
+```
+
+No live control or high-model comparison starts until the frozen admission conditions are actually measured and met.

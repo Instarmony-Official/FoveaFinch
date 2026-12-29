@@ -1,5 +1,5 @@
 {
-  "status": "recovered_verified_official_cloud_source_local_transfer_in_progress",
+  "status": "stopped_transport_tls_before_full_local_checkpoint",
   "model": "THUSI-Lab/GameScaling-0.8B-S3",
   "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
   "officialWeightBytes": 2214590296,
@@ -34,7 +34,7 @@
   "localFullCheckpointVerified": false,
   "actualModelInferenceRequests": 0,
   "actualGameInputs": 0,
-  "scope": "Private authorized transfer in progress. No full local model or latency/accuracy claim. No Library identifiers or weight bytes published.",
+  "scope": "Authorized private transfer stopped on the agreed TLS/connection failure condition. No full local weights, model inference, or latency/accuracy claim. No Library identifiers or weight bytes published.",
   "cloudScratchLifecycleLoss": {
     "firstCompleteCloudSourceAndSegmentsLostAfterCloudWorkerTurnEnded": true,
     "localVerifiedPart01Survived": true,
@@ -51,5 +51,125 @@
     "segmentAndRehashSeconds": 11.956,
     "noRetry": true
   },
-  "totalStage15OfficialNetworkDownloadedBytes": 4290768560
+  "totalStage15OfficialNetworkDownloadedBytes": 4290768560,
+  "secondOriginalPart": {
+    "bytes": 134217728,
+    "sha256": "61eebc7eaaa24eed013a19803a7363c33b3aa87460b7b8e5fddbd8668e39a75d",
+    "uploadSeconds": 11.325,
+    "uploadSucceeded": true,
+    "localPartVerified": false,
+    "firstLocalAttempt": {
+      "helperExitCode": 1,
+      "materializeSeconds": 354.305,
+      "exists": false,
+      "stopped": false,
+      "exactHash": false,
+      "failure": "download interrupted before completion"
+    },
+    "oneApprovedExactIdentityRetry": {
+      "helperExitCode": 1,
+      "materializeSeconds": 19.529,
+      "exists": false,
+      "stopped": false,
+      "exactHash": false,
+      "failure": "download failed: TLS"
+    },
+    "retryUsedSameExistingPrivateLibraryItemVersion": true,
+    "duplicateUpload": false
+  },
+  "single32MiBReliabilityProbe": {
+    "originalPartIndex": 2,
+    "submanifest": {
+      "originalIndex": 2,
+      "originalBytes": 134217728,
+      "originalSha256": "61eebc7eaaa24eed013a19803a7363c33b3aa87460b7b8e5fddbd8668e39a75d",
+      "subparts": [
+        {
+          "index": 1,
+          "offset": 0,
+          "bytes": 33554432,
+          "file": "GameScaling-0.8B-S3_f40c5875.part02.sub01-of04.bin",
+          "sha256": "748528c6a56a71d6bf1ddcf3f26162791a9606112783fad01d1381ad6ac3df0a"
+        },
+        {
+          "index": 2,
+          "offset": 33554432,
+          "bytes": 33554432,
+          "file": "GameScaling-0.8B-S3_f40c5875.part02.sub02-of04.bin",
+          "sha256": "7a2dcbb71198590786e3645215d6d767d28955d90e911511001683841d8a07f1"
+        },
+        {
+          "index": 3,
+          "offset": 67108864,
+          "bytes": 33554432,
+          "file": "GameScaling-0.8B-S3_f40c5875.part02.sub03-of04.bin",
+          "sha256": "22ab51cea212ee0f143d130271aaebd55227b47b74fa1793fd4c342e66068e24"
+        },
+        {
+          "index": 4,
+          "offset": 100663296,
+          "bytes": 33554432,
+          "file": "GameScaling-0.8B-S3_f40c5875.part02.sub04-of04.bin",
+          "sha256": "3cc5cf7d89daed59e242a979ad1101e7fa143ef8a4552c19dc390ed52b5c2b45"
+        }
+      ]
+    },
+    "cloudReassembledParentShaMatched": true,
+    "cloudOriginalPartUnchanged": true,
+    "attemptedSubpartCount": 1,
+    "uploadSeconds": 5.565,
+    "prepareSeconds": 0.953,
+    "localAttempt": {
+      "helperExitCode": 1,
+      "materializeSeconds": 7.519,
+      "exists": false,
+      "stopped": false,
+      "exactHash": false,
+      "failure": "download failed: TLS"
+    },
+    "additionalChildrenUploaded": 0,
+    "smallerProbeOrFurtherRetries": false
+  },
+  "finalTransportState": {
+    "distinctOriginalSegmentsUploaded": 2,
+    "extraSubsegmentsUploaded": 1,
+    "privateTransferBytesUploaded": 301989888,
+    "uniqueOriginalWeightBytesKnownInPrivateTransferFolder": 268435456,
+    "localVerifiedOriginalSegments": 1,
+    "localVerifiedWeightBytesFromThisTransfer": 134217728,
+    "localVerifiedSubsegmentCount": 0,
+    "leftLocalOriginalSeparatePartialBytes": 30408704,
+    "additionalLocalCompletedTransferBytesAfterPart01": 0,
+    "fullOfficialSourceVerifiedInCloudTwice": true,
+    "stopReason": "official materializer TLS failure on explicitly approved single 32 MiB probe after failed 128 MiB attempt and one exact-item retry",
+    "deadlineExtended": false,
+    "furtherDownloadOrTransferAuthorizedWithinThisPhase": false,
+    "modelWeightLoaded": false,
+    "actualModelRequests": 0,
+    "actualGameInputs": 0,
+    "trainingRuns": 0,
+    "cloudKeepaliveStoppedCleanly": true,
+    "cloudSourceAndAllPartsVerifiedImmediatelyBeforeTurnEnd": true,
+    "cloudScratchDurabilityGuaranteed": false
+  },
+  "finalLocalVerification": {
+    "originalPart01Reverified": true,
+    "fullCheckpointExists": false,
+    "transferIntegrityUnitTestsPassed": 7,
+    "invalidManifestVariantsRejected": 20,
+    "noInferenceAdmissionUnitTestPassed": true,
+    "publicRunnerPreflight": {
+      "modelKey": "08b",
+      "model": "THUSI-Lab/GameScaling-0.8B-S3",
+      "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
+      "status": "blocked_before_model_load",
+      "inputSource": "public_jpeg",
+      "actualModelRequests": 0,
+      "actualGameInputs": 0,
+      "rows": [],
+      "blockerType": "FileNotFoundError",
+      "blocker": "Verified checkpoint file absent: model.safetensors"
+    },
+    "publicInputAndRuleHashCountVerified": 210
+  }
 }
