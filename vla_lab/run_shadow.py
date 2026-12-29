@@ -38,13 +38,13 @@ class SampleFailure(Exception):
         self.stage=stage;self.invoked=invoked;self.cause_name=type(cause).__name__
         super().__init__(self.cause_name+" at "+stage)
 
-def sample(model,processor,torch,clip,corpus,rule,index,deadline,source="raw_png",images=None):
+def sample(model,processor,torch,clip,corpus,rule,index,deadline,source="raw_png",images=None,public_image_loader=public_images,stop_criterion=None):
     invoked=False;stage="setup"
     try:
         torch.manual_seed(24014+index);torch.cuda.manual_seed_all(24014+index)
         torch.cuda.synchronize();torch.cuda.reset_peak_memory_stats()
         ts=time.perf_counter();stage="image_prepare"
-        if images is None and source=="public_jpeg":images=public_images(clip)
+        if images is None and source=="public_jpeg":images=public_image_loader(clip)
         messages=make_messages(clip,corpus,rule,images)
         t1=time.perf_counter();stage="processor"
         inp=processor.apply_chat_template(messages,tokenize=True,return_dict=True,return_tensors="pt",continue_final_message=True,add_generation_prompt=False)
@@ -53,11 +53,14 @@ def sample(model,processor,torch,clip,corpus,rule,index,deadline,source="raw_png
         gpu=inp.to("cuda");torch.cuda.synchronize();t3=time.perf_counter()
         if time.perf_counter()>=deadline:raise TimeoutError("Session deadline before actual model invocation")
         time_budget=max(.5,min(30,deadline-t3));stage="generation"
+        stop_options={"stop_strings":[MARKER_END]}
+        if stop_criterion is not None:
+            from transformers.generation.stopping_criteria import StoppingCriteriaList
+            stop_options={"stop_strings":None,"stopping_criteria":StoppingCriteriaList([stop_criterion])}
         invoked=True
         with torch.inference_mode():
-            seq=model.generate(**gpu,do_sample=True,temperature=1.0,top_p=1.0,max_new_tokens=128,
-                stop_strings=[MARKER_END],tokenizer=processor.tokenizer,max_time=time_budget,use_cache=True,
-                return_dict_in_generate=True)
+            seq=model.generate(**gpu,**stop_options,do_sample=True,temperature=1.0,top_p=1.0,max_new_tokens=128,
+                tokenizer=processor.tokenizer,max_time=time_budget,use_cache=True,return_dict_in_generate=True)
         torch.cuda.synchronize(); t4=time.perf_counter();stage="decode_parse"
         generated=seq.sequences[0,ids:].detach().cpu()
         continuation=processor.tokenizer.decode(generated,skip_special_tokens=False,clean_up_tokenization_spaces=False)
@@ -79,16 +82,25 @@ def sample(model,processor,torch,clip,corpus,rule,index,deadline,source="raw_png
         return row
     except Exception as e:raise SampleFailure(stage,invoked,e) from None
 
-def run(key,label,seconds,public_frames=False):
-    if not label.isalnum() or not 30<=seconds<=1500:raise ValueError("Valid label and bounded duration required")
+def run(key,label,seconds,public_frames=False,corpus_key="01",reuse_stop=False):
+    if not label.isalnum() or not 30<=seconds<=1500 or corpus_key not in ("01","02"):
+        raise ValueError("Valid label, frozen corpus and bounded duration required")
+    from . import corpus as original
+    if corpus_key=="02":
+        from . import corpus02 as dataset
+    else:dataset=original
     out=ROOT/"proof/vla-shadow/runs"/label
     out.mkdir(parents=True,exist_ok=False)
     source="public_jpeg" if public_frames else "raw_png"
     status={"modelKey":key,"model":META["models"][key]["repo"],"revision":META["models"][key]["revision"],"status":"preflight",
-      "inputSource":source,"actualModelRequests":0,"actualGameInputs":0,"rows":[]}
+      "inputSource":source,"actualModelRequests":0,"actualGameInputs":0,"rows":[],
+      "corpusKey":corpus_key,"corpusManifestSha256":dataset.MANIFEST_HASH,"labelsSha256":dataset.LABELS_HASH,
+      "explicitReusableStopCriterion":bool(reuse_stop)}
     path=out/"result.json";write(path,status)
     try:
-        corpus,_=(load_public() if public_frames else load_frozen()) # labels are checked, never passed to model.
+        corpus,_=(dataset.load_public() if public_frames else dataset.load_frozen()) # only integrity; no labels passed to model.
+        planned=len(corpus["attempts"]);minimum_format=29 if corpus_key=="01" else (95*planned+99)//100
+        status.update(planned=planned,nativeFormatThreshold=minimum_format)
         rules=corpus["rule_transcriptions"]
         st=time.perf_counter();local,model_meta=ensure_checkpoint(key)
         status["officialHashVerificationSeconds"]=round(time.perf_counter()-st,3)
@@ -136,11 +148,19 @@ def run(key,label,seconds,public_frames=False):
             status.update(status="warmup_failed_before_admission",actualModelRequests=int(e.invoked),warmupFailure={"stage":e.stage,"errorType":e.cause_name,"actualModelRequests":int(e.invoked)})
             write(path,status);return status
         status.update(warmup=warm,actualModelRequests=1);write(path,status)
+        stop_criterion=None
+        if reuse_stop:
+            from transformers.generation.stopping_criteria import StopStringCriteria
+            setup_start=time.perf_counter()
+            stop_criterion=StopStringCriteria(processor.tokenizer,[MARKER_END])
+            status["reusableStopCriterionConstructionMs"]=round((time.perf_counter()-setup_start)*1000,3)
+            write(path,status)
         for i,r in enumerate(corpus["attempts"]):
             if time.perf_counter()>=deadline:
                 status["rows"].append({"id":r["id"],"notRun":"wall_deadline","actualModelRequests":0});continue
             try:
-                row=sample(model,processor,torch,r,CORPUS,rules[r["id"].split("-")[0]]["rule"],i,deadline,source)
+                row=sample(model,processor,torch,r,dataset.CORPUS,rules[r["id"].split("-")[0]]["rule"],i,deadline,source,
+                    public_image_loader=dataset.public_images,stop_criterion=stop_criterion)
             except SampleFailure as e:
                 row={"id":r["id"],"actualModelRequests":int(e.invoked),"actualGameInputSent":False,"errorType":e.cause_name,"stage":e.stage,"nativeActionFormatValid":False}
                 status["rows"].append(row);status["actualModelRequests"]+=int(e.invoked)
@@ -154,9 +174,9 @@ def run(key,label,seconds,public_frames=False):
         valid=sum(r.get("nativeActionFormatValid",False) for r in measured)
         scope_ok=sum(bool(r.get("scope",{}).get("scopeOK")) for r in measured if r.get("scope"))
         lat=dist([r["endToEndShadowMs"] for r in measured])
-        status["status"]="shadow_completed" if len(measured)==30 else ("shadow_incomplete" if status.get("status")=="loaded" else status.get("status"))
-        status["summary"]={"measured":len(measured),"planned":30,"nativeFormatValid":valid,"scopeOK":scope_ok,"fullEndToEndShadowLatencyMs":lat,
-          "latencyFormatAdmissionOnly":len(measured)==30 and valid>=29 and lat.get("p95",1e9)<=500,
+        status["status"]="shadow_completed" if len(measured)==planned else ("shadow_incomplete" if status.get("status")=="loaded" else status.get("status"))
+        status["summary"]={"measured":len(measured),"planned":planned,"nativeFormatValid":valid,"scopeOK":scope_ok,"fullEndToEndShadowLatencyMs":lat,
+          "latencyFormatAdmissionOnly":len(measured)==planned and valid>=minimum_format and lat.get("p95",1e9)<=500,
           "semanticAdmission":"pending independent pre-frozen label audit; not a game score",
           "actualGameInputs":0,"neverAutomaticallyLive":True,"maxCudaAllocatedBytes":max((r.get("peakCudaAllocatedBytes",0) for r in measured),default=0)}
         print(json.dumps(status["summary"],indent=2),flush=True)
@@ -169,6 +189,7 @@ def run(key,label,seconds,public_frames=False):
         gc.collect();torch.cuda.empty_cache();write(path,status)
     return status
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("model",choices=META["models"]);p.add_argument("--label",required=True);p.add_argument("--seconds",type=int,default=900);p.add_argument("--public-frames",action="store_true");a=p.parse_args()
-    result=run(a.model,a.label,a.seconds,a.public_frames)
+    p=argparse.ArgumentParser();p.add_argument("model",choices=META["models"]);p.add_argument("--label",required=True);p.add_argument("--seconds",type=int,default=900);p.add_argument("--public-frames",action="store_true")
+    p.add_argument("--corpus",choices=("01","02"),default="01");p.add_argument("--reuse-stop",action="store_true");a=p.parse_args()
+    result=run(a.model,a.label,a.seconds,a.public_frames,a.corpus,a.reuse_stop)
     if result["status"]!="shadow_completed":raise SystemExit(2)

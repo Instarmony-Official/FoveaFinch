@@ -12,8 +12,17 @@ def load(p):return json.loads(Path(p).read_text(encoding="utf8"))
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def write(p,d):Path(p).write_text(json.dumps(d,indent=2,ensure_ascii=False),encoding="utf8")
 
-def export(result,output):
-    full=load(result);m,l=load_public()
+def frozen_data(corpus_key):
+    if corpus_key=="01":
+        m,l=load_public();return m,l,MANIFEST_HASH,LABELS_HASH
+    if corpus_key=="02":
+        from . import corpus02
+        m,l=corpus02.load_public();return m,l,corpus02.MANIFEST_HASH,corpus02.LABELS_HASH
+    raise ValueError("Unknown frozen corpus")
+
+def packet(full,m,manifest_hash,labels_hash):
+    assert full.get("corpusManifestSha256",manifest_hash)==manifest_hash
+    assert full.get("labelsSha256",labels_hash)==labels_hash
     by={r["id"]:r for r in full["rows"]}; rows=[]
     for c in m["attempts"]:
         r=by.get(c["id"],{})
@@ -21,16 +30,21 @@ def export(result,output):
         rows.append({"id":c["id"],"actualProposalObserved":bool(r.get("actualModelRequests",0) and "parsed" in r),
           "nativeFormatValid":bool(r.get("nativeActionFormatValid",False)),"parsedAction":r.get("parsed"),
           "virtualScope":r.get("scope"),"formatOrFailureReason":r.get("parseError") or r.get("errorType") or r.get("notRun")})
-    obj={"schema":"foveafinch-blinded-vla-proposals-v1","corpusManifestSha256":MANIFEST_HASH,"labelsSha256":LABELS_HASH,
+    return {"schema":"foveafinch-blinded-vla-proposals-v1","corpusManifestSha256":manifest_hash,"labelsSha256":labels_hash,
          "scope":"offline virtual proposals only; no latency, actual game actions, score, or model identity in this audit packet","rows":rows}
-    write(output,obj);print("Blinded proposals",len(rows),"SHA256",sha(output))
+
+def export(result,output,corpus_key="01"):
+    full=load(result);m,l,mh,lh=frozen_data(corpus_key)
+    obj=packet(full,m,mh,lh)
+    write(output,obj);print("Blinded proposals",len(obj["rows"]),"SHA256",sha(output))
     return obj
 
-def aggregate(result,proposals,audit,output):
-    full=load(result);p=load(proposals);a=load(audit);m,l=load_public()
+def aggregate(result,proposals,audit,output,corpus_key="01"):
+    full=load(result);p=load(proposals);a=load(audit);m,l,mh,lh=frozen_data(corpus_key)
     ids=[c["id"] for c in m["attempts"]]; labels={x["id"]:x for x in l["labels"]}
-    assert p["corpusManifestSha256"]==MANIFEST_HASH and p["labelsSha256"]==LABELS_HASH
-    assert a["schema"]=="foveafinch-vla-shadow-semantic-audit-v1" and a["corpusManifestSha256"]==MANIFEST_HASH and a["labelsSha256"]==LABELS_HASH and a["proposalsSha256"]==sha(proposals)
+    assert p==packet(full,m,mh,lh)
+    assert p["corpusManifestSha256"]==mh and p["labelsSha256"]==lh
+    assert a["schema"]=="foveafinch-vla-shadow-semantic-audit-v1" and a["corpusManifestSha256"]==mh and a["labelsSha256"]==lh and a["proposalsSha256"]==sha(proposals)
     assert [r["id"] for r in p["rows"]]==ids
     ratings=a["rows"];assert len(ratings)==len(ids) and {x["id"] for x in ratings}==set(ids)
     byrating={x["id"]:x for x in ratings}
@@ -52,9 +66,12 @@ def aggregate(result,proposals,audit,output):
     native=sum(bool(r.get("nativeActionFormatValid",False)) for r in measured)
     latency=dist([r["endToEndShadowMs"] for r in measured])
     scopeOK=sum(bool((r.get("scope") or {}).get("scopeOK")) for r in measured)
+    count=len(ids)
+    format_gate=29 if corpus_key=="01" else (95*count+99)//100
+    semantic_gate=21 if corpus_key=="01" else (70*count+99)//100
     result_summary={
       "scope":"Actual native local shadow proposal test, no game input or native score; audit uses prior independent visible intent labels.",
-      "model":full["model"],"revision":full["revision"],"inputSource":full["inputSource"],"planned":30,"measured":len(measured),
+      "model":full["model"],"revision":full["revision"],"inputSource":full["inputSource"],"planned":count,"measured":len(measured),
       "actualModelCallsInclWarmup":full.get("actualModelRequests",0),"actualGameInputs":0,
       "nativeFormatValid":native,"scopeOK":scopeOK,"semanticApplicableOrJustifiedHold":countapp,"meaningfulFeasibleOpportunityProposals":meaningful,
       "feasibleOpportunityCount":len(opportunities),"independentInvalidOrUnsafeProposals":unsafe,"fullEndToEndShadowMs":latency,
@@ -63,8 +80,8 @@ def aggregate(result,proposals,audit,output):
       "peakCudaAllocatedBytes":max([full.get("coldLoadPeakCudaAllocatedBytes",0),*[r.get("peakCudaAllocatedBytes",0) for r in measured]]),
       "peakCudaReservedBytes":max([full.get("coldLoadPeakCudaReservedBytes",0),*[r.get("peakCudaReservedBytes",0) for r in measured]]),
       "proposalSha256":sha(proposals),"auditSha256":sha(audit),"resultSha256":sha(result),
-      "gateConditions":{"all30Measured":len(measured)==30,"atLeast29NativeFormat":native>=29,"fullShadowP95AtMost500ms":latency.get("p95",1e12)<=500 if latency.get("n") else False,
-         "semanticAtLeast21":countapp>=21,"meaningfulAtLeast50PercentOpportunity":meaningful*2>=len(opportunities),
+      "gateConditions":{f"all{count}Measured":len(measured)==count,f"atLeast{format_gate}NativeFormat":native>=format_gate,"fullShadowP95AtMost500ms":latency.get("p95",1e12)<=500 if latency.get("n") else False,
+         f"semanticAtLeast{semantic_gate}":countapp>=semantic_gate,"meaningfulAtLeast50PercentOpportunity":meaningful*2>=len(opportunities),
          "noActualInputs":True},"neverAuthorizesRealInputAutomatically":True}
     result_summary["offlineAdmissionPassedBeforeAnyLiveIndependentGuardTest"]=all(result_summary["gateConditions"].values())
     write(output,result_summary);print(json.dumps(result_summary,indent=2))
