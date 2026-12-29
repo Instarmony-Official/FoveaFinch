@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "metadata": {
+      "registration": {
+        "status": "targeted follow-up registered after public oracle diagnostic, before any actual model request; not blind/held-out",
+        "ids": [
+          "T03",
+          "T07"
+        ],
+        "rationale": "two disclosed demonstrated oracle-margin strata: T03 full orientation+palette, T07 interior trim+orientation+palette; no choosing from model outcomes",
+        "modes": [
+          "whole",
+          "direct"
+        ],
+        "order": "T03 direct then whole, T07 whole then direct",
+        "sameModel": "Qwen3-8B-Q6_K official GGUF / llama.cpp b13741 Vulkan / native thinking 4096 completion / 8192 context, deterministic greedy server",
+        "sameInputs": "actual visible RGB compressed into exact tile identity/orientation/inversion grid from the provided reference and current 24px lattice; generic orientation transition table; same history and local executor. No task generator, author plans, expected sequence, diagnostic outcomes or UI internals in model context.",
+        "legalAction": "same editing macro vocabulary; trim must align to visible 24px lattice and preserve attainable reference dimensions. Whole emits sequence, direct emits one action per request; both max seven full model requests and seven verified macros; no fallback to author/greedy; bad schema/illegal action held and may request again.",
+        "episodeSeconds": 360,
+        "studySeconds": 1100,
+        "admitPairSeconds": 760,
+        "maxCalls": 7,
+        "callAdmission": "do not start a request unless >=165s remains in same episode and total study; full reasoning budget retained, no slicing. A timeout/error or unrun row retained.",
+        "success": "exact actual downloaded RGB PNG, no model-generated image substitute",
+        "hashes": {
+          "editor_lab/model_followup.py": "38e19dd60e54c88aaf0b96c85964c54df5c0e609c3aea2fabf7b5e4daef04c79",
+          "editor_lab/visible_tiles.py": "79384d53f8302de4208c50184bd7da5edba6e81c1783921ac107557a2277d519",
+          "editor_lab/freeze.json": "928370d93f98c3f43a449841eb187b8c32b0c99324fc02f8a56c7f38fa4313c8",
+          "docs/editor/diagnostic-raw.json": "594cd79ce3c0fdbc05a9d314e439384e589df712a61344752758bba7ad9c01d4",
+          "dispatch_lab/runtime.py": "80cebb86015baef660ab7184786585747cea442c1388855c347ffe5ccd94cbc3"
+        }
+      },
+      "runtimeInitMs": 6753.61,
+      "elapsedMs": 497570.61019999674,
+      "stopReason": "insufficient study budget to admit complete pair"
+    }
+  },
+  "modes": {
+    "direct": {
+      "planned": 2,
+      "attempted": 1,
+      "errors": 0,
+      "success": 0,
+      "visibleMatches": 0,
+      "downloadExact": 0,
+      "actualTaskWallMs": 224358.7189999962,
+      "setupMs": 5687.048499996308,
+      "firstUiMs": null,
+      "noUiInput": 1,
+      "taskWall": {
+        "n": 1,
+        "p50": 224358.72,
+        "p95": 224358.72,
+        "mean": 224358.72,
+        "max": 224358.72
+      },
+      "uiEvents": 0,
+      "macros": 0,
+      "macroSuccess": 0,
+      "executorOrSaveError": 0,
+      "stoppedNoLocalImprovement": 0,
+      "modelCalls": 3,
+      "knownInputTokens": 2711,
+      "knownOutputTokens": 12288,
+      "unknownUsage": 0,
+      "modelWallMs": 223596.21,
+      "modelLegalResponses": 0
+    },
+    "whole": {
+      "planned": 2,
+      "attempted": 1,
+      "errors": 0,
+      "success": 0,
+      "visibleMatches": 0,
+      "downloadExact": 0,
+      "actualTaskWallMs": 236635.76409999223,
+      "setupMs": 8347.526900004596,
+      "firstUiMs": null,
+      "noUiInput": 1,
+      "taskWall": {
+        "n": 1,
+        "p50": 236635.76,
+        "p95": 236635.76,
+        "mean": 236635.76,
+        "max": 236635.76
+      },
+      "uiEvents": 0,
+      "macros": 0,
+      "macroSuccess": 0,
+      "executorOrSaveError": 0,
+      "stoppedNoLocalImprovement": 0,
+      "modelCalls": 3,
+      "knownInputTokens": 2723,
+      "knownOutputTokens": 12288,
+      "unknownUsage": 0,
+      "modelWallMs": 235471.41999999998,
+      "modelLegalResponses": 0
+    }
+  },
+  "pairs": [
+    {
+      "id": "T03",
+      "identicalSourceAndReference": true,
+      "allSucceeded": false,
+      "modes": {
+        "direct": {
+          "status": "attempted",
+          "success": false,
+          "reason": "insufficient remaining full-model-call admission budget",
+          "visibleDistance": 0.44279774872912125,
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "errors": 0,
+            "success": 0,
+            "visibleMatches": 0,
+            "downloadExact": 0,
+            "actualTaskWallMs": 224358.7189999962,
+            "setupMs": 5687.048499996308,
+            "firstUiMs": null,
+            "noUiInput": 1,
+            "taskWall": {
+              "n": 1,
+              "p50": 224358.72,
+              "p95": 224358.72,
+              "mean": 224358.72,
+              "max": 224358.72
+            },
+            "uiEvents": 0,
+            "macros": 0,
+            "macroSuccess": 0,
+            "executorOrSaveError": 0,
+            "stoppedNoLocalImprovement": 0,
+            "modelCalls": 3,
+            "knownInputTokens": 2711,
+            "knownOutputTokens": 12288,
+            "unknownUsage": 0,
+            "modelWallMs": 223596.21,
+            "modelLegalResponses": 0
+          }
+        },
+        "whole": {
+          "status": "attempted",
+          "success": false,
+          "reason": "insufficient remaining full-model-call admission budget",
+          "visibleDistance": 0.44279774872912125,
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "errors": 0,
+            "success": 0,
+            "visibleMatches": 0,
+            "downloadExact": 0,
+            "actualTaskWallMs": 236635.76409999223,
+            "setupMs": 8347.526900004596,
+            "firstUiMs": null,
+            "noUiInput": 1,
+            "taskWall": {
+              "n": 1,
+              "p50": 236635.76,
+              "p95": 236635.76,
+              "mean": 236635.76,
+              "max": 236635.76
+            },
+            "uiEvents": 0,
+            "macros": 0,
+            "macroSuccess": 0,
+            "executorOrSaveError": 0,
+            "stoppedNoLocalImprovement": 0,
+            "modelCalls": 3,
+            "knownInputTokens": 2723,
+            "knownOutputTokens": 12288,
+            "unknownUsage": 0,
+            "modelWallMs": 235471.41999999998,
+            "modelLegalResponses": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "T07",
+      "identicalSourceAndReference": false,
+      "allSucceeded": false,
+      "modes": {
+        "whole": {
+          "status": "not_run",
+          "success": false,
+          "reason": "insufficient study budget to admit complete pair",
+          "visibleDistance": null,
+          "summary": {
+            "planned": 1,
+            "attempted": 0,
+            "errors": 0,
+            "success": 0,
+            "visibleMatches": 0,
+            "downloadExact": 0,
+            "actualTaskWallMs": 0,
+            "setupMs": 0,
+            "firstUiMs": null,
+            "noUiInput": 0,
+            "taskWall": null,
+            "uiEvents": 0,
+            "macros": 0,
+            "macroSuccess": 0,
+            "executorOrSaveError": 0,
+            "stoppedNoLocalImprovement": 0,
+            "modelCalls": 0,
+            "knownInputTokens": 0,
+            "knownOutputTokens": 0,
+            "unknownUsage": 0,
+            "modelWallMs": 0,
+            "modelLegalResponses": 0
+          }
+        },
+        "direct": {
+          "status": "not_run",
+          "success": false,
+          "reason": "insufficient study budget to admit complete pair",
+          "visibleDistance": null,
+          "summary": {
+            "planned": 1,
+            "attempted": 0,
+            "errors": 0,
+            "success": 0,
+            "visibleMatches": 0,
+            "downloadExact": 0,
+            "actualTaskWallMs": 0,
+            "setupMs": 0,
+            "firstUiMs": null,
+            "noUiInput": 0,
+            "taskWall": null,
+            "uiEvents": 0,
+            "macros": 0,
+            "macroSuccess": 0,
+            "executorOrSaveError": 0,
+            "stoppedNoLocalImprovement": 0,
+            "modelCalls": 0,
+            "knownInputTokens": 0,
+            "knownOutputTokens": 0,
+            "unknownUsage": 0,
+            "modelWallMs": 0,
+            "modelLegalResponses": 0
+          }
+        }
+      }
+    }
+  ],
+  "matchedSuccessful": {
+    "direct": {
+      "planned": 0,
+      "attempted": 0,
+      "errors": 0,
+      "success": 0,
+      "visibleMatches": 0,
+      "downloadExact": 0,
+      "actualTaskWallMs": 0,
+      "setupMs": 0,
+      "firstUiMs": null,
+      "noUiInput": 0,
+      "taskWall": null,
+      "uiEvents": 0,
+      "macros": 0,
+      "macroSuccess": 0,
+      "executorOrSaveError": 0,
+      "stoppedNoLocalImprovement": 0,
+      "modelCalls": 0,
+      "knownInputTokens": 0,
+      "knownOutputTokens": 0,
+      "unknownUsage": 0,
+      "modelWallMs": 0,
+      "modelLegalResponses": 0
+    },
+    "whole": {
+      "planned": 0,
+      "attempted": 0,
+      "errors": 0,
+      "success": 0,
+      "visibleMatches": 0,
+      "downloadExact": 0,
+      "actualTaskWallMs": 0,
+      "setupMs": 0,
+      "firstUiMs": null,
+      "noUiInput": 0,
+      "taskWall": null,
+      "uiEvents": 0,
+      "macros": 0,
+      "macroSuccess": 0,
+      "executorOrSaveError": 0,
+      "stoppedNoLocalImprovement": 0,
+      "modelCalls": 0,
+      "knownInputTokens": 0,
+      "knownOutputTokens": 0,
+      "unknownUsage": 0,
+      "modelWallMs": 0,
+      "modelLegalResponses": 0
+    }
+  }
+}
