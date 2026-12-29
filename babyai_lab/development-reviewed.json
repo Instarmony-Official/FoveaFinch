@@ -1,0 +1,190 @@
+{
+  "scope": "Manual review based only on the six authorized mission strings. No target coordinates, hidden identity, map, expert solutions or evaluator outcomes.",
+  "rows": [
+    {
+      "seed": 1482675551,
+      "mission": "go to a red door and open the yellow door",
+      "contract": {
+        "goals": [
+          {
+            "op": "goto",
+            "a": {
+              "kind": "door",
+              "color": "red",
+              "loc": ""
+            }
+          },
+          {
+            "op": "open",
+            "a": {
+              "kind": "door",
+              "color": "yellow",
+              "loc": ""
+            }
+          }
+        ],
+        "before": []
+      }
+    },
+    {
+      "seed": 1909805940,
+      "mission": "go to a red box",
+      "contract": {
+        "goals": [
+          {
+            "op": "goto",
+            "a": {
+              "kind": "box",
+              "color": "red",
+              "loc": ""
+            }
+          }
+        ],
+        "before": []
+      }
+    },
+    {
+      "seed": 549553856,
+      "mission": "pick up the purple box and open the grey door behind you",
+      "contract": {
+        "goals": [
+          {
+            "op": "pickup",
+            "a": {
+              "kind": "box",
+              "color": "purple",
+              "loc": ""
+            }
+          },
+          {
+            "op": "open",
+            "a": {
+              "kind": "door",
+              "color": "grey",
+              "loc": "behind"
+            }
+          }
+        ],
+        "before": []
+      }
+    },
+    {
+      "seed": 1922480964,
+      "mission": "go to the purple ball and put the yellow key next to the grey door",
+      "contract": {
+        "goals": [
+          {
+            "op": "goto",
+            "a": {
+              "kind": "ball",
+              "color": "purple",
+              "loc": ""
+            }
+          },
+          {
+            "op": "putnext",
+            "a": {
+              "kind": "key",
+              "color": "yellow",
+              "loc": ""
+            },
+            "b": {
+              "kind": "door",
+              "color": "grey",
+              "loc": ""
+            }
+          }
+        ],
+        "before": []
+      }
+    },
+    {
+      "seed": 111735422,
+      "mission": "pick up a ball and open a door after you put the purple box next to the green ball and pick up the ball on your right",
+      "contract": {
+        "goals": [
+          {
+            "op": "pickup",
+            "a": {
+              "kind": "ball",
+              "color": "",
+              "loc": ""
+            }
+          },
+          {
+            "op": "open",
+            "a": {
+              "kind": "door",
+              "color": "",
+              "loc": ""
+            }
+          },
+          {
+            "op": "putnext",
+            "a": {
+              "kind": "box",
+              "color": "purple",
+              "loc": ""
+            },
+            "b": {
+              "kind": "ball",
+              "color": "green",
+              "loc": ""
+            }
+          },
+          {
+            "op": "pickup",
+            "a": {
+              "kind": "ball",
+              "color": "",
+              "loc": "right"
+            }
+          }
+        ],
+        "before": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 1399147761,
+      "mission": "go to the green door and open the purple door",
+      "contract": {
+        "goals": [
+          {
+            "op": "goto",
+            "a": {
+              "kind": "door",
+              "color": "green",
+              "loc": ""
+            }
+          },
+          {
+            "op": "open",
+            "a": {
+              "kind": "door",
+              "color": "purple",
+              "loc": ""
+            }
+          }
+        ],
+        "before": []
+      }
+    }
+  ]
+}
