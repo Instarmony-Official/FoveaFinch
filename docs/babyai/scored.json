@@ -1,0 +1,943 @@
+{
+  "metadata": {
+    "registration": {
+      "status": "before any of these formal task resets",
+      "version": "MiniGrid v3.3.0",
+      "upstreamCommit": "8adf9d7053e501cab3fae1f8c94553909b8975d9",
+      "task": "BabyAI-MiniBossLevel-v0",
+      "seeds": [
+        381732432,
+        1880577908,
+        432208519,
+        1889108424
+      ],
+      "modes": [
+        "fast",
+        "always",
+        "selective"
+      ],
+      "order": "rotate by seed index",
+      "gateFile": "docs/babyai/gate-v4.json",
+      "gateSha": "3007d75476fd155a75aebb05f2cc5ae8c61088e6fb9c0744043e9edc3d2787be",
+      "faultFile": "docs/babyai/faults-final.json",
+      "faultSha": "53de2a291f6e0813c685859cf55acd29ad1b37626b507b4d723eaae0e227c983",
+      "method": {
+        "babyai_lab/env.py": "f69c637e6f1484b311b14ecdbbf9011ea7d0a0c6871bf2b436535144ba3c427b",
+        "babyai_lab/vision.py": "e8386e68b84b1876274b81fb7dc53939959d6d07217afed6f77955899a5442ad",
+        "babyai_lab/memory.py": "7af1e9ae552ff0be80ef7daea414a93dec8675ab7293fcc6045b903a2a4c3ee5",
+        "babyai_lab/guard.py": "2ed1c01adfb26dba3751dc3d49b5963f523d622aacf50653f2f8f7eea32fdd1b",
+        "babyai_lab/contract.py": "8afd14118bf0c5ba0d1543dfec5505bb3b9332b678d0e5f8286b0f5c081d6da7",
+        "babyai_lab/policy.py": "4e7d3168b9173e618c9d74f737a5949dd55033b3364b87e523fbc0159d91fa7c",
+        "babyai_lab/formal.py": "31ce13789825d4f7b98a1e8ad7744f99a83dbac0b038a19cd556ba3aa3bc2276",
+        "babyai_lab/faults.py": "499bb0a0f1e61c0c02696cc3efae9f4542ccf56f6c765d097664ebe10752f384",
+        "babyai_lab/PROTOCOL.md": "5f53b4f02dd2a9d81724ca93f49d657ca113a197dc1547a74fd6d30fb5bf79ea",
+        "babyai_lab/development-registration.json": "e3d89b255a931a07852995985d1124d4763e7f0572867eaab2502e160dfcf9ea",
+        "babyai_lab/development-reviewed.json": "47c82a307ad70e0b206bbd06e2c70c6d55a3d28d6c127e05a188ed1251136051",
+        "dispatch_lab/runtime.py": "80cebb86015baef660ab7184786585747cea442c1388855c347ffe5ccd94cbc3"
+      },
+      "budgetSeconds": 1800,
+      "admitTripletSeconds": 360,
+      "nativeStepBudgetUnchanged": true,
+      "commonPrimitiveCap": 300,
+      "maxModelCallsPerEpisode": 1,
+      "model": "Qwen3-8B-Q6_K official GGUF, llama.cpp b13741 Vulkan, native thinking 4096 output / 8192 context",
+      "trigger": "selective: fast grammar absent OR any putnext/relative-location/ordered-dependency OR multi-goal single-hand interaction (pickup) OR multiple currently observed matches for an authorized reference. Otherwise direct fast; unknown map alone not escalation.",
+      "proposal": "exact semantic equivalence to fast authorized grammar (including transitive closure), model may reorder independent priorities. Same local motion/search and conditional feasible local switching. Malformed/disagreeing model result uses the identical valid fast contract in both model strategies; if no authorized grammar remains, hold. No model output directly owns transport.",
+      "safePrelude": "while actual model pending, at most 12 ordinary moves/turns on visible floor/open doors only, no state-changing object/door action, only if valid fast mission authority. These steps and task success/termination count; no artificially wait or slow a finished goal.",
+      "stop": "record every full triplet, stop before next if cannot admit, or immediately after transport/harness failure; unrun modes retained. No forcing a winner.",
+      "primary": "full official native success; original native reward and step count, true wall and reasoning usage; no modified native timer or score. A finite symbolic baseline may win."
+    },
+    "runtimeInitMs": 6849.87,
+    "elapsedMs": 223661.23810000136,
+    "stopReason": null
+  },
+  "modes": {
+    "fast": {
+      "planned": 4,
+      "attempted": 4,
+      "notRun": 0,
+      "errors": 0,
+      "success": 4,
+      "naturalTerminals": 4,
+      "nativeTruncated": 0,
+      "recordedNativeRewardN": 4,
+      "meanRecordedReward": 0.8275,
+      "steps": 174,
+      "successSteps": {
+        "n": 4,
+        "p50": 47.5,
+        "p95": 62,
+        "mean": 43.5,
+        "max": 62
+      },
+      "nativeTerminalAtMs": {
+        "n": 4,
+        "p50": 3712.84,
+        "p95": 6784.07,
+        "mean": 3629.66,
+        "max": 6784.07
+      },
+      "totalTaskWallMs": 14622.805199993309,
+      "totalResourceWallMs": 15177.485499996692,
+      "taskWall": {
+        "n": 4,
+        "p50": 3742.44,
+        "p95": 6824.46,
+        "mean": 3655.7,
+        "max": 6824.46
+      },
+      "visionMs": {
+        "n": 174,
+        "p50": 32.84,
+        "p95": 44.83,
+        "mean": 31.22,
+        "max": 56.07
+      },
+      "preludeSteps": 0,
+      "verifiedModelContractAccepted": 0,
+      "modelCalls": 0,
+      "modelWallMs": 0,
+      "knownInputTokens": 0,
+      "knownOutputTokens": 0,
+      "unknownModelUsage": 0,
+      "guardHolds": 0,
+      "localizationConflicts": 0
+    },
+    "always": {
+      "planned": 4,
+      "attempted": 4,
+      "notRun": 0,
+      "errors": 0,
+      "success": 4,
+      "naturalTerminals": 4,
+      "nativeTruncated": 0,
+      "recordedNativeRewardN": 4,
+      "meanRecordedReward": 0.81625,
+      "steps": 184,
+      "successSteps": {
+        "n": 4,
+        "p50": 47.5,
+        "p95": 62,
+        "mean": 46,
+        "max": 62
+      },
+      "nativeTerminalAtMs": {
+        "n": 4,
+        "p50": 25403.53,
+        "p95": 30221.46,
+        "mean": 26240.88,
+        "max": 30221.46
+      },
+      "totalTaskWallMs": 105062.8801999992,
+      "totalResourceWallMs": 105074.91580001079,
+      "taskWall": {
+        "n": 4,
+        "p50": 25433.95,
+        "p95": 30255.24,
+        "mean": 26265.72,
+        "max": 30255.24
+      },
+      "visionMs": {
+        "n": 184,
+        "p50": 34.35,
+        "p95": 50.41,
+        "mean": 29.42,
+        "max": 65.79
+      },
+      "preludeSteps": 48,
+      "verifiedModelContractAccepted": 1,
+      "modelCalls": 4,
+      "modelWallMs": 92827.56,
+      "knownInputTokens": 2229,
+      "knownOutputTokens": 4841,
+      "unknownModelUsage": 0,
+      "guardHolds": 0,
+      "localizationConflicts": 0
+    },
+    "selective": {
+      "planned": 4,
+      "attempted": 4,
+      "notRun": 0,
+      "errors": 0,
+      "success": 4,
+      "naturalTerminals": 4,
+      "nativeTruncated": 0,
+      "recordedNativeRewardN": 4,
+      "meanRecordedReward": 0.8275,
+      "steps": 174,
+      "successSteps": {
+        "n": 4,
+        "p50": 47.5,
+        "p95": 62,
+        "mean": 43.5,
+        "max": 62
+      },
+      "nativeTerminalAtMs": {
+        "n": 4,
+        "p50": 25902.84,
+        "p95": 26974.32,
+        "mean": 19729.98,
+        "max": 26974.32
+      },
+      "totalTaskWallMs": 79020.80620000197,
+      "totalResourceWallMs": 79034.94029998546,
+      "taskWall": {
+        "n": 4,
+        "p50": 25933.61,
+        "p95": 27008.11,
+        "mean": 19755.2,
+        "max": 27008.11
+      },
+      "visionMs": {
+        "n": 174,
+        "p50": 34.56,
+        "p95": 48.8,
+        "mean": 33.41,
+        "max": 60.11
+      },
+      "preludeSteps": 36,
+      "verifiedModelContractAccepted": 0,
+      "modelCalls": 3,
+      "modelWallMs": 66021.69,
+      "knownInputTokens": 1699,
+      "knownOutputTokens": 3699,
+      "unknownModelUsage": 0,
+      "guardHolds": 0,
+      "localizationConflicts": 0
+    }
+  },
+  "pairs": [
+    {
+      "seed": 381732432,
+      "sameInitialRgbAndMission": true,
+      "allSucceeded": true,
+      "mission": "open a door and open a purple door",
+      "completeTriplet": true,
+      "modes": {
+        "fast": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.9235,
+            "steps": 17,
+            "successSteps": {
+              "n": 1,
+              "p50": 17,
+              "p95": 17,
+              "mean": 17,
+              "max": 17
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 308.91,
+              "p95": 308.91,
+              "mean": 308.91,
+              "max": 308.91
+            },
+            "totalTaskWallMs": 313.474499998847,
+            "totalResourceWallMs": 849.7901000082493,
+            "taskWall": {
+              "n": 1,
+              "p50": 313.47,
+              "p95": 313.47,
+              "mean": 313.47,
+              "max": 313.47
+            },
+            "visionMs": {
+              "n": 17,
+              "p50": 2.46,
+              "p95": 3.22,
+              "mean": 2.56,
+              "max": 4.53
+            },
+            "preludeSteps": 0,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 0,
+            "modelWallMs": 0,
+            "knownInputTokens": 0,
+            "knownOutputTokens": 0,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.9235,
+          "stepCount": 17,
+          "triggerReason": "",
+          "application": "not requested"
+        },
+        "always": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.8785,
+            "steps": 27,
+            "successSteps": {
+              "n": 1,
+              "p50": 27,
+              "p95": 27,
+              "mean": 27,
+              "max": 27
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 23934.98,
+              "p95": 23934.98,
+              "mean": 23934.98,
+              "max": 23934.98
+            },
+            "totalTaskWallMs": 23939.738200002466,
+            "totalResourceWallMs": 23940.457200005767,
+            "taskWall": {
+              "n": 1,
+              "p50": 23939.74,
+              "p95": 23939.74,
+              "mean": 23939.74,
+              "max": 23939.74
+            },
+            "visionMs": {
+              "n": 27,
+              "p50": 3.08,
+              "p95": 4.73,
+              "mean": 3.13,
+              "max": 5.2
+            },
+            "preludeSteps": 12,
+            "verifiedModelContractAccepted": 1,
+            "modelCalls": 1,
+            "modelWallMs": 23823.39,
+            "knownInputTokens": 530,
+            "knownOutputTokens": 1142,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.8785,
+          "stepCount": 27,
+          "triggerReason": "",
+          "application": "equivalent whole-goal priority accepted"
+        },
+        "selective": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.9235,
+            "steps": 17,
+            "successSteps": {
+              "n": 1,
+              "p50": 17,
+              "p95": 17,
+              "mean": 17,
+              "max": 17
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 139.93,
+              "p95": 139.93,
+              "mean": 139.93,
+              "max": 139.93
+            },
+            "totalTaskWallMs": 145.47650000895374,
+            "totalResourceWallMs": 146.59309999842662,
+            "taskWall": {
+              "n": 1,
+              "p50": 145.48,
+              "p95": 145.48,
+              "mean": 145.48,
+              "max": 145.48
+            },
+            "visionMs": {
+              "n": 17,
+              "p50": 3.48,
+              "p95": 4.72,
+              "mean": 3.68,
+              "max": 5.51
+            },
+            "preludeSteps": 0,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 0,
+            "modelWallMs": 0,
+            "knownInputTokens": 0,
+            "knownOutputTokens": 0,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.9235,
+          "stepCount": 17,
+          "triggerReason": "",
+          "application": "not requested"
+        }
+      }
+    },
+    {
+      "seed": 1880577908,
+      "sameInitialRgbAndMission": true,
+      "allSucceeded": true,
+      "mission": "pick up the red key and go to a blue door",
+      "completeTriplet": true,
+      "modes": {
+        "fast": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.7435,
+            "steps": 57,
+            "successSteps": {
+              "n": 1,
+              "p50": 57,
+              "p95": 57,
+              "mean": 57,
+              "max": 57
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 4346.46,
+              "p95": 4346.46,
+              "mean": 4346.46,
+              "max": 4346.46
+            },
+            "totalTaskWallMs": 4374.135000005481,
+            "totalResourceWallMs": 4379.194299996016,
+            "taskWall": {
+              "n": 1,
+              "p50": 4374.14,
+              "p95": 4374.14,
+              "mean": 4374.14,
+              "max": 4374.14
+            },
+            "visionMs": {
+              "n": 57,
+              "p50": 32.41,
+              "p95": 38.64,
+              "mean": 32.7,
+              "max": 46.16
+            },
+            "preludeSteps": 0,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 0,
+            "modelWallMs": 0,
+            "knownInputTokens": 0,
+            "knownOutputTokens": 0,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.7435,
+          "stepCount": 57,
+          "triggerReason": "multi-goal single-hand interaction",
+          "application": "not requested"
+        },
+        "always": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.7435,
+            "steps": 57,
+            "successSteps": {
+              "n": 1,
+              "p50": 57,
+              "p95": 57,
+              "mean": 57,
+              "max": 57
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 26084.16,
+              "p95": 26084.16,
+              "mean": 26084.16,
+              "max": 26084.16
+            },
+            "totalTaskWallMs": 26111.453899997286,
+            "totalResourceWallMs": 26113.081500006956,
+            "taskWall": {
+              "n": 1,
+              "p50": 26111.45,
+              "p95": 26111.45,
+              "mean": 26111.45,
+              "max": 26111.45
+            },
+            "visionMs": {
+              "n": 57,
+              "p50": 34.06,
+              "p95": 41.38,
+              "mean": 28.49,
+              "max": 44.45
+            },
+            "preludeSteps": 12,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 1,
+            "modelWallMs": 20570.28,
+            "knownInputTokens": 535,
+            "knownOutputTokens": 1285,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.7435,
+          "stepCount": 57,
+          "triggerReason": "multi-goal single-hand interaction",
+          "application": "invalid or unauthorized review; same valid fast fallback"
+        },
+        "selective": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.7435,
+            "steps": 57,
+            "successSteps": {
+              "n": 1,
+              "p50": 57,
+              "p95": 57,
+              "mean": 57,
+              "max": 57
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 26912.36,
+              "p95": 26912.36,
+              "mean": 26912.36,
+              "max": 26912.36
+            },
+            "totalTaskWallMs": 26935.49429999257,
+            "totalResourceWallMs": 26940.031799997087,
+            "taskWall": {
+              "n": 1,
+              "p50": 26935.49,
+              "p95": 26935.49,
+              "mean": 26935.49,
+              "max": 26935.49
+            },
+            "visionMs": {
+              "n": 57,
+              "p50": 34.51,
+              "p95": 57.03,
+              "mean": 36.5,
+              "max": 60.11
+            },
+            "preludeSteps": 12,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 1,
+            "modelWallMs": 23342.23,
+            "knownInputTokens": 535,
+            "knownOutputTokens": 1285,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.7435,
+          "stepCount": 57,
+          "triggerReason": "multi-goal single-hand interaction",
+          "application": "invalid or unauthorized review; same valid fast fallback"
+        }
+      }
+    },
+    {
+      "seed": 432208519,
+      "sameInitialRgbAndMission": true,
+      "allSucceeded": true,
+      "mission": "open a door and pick up the purple box",
+      "completeTriplet": true,
+      "modes": {
+        "fast": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.829,
+            "steps": 38,
+            "successSteps": {
+              "n": 1,
+              "p50": 38,
+              "p95": 38,
+              "mean": 38,
+              "max": 38
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 3079.22,
+              "p95": 3079.22,
+              "mean": 3079.22,
+              "max": 3079.22
+            },
+            "totalTaskWallMs": 3110.7365999923786,
+            "totalResourceWallMs": 3115.955799992662,
+            "taskWall": {
+              "n": 1,
+              "p50": 3110.74,
+              "p95": 3110.74,
+              "mean": 3110.74,
+              "max": 3110.74
+            },
+            "visionMs": {
+              "n": 38,
+              "p50": 34.95,
+              "p95": 44.83,
+              "mean": 35.32,
+              "max": 51.31
+            },
+            "preludeSteps": 0,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 0,
+            "modelWallMs": 0,
+            "knownInputTokens": 0,
+            "knownOutputTokens": 0,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.829,
+          "stepCount": 38,
+          "triggerReason": "multi-goal single-hand interaction",
+          "application": "not requested"
+        },
+        "always": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.829,
+            "steps": 38,
+            "successSteps": {
+              "n": 1,
+              "p50": 38,
+              "p95": 38,
+              "mean": 38,
+              "max": 38
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 24722.9,
+              "p95": 24722.9,
+              "mean": 24722.9,
+              "max": 24722.9
+            },
+            "totalTaskWallMs": 24756.450699991547,
+            "totalResourceWallMs": 24761.04789999954,
+            "taskWall": {
+              "n": 1,
+              "p50": 24756.45,
+              "p95": 24756.45,
+              "mean": 24756.45,
+              "max": 24756.45
+            },
+            "visionMs": {
+              "n": 38,
+              "p50": 36.5,
+              "p95": 55.96,
+              "mean": 37.99,
+              "max": 57.55
+            },
+            "preludeSteps": 12,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 1,
+            "modelWallMs": 22531.55,
+            "knownInputTokens": 536,
+            "knownOutputTokens": 1279,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.829,
+          "stepCount": 38,
+          "triggerReason": "multi-goal single-hand interaction",
+          "application": "invalid or unauthorized review; same valid fast fallback"
+        },
+        "selective": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.829,
+            "steps": 38,
+            "successSteps": {
+              "n": 1,
+              "p50": 38,
+              "p95": 38,
+              "mean": 38,
+              "max": 38
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 26974.32,
+              "p95": 26974.32,
+              "mean": 26974.32,
+              "max": 26974.32
+            },
+            "totalTaskWallMs": 27008.11280000198,
+            "totalResourceWallMs": 27011.876899996423,
+            "taskWall": {
+              "n": 1,
+              "p50": 27008.11,
+              "p95": 27008.11,
+              "mean": 27008.11,
+              "max": 27008.11
+            },
+            "visionMs": {
+              "n": 38,
+              "p50": 34.97,
+              "p95": 44.85,
+              "mean": 35.78,
+              "max": 48.0
+            },
+            "preludeSteps": 12,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 1,
+            "modelWallMs": 22218.15,
+            "knownInputTokens": 536,
+            "knownOutputTokens": 1279,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.829,
+          "stepCount": 38,
+          "triggerReason": "multi-goal single-hand interaction",
+          "application": "invalid or unauthorized review; same valid fast fallback"
+        }
+      }
+    },
+    {
+      "seed": 1889108424,
+      "sameInitialRgbAndMission": true,
+      "allSucceeded": true,
+      "mission": "go to the yellow door and put the yellow key next to the green key",
+      "completeTriplet": true,
+      "modes": {
+        "fast": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.8140000000000001,
+            "steps": 62,
+            "successSteps": {
+              "n": 1,
+              "p50": 62,
+              "p95": 62,
+              "mean": 62,
+              "max": 62
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 6784.07,
+              "p95": 6784.07,
+              "mean": 6784.07,
+              "max": 6784.07
+            },
+            "totalTaskWallMs": 6824.459099996602,
+            "totalResourceWallMs": 6832.545299999765,
+            "taskWall": {
+              "n": 1,
+              "p50": 6824.46,
+              "p95": 6824.46,
+              "mean": 6824.46,
+              "max": 6824.46
+            },
+            "visionMs": {
+              "n": 62,
+              "p50": 33.84,
+              "p95": 48.96,
+              "mean": 35.2,
+              "max": 56.07
+            },
+            "preludeSteps": 0,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 0,
+            "modelWallMs": 0,
+            "knownInputTokens": 0,
+            "knownOutputTokens": 0,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.8140000000000001,
+          "stepCount": 62,
+          "triggerReason": "object relation and carrying",
+          "application": "not requested"
+        },
+        "always": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.8140000000000001,
+            "steps": 62,
+            "successSteps": {
+              "n": 1,
+              "p50": 62,
+              "p95": 62,
+              "mean": 62,
+              "max": 62
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 30221.46,
+              "p95": 30221.46,
+              "mean": 30221.46,
+              "max": 30221.46
+            },
+            "totalTaskWallMs": 30255.2374000079,
+            "totalResourceWallMs": 30260.329199998523,
+            "taskWall": {
+              "n": 1,
+              "p50": 30255.24,
+              "p95": 30255.24,
+              "mean": 30255.24,
+              "max": 30255.24
+            },
+            "visionMs": {
+              "n": 62,
+              "p50": 36.63,
+              "p95": 50.57,
+              "mean": 36.48,
+              "max": 65.79
+            },
+            "preludeSteps": 12,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 1,
+            "modelWallMs": 25902.34,
+            "knownInputTokens": 628,
+            "knownOutputTokens": 1135,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.8140000000000001,
+          "stepCount": 62,
+          "triggerReason": "object relation and carrying",
+          "application": "invalid or unauthorized review; same valid fast fallback"
+        },
+        "selective": {
+          "summary": {
+            "planned": 1,
+            "attempted": 1,
+            "notRun": 0,
+            "errors": 0,
+            "success": 1,
+            "naturalTerminals": 1,
+            "nativeTruncated": 0,
+            "recordedNativeRewardN": 1,
+            "meanRecordedReward": 0.8140000000000001,
+            "steps": 62,
+            "successSteps": {
+              "n": 1,
+              "p50": 62,
+              "p95": 62,
+              "mean": 62,
+              "max": 62
+            },
+            "nativeTerminalAtMs": {
+              "n": 1,
+              "p50": 24893.32,
+              "p95": 24893.32,
+              "mean": 24893.32,
+              "max": 24893.32
+            },
+            "totalTaskWallMs": 24931.722599998466,
+            "totalResourceWallMs": 24936.43849999353,
+            "taskWall": {
+              "n": 1,
+              "p50": 24931.72,
+              "p95": 24931.72,
+              "mean": 24931.72,
+              "max": 24931.72
+            },
+            "visionMs": {
+              "n": 62,
+              "p50": 36.39,
+              "p95": 52.36,
+              "mean": 37.27,
+              "max": 57.11
+            },
+            "preludeSteps": 12,
+            "verifiedModelContractAccepted": 0,
+            "modelCalls": 1,
+            "modelWallMs": 20461.31,
+            "knownInputTokens": 628,
+            "knownOutputTokens": 1135,
+            "unknownModelUsage": 0,
+            "guardHolds": 0,
+            "localizationConflicts": 0
+          },
+          "reason": "native episode ended",
+          "result": 0.8140000000000001,
+          "stepCount": 62,
+          "triggerReason": "object relation and carrying",
+          "application": "invalid or unauthorized review; same valid fast fallback"
+        }
+      }
+    }
+  ]
+}
