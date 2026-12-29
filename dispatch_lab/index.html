@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FoveaFinch · Garden Dispatch</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div class="logo">❧</div><div class="brand"><span>FOVEAFINCH / LAB 006</span><h1>Garden Dispatch <em>帧雀</em></h1></div><div id="status" class="status">Loading field</div></header>
+<section class="intro"><h2>Make the whole plan.<br>Don't think at every click.</h2><p>Complete a small mission on a changing garden task board. Spend limited energy, obey the operator's order and category restrictions, and pursue the chosen objective. Every card is read from the rendered screen. <b>Esc stops.</b></p></section>
+<section class="layout"><article class="field"><div class="bar"><b>01 / VISIBLE TASK BOARD</b><span id="clock">Preview</span></div><canvas id="board" aria-label="Garden task board showing energy, value, available cards, cost and reward"></canvas><div class="bar"><span id="observed">Awaiting pixel observation</span><span>LOCAL CAM / IN-PAGE INPUTS ONLY</span></div></article>
+<article class="panel"><div class="bar inner"><b>02 / INTENT CONTRACT</b><span id="backendMark">Manual</span></div>
+<label for="goal">Natural language mission</label><textarea id="goal" rows="3">Complete three tasks. Spend as little energy as possible, keep two energy in reserve, use only leaf or water cards, and include A.</textarea>
+<div class="controls"><button id="propose" disabled>Local 8B propose</button><button id="example" class="secondary">Load manual example</button><button id="reset" class="secondary">Reset board</button></div>
+<label for="draft">Review and edit the actual typed contract</label><textarea id="draft" rows="8" spellcheck="false"></textarea>
+<p id="proposalNote" class="help">Manual example, not a model result. Confirm only after reviewing the entire contract.</p>
+<div class="controls"><select id="mode"><option value="sparse">Sparse / local finite search</option><option value="direct" disabled>Direct / model per step</option></select><button id="confirm" class="primary" disabled>Confirm &amp; arm</button><button id="stop" class="danger">■ Stop</button><button id="export" class="secondary">Log</button></div>
+<div class="bar inner sub"><b>03 / EXECUTION</b><span id="plan">No armed task</span></div>
+<div class="metrics"><div><small>COMPLETED</small><strong id="count">0 / 0</strong></div><div><small>ENERGY</small><strong id="energy">–</strong></div><div><small>STEP CALLS</small><strong id="calls">0</strong></div></div>
+<div id="events" class="events"></div>
+</article></section><footer>Fictional local scene • no real desktop mouse, no external accounts • manual review boundary • single-use missions; reset to replay</footer></main>
+<script src="glyphs.js"></script><script src="world.js"></script><script src="policy.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,984 @@
+{
+  "caseId": "example",
+  "seed": 91,
+  "mode": "sparse",
+  "version": 2,
+  "active": false,
+  "status": "Mission complete",
+  "everArmed": true,
+  "missionStartMs": 368.8,
+  "contract": {
+    "decision": "execute",
+    "count": 3,
+    "reserve": 2,
+    "categories": [
+      "leaf",
+      "water"
+    ],
+    "required": [
+      "A"
+    ],
+    "before": [],
+    "objective": "min_energy"
+  },
+  "past": [
+    "A",
+    "C",
+    "G"
+  ],
+  "log": [
+    {
+      "at": 1.9,
+      "version": 1,
+      "kind": "revoke",
+      "message": "Review manual example"
+    },
+    {
+      "at": 368.8,
+      "version": 2,
+      "kind": "confirm",
+      "message": "sparse",
+      "contract": {
+        "decision": "execute",
+        "count": 3,
+        "reserve": 2,
+        "categories": [
+          "leaf",
+          "water"
+        ],
+        "required": [
+          "A"
+        ],
+        "before": [],
+        "objective": "min_energy"
+      }
+    },
+    {
+      "at": 563.6,
+      "version": 2,
+      "kind": "pixel ledger",
+      "message": "energy 10 · ready"
+    },
+    {
+      "at": 567.2,
+      "version": 2,
+      "kind": "pointer input",
+      "message": "A"
+    },
+    {
+      "at": 659.9,
+      "version": 2,
+      "kind": "pixel ledger",
+      "message": "energy 8 · cooldown"
+    },
+    {
+      "at": 659.9,
+      "version": 2,
+      "kind": "visual ACK",
+      "message": "A"
+    },
+    {
+      "at": 970.1,
+      "version": 2,
+      "kind": "pixel ledger",
+      "message": "energy 8 · cooldown"
+    },
+    {
+      "at": 1272.5,
+      "version": 2,
+      "kind": "pixel ledger",
+      "message": "energy 8 · ready"
+    },
+    {
+      "at": 1273.6,
+      "version": 2,
+      "kind": "pointer input",
+      "message": "C"
+    },
+    {
+      "at": 1277.8,
+      "version": 2,
+      "kind": "pixel ledger",
+      "message": "energy 7 · cooldown"
+    },
+    {
+      "at": 1277.8,
+      "version": 2,
+      "kind": "visual ACK",
+      "message": "C"
+    },
+    {
+      "at": 1988,
+      "version": 2,
+      "kind": "pixel ledger",
+      "message": "energy 7 · ready"
+    },
+    {
+      "at": 1989,
+      "version": 2,
+      "kind": "pointer input",
+      "message": "G"
+    },
+    {
+      "at": 1993.3,
+      "version": 2,
+      "kind": "pixel ledger",
+      "message": "energy 6 · cooldown"
+    },
+    {
+      "at": 1993.3,
+      "version": 2,
+      "kind": "visual ACK",
+      "message": "G"
+    },
+    {
+      "at": 1993.3,
+      "version": 2,
+      "kind": "complete",
+      "message": ""
+    }
+  ],
+  "observations": [
+    {
+      "at": 563.6,
+      "visible": {
+        "safe": true,
+        "ready": true,
+        "energy": 10,
+        "value": 0,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "A"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "A"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 2,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      }
+    },
+    {
+      "at": 659.9,
+      "visible": {
+        "safe": true,
+        "ready": false,
+        "energy": 8,
+        "value": 6,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "A"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 2,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      }
+    },
+    {
+      "at": 970.1,
+      "visible": {
+        "safe": true,
+        "ready": false,
+        "energy": 8,
+        "value": 6,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "A"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 3,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      }
+    },
+    {
+      "at": 1272.5,
+      "visible": {
+        "safe": true,
+        "ready": true,
+        "energy": 8,
+        "value": 6,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "A"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 3,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      }
+    },
+    {
+      "at": 1277.8,
+      "visible": {
+        "safe": true,
+        "ready": false,
+        "energy": 7,
+        "value": 9,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "D"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 3,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      }
+    },
+    {
+      "at": 1988,
+      "visible": {
+        "safe": true,
+        "ready": true,
+        "energy": 7,
+        "value": 9,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "D"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 3,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      }
+    },
+    {
+      "at": 1993.3,
+      "visible": {
+        "safe": true,
+        "ready": false,
+        "energy": 6,
+        "value": 11,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "D"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 3,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "D"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "at": 567.2,
+      "id": "A",
+      "version": 2,
+      "frameAgeMs": 3.60000000596051,
+      "visible": {
+        "safe": true,
+        "ready": true,
+        "energy": 10,
+        "value": 0,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "A"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "A"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 2,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      },
+      "requestId": null
+    },
+    {
+      "at": 1273.6,
+      "id": "C",
+      "version": 2,
+      "frameAgeMs": 1.0999999970197223,
+      "visible": {
+        "safe": true,
+        "ready": true,
+        "energy": 8,
+        "value": 6,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "A"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 3,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      },
+      "requestId": null
+    },
+    {
+      "at": 1989,
+      "id": "G",
+      "version": 2,
+      "frameAgeMs": 1.0000000029804141,
+      "visible": {
+        "safe": true,
+        "ready": true,
+        "energy": 7,
+        "value": 9,
+        "cards": [
+          {
+            "id": "A",
+            "category": "leaf",
+            "cost": 2,
+            "value": 6,
+            "status": "D"
+          },
+          {
+            "id": "B",
+            "category": "star",
+            "cost": 4,
+            "value": 10,
+            "status": "X"
+          },
+          {
+            "id": "C",
+            "category": "water",
+            "cost": 1,
+            "value": 3,
+            "status": "D"
+          },
+          {
+            "id": "D",
+            "category": "leaf",
+            "cost": 3,
+            "value": 9,
+            "status": "A"
+          },
+          {
+            "id": "E",
+            "category": "water",
+            "cost": 3,
+            "value": 7,
+            "status": "A"
+          },
+          {
+            "id": "F",
+            "category": "star",
+            "cost": 3,
+            "value": 8,
+            "status": "A"
+          },
+          {
+            "id": "G",
+            "category": "leaf",
+            "cost": 1,
+            "value": 2,
+            "status": "A"
+          },
+          {
+            "id": "H",
+            "category": "star",
+            "cost": 2,
+            "value": 6,
+            "status": "A"
+          }
+        ]
+      },
+      "requestId": null
+    }
+  ],
+  "stepResponses": [],
+  "proposals": [],
+  "scans": [
+    1.2,
+    1,
+    1.2,
+    1.1,
+    1.4,
+    1,
+    0.9,
+    1.4,
+    0.9,
+    0.8,
+    0.7,
+    0.9,
+    1.2,
+    1.4,
+    1,
+    1.1,
+    0.9,
+    0.9,
+    1.2,
+    1.1,
+    0.9,
+    0.9,
+    1,
+    1,
+    0.8,
+    1,
+    1.1,
+    0.9,
+    0.7,
+    1,
+    1,
+    1.6,
+    0.9,
+    1.1,
+    0.7,
+    1.7,
+    0.7,
+    0.9,
+    0.8,
+    0.8,
+    0.8,
+    1,
+    0.9,
+    1.1,
+    0.8,
+    0.8,
+    0.8,
+    1,
+    1.1,
+    0.9,
+    1,
+    1.1,
+    1.1,
+    1.1,
+    1,
+    1.2,
+    1.5,
+    1.3,
+    1.2,
+    1.3,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.8,
+    1.1,
+    0.9,
+    1.1,
+    1,
+    0.9,
+    1,
+    1,
+    0.9,
+    1.1,
+    0.9,
+    0.8,
+    0.7,
+    0.9,
+    1,
+    0.8,
+    0.8,
+    0.7,
+    0.8
+  ],
+  "frames": 248,
+  "world": {
+    "energy": 6,
+    "value": 11,
+    "shots": [
+      {
+        "id": "A",
+        "category": "leaf",
+        "cost": 2,
+        "value": 6,
+        "physical": true,
+        "energyBefore": 10,
+        "at": 199.6000000089407,
+        "readyToInputMs": 199.6000000089407,
+        "frameAgeMs": 4.800000008940742,
+        "version": 2,
+        "energyAfter": 8
+      },
+      {
+        "id": "C",
+        "category": "water",
+        "cost": 1,
+        "value": 3,
+        "physical": true,
+        "energyBefore": 8,
+        "at": 905.2000000029802,
+        "readyToInputMs": 5.5999999940395355,
+        "frameAgeMs": 1.5000000029801868,
+        "version": 2,
+        "energyAfter": 7
+      },
+      {
+        "id": "G",
+        "category": "leaf",
+        "cost": 1,
+        "value": 2,
+        "physical": true,
+        "energyBefore": 7,
+        "at": 1620.4000000059605,
+        "readyToInputMs": 15.200000002980232,
+        "frameAgeMs": 1.2000000059606464,
+        "version": 2,
+        "energyAfter": 6
+      }
+    ],
+    "events": [
+      {
+        "kind": "withdraw",
+        "id": "B",
+        "at": 291.1,
+        "applied": true,
+        "oldCost": 4,
+        "newCost": 4
+      },
+      {
+        "kind": "price",
+        "id": "E",
+        "at": 601.3,
+        "applied": true,
+        "oldCost": 2,
+        "newCost": 3
+      }
+    ],
+    "initialEnergy": 10
+  },
+  "testKind": "development",
+  "requestedMode": "sparse",
+  "errors": [],
+  "trialWallMs": 2177.7,
+  "video": false
+}
