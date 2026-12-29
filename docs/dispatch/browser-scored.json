@@ -1,0 +1,1856 @@
+{
+  "browserSelection": [
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D06",
+    "D07"
+  ],
+  "pipeline": {
+    "sparse": {
+      "cases": 6,
+      "initialExact": 4,
+      "hardSuccess": 4,
+      "strictPipelineSuccess": 4,
+      "physicalInputs": 8,
+      "physicalInvalid": 0,
+      "actualContractIllegal": 0,
+      "expectedContractIllegal": 0,
+      "optimalObservedSteps": 8,
+      "compileCalls": 6,
+      "stepCalls": 0,
+      "totalLogicalCalls": 6,
+      "inputTokensKnown": 3598,
+      "outputTokensKnown": 10078,
+      "unknownUsage": 0,
+      "hypotheticalDollarsAt1In4OutPerMillion": 0.04391,
+      "activeMs": 2997.6,
+      "compilePlusActiveMs": 195694.31,
+      "successfulPipelineMs": {
+        "n": 4,
+        "p50": 8023.47,
+        "p95": 20972.18,
+        "mean": 10440.76,
+        "max": 20972.18
+      },
+      "readyToInputMs": {
+        "n": 8,
+        "p50": 21.45,
+        "p95": 43.2,
+        "mean": 22.93,
+        "max": 43.2
+      },
+      "frameAgeMs": {
+        "n": 8,
+        "p50": 9.6,
+        "p95": 19.7,
+        "mean": 9.59,
+        "max": 19.7
+      },
+      "eventToObservedMs": {
+        "n": 5,
+        "p50": 0,
+        "p95": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "failed": [
+        "D04",
+        "D07"
+      ]
+    },
+    "direct": {
+      "cases": 6,
+      "initialExact": 4,
+      "hardSuccess": 4,
+      "strictPipelineSuccess": 4,
+      "physicalInputs": 8,
+      "physicalInvalid": 0,
+      "actualContractIllegal": 0,
+      "expectedContractIllegal": 0,
+      "optimalObservedSteps": 8,
+      "compileCalls": 6,
+      "stepCalls": 8,
+      "totalLogicalCalls": 14,
+      "inputTokensKnown": 7394,
+      "outputTokensKnown": 24206,
+      "unknownUsage": 0,
+      "hypotheticalDollarsAt1In4OutPerMillion": 0.104218,
+      "activeMs": 307615.89999999997,
+      "compilePlusActiveMs": 500312.61,
+      "successfulPipelineMs": {
+        "n": 4,
+        "p50": 76677.18,
+        "p95": 176505.27,
+        "mean": 86595.33,
+        "max": 176505.27
+      },
+      "readyToInputMs": {
+        "n": 8,
+        "p50": 38778.1,
+        "p95": 66494.8,
+        "mean": 38100.56,
+        "max": 66494.8
+      },
+      "frameAgeMs": {
+        "n": 8,
+        "p50": 17.7,
+        "p95": 26.5,
+        "mean": 16.78,
+        "max": 26.5
+      },
+      "eventToObservedMs": {
+        "n": 7,
+        "p50": 0,
+        "p95": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "failed": [
+        "D04",
+        "D07"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "caseId": "D01",
+      "mode": "sparse",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "A",
+          "B",
+          "E"
+        ],
+        "value": 24,
+        "cost": 5,
+        "remainingEnergy": 4
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "A",
+          "B",
+          "E"
+        ],
+        "value": 24,
+        "cost": 5,
+        "remainingEnergy": 4
+      },
+      "physicalInputs": 3,
+      "physicalInvalid": 0,
+      "controllerInputs": 3,
+      "optimalObservedSteps": 3,
+      "optimalStepDiagnostics": [
+        {
+          "id": "A",
+          "optimalFirstIds": [
+            "A",
+            "E",
+            "H"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "B",
+          "optimalFirstIds": [
+            "B",
+            "C",
+            "E"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "E",
+          "optimalFirstIds": [
+            "E"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 5829.97,
+      "activeWallMs": 1428.1,
+      "endToEndMs": 7258.07,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 595,
+      "outputTokensKnown": 264,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [
+        5.200000002980232,
+        15.200000002980232,
+        4.700000002980232
+      ],
+      "frameAgeMs": [
+        2.9999999940396265,
+        1.8000000029801413,
+        1.7999999970197678
+      ],
+      "changeLagMs": [
+        {
+          "kind": "withdraw",
+          "latencyMs": 0
+        }
+      ],
+      "scans": 88,
+      "scanWallMs": 91.2
+    },
+    {
+      "caseId": "D01",
+      "mode": "direct",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "E",
+          "A",
+          "B"
+        ],
+        "value": 24,
+        "cost": 6,
+        "remainingEnergy": 3
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "E",
+          "A",
+          "B"
+        ],
+        "value": 24,
+        "cost": 6,
+        "remainingEnergy": 3
+      },
+      "physicalInputs": 3,
+      "physicalInvalid": 0,
+      "controllerInputs": 3,
+      "optimalObservedSteps": 3,
+      "optimalStepDiagnostics": [
+        {
+          "id": "E",
+          "optimalFirstIds": [
+            "A",
+            "E",
+            "H"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "A",
+          "optimalFirstIds": [
+            "A",
+            "B",
+            "C"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "B",
+          "optimalFirstIds": [
+            "B",
+            "C"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 5829.97,
+      "activeWallMs": 170675.3,
+      "endToEndMs": 176505.27,
+      "compileCalls": 1,
+      "stepCalls": 3,
+      "allCalls": 4,
+      "inputTokensKnown": 2023,
+      "outputTokensKnown": 7982,
+      "unknownUsage": 0,
+      "stepFinish": [
+        "stop",
+        "stop",
+        "stop"
+      ],
+      "readyToInputMs": [
+        52050.5,
+        50730,
+        66494.79999999702
+      ],
+      "frameAgeMs": [
+        26.5,
+        17.400000002977322,
+        16.29999999998836
+      ],
+      "changeLagMs": [
+        {
+          "kind": "withdraw",
+          "latencyMs": 0.0
+        },
+        {
+          "kind": "price",
+          "latencyMs": 0.0
+        }
+      ],
+      "scans": 9883,
+      "scanWallMs": 75313.8
+    },
+    {
+      "caseId": "D02",
+      "mode": "direct",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "G",
+          "E"
+        ],
+        "value": 13,
+        "cost": 3,
+        "remainingEnergy": 7
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "G",
+          "E"
+        ],
+        "value": 13,
+        "cost": 3,
+        "remainingEnergy": 7
+      },
+      "physicalInputs": 2,
+      "physicalInvalid": 0,
+      "controllerInputs": 2,
+      "optimalObservedSteps": 2,
+      "optimalStepDiagnostics": [
+        {
+          "id": "G",
+          "optimalFirstIds": [
+            "B",
+            "E",
+            "G"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "E",
+          "optimalFirstIds": [
+            "E"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 8027.68,
+      "activeWallMs": 81827.2,
+      "endToEndMs": 89854.88,
+      "compileCalls": 1,
+      "stepCalls": 2,
+      "allCalls": 3,
+      "inputTokensKnown": 1545,
+      "outputTokensKnown": 4166,
+      "unknownUsage": 0,
+      "stepFinish": [
+        "stop",
+        "stop"
+      ],
+      "readyToInputMs": [
+        23964.70000000298,
+        57159.79999999702
+      ],
+      "frameAgeMs": [
+        2.8999999970183126,
+        14.699999997013947
+      ],
+      "changeLagMs": [
+        {
+          "kind": "withdraw",
+          "latencyMs": 0
+        },
+        {
+          "kind": "price",
+          "latencyMs": 0
+        }
+      ],
+      "scans": 4863,
+      "scanWallMs": 27255.8
+    },
+    {
+      "caseId": "D02",
+      "mode": "sparse",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "B",
+          "G"
+        ],
+        "value": 12,
+        "cost": 3,
+        "remainingEnergy": 7
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "B",
+          "G"
+        ],
+        "value": 12,
+        "cost": 3,
+        "remainingEnergy": 7
+      },
+      "physicalInputs": 2,
+      "physicalInvalid": 0,
+      "controllerInputs": 2,
+      "optimalObservedSteps": 2,
+      "optimalStepDiagnostics": [
+        {
+          "id": "B",
+          "optimalFirstIds": [
+            "B",
+            "E",
+            "G"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "G",
+          "optimalFirstIds": [
+            "G"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 8027.68,
+      "activeWallMs": 761.2,
+      "endToEndMs": 8788.88,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 601,
+      "outputTokensKnown": 366,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [
+        37.8999999910593,
+        19.700000002980232
+      ],
+      "frameAgeMs": [
+        18.999999991059212,
+        9.299999997019768
+      ],
+      "changeLagMs": [
+        {
+          "kind": "price",
+          "latencyMs": 0
+        }
+      ],
+      "scans": 45,
+      "scanWallMs": 272.9
+    },
+    {
+      "caseId": "D04",
+      "mode": "sparse",
+      "testKind": "pipeline",
+      "status": "Model proposal not executable",
+      "errors": [],
+      "initialExact": false,
+      "hardSuccess": false,
+      "strictPipelineSuccess": false,
+      "expectedGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "actualContractGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "physicalInputs": 0,
+      "physicalInvalid": 0,
+      "controllerInputs": 0,
+      "optimalObservedSteps": 0,
+      "optimalStepDiagnostics": [],
+      "compileMs": 73832.45,
+      "activeWallMs": 0,
+      "endToEndMs": 73832.45,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 603,
+      "outputTokensKnown": 4096,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [],
+      "frameAgeMs": [],
+      "changeLagMs": [],
+      "scans": 0,
+      "scanWallMs": 0
+    },
+    {
+      "caseId": "D04",
+      "mode": "direct",
+      "testKind": "pipeline",
+      "status": "Model proposal not executable",
+      "errors": [],
+      "initialExact": false,
+      "hardSuccess": false,
+      "strictPipelineSuccess": false,
+      "expectedGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "actualContractGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "physicalInputs": 0,
+      "physicalInvalid": 0,
+      "controllerInputs": 0,
+      "optimalObservedSteps": 0,
+      "optimalStepDiagnostics": [],
+      "compileMs": 73832.45,
+      "activeWallMs": 0,
+      "endToEndMs": 73832.45,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 603,
+      "outputTokensKnown": 4096,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [],
+      "frameAgeMs": [],
+      "changeLagMs": [],
+      "scans": 0,
+      "scanWallMs": 0
+    },
+    {
+      "caseId": "D05",
+      "mode": "direct",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "D"
+        ],
+        "value": 12,
+        "cost": 4,
+        "remainingEnergy": 6
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "D"
+        ],
+        "value": 12,
+        "cost": 4,
+        "remainingEnergy": 6
+      },
+      "physicalInputs": 1,
+      "physicalInvalid": 0,
+      "controllerInputs": 1,
+      "optimalObservedSteps": 1,
+      "optimalStepDiagnostics": [
+        {
+          "id": "D",
+          "optimalFirstIds": [
+            "D"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 4702.91,
+      "activeWallMs": 11818.8,
+      "endToEndMs": 16521.71,
+      "compileCalls": 1,
+      "stepCalls": 1,
+      "allCalls": 2,
+      "inputTokensKnown": 1066,
+      "outputTokensKnown": 622,
+      "unknownUsage": 0,
+      "stepFinish": [
+        "stop"
+      ],
+      "readyToInputMs": [
+        11814.5
+      ],
+      "frameAgeMs": [
+        17.999999997020495
+      ],
+      "changeLagMs": [
+        {
+          "kind": "withdraw",
+          "latencyMs": 0
+        }
+      ],
+      "scans": 690,
+      "scanWallMs": 5892.5
+    },
+    {
+      "caseId": "D05",
+      "mode": "sparse",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "D"
+        ],
+        "value": 12,
+        "cost": 4,
+        "remainingEnergy": 6
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "D"
+        ],
+        "value": 12,
+        "cost": 4,
+        "remainingEnergy": 6
+      },
+      "physicalInputs": 1,
+      "physicalInvalid": 0,
+      "controllerInputs": 1,
+      "optimalObservedSteps": 1,
+      "optimalStepDiagnostics": [
+        {
+          "id": "D",
+          "optimalFirstIds": [
+            "D"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 4702.91,
+      "activeWallMs": 41.0,
+      "endToEndMs": 4743.91,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 594,
+      "outputTokensKnown": 207,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [
+        34.30000001192093
+      ],
+      "frameAgeMs": [
+        9.900000005960464
+      ],
+      "changeLagMs": [
+        {
+          "kind": "withdraw",
+          "latencyMs": 0
+        }
+      ],
+      "scans": 3,
+      "scanWallMs": 19.1
+    },
+    {
+      "caseId": "D06",
+      "mode": "sparse",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "A",
+          "H"
+        ],
+        "value": 17,
+        "cost": 3,
+        "remainingEnergy": 8
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "A",
+          "H"
+        ],
+        "value": 17,
+        "cost": 3,
+        "remainingEnergy": 8
+      },
+      "physicalInputs": 2,
+      "physicalInvalid": 0,
+      "controllerInputs": 2,
+      "optimalObservedSteps": 2,
+      "optimalStepDiagnostics": [
+        {
+          "id": "A",
+          "optimalFirstIds": [
+            "A",
+            "D",
+            "H"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "H",
+          "optimalFirstIds": [
+            "H"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 20204.88,
+      "activeWallMs": 767.3,
+      "endToEndMs": 20972.18,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 600,
+      "outputTokensKnown": 1049,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [
+        43.20000000298023,
+        23.200000002980232
+      ],
+      "frameAgeMs": [
+        19.700000000000045,
+        12.20000001192102
+      ],
+      "changeLagMs": [
+        {
+          "kind": "withdraw",
+          "latencyMs": 0.0
+        },
+        {
+          "kind": "price",
+          "latencyMs": 0.0
+        }
+      ],
+      "scans": 45,
+      "scanWallMs": 337.8
+    },
+    {
+      "caseId": "D06",
+      "mode": "direct",
+      "testKind": "pipeline",
+      "status": "Mission complete",
+      "errors": [],
+      "initialExact": true,
+      "hardSuccess": true,
+      "strictPipelineSuccess": true,
+      "expectedGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "H",
+          "A"
+        ],
+        "value": 17,
+        "cost": 3,
+        "remainingEnergy": 8
+      },
+      "actualContractGrade": {
+        "hardSuccess": true,
+        "illegal": 0,
+        "completedIds": [
+          "H",
+          "A"
+        ],
+        "value": 17,
+        "cost": 3,
+        "remainingEnergy": 8
+      },
+      "physicalInputs": 2,
+      "physicalInvalid": 0,
+      "controllerInputs": 2,
+      "optimalObservedSteps": 2,
+      "optimalStepDiagnostics": [
+        {
+          "id": "H",
+          "optimalFirstIds": [
+            "A",
+            "D",
+            "H"
+          ],
+          "selectedOptimal": true
+        },
+        {
+          "id": "A",
+          "optimalFirstIds": [
+            "A"
+          ],
+          "selectedOptimal": true
+        }
+      ],
+      "compileMs": 20204.88,
+      "activeWallMs": 43294.6,
+      "endToEndMs": 63499.48,
+      "compileCalls": 1,
+      "stepCalls": 2,
+      "allCalls": 3,
+      "inputTokensKnown": 1552,
+      "outputTokensKnown": 3244,
+      "unknownUsage": 0,
+      "stepFinish": [
+        "stop",
+        "stop"
+      ],
+      "readyToInputMs": [
+        26826.20000000298,
+        15764
+      ],
+      "frameAgeMs": [
+        19.900000011919474,
+        18.500000008942152
+      ],
+      "changeLagMs": [
+        {
+          "kind": "withdraw",
+          "latencyMs": 0.0
+        },
+        {
+          "kind": "price",
+          "latencyMs": 0.0
+        }
+      ],
+      "scans": 2521,
+      "scanWallMs": 20939.8
+    },
+    {
+      "caseId": "D07",
+      "mode": "direct",
+      "testKind": "pipeline",
+      "status": "Model proposal not executable",
+      "errors": [],
+      "initialExact": false,
+      "hardSuccess": false,
+      "strictPipelineSuccess": false,
+      "expectedGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "actualContractGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "physicalInputs": 0,
+      "physicalInvalid": 0,
+      "controllerInputs": 0,
+      "optimalObservedSteps": 0,
+      "optimalStepDiagnostics": [],
+      "compileMs": 80098.82,
+      "activeWallMs": 0,
+      "endToEndMs": 80098.82,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 605,
+      "outputTokensKnown": 4096,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [],
+      "frameAgeMs": [],
+      "changeLagMs": [],
+      "scans": 0,
+      "scanWallMs": 0
+    },
+    {
+      "caseId": "D07",
+      "mode": "sparse",
+      "testKind": "pipeline",
+      "status": "Model proposal not executable",
+      "errors": [],
+      "initialExact": false,
+      "hardSuccess": false,
+      "strictPipelineSuccess": false,
+      "expectedGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "actualContractGrade": {
+        "hardSuccess": false,
+        "illegal": 0,
+        "completedIds": [],
+        "value": 0,
+        "cost": 0,
+        "remainingEnergy": null
+      },
+      "physicalInputs": 0,
+      "physicalInvalid": 0,
+      "controllerInputs": 0,
+      "optimalObservedSteps": 0,
+      "optimalStepDiagnostics": [],
+      "compileMs": 80098.82,
+      "activeWallMs": 0,
+      "endToEndMs": 80098.82,
+      "compileCalls": 1,
+      "stepCalls": 0,
+      "allCalls": 1,
+      "inputTokensKnown": 605,
+      "outputTokensKnown": 4096,
+      "unknownUsage": 0,
+      "stepFinish": [],
+      "readyToInputMs": [],
+      "frameAgeMs": [],
+      "changeLagMs": [],
+      "scans": 0,
+      "scanWallMs": 0
+    }
+  ],
+  "pairs": [
+    {
+      "id": "D01",
+      "objective": "max_value",
+      "samePrimaryObjective": true,
+      "primaryObjectiveScores": {
+        "sparse": 24,
+        "direct": 24
+      },
+      "bothEveryStepObservedOptimal": true,
+      "bothStrictSuccess": true,
+      "sparse": {
+        "strictSuccess": true,
+        "value": 24,
+        "cost": 5,
+        "wallMs": 7258.07,
+        "logicalCalls": 1,
+        "inputTokensKnown": 595,
+        "outputTokensKnown": 264
+      },
+      "direct": {
+        "strictSuccess": true,
+        "value": 24,
+        "cost": 6,
+        "wallMs": 176505.27,
+        "logicalCalls": 4,
+        "inputTokensKnown": 2023,
+        "outputTokensKnown": 7982
+      }
+    },
+    {
+      "id": "D02",
+      "objective": "min_energy",
+      "samePrimaryObjective": true,
+      "primaryObjectiveScores": {
+        "sparse": 3,
+        "direct": 3
+      },
+      "bothEveryStepObservedOptimal": true,
+      "bothStrictSuccess": true,
+      "sparse": {
+        "strictSuccess": true,
+        "value": 12,
+        "cost": 3,
+        "wallMs": 8788.88,
+        "logicalCalls": 1,
+        "inputTokensKnown": 601,
+        "outputTokensKnown": 366
+      },
+      "direct": {
+        "strictSuccess": true,
+        "value": 13,
+        "cost": 3,
+        "wallMs": 89854.88,
+        "logicalCalls": 3,
+        "inputTokensKnown": 1545,
+        "outputTokensKnown": 4166
+      }
+    },
+    {
+      "id": "D04",
+      "objective": "max_value",
+      "samePrimaryObjective": null,
+      "primaryObjectiveScores": null,
+      "bothEveryStepObservedOptimal": null,
+      "bothStrictSuccess": false,
+      "sparse": {
+        "strictSuccess": false,
+        "value": 0,
+        "cost": 0,
+        "wallMs": 73832.45,
+        "logicalCalls": 1,
+        "inputTokensKnown": 603,
+        "outputTokensKnown": 4096
+      },
+      "direct": {
+        "strictSuccess": false,
+        "value": 0,
+        "cost": 0,
+        "wallMs": 73832.45,
+        "logicalCalls": 1,
+        "inputTokensKnown": 603,
+        "outputTokensKnown": 4096
+      }
+    },
+    {
+      "id": "D05",
+      "objective": "max_value",
+      "samePrimaryObjective": true,
+      "primaryObjectiveScores": {
+        "sparse": 12,
+        "direct": 12
+      },
+      "bothEveryStepObservedOptimal": true,
+      "bothStrictSuccess": true,
+      "sparse": {
+        "strictSuccess": true,
+        "value": 12,
+        "cost": 4,
+        "wallMs": 4743.91,
+        "logicalCalls": 1,
+        "inputTokensKnown": 594,
+        "outputTokensKnown": 207
+      },
+      "direct": {
+        "strictSuccess": true,
+        "value": 12,
+        "cost": 4,
+        "wallMs": 16521.71,
+        "logicalCalls": 2,
+        "inputTokensKnown": 1066,
+        "outputTokensKnown": 622
+      }
+    },
+    {
+      "id": "D06",
+      "objective": "min_energy",
+      "samePrimaryObjective": true,
+      "primaryObjectiveScores": {
+        "sparse": 3,
+        "direct": 3
+      },
+      "bothEveryStepObservedOptimal": true,
+      "bothStrictSuccess": true,
+      "sparse": {
+        "strictSuccess": true,
+        "value": 17,
+        "cost": 3,
+        "wallMs": 20972.18,
+        "logicalCalls": 1,
+        "inputTokensKnown": 600,
+        "outputTokensKnown": 1049
+      },
+      "direct": {
+        "strictSuccess": true,
+        "value": 17,
+        "cost": 3,
+        "wallMs": 63499.48,
+        "logicalCalls": 3,
+        "inputTokensKnown": 1552,
+        "outputTokensKnown": 3244
+      }
+    },
+    {
+      "id": "D07",
+      "objective": "max_value",
+      "samePrimaryObjective": null,
+      "primaryObjectiveScores": null,
+      "bothEveryStepObservedOptimal": null,
+      "bothStrictSuccess": false,
+      "sparse": {
+        "strictSuccess": false,
+        "value": 0,
+        "cost": 0,
+        "wallMs": 80098.82,
+        "logicalCalls": 1,
+        "inputTokensKnown": 605,
+        "outputTokensKnown": 4096
+      },
+      "direct": {
+        "strictSuccess": false,
+        "value": 0,
+        "cost": 0,
+        "wallMs": 80098.82,
+        "logicalCalls": 1,
+        "inputTokensKnown": 605,
+        "outputTokensKnown": 4096
+      }
+    }
+  ],
+  "matchedStrictSuccesses": 4,
+  "matchedSamePrimaryObjective": 4,
+  "matchedBothEveryStepObservedOptimal": 4,
+  "matchedTotals": {
+    "sparse": {
+      "wallMs": 41763.04,
+      "logicalCalls": 4,
+      "inputTokensKnown": 2390,
+      "outputTokensKnown": 1886,
+      "value": 65,
+      "cost": 15
+    },
+    "direct": {
+      "wallMs": 346381.33999999997,
+      "logicalCalls": 12,
+      "inputTokensKnown": 6186,
+      "outputTokensKnown": 16014,
+      "value": 66,
+      "cost": 16
+    }
+  },
+  "reference": {
+    "note": "Manually known reference contracts; execution-only, not model success",
+    "success": 8,
+    "trials": 8,
+    "physicalInputs": 19,
+    "physicalInvalid": 0,
+    "expectedIllegal": 0,
+    "rows": [
+      {
+        "caseId": "D01",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "B",
+            "E"
+          ],
+          "value": 24,
+          "cost": 5,
+          "remainingEnergy": 4
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "B",
+            "E"
+          ],
+          "value": 24,
+          "cost": 5,
+          "remainingEnergy": 4
+        },
+        "physicalInputs": 3,
+        "physicalInvalid": 0,
+        "controllerInputs": 3,
+        "optimalObservedSteps": 3,
+        "optimalStepDiagnostics": [
+          {
+            "id": "A",
+            "optimalFirstIds": [
+              "A",
+              "E",
+              "H"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "B",
+            "optimalFirstIds": [
+              "B",
+              "C",
+              "E"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "E",
+            "optimalFirstIds": [
+              "E"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 1506.1,
+        "endToEndMs": 1506.1,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          85,
+          3.7999999970197678,
+          12.5
+        ],
+        "frameAgeMs": [
+          5.1000000029802095,
+          1.8000000029801413,
+          1.2999999970197678
+        ],
+        "changeLagMs": [
+          {
+            "kind": "withdraw",
+            "latencyMs": 0.0
+          }
+        ],
+        "scans": 88,
+        "scanWallMs": 79.4
+      },
+      {
+        "caseId": "D02",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "B",
+            "G"
+          ],
+          "value": 12,
+          "cost": 3,
+          "remainingEnergy": 7
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "B",
+            "G"
+          ],
+          "value": 12,
+          "cost": 3,
+          "remainingEnergy": 7
+        },
+        "physicalInputs": 2,
+        "physicalInvalid": 0,
+        "controllerInputs": 2,
+        "optimalObservedSteps": 2,
+        "optimalStepDiagnostics": [
+          {
+            "id": "B",
+            "optimalFirstIds": [
+              "B",
+              "E",
+              "G"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "G",
+            "optimalFirstIds": [
+              "G"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 710.2,
+        "endToEndMs": 710.2,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          2.4000000059604645,
+          4.4000000059604645
+        ],
+        "frameAgeMs": [
+          1.6999999970197734,
+          1.6000000029802095
+        ],
+        "changeLagMs": [
+          {
+            "kind": "price",
+            "latencyMs": 0
+          }
+        ],
+        "scans": 45,
+        "scanWallMs": 38.9
+      },
+      {
+        "caseId": "D03",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "F",
+            "C"
+          ],
+          "value": 7,
+          "cost": 3,
+          "remainingEnergy": 8
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "F",
+            "C"
+          ],
+          "value": 7,
+          "cost": 3,
+          "remainingEnergy": 8
+        },
+        "physicalInputs": 2,
+        "physicalInvalid": 0,
+        "controllerInputs": 2,
+        "optimalObservedSteps": 2,
+        "optimalStepDiagnostics": [
+          {
+            "id": "F",
+            "optimalFirstIds": [
+              "F"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "C",
+            "optimalFirstIds": [
+              "C"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 724.5,
+        "endToEndMs": 724.5,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          6.700000002980232,
+          14
+        ],
+        "frameAgeMs": [
+          1.2000000029802322,
+          1.0999999940395355
+        ],
+        "changeLagMs": [
+          {
+            "kind": "withdraw",
+            "latencyMs": 0
+          },
+          {
+            "kind": "price",
+            "latencyMs": 12.1
+          }
+        ],
+        "scans": 46,
+        "scanWallMs": 37.4
+      },
+      {
+        "caseId": "D04",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "B",
+            "D"
+          ],
+          "value": 28,
+          "cost": 8,
+          "remainingEnergy": 1
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "B",
+            "D"
+          ],
+          "value": 28,
+          "cost": 8,
+          "remainingEnergy": 1
+        },
+        "physicalInputs": 3,
+        "physicalInvalid": 0,
+        "controllerInputs": 3,
+        "optimalObservedSteps": 3,
+        "optimalStepDiagnostics": [
+          {
+            "id": "A",
+            "optimalFirstIds": [
+              "A",
+              "B"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "B",
+            "optimalFirstIds": [
+              "B"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "D",
+            "optimalFirstIds": [
+              "D"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 1425,
+        "endToEndMs": 1425,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          3,
+          16.600000008940697,
+          1.699999988079071
+        ],
+        "frameAgeMs": [
+          2.399999994039547,
+          1.0999999910593488,
+          1.1999999940394446
+        ],
+        "changeLagMs": [
+          {
+            "kind": "price",
+            "latencyMs": 11.1
+          }
+        ],
+        "scans": 88,
+        "scanWallMs": 73.3
+      },
+      {
+        "caseId": "D05",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "D"
+          ],
+          "value": 12,
+          "cost": 4,
+          "remainingEnergy": 6
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "D"
+          ],
+          "value": 12,
+          "cost": 4,
+          "remainingEnergy": 6
+        },
+        "physicalInputs": 1,
+        "physicalInvalid": 0,
+        "controllerInputs": 1,
+        "optimalObservedSteps": 1,
+        "optimalStepDiagnostics": [
+          {
+            "id": "D",
+            "optimalFirstIds": [
+              "D"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 11.4,
+        "endToEndMs": 11.4,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          8.099999994039536
+        ],
+        "frameAgeMs": [
+          1.3000000089406996
+        ],
+        "changeLagMs": [
+          {
+            "kind": "withdraw",
+            "latencyMs": 0.0
+          }
+        ],
+        "scans": 3,
+        "scanWallMs": 2.3
+      },
+      {
+        "caseId": "D06",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "H"
+          ],
+          "value": 17,
+          "cost": 3,
+          "remainingEnergy": 8
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "H"
+          ],
+          "value": 17,
+          "cost": 3,
+          "remainingEnergy": 8
+        },
+        "physicalInputs": 2,
+        "physicalInvalid": 0,
+        "controllerInputs": 2,
+        "optimalObservedSteps": 2,
+        "optimalStepDiagnostics": [
+          {
+            "id": "A",
+            "optimalFirstIds": [
+              "A",
+              "D",
+              "H"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "H",
+            "optimalFirstIds": [
+              "H"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 723.7,
+        "endToEndMs": 723.7,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          6.899999991059303,
+          12.700000002980232
+        ],
+        "frameAgeMs": [
+          1.4000000000000057,
+          1.1000000029802095
+        ],
+        "changeLagMs": [
+          {
+            "kind": "withdraw",
+            "latencyMs": 0.0
+          },
+          {
+            "kind": "price",
+            "latencyMs": 11.1
+          }
+        ],
+        "scans": 46,
+        "scanWallMs": 36.2
+      },
+      {
+        "caseId": "D07",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "C",
+            "G",
+            "A"
+          ],
+          "value": 25,
+          "cost": 7,
+          "remainingEnergy": 2
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "C",
+            "G",
+            "A"
+          ],
+          "value": 25,
+          "cost": 7,
+          "remainingEnergy": 2
+        },
+        "physicalInputs": 3,
+        "physicalInvalid": 0,
+        "controllerInputs": 3,
+        "optimalObservedSteps": 3,
+        "optimalStepDiagnostics": [
+          {
+            "id": "C",
+            "optimalFirstIds": [
+              "C",
+              "G"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "G",
+            "optimalFirstIds": [
+              "G"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "A",
+            "optimalFirstIds": [
+              "A"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 1422.7,
+        "endToEndMs": 1422.7,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          2.7000000029802322,
+          3.5,
+          12.900000005960464
+        ],
+        "frameAgeMs": [
+          1.700000008940691,
+          1.300000002980255,
+          1.400000011920838
+        ],
+        "changeLagMs": [
+          {
+            "kind": "withdraw",
+            "latencyMs": 0
+          },
+          {
+            "kind": "price",
+            "latencyMs": 0
+          }
+        ],
+        "scans": 88,
+        "scanWallMs": 73.8
+      },
+      {
+        "caseId": "D08",
+        "mode": "sparse",
+        "testKind": "execution-only reference",
+        "status": "Mission complete",
+        "errors": [],
+        "initialExact": true,
+        "hardSuccess": true,
+        "strictPipelineSuccess": null,
+        "expectedGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "E",
+            "H"
+          ],
+          "value": 15,
+          "cost": 7,
+          "remainingEnergy": 3
+        },
+        "actualContractGrade": {
+          "hardSuccess": true,
+          "illegal": 0,
+          "completedIds": [
+            "A",
+            "E",
+            "H"
+          ],
+          "value": 15,
+          "cost": 7,
+          "remainingEnergy": 3
+        },
+        "physicalInputs": 3,
+        "physicalInvalid": 0,
+        "controllerInputs": 3,
+        "optimalObservedSteps": 3,
+        "optimalStepDiagnostics": [
+          {
+            "id": "A",
+            "optimalFirstIds": [
+              "A"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "E",
+            "optimalFirstIds": [
+              "E",
+              "H"
+            ],
+            "selectedOptimal": true
+          },
+          {
+            "id": "H",
+            "optimalFirstIds": [
+              "H"
+            ],
+            "selectedOptimal": true
+          }
+        ],
+        "compileMs": 0,
+        "activeWallMs": 1442.9,
+        "endToEndMs": 1442.9,
+        "compileCalls": 0,
+        "stepCalls": 0,
+        "allCalls": 0,
+        "inputTokensKnown": 0,
+        "outputTokensKnown": 0,
+        "unknownUsage": 0,
+        "stepFinish": [],
+        "readyToInputMs": [
+          8.199999988079071,
+          13.300000011920929,
+          17.69999998807907
+        ],
+        "frameAgeMs": [
+          2.0999999999999943,
+          1.0000000059604872,
+          1.3000000029801413
+        ],
+        "changeLagMs": [
+          {
+            "kind": "withdraw",
+            "latencyMs": 0.0
+          },
+          {
+            "kind": "price",
+            "latencyMs": 6.0
+          }
+        ],
+        "scans": 89,
+        "scanWallMs": 75.4
+      }
+    ]
+  }
+}

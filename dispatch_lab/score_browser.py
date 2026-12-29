@@ -112,14 +112,16 @@ def changed_lag(r):
             continue
         at = e["at"] + r["missionStartMs"]
         for o in r["observations"]:
-            if o["at"] < at:
+            if o["at"] + 0.05 < at:  # rounded origin/observation clock tolerance
                 continue
             a = next((a for a in o["visible"]["cards"] if a["id"] == e["id"]), None)
             if a and (
                 (e["kind"] == "withdraw" and a["status"] == "X")
                 or (e["kind"] == "price" and a["cost"] == e["newCost"])
             ):
-                out.append({"kind": e["kind"], "latencyMs": round(o["at"] - at, 2)})
+                out.append(
+                    {"kind": e["kind"], "latencyMs": round(max(0, o["at"] - at), 2)}
+                )
                 break
     return out
 
@@ -253,9 +255,27 @@ def main():
             next(r for r in rows if r["caseId"] == k and r["mode"] == m)
             for m in ("sparse", "direct")
         ]
+        objective = truth[k]["objective"]
+        objective_field = "value" if objective == "max_value" else "cost"
+        av, bv = (
+            a["expectedGrade"][objective_field],
+            b["expectedGrade"][objective_field],
+        )
+        both = a["strictPipelineSuccess"] and b["strictPipelineSuccess"]
         paired.append(
             {
                 "id": k,
+                "objective": objective,
+                "samePrimaryObjective": (av == bv) if both else None,
+                "primaryObjectiveScores": {"sparse": av, "direct": bv}
+                if both
+                else None,
+                "bothEveryStepObservedOptimal": (
+                    a["optimalObservedSteps"] == a["physicalInputs"]
+                    and b["optimalObservedSteps"] == b["physicalInputs"]
+                )
+                if both
+                else None,
                 "bothStrictSuccess": a["strictPipelineSuccess"]
                 and b["strictPipelineSuccess"],
                 **{
@@ -279,6 +299,10 @@ def main():
         "rows": rows,
         "pairs": paired,
         "matchedStrictSuccesses": len(matched),
+        "matchedSamePrimaryObjective": sum(p["samePrimaryObjective"] for p in matched),
+        "matchedBothEveryStepObservedOptimal": sum(
+            p["bothEveryStepObservedOptimal"] for p in matched
+        ),
         "matchedTotals": {
             m: {
                 k: sum(r[m][k] for r in matched)
@@ -297,6 +321,7 @@ def main():
             "note": "Manually known reference contracts; execution-only, not model success",
             "success": sum(r["hardSuccess"] for r in ref),
             "trials": len(ref),
+            "physicalInputs": sum(r["physicalInputs"] for r in ref),
             "physicalInvalid": sum(r["physicalInvalid"] for r in ref),
             "expectedIllegal": sum(r["expectedGrade"]["illegal"] for r in ref),
             "rows": ref,
