@@ -2,7 +2,7 @@
 Use only verified, publicly downloaded local artifacts. No paid or network model calls.
 The server is loopback-only and stopped in finally. Do not inspect outputs until other methods are frozen."""
 
-import argparse, hashlib, json, os, subprocess, time, socket
+import argparse, hashlib, json, os, subprocess, time, socket, secrets
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
@@ -13,6 +13,7 @@ from .schema import parse
 ROOT = Path(__file__).resolve().parents[1]
 URL = "http://127.0.0.1:8796"
 SHA = "cb042ccd76795a8830d6be6bd4165245847cc68e41797b13bd61aed4c2cfbce6"
+API_KEY = secrets.token_urlsafe(32)
 
 
 def call(path, body=None, timeout=120):
@@ -21,7 +22,10 @@ def call(path, body=None, timeout=120):
         data=json.dumps(body, ensure_ascii=False).encode()
         if body is not None
         else None,
-        headers={"Content-Type": "application/json"} if body is not None else {},
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + API_KEY,
+        },
     )
     with urlopen(req, timeout=timeout) as res:
         return json.load(res)
@@ -91,6 +95,9 @@ def main():
         "8796",
         "--alias",
         "finch-qwen3-8b-q6",
+        "--api-key",
+        API_KEY,
+        "--no-webui",
     ]
     results = []
     start = time.perf_counter()

@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FoveaFinch · Field Desk</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div class="brand"><span class="emblem">◈</span><div><p class="eyebrow">FOVEAFINCH / LAB 005</p><h1>Field Desk <span>帧雀</span></h1></div></div><div class="status"><i id="lamp"></i><span id="status">Review required</span></div></header>
+<section class="lead"><h2>Hold the intention.<br>Catch the moment.</h2><p>One confirmed mission. A fast pixel-only camera inside this page. Targets can vanish, the field rule can change, and the light gate can jump. The planner never sees the event schedule. <b>Esc stops immediately.</b></p></section>
+<section class="grid">
+<article class="view"><div class="viewhead"><span>01 / LIVE FIELD</span><span id="clock">Preview</span></div><canvas id="field" aria-label="Moving photo specimens; red texture badges prohibit exposure"></canvas><div class="bar"><span id="sighting">Scanning rendered pixels…</span><span>◈ LOCAL VIEWFINDER</span></div></article>
+<article class="panel"><div class="panelhead"><span>02 / HIGH-LEVEL INTENT</span><span id="backendMark">Manual</span></div>
+<label for="goal">Natural-language mission</label><textarea id="goal" rows="3">Photograph a triangle, then a square, then a circle. Prefer stripes, but allow other textures. Never repeat a texture in consecutive photos.</textarea>
+<div class="controls"><select id="backend" aria-label="Proposal backend"><option value="manual">Manual / no model</option><option value="local" disabled>Local model (server)</option></select><button id="propose" disabled>Propose</button><button id="example" class="subtle">Load example</button></div>
+<label for="draft">Typed contract · inspect and edit</label><textarea id="draft" spellcheck="false" rows="8" aria-label="Typed contract JSON"></textarea>
+<p class="help" id="proposalNote">A failed or incorrect proposal cannot start the camera. Review the exact order, allowed texture rankings, and no-repeat rule. A manual contract is not an AI result.</p>
+<div class="controls"><button id="confirm" class="primary">Confirm &amp; arm</button><button id="stop" class="stop">■ Stop</button><button id="export" class="subtle">Export log</button></div>
+<div class="panelhead secondary"><span>03 / REACTIVE EXECUTION</span><select id="mode" aria-label="Execution mode"><option value="adaptive">Adaptive / scoped</option><option value="whole">Every frame / whole</option></select></div>
+<div class="metrics"><div><small>SHOTS</small><strong id="count">0 / 0</strong></div><div><small>PIXEL READS</small><strong id="scans">0</strong></div><div><small>REPAIRS</small><strong id="repairs">0</strong></div></div>
+<div id="plan" class="plan">Review a contract to begin.</div><div id="events" class="events" aria-live="off"></div>
+</article></section>
+<footer><span>Offline-capable local sandbox · no desktop mouse · no external services · no automatic model authorization</span><a href="../README.md">FoveaFinch</a></footer></main>
+<script src="world.js"></script><script src="policy.js"></script><script src="app.js"></script></body></html>
