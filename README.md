@@ -6,6 +6,8 @@
 
 **v0.2 research result:** On four new independent, native-step BabyAI MiniBossLevel puzzle seeds, fast-only visible-pixel search, always-start-8B, and selective-8B each achieved **4/4** actual official success. Selective used 25% fewer model calls and 23.6% fewer output tokens than always-strong, but **added no quality over fast-only** (same 174 steps, mean reward .8275, and zero model calls). Earlier controlled Garden Dispatch matched-task sparse execution saved 87.9% measured wall time and 88.2% output tokens. In the independently authored MiniWoB++ native 10s clock tests, synchronous full planning 0/4 vs 0/4, then fast-only/async fast path 2/4 vs 2/4 with all strong reviews stale. These are bounded, reproducible positive and negative results, **not** a generalized CUA or Skydive win. [Evidence, limits and reproduction](RESEARCH_PREVIEW_V02.md).
 
+**Lab 010, after v0.2:** independently authored JS Paint editor, 8 equal-visible-input pairs: one-step reactive 3/8 exact actual PNG vs independently authored compositional plan 8/8, all 37 editing macros pixel-exact. The plan is a visible-pixel search correctness ceiling, not an LLM score. [Real editor evidence and reproduction](editor_lab/README.md).
+
 **只拍这一瞬。** 先告诉摄影师拍谁；红鸟穿过光带才按快门。半途改主意，旧动作票立即作废，新指令接管。相机只在这个页面里按，不会动你的系统鼠标。
 
 [![The real two-stage local GPU run, with four successful exposures and two decisions](docs/field-desk.png)](docs/demo-short.mp4)
