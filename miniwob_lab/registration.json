@@ -1,0 +1,96 @@
+{
+  "upstreamCommit": "a7658beb68e1d3572329e06734c5822bd284ddc8",
+  "upstreamTag": "v1.1",
+  "license": "MIT",
+  "rows": [
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 1153984859,
+      "index": 0,
+      "dataMode": "test"
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 247689834,
+      "index": 1,
+      "dataMode": "test"
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 1574555844,
+      "index": 2,
+      "dataMode": "test"
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 1383524099,
+      "index": 3,
+      "dataMode": "test"
+    },
+    {
+      "task": "form-sequence",
+      "seed": 596620661,
+      "index": 0,
+      "dataMode": "train"
+    },
+    {
+      "task": "form-sequence",
+      "seed": 798846911,
+      "index": 1,
+      "dataMode": "train"
+    },
+    {
+      "task": "form-sequence",
+      "seed": 1032267287,
+      "index": 2,
+      "dataMode": "train"
+    },
+    {
+      "task": "form-sequence",
+      "seed": 642004888,
+      "index": 3,
+      "dataMode": "train"
+    },
+    {
+      "task": "use-autocomplete",
+      "seed": 581390686,
+      "index": 0,
+      "dataMode": "train"
+    },
+    {
+      "task": "use-autocomplete",
+      "seed": 950887638,
+      "index": 1,
+      "dataMode": "train"
+    },
+    {
+      "task": "use-autocomplete",
+      "seed": 683251654,
+      "index": 2,
+      "dataMode": "train"
+    },
+    {
+      "task": "use-autocomplete",
+      "seed": 1269725618,
+      "index": 3,
+      "dataMode": "train"
+    }
+  ],
+  "developmentSeeds": [
+    101,
+    202
+  ],
+  "orderedFamilies": [
+    "click-checkboxes-transfer",
+    "form-sequence",
+    "use-autocomplete"
+  ],
+  "primaryFamily": "click-checkboxes-transfer",
+  "officialFirst": true,
+  "relaxedMs": 300000,
+  "model": "Qwen3-8B Q6_K, llama.cpp b13741 Vulkan, thinking on, 4096 native output, 8192 context",
+  "maxModelCallsPerEpisode": 6,
+  "localPrimitiveLimit": 25,
+  "wallBudgetSeconds": 1500,
+  "stopRule": "Run primary family four official pairs, then four 300s nonstandard pairs; continue remaining families in listed order only while model/runtime budget safely accommodates both standard and relaxed paired trials. If resource, transfer or time cap prevents execution, report unrun seeds explicitly. Never choose seeds by model/OCR/reward success."
+}
