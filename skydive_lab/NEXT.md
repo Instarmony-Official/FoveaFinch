@@ -31,3 +31,7 @@ The domestic exact-weight transfer succeeded and the genuine 0.8B model produced
 ## Lab 017: genuine 2B did not change the decision
 
 Both actual pinned 0.8B/2B models produced 18 prospective independent action proposals with same stop reuse; blinded meaningful 0/16 vs1/16, both fail speed and semantic gate. Disclosed old30 replication 0/26 vs2/26. No actual input. [Complete data and bounded next anchor-tracking proposal](../vla_lab/RESULTS_2B.md). Do not blindly scale to 9B or repeatedly download new models. Next first prove a correctly grounded oracle-anchor short-horizon generic tracker, then existing visual model sparse anchor quality; a public Qwen3-VL-2B-Instruct grounding source is only metadata-qualified, not yet downloaded or tested.
+
+## Lab 018: oracle anchor tracker closed the speed gap, not the full gate
+
+On 24 fresh preregistered real RGB windows, static localization34/90 vs generic tracked70/90; 54/54 required holds, 0 wrong revoke, 63.302ms measured RGB-to-virtual-decision p95, yet 77.78% misses80% gate. No model or actuation. [All evidence and exact failure diagnosis](../anchor_lab/RESULTS.md). All20 feasible misses: 13 identifiable edge-clipped targets and 7 fast unique target motion/reacquisition. Fix generic partial visibility and unambiguous large-displacement temporal recovery only on development fixtures, validate independently new balanced24; old24 remains disclosed diagnostic. No next semantic/model task until tracker meets all registered gates.

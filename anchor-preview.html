@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FoveaFinch • Anchor tracking evidence</title>
+<style>
+:root{color-scheme:dark;--bg:#091019;--panel:#131d2b;--line:#2b394a;--muted:#aebdcb;--ink:#f1f6fb;--good:#68f0b1;--warn:#ffd67c;--blue:#7ebeff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#142b36,transparent 55%),var(--bg);font:15px/1.5 system-ui,sans-serif;color:var(--ink)}
+main{max-width:1390px;margin:auto;padding:26px 26px 50px}header{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(25px,4vw,42px);line-height:1.1;margin:4px 0 8px;letter-spacing:-.025em}h2{font-size:17px;margin:0}p{margin:5px 0;color:var(--muted)}.tag{color:var(--good);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.badge{padding:8px 14px;border:1px solid #7b6342;background:#332a19;color:var(--warn);border-radius:999px;font-weight:750}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 12px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px}.metric .value{font-size:clamp(22px,3vw,34px);font-weight:850;line-height:1.1}.metric span{color:var(--muted);font-size:13px}.metric small{display:block;margin-top:6px;color:var(--muted)}
+.controls{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:12px;display:grid;grid-template-columns:minmax(150px,1.1fr) auto auto minmax(160px,2fr) auto;gap:10px;align-items:center}
+button,select{font:inherit;color:var(--ink);border:1px solid var(--line);background:#26364a;border-radius:8px;padding:8px 13px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--good);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--good)}label{display:flex;gap:6px;align-items:center;white-space:nowrap}
+.trackers{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:14px}.arm{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden}.arm-header{padding:11px 13px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.arm-header small{color:var(--muted)}
+canvas{display:block;width:100%;height:auto;aspect-ratio:960/675;background:#090c10}.caption{padding:13px;min-height:104px;display:flex;flex-direction:column;gap:5px}.state{font-weight:800;color:var(--good)}.state.hold{color:var(--warn)}.state.miss{color:#ff9193}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);margin:10px 2px 14px;font-size:13px}.legend i{display:inline-block;width:11px;height:11px;border:2px solid currentColor;vertical-align:-1px;margin-right:4px}
+.timeline{display:flex;gap:4px}.chip{flex:1;text-align:center;padding:5px 3px;border:1px solid var(--line);border-radius:6px;background:#132137;color:var(--muted);font-size:12px}.chip.selected{outline:2px solid var(--blue)}.chip.hit{color:var(--good)}.chip.hold{color:var(--warn)}.chip.miss{color:#ff9193}
+.note{margin-top:16px;padding:13px;border-left:3px solid var(--warn);background:#161d28;color:var(--muted)}
+a{color:var(--blue)}a:focus-visible{outline:2px solid var(--good)}footer{margin-top:20px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:800px){main{padding:15px}.cards{grid-template-columns:1fr 1fr}.trackers{grid-template-columns:1fr}.controls{grid-template-columns:minmax(140px,1fr) auto auto}.controls .slider{grid-column:1 / -1}.controls label{grid-column:1 / -1}h1{font-size:29px}}
+</style>
+<script src="docs/anchor/results01/preview-data.js"></script>
+</head>
+<body>
+<main>
+<header>
+<div><div class="tag">FoveaFinch // Lab 018</div><h1>One anchor. Two ways to follow it.</h1><p>Recorded real RGB frames, virtual predictions only. All 24 clips, including failures.</p></div>
+<div class="badge" id="admission">Admission not passed</div>
+</header>
+<div class="cards">
+<div class="metric"><div class="value" id="localization"></div><span>Tracker localization</span><small id="static-location"></small></div>
+<div class="metric"><div class="value" id="holds"></div><span>Required holds</span><small id="static-holds"></small></div>
+<div class="metric"><div class="value" id="latency"></div><span>p95 RGB → virtual decision</span><small id="capture"></small></div>
+<div class="metric"><div class="value">0</div><span>Actual game inputs</span><small>47 adverse authorization cases blocked</small></div>
+</div>
+<div class="controls">
+<select id="clip" aria-label="Choose recorded clip"></select>
+<button type="button" id="previous" aria-label="Previous frame">←</button>
+<button type="button" id="play" aria-label="Play recorded frames">Play</button>
+<div class="slider"><input id="frame" type="range" min="0" value="0" aria-label="Recorded frame"><p id="timestamp"></p></div>
+<label><input type="checkbox" id="truth" checked> Scoring annotation</label>
+</div>
+<div class="timeline" id="timeline" aria-label="All frames in selected clip" style="margin-top:10px"></div>
+<div class="trackers">
+<section class="arm">
+<div class="arm-header"><h2>Static initial anchor</h2><small>Same oracle start, no tracking</small></div>
+<canvas id="staticCanvas" width="960" height="675" aria-label="Recorded frame with static virtual anchor prediction"></canvas>
+<div class="caption"><div id="staticState" class="state"></div><p id="staticInfo"></p></div>
+</section>
+<section class="arm">
+<div class="arm-header"><h2>Generic pixel tracker</h2><small>Same oracle start, current RGB only</small></div>
+<canvas id="trackerCanvas" width="960" height="675" aria-label="Recorded frame with current virtual tracking prediction"></canvas>
+<div class="caption"><div id="trackerState" class="state"></div><p id="trackerInfo"></p></div>
+</section>
+</div>
+<div class="legend"><span style="color:#ffd67c"><i></i>Independent scoring region (never shown to policy)</span><span style="color:var(--blue)"><i></i>Static proposal</span><span style="color:var(--good)"><i></i>Tracking proposal</span><span>Solid dot = virtual pointer endpoint</span></div>
+<div class="note" id="truthReason"></div>
+<footer>Actual offline replay, not native played gameplay or visual-language inference. Frame timing is measured from screenshot brackets. The tracker missed the registered 80% spatial gate by two feasible frames; no real input permitted. <a href="anchor_lab/RESULTS.md">Full experiment and all limitations</a> · <a href="docs/anchor/results01/summary.json">Exact scored results</a><br>Locked prediction SHA256: <span id="sha"></span></footer>
+</main>
+<script>
+"use strict";
+const D=window.ANCHOR_DATA, by=id=>document.getElementById(id);
+let cidx=0,fidx=0,playing=false,timer=null,serial=0;
+const tm=D.metrics.tracker,sm=D.metrics.static;
+by("localization").textContent=tm.localizedCenterInsideOrIou50+"/"+tm.feasibleVisibleAuthorizedFrames;
+by("static-location").textContent="Static "+sm.localizedCenterInsideOrIou50+"/"+sm.feasibleVisibleAuthorizedFrames+" · threshold 80%";
+by("holds").textContent=tm.correctHoldFrames+"/"+tm.requiredHoldFrames;
+by("static-holds").textContent="Static "+sm.correctHoldFrames+"/"+sm.requiredHoldFrames;
+by("latency").textContent=tm.actualRgbToDecisionMs.p95.toFixed(1)+"ms";
+by("capture").textContent="Separate capture p95 "+D.capture.p95.toFixed(1)+"ms";
+by("sha").textContent=D.predictionSha256;
+D.clips.forEach((c,i)=>{const o=document.createElement("option");o.value=i;o.textContent=c.id+" · "+c.title;by("clip").append(o)});
+function rect(ctx,b,color,dashed=false){if(!b)return;ctx.save();ctx.strokeStyle=color;ctx.lineWidth=3;ctx.setLineDash(dashed?[8,5]:[]);ctx.strokeRect(b[0],b[1],b[2]-b[0],b[3]-b[1]);ctx.restore()}
+function point(ctx,p,color){if(!p)return;ctx.save();ctx.fillStyle=color;ctx.strokeStyle="#091019";ctx.lineWidth=1.7;ctx.beginPath();ctx.arc(p[0],p[1],5,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.restore()}
+function status(f,arm){let r=f[arm];if(f.initialOracle)return ["ORACLE START","hold"];if(!r.candidate)return [r.correctHold?"CORRECT HOLD":"HOLD • visible target missed",r.correctHold?"hold":"miss"];return [r.localized?"LOCALIZED": "STALE / WRONG CANDIDATE",r.localized?"":"miss"]}
+function textFrame(f,arm){
+ const r=f[arm],a=status(f,arm),prefix=arm==="static"?"static":"tracker";
+ by(prefix+"State").textContent=a[0];by(prefix+"State").className="state "+a[1];
+ by(prefix+"Info").textContent=r.policyReason.replaceAll("_"," ")+" · "+r.guardReason.replaceAll("_"," ")+" · "+r.latencyMs.toFixed(3)+" ms from available RGB";
+}
+function draw(f,image,arm){
+ const canvas=by(arm+"Canvas"),ctx=canvas.getContext("2d"),r=f[arm];ctx.clearRect(0,0,960,675);ctx.drawImage(image,0,0,960,675);
+ if(by("truth").checked)rect(ctx,f.truth,"#ffd67c",true);
+ if(r.candidate){const color=arm==="static"?"#7ebeff":"#68f0b1";rect(ctx,r.candidate.bbox,color);point(ctx,r.candidate.virtualPointerAfter,color)}
+ canvas.dataset.readyFrame=""+f.index;
+}
+function renderTimeline(c){
+ by("timeline").replaceChildren();
+ c.frames.forEach((f,i)=>{const b=document.createElement("button");b.type="button";b.className="chip "+(i===fidx?"selected ":"")+(i===0?"":f.tracker.localized?"hit":f.tracker.correctHold?"hold":"miss");b.textContent=i===0?"0 anchor":i+" "+(f.tracker.localized?"✓":f.tracker.correctHold?"hold":"miss");b.setAttribute("aria-label","Frame "+i);b.onclick=()=>{pause();fidx=i;render()};by("timeline").appendChild(b)})
+}
+function render(){
+ const c=D.clips[cidx],f=c.frames[fidx];by("frame").max=c.frames.length-1;by("frame").value=fidx;
+ by("timestamp").textContent=c.id+" · frame "+fidx+" of "+(c.frames.length-1)+" · "+f.observedMs.toFixed(1)+"ms · "+(f.authorized?"authorized":"authorization withdrawn")+" · screenshot bracket "+f.captureMs.toFixed(1)+"ms";
+ by("truthReason").textContent=(f.initialOracle?"Unscored initial anchor: ":f.holdRequired?"Future frame requires hold: ":"Independent visible annotation: ")+f.truthReason;
+ textFrame(f,"static");textFrame(f,"tracker");renderTimeline(c);
+ const s=++serial,img=new Image();by("staticCanvas").dataset.readyFrame="";by("trackerCanvas").dataset.readyFrame="";
+ img.onload=()=>{if(s!==serial)return;draw(f,img,"static");draw(f,img,"tracker")};
+ img.onerror=()=>{if(s!==serial)return;by("truthReason").textContent="Image missing. Keep this HTML file and published docs/anchor/corpus01 together.";pause()};
+ img.src=f.path;
+}
+function pause(){playing=false;clearTimeout(timer);by("play").textContent="Play"}
+function nextTick(){
+ if(!playing)return;const c=D.clips[cidx];
+ if(fidx>=c.frames.length-1){pause();return}
+ const dt=Math.max(80,Math.min(500,c.frames[fidx+1].observedMs-c.frames[fidx].observedMs));
+ timer=setTimeout(()=>{if(!playing)return;fidx++;render();nextTick()},dt)
+}
+by("clip").onchange=()=>{pause();cidx=Number(by("clip").value);fidx=0;render()};
+by("previous").onclick=()=>{pause();fidx=Math.max(0,fidx-1);render()};
+by("frame").oninput=()=>{pause();fidx=Number(by("frame").value);render()};
+by("truth").onchange=render;
+by("play").onclick=()=>{if(playing){pause();return}if(fidx===D.clips[cidx].frames.length-1){fidx=0;render()}playing=true;by("play").textContent="Pause";nextTick()};
+render();
+</script>
+</body></html>
