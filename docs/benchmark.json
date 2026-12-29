@@ -1,0 +1,1329 @@
+{
+  "seeds": [
+    27,
+    42
+  ],
+  "durationSec": 13.3,
+  "simulationHz": 60,
+  "testedPlan": [
+    "coral",
+    "teal"
+  ],
+  "wallSec": 49.7,
+  "results": [
+    {
+      "policy": "adaptive",
+      "sampleEveryMs": null,
+      "seeds": 16,
+      "opportunities": 70,
+      "success": 69,
+      "wrong": 0,
+      "actions": 69,
+      "scans": 3320,
+      "reactionMs": {
+        "p50": 66.67,
+        "p95": 100
+      },
+      "scanWallMs": {
+        "p50": 1.2,
+        "p95": 7.5
+      }
+    },
+    {
+      "policy": "fixed",
+      "sampleEveryMs": 16.67,
+      "seeds": 16,
+      "opportunities": 70,
+      "success": 69,
+      "wrong": 0,
+      "actions": 69,
+      "scans": 12784,
+      "reactionMs": {
+        "p50": 66.67,
+        "p95": 100
+      },
+      "scanWallMs": {
+        "p50": 1.1,
+        "p95": 1.5
+      }
+    },
+    {
+      "policy": "fixed",
+      "sampleEveryMs": 100,
+      "seeds": 16,
+      "opportunities": 70,
+      "success": 69,
+      "wrong": 0,
+      "actions": 69,
+      "scans": 2144,
+      "reactionMs": {
+        "p50": 116.67,
+        "p95": 166.67
+      },
+      "scanWallMs": {
+        "p50": 3.9,
+        "p95": 4.7
+      }
+    },
+    {
+      "policy": "fixed",
+      "sampleEveryMs": 250,
+      "seeds": 16,
+      "opportunities": 70,
+      "success": 40,
+      "wrong": 0,
+      "actions": 40,
+      "scans": 864,
+      "reactionMs": {
+        "p50": 133.33,
+        "p95": 233.33
+      },
+      "scanWallMs": {
+        "p50": 8.9,
+        "p95": 10.3
+      }
+    },
+    {
+      "policy": "fixed",
+      "sampleEveryMs": 500,
+      "seeds": 16,
+      "opportunities": 70,
+      "success": 19,
+      "wrong": 0,
+      "actions": 19,
+      "scans": 432,
+      "reactionMs": {
+        "p50": 150,
+        "p95": 216.67
+      },
+      "scanWallMs": {
+        "p50": 17.3,
+        "p95": 19.6
+      }
+    }
+  ],
+  "perSeed": [
+    {
+      "seed": 27,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 207,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        66.66666666666652,
+        50,
+        66.66666666666606,
+        50
+      ]
+    },
+    {
+      "seed": 27,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        66.66666666666652,
+        50,
+        66.66666666666606,
+        50
+      ]
+    },
+    {
+      "seed": 27,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        150,
+        50,
+        116.66666666666606,
+        50
+      ]
+    },
+    {
+      "seed": 27,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        100
+      ]
+    },
+    {
+      "seed": 27,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        0
+      ]
+    },
+    {
+      "seed": 28,
+      "periodMs": 0,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 177,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        66.66666666666697,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 28,
+      "periodMs": 16.666666666666668,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        66.66666666666697,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 28,
+      "periodMs": 100,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333303,
+        150,
+        116.66666666666606,
+        100
+      ]
+    },
+    {
+      "seed": 28,
+      "periodMs": 250,
+      "opportunities": 4,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333303,
+        100
+      ]
+    },
+    {
+      "seed": 28,
+      "periodMs": 500,
+      "opportunities": 4,
+      "successfulWindows": 0,
+      "actions": 0,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": []
+    },
+    {
+      "seed": 29,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 204,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        50,
+        50,
+        66.66666666666606,
+        50.00000000000182
+      ]
+    },
+    {
+      "seed": 29,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        50,
+        50,
+        66.66666666666606,
+        50.00000000000182
+      ]
+    },
+    {
+      "seed": 29,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666652,
+        116.66666666666606,
+        50,
+        66.66666666666606,
+        100.00000000000182
+      ]
+    },
+    {
+      "seed": 29,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        166.66666666666652,
+        50,
+        116.66666666666606
+      ]
+    },
+    {
+      "seed": 29,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        50
+      ]
+    },
+    {
+      "seed": 30,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 210,
+      "decisionCount": 2,
+      "reactionMs": [
+        50,
+        50,
+        50,
+        50,
+        66.66666666666788
+      ]
+    },
+    {
+      "seed": 30,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        50,
+        50,
+        50,
+        50,
+        66.66666666666788
+      ]
+    },
+    {
+      "seed": 30,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333326,
+        83.33333333333303,
+        66.66666666666697,
+        83.33333333333212,
+        100
+      ]
+    },
+    {
+      "seed": 30,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 0,
+      "actions": 0,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": []
+    },
+    {
+      "seed": 30,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 0,
+      "actions": 0,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": []
+    },
+    {
+      "seed": 31,
+      "periodMs": 0,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 190,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666663,
+        66.66666666666606,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 31,
+      "periodMs": 16.666666666666668,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666663,
+        66.66666666666606,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 31,
+      "periodMs": 100,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        149.9999999999999,
+        66.66666666666606,
+        83.33333333333303,
+        133.33333333333212
+      ]
+    },
+    {
+      "seed": 31,
+      "periodMs": 250,
+      "opportunities": 4,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666606,
+        133.33333333333303,
+        133.33333333333212
+      ]
+    },
+    {
+      "seed": 31,
+      "periodMs": 500,
+      "opportunities": 4,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333212
+      ]
+    },
+    {
+      "seed": 32,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 209,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666669,
+        49.999999999999545,
+        50,
+        50,
+        33.33333333333394
+      ]
+    },
+    {
+      "seed": 32,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666669,
+        49.999999999999545,
+        50,
+        50,
+        33.33333333333394
+      ]
+    },
+    {
+      "seed": 32,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666669,
+        49.999999999999545,
+        83.33333333333394,
+        116.66666666666606,
+        66.66666666666606
+      ]
+    },
+    {
+      "seed": 32,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666669,
+        116.66666666666606
+      ]
+    },
+    {
+      "seed": 32,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666669
+      ]
+    },
+    {
+      "seed": 33,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 193,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        66.66666666666652,
+        33.33333333333303,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 33,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        66.66666666666652,
+        33.33333333333303,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 33,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        150,
+        33.33333333333303,
+        100,
+        66.66666666666606
+      ]
+    },
+    {
+      "seed": 33,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        0,
+        116.66666666666606
+      ]
+    },
+    {
+      "seed": 33,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        0
+      ]
+    },
+    {
+      "seed": 34,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 188,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        33.33333333333303,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 34,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        33.33333333333303,
+        50,
+        50
+      ]
+    },
+    {
+      "seed": 34,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333303,
+        116.66666666666697,
+        100,
+        133.33333333333212
+      ]
+    },
+    {
+      "seed": 34,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        183.33333333333303,
+        66.66666666666697,
+        83.33333333333212
+      ]
+    },
+    {
+      "seed": 34,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        183.33333333333303
+      ]
+    },
+    {
+      "seed": 35,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 222,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        83.33333333333303,
+        66.66666666666697,
+        50,
+        33.33333333333212
+      ]
+    },
+    {
+      "seed": 35,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        83.33333333333303,
+        66.66666666666697,
+        50,
+        33.33333333333212
+      ]
+    },
+    {
+      "seed": 35,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666652,
+        133.33333333333303,
+        66.66666666666697,
+        116.66666666666606,
+        83.33333333333212
+      ]
+    },
+    {
+      "seed": 35,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        133.33333333333303,
+        116.66666666666697
+      ]
+    },
+    {
+      "seed": 35,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333303
+      ]
+    },
+    {
+      "seed": 36,
+      "periodMs": 0,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 247,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666674,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "seed": 36,
+      "periodMs": 16.666666666666668,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666674,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "seed": 36,
+      "periodMs": 100,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333326,
+        150,
+        183.33333333333394,
+        166.66666666666606
+      ]
+    },
+    {
+      "seed": 36,
+      "periodMs": 250,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        233.33333333333348,
+        100,
+        233.33333333333394,
+        316.66666666666606
+      ]
+    },
+    {
+      "seed": 36,
+      "periodMs": 500,
+      "opportunities": 4,
+      "successfulWindows": 0,
+      "actions": 0,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": []
+    },
+    {
+      "seed": 37,
+      "periodMs": 0,
+      "opportunities": 3,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 185,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333337,
+        83.33333333333303,
+        50
+      ]
+    },
+    {
+      "seed": 37,
+      "periodMs": 16.666666666666668,
+      "opportunities": 3,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333337,
+        83.33333333333303,
+        50
+      ]
+    },
+    {
+      "seed": 37,
+      "periodMs": 100,
+      "opportunities": 3,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        166.66666666666674,
+        149.99999999999955,
+        66.66666666666606
+      ]
+    },
+    {
+      "seed": 37,
+      "periodMs": 250,
+      "opportunities": 3,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        166.66666666666674,
+        166.66666666666606
+      ]
+    },
+    {
+      "seed": 37,
+      "periodMs": 500,
+      "opportunities": 3,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        166.66666666666674,
+        166.66666666666606
+      ]
+    },
+    {
+      "seed": 38,
+      "periodMs": 0,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 225,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333334,
+        83.33333333333348,
+        83.33333333333303,
+        66.66666666666788
+      ]
+    },
+    {
+      "seed": 38,
+      "periodMs": 16.666666666666668,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333334,
+        83.33333333333348,
+        83.33333333333303,
+        66.66666666666788
+      ]
+    },
+    {
+      "seed": 38,
+      "periodMs": 100,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        166.66666666666666,
+        133.33333333333348,
+        100,
+        100
+      ]
+    },
+    {
+      "seed": 38,
+      "periodMs": 250,
+      "opportunities": 4,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666669,
+        233.33333333333348,
+        200
+      ]
+    },
+    {
+      "seed": 38,
+      "periodMs": 500,
+      "opportunities": 4,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        233.33333333333348,
+        200
+      ]
+    },
+    {
+      "seed": 39,
+      "periodMs": 0,
+      "opportunities": 3,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 204,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        83.33333333333303,
+        100
+      ]
+    },
+    {
+      "seed": 39,
+      "periodMs": 16.666666666666668,
+      "opportunities": 3,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        83.33333333333303,
+        100
+      ]
+    },
+    {
+      "seed": 39,
+      "periodMs": 100,
+      "opportunities": 3,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333303,
+        150,
+        166.66666666666606
+      ]
+    },
+    {
+      "seed": 39,
+      "periodMs": 250,
+      "opportunities": 3,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333303,
+        150,
+        166.66666666666606
+      ]
+    },
+    {
+      "seed": 39,
+      "periodMs": 500,
+      "opportunities": 3,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        150,
+        166.66666666666606
+      ]
+    },
+    {
+      "seed": 40,
+      "periodMs": 0,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 206,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        66.66666666666606,
+        50,
+        83.33333333333394
+      ]
+    },
+    {
+      "seed": 40,
+      "periodMs": 16.666666666666668,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666652,
+        66.66666666666606,
+        50,
+        83.33333333333394
+      ]
+    },
+    {
+      "seed": 40,
+      "periodMs": 100,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        116.66666666666652,
+        66.66666666666606,
+        50,
+        166.66666666666788
+      ]
+    },
+    {
+      "seed": 40,
+      "periodMs": 250,
+      "opportunities": 4,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        200,
+        166.66666666666788
+      ]
+    },
+    {
+      "seed": 40,
+      "periodMs": 500,
+      "opportunities": 4,
+      "successfulWindows": 1,
+      "actions": 1,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        166.66666666666788
+      ]
+    },
+    {
+      "seed": 41,
+      "periodMs": 0,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 203,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666674,
+        50,
+        83.33333333333394,
+        66.66666666666606
+      ]
+    },
+    {
+      "seed": 41,
+      "periodMs": 16.666666666666668,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666674,
+        50,
+        83.33333333333394,
+        66.66666666666606
+      ]
+    },
+    {
+      "seed": 41,
+      "periodMs": 100,
+      "opportunities": 4,
+      "successfulWindows": 4,
+      "actions": 4,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333326,
+        116.66666666666606,
+        133.33333333333394,
+        116.66666666666606
+      ]
+    },
+    {
+      "seed": 41,
+      "periodMs": 250,
+      "opportunities": 4,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333326,
+        183.33333333333394,
+        116.66666666666606
+      ]
+    },
+    {
+      "seed": 41,
+      "periodMs": 500,
+      "opportunities": 4,
+      "successfulWindows": 2,
+      "actions": 2,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333326,
+        116.66666666666606
+      ]
+    },
+    {
+      "seed": 42,
+      "periodMs": 0,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 250,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666663,
+        50,
+        66.66666666666697,
+        100,
+        66.66666666666788
+      ]
+    },
+    {
+      "seed": 42,
+      "periodMs": 16.666666666666668,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 799,
+      "decisionCount": 2,
+      "reactionMs": [
+        66.66666666666663,
+        50,
+        66.66666666666697,
+        100,
+        66.66666666666788
+      ]
+    },
+    {
+      "seed": 42,
+      "periodMs": 100,
+      "opportunities": 5,
+      "successfulWindows": 5,
+      "actions": 5,
+      "wrong": 0,
+      "scans": 134,
+      "decisionCount": 2,
+      "reactionMs": [
+        133.33333333333337,
+        83.33333333333303,
+        100,
+        166.66666666666606,
+        116.66666666666788
+      ]
+    },
+    {
+      "seed": 42,
+      "periodMs": 250,
+      "opportunities": 5,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 54,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333303,
+        200.0000000000009,
+        216.66666666666788
+      ]
+    },
+    {
+      "seed": 42,
+      "periodMs": 500,
+      "opportunities": 5,
+      "successfulWindows": 3,
+      "actions": 3,
+      "wrong": 0,
+      "scans": 27,
+      "decisionCount": 2,
+      "reactionMs": [
+        83.33333333333303,
+        200.0000000000009,
+        216.66666666666788
+      ]
+    }
+  ]
+}

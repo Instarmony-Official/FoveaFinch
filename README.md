@@ -1,0 +1,71 @@
+# FoveaFinch · 帧雀
+
+[Apache-2.0](LICENSE) · [Empirical benchmark data](docs/benchmark.json) · [Experiment boundaries](SECURITY.md)
+
+**Pick the moment, not just the next frame.** A local-first experiment in combining a revisable high-level decision with a fast, bounded, screen-only action loop. A roughly 13-second paper-bird photography scene is the first test, not a claim of general-purpose desktop intelligence.
+
+**只拍这一瞬。** 先告诉摄影师拍谁；红鸟穿过光带才按快门。半途改主意，旧动作票立即作废，新指令接管。相机只在这个页面里按，不会动你的系统鼠标。
+
+## Try it
+
+- **No install:** open `index.html` in a modern browser. Press **播放双阶段演示**. This is the explicitly labeled **grammar** backend, **not model inference**. Type a new instruction or export the most recent successful exposure as a PNG card. Click the viewfinder to take a manual shot. `python bundle.py` builds a single-file offline preview.
+- **Real local model (Windows):** install a suitable Python/PyTorch build for your CPU/GPU and `python -m pip install -r requirements-model.txt` in a project environment. Run **one** of the pinned official model downloads below; then double-click `start-local.cmd` or run `python serve.py` and open **http://127.0.0.1:8786**. The server never downloads a model during inference.
+- **Controls:** 演示 = two-stage scripted user instructions; 应用指令 = revoke old ticket and take the current request literally; 改拍蓝鸟 / 就近取景 / 暂停拍摄 = editable examples; Esc / ■ = stop. Changing focus, hiding the tab or going offline disarms the run.
+- **No published backend, accounts, hosted inference, API key or paid compute required.** First model load is a cold start. A local inference run is not energy-free, and GPU cost is not comparable to an unmeasured remote service.
+
+~~~powershell
+# From the project folder. 0.6B: ~1.52 GB; optional stronger 4B: ~8.06 GB.
+python fetch_model.py
+# or: python fetch_model.py --4b
+python serve.py
+~~~
+
+Model files stay under ignored `.models/`. On a fresh system internet is required **only** for installing dependencies / downloading weights. The planner prefers a complete 4B checkpoint, otherwise 0.6B. To explicitly select a compatible local Qwen chat model, set `FOVEA_MODEL` to its **local directory** before starting the server. No remote model code is executed. The local checkpoint must support a Transformers chat template and generate the small JSON selector. Invalid or conflicting proposals produce no action.
+
+## What actually makes decisions?
+
+| Layer | Implementation | Input / output |
+|---|---|---|
+| L3 · select | Genuine local Transformers text generation with a strictly validated JSON selector, or labeled grammar fallback | Latest instruction → policy (direct / nearest / farthest / stop, color requested/excluded). Exact spatial ranking is grounded deterministically against **pixel-derived** bird sightings. The grammar has a narrower language than the model. |
+| L2 · schedule | Versioned, expiring action ticket; adaptive observation cadence | Samples more slowly far from the visible anchor and quickly when close. New intent revokes the old ticket *before* waiting for inference; a late answer cannot reinstate it. |
+| L1 · see | Browser RGBA color segmentation, not an object detector trained on the task | Current pixels → colored centroids and a visible light-band anchor. No DOM actor lookup or world coordinates. One bird per color is an explicit limitation. |
+| L0 · act | Sandboxed pointer event | Re-check anchor, ticket version, cooldown, expiry and budget. The event is generated **in-page** on the canvas, not via OS input. |
+
+The synthetic environment (`world.js`) owns its RNG, actor positions and scorer. `agent.js` takes a frame buffer and cannot import the scorer. Shared-process separation is by implementation and test, **not** a security sandbox for untrusted extensions. The experiment harness can inspect true opportunities **only to grade after decisions**; it does not reveal them to the controller. The model is a constrained **language** selector, not a VLM recognizing arbitrary objects. The only actual imagery used for action is the rendered scene.
+
+## First result: adaptive capture
+
+**Same game, same two fixed goal tickets, same 16 seeds and 70 target opportunities.** The following is a cadence ablation in this lab, **not** an evaluation against Skydive or any proprietary service. Reaction time means simulated time from entering the scoring band to a **successful** click; misses are reported separately.
+
+| Observation policy | Captured / possible | Wrong shots | Pixel reads | Hit reaction p50 / p95 |
+|---|---:|---:|---:|---:|
+| Adaptive 16.7–200 ms | 69 / 70 | 0 | 3,320 | 66.7 / 100 ms |
+| Fixed 60 Hz | 69 / 70 | 0 | 12,784 | 66.7 / 100 ms |
+| Fixed 100 ms | 69 / 70 | 0 | 2,144 | 116.7 / 166.7 ms |
+| Fixed 250 ms | 40 / 70 | 0 | 864 | 133.3 / 233.3 ms |
+| Fixed 500 ms | 19 / 70 | 0 | 432 | 150 / 216.7 ms |
+
+Adaptive read **74% fewer full frames** than 60 Hz at equal capture count and p50/p95 in this scenario. The 100-ms baseline reads fewer frames still and matched capture count but reacted later. This does **not** establish 74% less energy, wall time, money, model usage or accuracy on a new task. The ablation holds two target selections fixed, so it cannot measure the value of high-level intelligence.
+
+## Reproduce
+
+~~~powershell
+node check_core.js
+python -m pip install -r requirements-test.txt
+# Start serve.py in another terminal; tests use an isolated browser, not a personal profile.
+python safety_e2e.py
+python semantic_eval.py
+python counterfactual.py
+python e2e.py
+python benchmark.py
+# Optional: FFmpeg + Playwright's video encoder are required for a silent live recording.
+python capture.py
+~~~
+
+Tested in Chrome on Windows. Set `FOVEA_BROWSER=msedge` to use installed Edge. `FOVEA_URL` can select another **loopback** test port. The interactive round uses browser wall time (first inference is pre-roll); the reproducible benchmark is stepped at a fixed simulated 60 Hz. Full local diagnostics and video are written to `proof/`, which is not uploaded by default.
+
+## Boundaries & next experiment
+
+The first claim is a working *coordination pattern*, not top-tier intelligence or universal screen control. Colors/anchor are domain-specific, there is one object per species, there is no occlusion robust tracker, no out-of-distribution visual test, no training, and no real Skydive head-to-head. A meaningful next experiment would hold out appearance, geometry and instructions, then compare the **same** stronger planner under stepwise vs ticket-based execution, reporting errors, latency, CPU/GPU time and model calls separately.
+
+**Original project: Instarmony-Official and FoveaFinch contributors.** Distributed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [third-party attributions](THIRD_PARTY.md). This lab does not access or embed a private product workspace. Contributions: [CONTRIBUTING.md](CONTRIBUTING.md). Local safety: [SECURITY.md](SECURITY.md). Models are separately licensed by their publishers; they are not included in this repository.

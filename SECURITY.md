@@ -1,0 +1,4 @@
+# Safety and reporting
+This demo is a local web app with a synthetic world, not a desktop-control service. The server binds only to 127.0.0.1. Do not expose it to the public network or forward its port. A model can propose only a bounded declarative selector. The executor validates the task version, age, per-ticket budget, current visible anchor and stop state. Inputs are in-page pointer events.
+Esc, stop, visibility loss, offline and blur revoke the current ticket; pending inference cannot re-arm a stopped run. A stop does not interrupt a GPU kernel already executing on the server. No microphone, camera, keyboard hook, global mouse movement or screen capture is used.
+For a security report, use GitHub private vulnerability reporting if enabled. Do not put credentials or private screenshots in a public issue.
