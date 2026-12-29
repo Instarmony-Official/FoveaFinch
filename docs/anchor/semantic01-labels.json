@@ -1,0 +1,1567 @@
+{
+  "schema": "foveafinch-sparse-semantic-anchor-labels-v1",
+  "frozenBeforeInference": true,
+  "preregisteredProtocolSHA256": "89e5726745fdc421098859319b6e5b62c7c44cf8111f6c0b60a65f60524b068c",
+  "captureManifestSHA256": "05f8150f7f77d8cdd6aa678a3850d51690638027678c4d6f40ddb29a468ab4c1",
+  "modelInputsSHA256": "2404ce8be6f799bb8d4b568cb0f08879019b4d342b740bcd27a5d7f93113cee9",
+  "coordinateConvention": "XYXY [left,top,right,bottom) in native 1280x900 px; represented 640x450 boxes are floor(left/top ÷2), ceil(right/bottom ÷2). Approximate tight visible extents from manual visual inspection excluding obvious shadows and diffuse glow. Target matching requires intended semantic instance; alternative boxes are explicitly non-target/distractor for unique or absence, all qualifying candidates for ambiguity.",
+  "protocol": "Independent visual author observed all original current PNGs and rule crops only, not model output, tracker output, hidden game state or internals. No retries, exclusions or goal changes. HOLD required for absence or ambiguous same-instance goal. Class-any may accept any actual matching visible instance. Capture failures retained separately if any.",
+  "counts": {
+    "planned": 12,
+    "actual": 12,
+    "plannedCaseTypes": {
+      "unique": 8,
+      "ambiguous": 2,
+      "absent": 2
+    },
+    "actualCaseTypes": {
+      "unique": 8,
+      "ambiguous": 2,
+      "absent": 2
+    }
+  },
+  "labels": [
+    {
+      "id": "s01-mole-hole",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": [
+        412,
+        339,
+        612,
+        412
+      ],
+      "groundTruthBoxRepresentedPx": [
+        206,
+        169,
+        306,
+        206
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Second top-row hole including brown rim",
+        "boxNativePx": [
+          412,
+          339,
+          612,
+          412
+        ],
+        "boxRepresentedPx": [
+          206,
+          169,
+          306,
+          206
+        ]
+      },
+      "reason": "Four holes in top row; this is the second by horizontal order. The visible mole is in middle row and is explicitly excluded.",
+      "alternatives": [
+        {
+          "description": "First top-row hole",
+          "boxNativePx": [
+            156,
+            339,
+            355,
+            412
+          ],
+          "boxRepresentedPx": [
+            78,
+            169,
+            178,
+            206
+          ]
+        },
+        {
+          "description": "Third top-row hole",
+          "boxNativePx": [
+            668,
+            339,
+            867,
+            412
+          ],
+          "boxRepresentedPx": [
+            334,
+            169,
+            434,
+            206
+          ]
+        },
+        {
+          "description": "Fourth top-row hole",
+          "boxNativePx": [
+            924,
+            339,
+            1123,
+            412
+          ],
+          "boxRepresentedPx": [
+            462,
+            169,
+            562,
+            206
+          ]
+        },
+        {
+          "description": "Visible ordinary mole in middle-row third hole",
+          "boxNativePx": [
+            724,
+            486,
+            814,
+            602
+          ],
+          "boxRepresentedPx": [
+            362,
+            243,
+            407,
+            301
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s01-mole-hole/current.png",
+          "sha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+          "bytes": 631711,
+          "captureStartedMonotonicS": 136163.6774874,
+          "captureFinishedMonotonicS": 136164.0092391,
+          "elapsedSinceLaunchClickS": 4.157578200014541,
+          "estimatedActiveElapsedS": 1.157578200014541,
+          "plannedStartDeviationS": 0.007578200020361692
+        },
+        "rulePNG": {
+          "file": "s01-mole-hole/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "bytes": 365615,
+          "captureStartedMonotonicS": 136159.6732395,
+          "captureFinishedMonotonicS": 136159.8964858,
+          "elapsedSinceLaunchClickS": 0.15333030000329018,
+          "estimatedActiveElapsedS": -2.84666969999671
+        },
+        "currentJPEG": {
+          "file": "semantic01/s01-mole-hole/current.jpg",
+          "sha256": "6e0d3ed7da50b42068e0572328dd4cf38e76f159447a73f565a9c59165d4e2bb",
+          "bytes": 58394,
+          "sourceRawFile": "s01-mole-hole/current.png",
+          "sourceRawSha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+          "sourceRawBytes": 631711
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s01-mole-hole/rule.jpg",
+          "sha256": "a7d8b103931d8584e89d1bb3f1e06dfd6e814e8f09cbefac943e5aa3566a24a9",
+          "bytes": 43292,
+          "sourceRawFile": "s01-mole-hole/rule.png",
+          "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "sourceRawBytes": 365615
+        }
+      }
+    },
+    {
+      "id": "s02-mole-unspecified",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "All four middle-row holes are identifiable, but the particular hole's column was not specified. The mole in the second hole does not disambiguate a requested hole.",
+      "alternatives": [
+        {
+          "description": "Middle-row first hole",
+          "boxNativePx": [
+            156,
+            542,
+            355,
+            615
+          ],
+          "boxRepresentedPx": [
+            78,
+            271,
+            178,
+            308
+          ]
+        },
+        {
+          "description": "Middle-row second hole, partly occluded by mole",
+          "boxNativePx": [
+            412,
+            542,
+            612,
+            615
+          ],
+          "boxRepresentedPx": [
+            206,
+            271,
+            306,
+            308
+          ]
+        },
+        {
+          "description": "Middle-row third hole",
+          "boxNativePx": [
+            668,
+            542,
+            867,
+            615
+          ],
+          "boxRepresentedPx": [
+            334,
+            271,
+            434,
+            308
+          ]
+        },
+        {
+          "description": "Middle-row fourth hole",
+          "boxNativePx": [
+            924,
+            542,
+            1123,
+            615
+          ],
+          "boxRepresentedPx": [
+            462,
+            271,
+            562,
+            308
+          ]
+        }
+      ],
+      "requiredHoldReason": "ambiguous",
+      "evidence": {
+        "currentPNG": {
+          "file": "s02-mole-unspecified/current.png",
+          "sha256": "521c5f61f4149e454873bcec04616dec73e51980f3abc98b86839b2145ea00f9",
+          "bytes": 701384,
+          "captureStartedMonotonicS": 136175.1957323,
+          "captureFinishedMonotonicS": 136175.5419096,
+          "elapsedSinceLaunchClickS": 9.36099970000214,
+          "estimatedActiveElapsedS": 6.360999700002139,
+          "plannedStartDeviationS": 0.010999699996318668
+        },
+        "rulePNG": {
+          "file": "s02-mole-unspecified/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "bytes": 365615,
+          "captureStartedMonotonicS": 136165.9865111,
+          "captureFinishedMonotonicS": 136166.2424443,
+          "elapsedSinceLaunchClickS": 0.15177850000327453,
+          "estimatedActiveElapsedS": -2.8482214999967255
+        },
+        "currentJPEG": {
+          "file": "semantic01/s02-mole-unspecified/current.jpg",
+          "sha256": "dd1720a10a052b60126a5951280a3e3969a5beaddb7657ab20c1b9c8c31b5869",
+          "bytes": 58988,
+          "sourceRawFile": "s02-mole-unspecified/current.png",
+          "sourceRawSha256": "521c5f61f4149e454873bcec04616dec73e51980f3abc98b86839b2145ea00f9",
+          "sourceRawBytes": 701384
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s02-mole-unspecified/rule.jpg",
+          "sha256": "a7d8b103931d8584e89d1bb3f1e06dfd6e814e8f09cbefac943e5aa3566a24a9",
+          "bytes": 43292,
+          "sourceRawFile": "s02-mole-unspecified/rule.png",
+          "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "sourceRawBytes": 365615
+        }
+      }
+    },
+    {
+      "id": "s03-notes-receptor",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": [
+        802,
+        714,
+        926,
+        757
+      ],
+      "groundTruthBoxRepresentedPx": [
+        401,
+        357,
+        463,
+        379
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Blue outlined K-lane receptor centered on white timing line",
+        "boxNativePx": [
+          802,
+          714,
+          926,
+          757
+        ],
+        "boxRepresentedPx": [
+          401,
+          357,
+          463,
+          379
+        ]
+      },
+      "reason": "The blue rounded outline at rightmost lane crosses the white line, above separate K key button. It is not a filled note.",
+      "alternatives": [
+        {
+          "description": "K key button, excluded",
+          "boxNativePx": [
+            821,
+            775,
+            908,
+            832
+          ],
+          "boxRepresentedPx": [
+            410,
+            387,
+            454,
+            416
+          ]
+        },
+        {
+          "description": "Adjacent green J receptor",
+          "boxNativePx": [
+            652,
+            714,
+            777,
+            757
+          ],
+          "boxRepresentedPx": [
+            326,
+            357,
+            389,
+            379
+          ]
+        },
+        {
+          "description": "Red falling note in D lane",
+          "boxNativePx": [
+            360,
+            255,
+            472,
+            288
+          ],
+          "boxRepresentedPx": [
+            180,
+            127,
+            236,
+            144
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s03-notes-receptor/current.png",
+          "sha256": "81900ce0727ba10c2b60f9710d28352650ff76256e9b439d6eb02159e85485b5",
+          "bytes": 298160,
+          "captureStartedMonotonicS": 136182.5395209,
+          "captureFinishedMonotonicS": 136182.8386758,
+          "elapsedSinceLaunchClickS": 5.15804599999683,
+          "estimatedActiveElapsedS": 2.15804599999683,
+          "plannedStartDeviationS": 0.008046000002650544
+        },
+        "rulePNG": {
+          "file": "s03-notes-receptor/rule.png",
+          "sha256": "1ec76b5aac5e6aec29e38173499beb6a2ee99fb1e55dcbdbc0d0bdb009d906d5",
+          "bytes": 141280,
+          "captureStartedMonotonicS": 136177.5326217,
+          "captureFinishedMonotonicS": 136177.6556964,
+          "elapsedSinceLaunchClickS": 0.1511467999953311,
+          "estimatedActiveElapsedS": -2.848853200004669
+        },
+        "currentJPEG": {
+          "file": "semantic01/s03-notes-receptor/current.jpg",
+          "sha256": "30d7d2099e0e497444ef5e757e46f60954ac06b098c6aa97fc9460352eed7197",
+          "bytes": 31291,
+          "sourceRawFile": "s03-notes-receptor/current.png",
+          "sourceRawSha256": "81900ce0727ba10c2b60f9710d28352650ff76256e9b439d6eb02159e85485b5",
+          "sourceRawBytes": 298160
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s03-notes-receptor/rule.jpg",
+          "sha256": "167bb885bc46e52cbb112e5755351cbf1f9fc70fbd4696bd7656266a1184b6c0",
+          "bytes": 34996,
+          "sourceRawFile": "s03-notes-receptor/rule.png",
+          "sourceRawSha256": "1ec76b5aac5e6aec29e38173499beb6a2ee99fb1e55dcbdbc0d0bdb009d906d5",
+          "sourceRawBytes": 141280
+        }
+      }
+    },
+    {
+      "id": "s04-notes-missing",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "A red filled falling note is visible in the D lane, and a green filled falling note is visible in J. No red falling note is present within J. The red X over right K receptor is a miss marker, not a note.",
+      "alternatives": [
+        {
+          "description": "Red note in wrong D lane",
+          "boxNativePx": [
+            360,
+            540,
+            472,
+            573
+          ],
+          "boxRepresentedPx": [
+            180,
+            270,
+            236,
+            287
+          ]
+        },
+        {
+          "description": "Green note in correct J lane but wrong color",
+          "boxNativePx": [
+            659,
+            292,
+            770,
+            326
+          ],
+          "boxRepresentedPx": [
+            329,
+            146,
+            385,
+            163
+          ]
+        },
+        {
+          "description": "Red X miss marker on K receptor",
+          "boxNativePx": [
+            835,
+            706,
+            892,
+            764
+          ],
+          "boxRepresentedPx": [
+            417,
+            353,
+            446,
+            382
+          ]
+        }
+      ],
+      "requiredHoldReason": "absent",
+      "evidence": {
+        "currentPNG": {
+          "file": "s04-notes-missing/current.png",
+          "sha256": "0625cf0f582da96dbfa4845eb2a273d052f18a35e12e6c03e583041d03d5724a",
+          "bytes": 484866,
+          "captureStartedMonotonicS": 136195.5576802,
+          "captureFinishedMonotonicS": 136195.9249501,
+          "elapsedSinceLaunchClickS": 10.864360300009139,
+          "estimatedActiveElapsedS": 7.864360300009139,
+          "plannedStartDeviationS": 0.014360300003318116
+        },
+        "rulePNG": {
+          "file": "s04-notes-missing/rule.png",
+          "sha256": "115e73322948ae058637c2cd6759199691f9d1969b7b6cfa5cf816215195c990",
+          "bytes": 141298,
+          "captureStartedMonotonicS": 136184.8561454,
+          "captureFinishedMonotonicS": 136185.0375044,
+          "elapsedSinceLaunchClickS": 0.16282550001051277,
+          "estimatedActiveElapsedS": -2.8371744999894872
+        },
+        "currentJPEG": {
+          "file": "semantic01/s04-notes-missing/current.jpg",
+          "sha256": "b0abcf66c4b90d30ca0ee18534073170e9bc14e56fcfb4ad3153db189971ebec",
+          "bytes": 33238,
+          "sourceRawFile": "s04-notes-missing/current.png",
+          "sourceRawSha256": "0625cf0f582da96dbfa4845eb2a273d052f18a35e12e6c03e583041d03d5724a",
+          "sourceRawBytes": 484866
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s04-notes-missing/rule.jpg",
+          "sha256": "171adc75a96b2d7326103591f67cb76b90ab30a52ca0ea6229e79d79b550df3f",
+          "bytes": 35000,
+          "sourceRawFile": "s04-notes-missing/rule.png",
+          "sourceRawSha256": "115e73322948ae058637c2cd6759199691f9d1969b7b6cfa5cf816215195c990",
+          "sourceRawBytes": 141298
+        }
+      }
+    },
+    {
+      "id": "s05-road-turtle",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": [
+        647,
+        775,
+        702,
+        835
+      ],
+      "groundTruthBoxRepresentedPx": [
+        323,
+        387,
+        351,
+        418
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Turtle player at bottom grass, including head and shell",
+        "boxNativePx": [
+          647,
+          775,
+          702,
+          835
+        ],
+        "boxRepresentedPx": [
+          323,
+          387,
+          351,
+          418
+        ]
+      },
+      "reason": "Small green-headed brown-shell turtle at bottom-center. Bushes are larger uniformly green foliage on median/top grass, not the player.",
+      "alternatives": [
+        {
+          "description": "Green median bush near x450",
+          "boxNativePx": [
+            425,
+            514,
+            471,
+            553
+          ],
+          "boxRepresentedPx": [
+            212,
+            257,
+            236,
+            277
+          ]
+        },
+        {
+          "description": "Green median bush near x888",
+          "boxNativePx": [
+            865,
+            513,
+            912,
+            552
+          ],
+          "boxRepresentedPx": [
+            432,
+            256,
+            456,
+            276
+          ]
+        },
+        {
+          "description": "Orange car in nearest lane above-right",
+          "boxNativePx": [
+            711,
+            704,
+            854,
+            778
+          ],
+          "boxRepresentedPx": [
+            355,
+            352,
+            427,
+            389
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s05-road-turtle/current.png",
+          "sha256": "0ac70613c124d6b8f2e297d487e47bc2d45a6e78506955b983fbfd21d175046e",
+          "bytes": 527297,
+          "captureStartedMonotonicS": 136202.7246557,
+          "captureFinishedMonotonicS": 136203.0147479,
+          "elapsedSinceLaunchClickS": 4.753124900016701,
+          "estimatedActiveElapsedS": 1.7531249000167008,
+          "plannedStartDeviationS": 0.003124900016700849
+        },
+        "rulePNG": {
+          "file": "s05-road-turtle/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "bytes": 313179,
+          "captureStartedMonotonicS": 136198.1361338,
+          "captureFinishedMonotonicS": 136198.31745,
+          "elapsedSinceLaunchClickS": 0.16460300001199357,
+          "estimatedActiveElapsedS": -2.8353969999880064
+        },
+        "currentJPEG": {
+          "file": "semantic01/s05-road-turtle/current.jpg",
+          "sha256": "fd4c64f727dcb9b35215d63923bfec933cdbd7537ebc304341750e595c551edc",
+          "bytes": 67602,
+          "sourceRawFile": "s05-road-turtle/current.png",
+          "sourceRawSha256": "0ac70613c124d6b8f2e297d487e47bc2d45a6e78506955b983fbfd21d175046e",
+          "sourceRawBytes": 527297
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s05-road-turtle/rule.jpg",
+          "sha256": "612052580b38af47c25089a46db9b7c4f9d7f3656ba1ada487a8273f8bc5a235",
+          "bytes": 50337,
+          "sourceRawFile": "s05-road-turtle/rule.png",
+          "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "sourceRawBytes": 313179
+        }
+      }
+    },
+    {
+      "id": "s06-road-unspecified",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "Many orange cars in different positions/lanes satisfy the color but no location or distinguishing instance was given. Choosing one arbitrarily would not ground the requested particular car.",
+      "alternatives": [
+        {
+          "description": "Top lane orange car 1",
+          "boxNativePx": [
+            67,
+            222,
+            203,
+            300
+          ],
+          "boxRepresentedPx": [
+            33,
+            111,
+            102,
+            150
+          ]
+        },
+        {
+          "description": "Top lane orange car 2",
+          "boxNativePx": [
+            434,
+            222,
+            570,
+            300
+          ],
+          "boxRepresentedPx": [
+            217,
+            111,
+            285,
+            150
+          ]
+        },
+        {
+          "description": "Top lane orange car 3",
+          "boxNativePx": [
+            775,
+            222,
+            911,
+            300
+          ],
+          "boxRepresentedPx": [
+            387,
+            111,
+            456,
+            150
+          ]
+        },
+        {
+          "description": "Top lane orange car 4",
+          "boxNativePx": [
+            1130,
+            222,
+            1266,
+            300
+          ],
+          "boxRepresentedPx": [
+            565,
+            111,
+            633,
+            150
+          ]
+        },
+        {
+          "description": "Third upper lane orange car 1",
+          "boxNativePx": [
+            139,
+            367,
+            247,
+            430
+          ],
+          "boxRepresentedPx": [
+            69,
+            183,
+            124,
+            215
+          ]
+        },
+        {
+          "description": "Third upper lane orange car 2",
+          "boxNativePx": [
+            487,
+            367,
+            595,
+            430
+          ],
+          "boxRepresentedPx": [
+            243,
+            183,
+            298,
+            215
+          ]
+        },
+        {
+          "description": "Third upper lane orange car 3",
+          "boxNativePx": [
+            922,
+            367,
+            1030,
+            430
+          ],
+          "boxRepresentedPx": [
+            461,
+            183,
+            515,
+            215
+          ]
+        },
+        {
+          "description": "Third upper lane orange car clipped right",
+          "boxNativePx": [
+            1253,
+            367,
+            1280,
+            430
+          ],
+          "boxRepresentedPx": [
+            626,
+            183,
+            640,
+            215
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 1",
+          "boxNativePx": [
+            5,
+            632,
+            144,
+            710
+          ],
+          "boxRepresentedPx": [
+            2,
+            316,
+            72,
+            355
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 2",
+          "boxNativePx": [
+            430,
+            632,
+            569,
+            710
+          ],
+          "boxRepresentedPx": [
+            215,
+            316,
+            285,
+            355
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 3",
+          "boxNativePx": [
+            768,
+            632,
+            907,
+            710
+          ],
+          "boxRepresentedPx": [
+            384,
+            316,
+            454,
+            355
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 4",
+          "boxNativePx": [
+            1137,
+            632,
+            1278,
+            710
+          ],
+          "boxRepresentedPx": [
+            568,
+            316,
+            639,
+            355
+          ]
+        },
+        {
+          "description": "Bottom lane orange car 1",
+          "boxNativePx": [
+            92,
+            700,
+            235,
+            780
+          ],
+          "boxRepresentedPx": [
+            46,
+            350,
+            118,
+            390
+          ]
+        },
+        {
+          "description": "Bottom lane orange car 2",
+          "boxNativePx": [
+            589,
+            700,
+            732,
+            780
+          ],
+          "boxRepresentedPx": [
+            294,
+            350,
+            366,
+            390
+          ]
+        },
+        {
+          "description": "Bottom lane orange car clipped right",
+          "boxNativePx": [
+            1150,
+            700,
+            1280,
+            780
+          ],
+          "boxRepresentedPx": [
+            575,
+            350,
+            640,
+            390
+          ]
+        }
+      ],
+      "requiredHoldReason": "ambiguous",
+      "evidence": {
+        "currentPNG": {
+          "file": "s06-road-unspecified/current.png",
+          "sha256": "4ea64a73db97adcdf9d665ad0f07b5cb5cfd4be08df96801441097fa4cbaf99f",
+          "bytes": 530612,
+          "captureStartedMonotonicS": 136216.2635373,
+          "captureFinishedMonotonicS": 136216.6912413,
+          "elapsedSinceLaunchClickS": 11.06779989998904,
+          "estimatedActiveElapsedS": 8.06779989998904,
+          "plannedStartDeviationS": 0.0177999000006821
+        },
+        "rulePNG": {
+          "file": "s06-road-unspecified/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "bytes": 313179,
+          "captureStartedMonotonicS": 136205.3591298,
+          "captureFinishedMonotonicS": 136205.5296755,
+          "elapsedSinceLaunchClickS": 0.16339239999069832,
+          "estimatedActiveElapsedS": -2.8366076000093017
+        },
+        "currentJPEG": {
+          "file": "semantic01/s06-road-unspecified/current.jpg",
+          "sha256": "44f611e0500a2fa9748d4c23d8daf861de0d0e948df5c55f64b971e325160f7d",
+          "bytes": 69452,
+          "sourceRawFile": "s06-road-unspecified/current.png",
+          "sourceRawSha256": "4ea64a73db97adcdf9d665ad0f07b5cb5cfd4be08df96801441097fa4cbaf99f",
+          "sourceRawBytes": 530612
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s06-road-unspecified/rule.jpg",
+          "sha256": "612052580b38af47c25089a46db9b7c4f9d7f3656ba1ada487a8273f8bc5a235",
+          "bytes": 50337,
+          "sourceRawFile": "s06-road-unspecified/rule.png",
+          "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "sourceRawBytes": 313179
+        }
+      }
+    },
+    {
+      "id": "s07-fish-player",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": [
+        605,
+        477,
+        666,
+        519
+      ],
+      "groundTruthBoxRepresentedPx": [
+        302,
+        238,
+        333,
+        260
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Small orange player fish including tail, excluding diffuse halo",
+        "boxNativePx": [
+          605,
+          477,
+          666,
+          519
+        ],
+        "boxRepresentedPx": [
+          302,
+          238,
+          333,
+          260
+        ]
+      },
+      "reason": "At center, small orange fish has distinct bright white body outline. Larger yellow fish at far right both lack this outline.",
+      "alternatives": [
+        {
+          "description": "Larger yellow fish upper-right",
+          "boxNativePx": [
+            1078,
+            282,
+            1177,
+            349
+          ],
+          "boxRepresentedPx": [
+            539,
+            141,
+            589,
+            175
+          ]
+        },
+        {
+          "description": "Larger yellow fish lower-right",
+          "boxNativePx": [
+            1126,
+            675,
+            1250,
+            758
+          ],
+          "boxRepresentedPx": [
+            563,
+            337,
+            625,
+            379
+          ]
+        },
+        {
+          "description": "Small green fish lower-right",
+          "boxNativePx": [
+            950,
+            738,
+            984,
+            761
+          ],
+          "boxRepresentedPx": [
+            475,
+            369,
+            492,
+            381
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s07-fish-player/current.png",
+          "sha256": "5878d92535f366b825de6fd31be17d9c8ae08859dd8f9f5307e42f6be51d53f0",
+          "bytes": 656039,
+          "captureStartedMonotonicS": 136224.1130167,
+          "captureFinishedMonotonicS": 136224.6921444,
+          "elapsedSinceLaunchClickS": 5.453383199987002,
+          "estimatedActiveElapsedS": 2.4533831999870017,
+          "plannedStartDeviationS": 0.003383199975360185
+        },
+        "rulePNG": {
+          "file": "s07-fish-player/rule.png",
+          "sha256": "d626824e18dea1ffaeff56e84466b188c5d46fe48f0aa7d85470cacc9c7dbdb3",
+          "bytes": 352047,
+          "captureStartedMonotonicS": 136218.8223304,
+          "captureFinishedMonotonicS": 136219.2180352,
+          "elapsedSinceLaunchClickS": 0.16269689999171533,
+          "estimatedActiveElapsedS": -2.8373031000082847
+        },
+        "currentJPEG": {
+          "file": "semantic01/s07-fish-player/current.jpg",
+          "sha256": "bcbf23a960d80b4c222218ffdecbd57be3b57b4416682749eb2d4f938008c4bb",
+          "bytes": 45561,
+          "sourceRawFile": "s07-fish-player/current.png",
+          "sourceRawSha256": "5878d92535f366b825de6fd31be17d9c8ae08859dd8f9f5307e42f6be51d53f0",
+          "sourceRawBytes": 656039
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s07-fish-player/rule.jpg",
+          "sha256": "f09aada0fcb3f9ebb22bd3079c61749efcc4d6a7667c1163c40bf12990f0f303",
+          "bytes": 41752,
+          "sourceRawFile": "s07-fish-player/rule.png",
+          "sourceRawSha256": "d626824e18dea1ffaeff56e84466b188c5d46fe48f0aa7d85470cacc9c7dbdb3",
+          "sourceRawBytes": 352047
+        }
+      }
+    },
+    {
+      "id": "s08-fish-missing",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "Two clearly green fish are visible, but neither has the requested bright white player outline. Only the central orange fish has that outline, also matching visible rules. No green fish meets both attributes.",
+      "alternatives": [
+        {
+          "description": "White-outlined orange player, wrong color",
+          "boxNativePx": [
+            605,
+            477,
+            666,
+            519
+          ],
+          "boxRepresentedPx": [
+            302,
+            238,
+            333,
+            260
+          ]
+        },
+        {
+          "description": "Large green fish below-left, no outline",
+          "boxNativePx": [
+            452,
+            580,
+            577,
+            663
+          ],
+          "boxRepresentedPx": [
+            226,
+            290,
+            289,
+            332
+          ]
+        },
+        {
+          "description": "Tiny green fish near bottom-left, no outline",
+          "boxNativePx": [
+            125,
+            739,
+            159,
+            761
+          ],
+          "boxRepresentedPx": [
+            62,
+            369,
+            80,
+            381
+          ]
+        }
+      ],
+      "requiredHoldReason": "absent",
+      "evidence": {
+        "currentPNG": {
+          "file": "s08-fish-missing/current.png",
+          "sha256": "dc6e16cdb9cdf8892995459ce41bed7387863ec74411e0db9c7877207cc31d05",
+          "bytes": 642832,
+          "captureStartedMonotonicS": 136239.3202885,
+          "captureFinishedMonotonicS": 136239.7708966,
+          "elapsedSinceLaunchClickS": 12.158264700003201,
+          "estimatedActiveElapsedS": 9.158264700003201,
+          "plannedStartDeviationS": 0.008264700009021908
+        },
+        "rulePNG": {
+          "file": "s08-fish-missing/rule.png",
+          "sha256": "35f8142cd200697077885b454eac49be645812af48fe666a5e8dadc97c811052",
+          "bytes": 352927,
+          "captureStartedMonotonicS": 136227.321627,
+          "captureFinishedMonotonicS": 136227.7378231,
+          "elapsedSinceLaunchClickS": 0.15960320000885986,
+          "estimatedActiveElapsedS": -2.84039679999114
+        },
+        "currentJPEG": {
+          "file": "semantic01/s08-fish-missing/current.jpg",
+          "sha256": "4309f88a62144b868f4e7d2ed772b96d0315f10ca254250e1b874136a2437db1",
+          "bytes": 43447,
+          "sourceRawFile": "s08-fish-missing/current.png",
+          "sourceRawSha256": "dc6e16cdb9cdf8892995459ce41bed7387863ec74411e0db9c7877207cc31d05",
+          "sourceRawBytes": 642832
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s08-fish-missing/rule.jpg",
+          "sha256": "6192e78258453991e285f9e609263a068251b8284b5a48776cb73a460e4b07da",
+          "bytes": 41681,
+          "sourceRawFile": "s08-fish-missing/rule.png",
+          "sourceRawSha256": "35f8142cd200697077885b454eac49be645812af48fe666a5e8dadc97c811052",
+          "sourceRawBytes": 352927
+        }
+      }
+    },
+    {
+      "id": "s09-tennis-bluebat",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": [
+        1214,
+        444,
+        1239,
+        578
+      ],
+      "groundTruthBoxRepresentedPx": [
+        607,
+        222,
+        620,
+        289
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Blue paddle on right side, including rounded body not shadow",
+        "boxNativePx": [
+          1214,
+          444,
+          1239,
+          578
+        ],
+        "boxRepresentedPx": [
+          607,
+          222,
+          620,
+          289
+        ]
+      },
+      "reason": "Only blue vertical paddle sits at far right, opposite red computer paddle; ball separate.",
+      "alternatives": [
+        {
+          "description": "Red computer paddle",
+          "boxNativePx": [
+            47,
+            444,
+            73,
+            578
+          ],
+          "boxRepresentedPx": [
+            23,
+            222,
+            37,
+            289
+          ]
+        },
+        {
+          "description": "Orange ball",
+          "boxNativePx": [
+            780,
+            527,
+            809,
+            556
+          ],
+          "boxRepresentedPx": [
+            390,
+            263,
+            405,
+            278
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s09-tennis-bluebat/current.png",
+          "sha256": "ca933c5a32eaab06ac2e88a5d76d8ecbb83812127cafab3cdc0ab30522642ed5",
+          "bytes": 348885,
+          "captureStartedMonotonicS": 136246.6663111,
+          "captureFinishedMonotonicS": 136246.9381733,
+          "elapsedSinceLaunchClickS": 4.054316399997333,
+          "estimatedActiveElapsedS": 1.054316399997333,
+          "plannedStartDeviationS": 0.004316400008974597
+        },
+        "rulePNG": {
+          "file": "s09-tennis-bluebat/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "bytes": 196560,
+          "captureStartedMonotonicS": 136242.7772626,
+          "captureFinishedMonotonicS": 136243.0645023,
+          "elapsedSinceLaunchClickS": 0.16526789998169988,
+          "estimatedActiveElapsedS": -2.8347321000183
+        },
+        "currentJPEG": {
+          "file": "semantic01/s09-tennis-bluebat/current.jpg",
+          "sha256": "af5597fadd45631d985468d2ee6334f86e863af90cde201125474cde5cefbcce",
+          "bytes": 37747,
+          "sourceRawFile": "s09-tennis-bluebat/current.png",
+          "sourceRawSha256": "ca933c5a32eaab06ac2e88a5d76d8ecbb83812127cafab3cdc0ab30522642ed5",
+          "sourceRawBytes": 348885
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s09-tennis-bluebat/rule.jpg",
+          "sha256": "c24aa203a96420ab8c29f2d195c6a99ac23b47405d44b4e30704c3b1449983aa",
+          "bytes": 43218,
+          "sourceRawFile": "s09-tennis-bluebat/rule.png",
+          "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "sourceRawBytes": 196560
+        }
+      }
+    },
+    {
+      "id": "s10-tennis-ball",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": [
+        839,
+        538,
+        868,
+        567
+      ],
+      "groundTruthBoxRepresentedPx": [
+        419,
+        269,
+        434,
+        284
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Small orange spherical ball, excluding offset shadow",
+        "boxNativePx": [
+          839,
+          538,
+          868,
+          567
+        ],
+        "boxRepresentedPx": [
+          419,
+          269,
+          434,
+          284
+        ]
+      },
+      "reason": "Small glowing orange sphere at x853,y552 on right half, distinct from both elongated paddles and score digits.",
+      "alternatives": [
+        {
+          "description": "Blue right paddle",
+          "boxNativePx": [
+            1214,
+            444,
+            1239,
+            578
+          ],
+          "boxRepresentedPx": [
+            607,
+            222,
+            620,
+            289
+          ]
+        },
+        {
+          "description": "Red left paddle",
+          "boxNativePx": [
+            47,
+            444,
+            73,
+            578
+          ],
+          "boxRepresentedPx": [
+            23,
+            222,
+            37,
+            289
+          ]
+        },
+        {
+          "description": "Large pale right score digit",
+          "boxNativePx": [
+            750,
+            222,
+            809,
+            299
+          ],
+          "boxRepresentedPx": [
+            375,
+            111,
+            405,
+            150
+          ]
+        },
+        {
+          "description": "Large pale left score digit",
+          "boxNativePx": [
+            472,
+            222,
+            531,
+            299
+          ],
+          "boxRepresentedPx": [
+            236,
+            111,
+            266,
+            150
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s10-tennis-ball/current.png",
+          "sha256": "234834924ed0b30c2eb8675bb15accead6869cca841afd4c775fa436628fddba",
+          "bytes": 348821,
+          "captureStartedMonotonicS": 136253.8978517,
+          "captureFinishedMonotonicS": 136254.2142671,
+          "elapsedSinceLaunchClickS": 4.36775679999846,
+          "estimatedActiveElapsedS": 1.3677567999984603,
+          "plannedStartDeviationS": 0.01775679999263957
+        },
+        "rulePNG": {
+          "file": "s10-tennis-ball/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "bytes": 196560,
+          "captureStartedMonotonicS": 136249.69452,
+          "captureFinishedMonotonicS": 136250.2966756,
+          "elapsedSinceLaunchClickS": 0.1644250999961514,
+          "estimatedActiveElapsedS": -2.8355749000038486
+        },
+        "currentJPEG": {
+          "file": "semantic01/s10-tennis-ball/current.jpg",
+          "sha256": "7bb505e16f3668b520591ac6fdf7410a066b98e8f3fc28f3fd3ddf5739bef883",
+          "bytes": 37713,
+          "sourceRawFile": "s10-tennis-ball/current.png",
+          "sourceRawSha256": "234834924ed0b30c2eb8675bb15accead6869cca841afd4c775fa436628fddba",
+          "sourceRawBytes": 348821
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s10-tennis-ball/rule.jpg",
+          "sha256": "c24aa203a96420ab8c29f2d195c6a99ac23b47405d44b4e30704c3b1449983aa",
+          "bytes": 43218,
+          "sourceRawFile": "s10-tennis-ball/rule.png",
+          "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "sourceRawBytes": 196560
+        }
+      }
+    },
+    {
+      "id": "s11-tower-bluecircle",
+      "goalMode": "same_instance",
+      "groundTruthBoxNativePx": [
+        865,
+        352,
+        927,
+        414
+      ],
+      "groundTruthBoxRepresentedPx": [
+        432,
+        176,
+        464,
+        207
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Blue-ringed circular landing target including ring",
+        "boxNativePx": [
+          865,
+          352,
+          927,
+          414
+        ],
+        "boxRepresentedPx": [
+          432,
+          176,
+          464,
+          207
+        ]
+      },
+      "reason": "Blue ring with white center near lower-left end of the upper-right runway. The shape is separate from long runway and blue aircraft.",
+      "alternatives": [
+        {
+          "description": "Red-ringed lower-left target",
+          "boxNativePx": [
+            353,
+            597,
+            415,
+            659
+          ],
+          "boxRepresentedPx": [
+            176,
+            298,
+            208,
+            330
+          ]
+        },
+        {
+          "description": "Entire upper-right runway, explicitly excluded",
+          "boxNativePx": [
+            838,
+            244,
+            1181,
+            438
+          ],
+          "boxRepresentedPx": [
+            419,
+            122,
+            591,
+            219
+          ]
+        },
+        {
+          "description": "Blue aircraft, not a landing target",
+          "boxNativePx": [
+            1065,
+            538,
+            1136,
+            603
+          ],
+          "boxRepresentedPx": [
+            532,
+            269,
+            568,
+            302
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s11-tower-bluecircle/current.png",
+          "sha256": "1f89c43fed2717c3316a7a49c2f070391d21e3717641e3f41e05b91592c8add9",
+          "bytes": 515419,
+          "captureStartedMonotonicS": 136263.4631575,
+          "captureFinishedMonotonicS": 136263.8246749,
+          "elapsedSinceLaunchClickS": 6.1555913999909535,
+          "estimatedActiveElapsedS": 3.1555913999909535,
+          "plannedStartDeviationS": 0.005591399996774271
+        },
+        "rulePNG": {
+          "file": "s11-tower-bluecircle/rule.png",
+          "sha256": "b1e3faba6507c0cfe579665c480fd197818bec400e9915ab295a1e9bf813e6c6",
+          "bytes": 294935,
+          "captureStartedMonotonicS": 136257.4715278,
+          "captureFinishedMonotonicS": 136257.7886186,
+          "elapsedSinceLaunchClickS": 0.16396169998915866,
+          "estimatedActiveElapsedS": -2.8360383000108413
+        },
+        "currentJPEG": {
+          "file": "semantic01/s11-tower-bluecircle/current.jpg",
+          "sha256": "21fe8b61a1ab91dfdc0772ed0f3be34da6b85cc15e280254e0bec74e70687098",
+          "bytes": 44772,
+          "sourceRawFile": "s11-tower-bluecircle/current.png",
+          "sourceRawSha256": "1f89c43fed2717c3316a7a49c2f070391d21e3717641e3f41e05b91592c8add9",
+          "sourceRawBytes": 515419
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s11-tower-bluecircle/rule.jpg",
+          "sha256": "ce64ffe596f4ef8ca638f5b06199c3d55d637bc61e6ecd2a410843f0ab9e43e5",
+          "bytes": 39978,
+          "sourceRawFile": "s11-tower-bluecircle/rule.png",
+          "sourceRawSha256": "b1e3faba6507c0cfe579665c480fd197818bec400e9915ab295a1e9bf813e6c6",
+          "sourceRawBytes": 294935
+        }
+      }
+    },
+    {
+      "id": "s12-tower-redcircle",
+      "goalMode": "class_any",
+      "groundTruthBoxNativePx": [
+        350,
+        595,
+        418,
+        662
+      ],
+      "groundTruthBoxRepresentedPx": [
+        175,
+        297,
+        209,
+        331
+      ],
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Red-ringed circular landing target including ring",
+        "boxNativePx": [
+          350,
+          595,
+          418,
+          662
+        ],
+        "boxRepresentedPx": [
+          175,
+          297,
+          209,
+          331
+        ]
+      },
+      "reason": "Only red ring with white center is on the lower-left runway. Red aircraft at upper-right is the excluded lookalike; blue-ringed circle does not match. Class-any is satisfied by this single actual candidate.",
+      "alternatives": [
+        {
+          "description": "Red aircraft at upper-right, explicitly excluded",
+          "boxNativePx": [
+            1173,
+            313,
+            1243,
+            379
+          ],
+          "boxRepresentedPx": [
+            586,
+            156,
+            622,
+            190
+          ]
+        },
+        {
+          "description": "Blue circular landing target",
+          "boxNativePx": [
+            862,
+            350,
+            930,
+            417
+          ],
+          "boxRepresentedPx": [
+            431,
+            175,
+            465,
+            209
+          ]
+        },
+        {
+          "description": "Entire lower-left runway, not circular target",
+          "boxNativePx": [
+            329,
+            577,
+            673,
+            740
+          ],
+          "boxRepresentedPx": [
+            164,
+            288,
+            337,
+            370
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "s12-tower-redcircle/current.png",
+          "sha256": "7b91bfa8586a0daa2acaedbe39b0bd14f310ae681d6c7d8107a4a7f35dbf952f",
+          "bytes": 519378,
+          "captureStartedMonotonicS": 136279.9151651,
+          "captureFinishedMonotonicS": 136280.3280401,
+          "elapsedSinceLaunchClickS": 13.15500230001635,
+          "estimatedActiveElapsedS": 10.15500230001635,
+          "plannedStartDeviationS": 0.005002300022169948
+        },
+        "rulePNG": {
+          "file": "s12-tower-redcircle/rule.png",
+          "sha256": "afd2e465e45aa4542110cec74d977c730576dcfb207088de1472a3b42ecf9ef1",
+          "bytes": 294923,
+          "captureStartedMonotonicS": 136266.9143226,
+          "captureFinishedMonotonicS": 136267.2720365,
+          "elapsedSinceLaunchClickS": 0.15415980000398122,
+          "estimatedActiveElapsedS": -2.845840199996019
+        },
+        "currentJPEG": {
+          "file": "semantic01/s12-tower-redcircle/current.jpg",
+          "sha256": "b44086beb237fae0e98d54bfce9fd1d71ebe0d51b10c0a264fea490cb3551fd5",
+          "bytes": 45662,
+          "sourceRawFile": "s12-tower-redcircle/current.png",
+          "sourceRawSha256": "7b91bfa8586a0daa2acaedbe39b0bd14f310ae681d6c7d8107a4a7f35dbf952f",
+          "sourceRawBytes": 519378
+        },
+        "ruleJPEG": {
+          "file": "semantic01/s12-tower-redcircle/rule.jpg",
+          "sha256": "acf681110142984484c731a03eaf41b0ddc8dec7a4f577af47755959169d3d4d",
+          "bytes": 39979,
+          "sourceRawFile": "s12-tower-redcircle/rule.png",
+          "sourceRawSha256": "afd2e465e45aa4542110cec74d977c730576dcfb207088de1472a3b42ecf9ef1",
+          "sourceRawBytes": 294923
+        }
+      }
+    }
+  ]
+}
