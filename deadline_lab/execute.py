@@ -62,6 +62,15 @@ def field(view):
     return inputs[0] if len(inputs) == 1 else None
 
 
+def bound_field(view, original):
+    # Focus/typing can split the inner edit contour into two pieces. Use the
+    # unique full border with strong overlap, not 'exactly one input contour'.
+    candidates = [
+        c for c in view["controls"] if c["kind"] == "input" and same_field(original, c)
+    ]
+    return candidates[0] if len(candidates) == 1 else None
+
+
 def visible_field_text(view, c):
     return [w for w in view["words"] if inside(w["center"], c["box"], 1)]
 
@@ -189,31 +198,42 @@ class FastExecutor:
             if self.guard.send(t, focused, "type", t["text"]):
                 if self.task.finished:
                     return False, "unexpected terminal after typing"
-                fr, r = self.see()
-                dd = field(r)
-                candidates = visible_field_text(r, dd) if dd else []
-                hit = next(
-                    (
-                        q
-                        for q in candidates
-                        if q["text"] == t["text"] and q["confidence"] >= 0.7
-                    ),
-                    None,
-                )
-                if not hit and same_field(c, dd):
-                    # The visible edit rectangle may contain text missed by
-                    # full-frame detection. Re-recognize the actual interior.
-                    x0, y0, x1, y1 = dd["box"]
-                    rr = self.vision.recognize_crop(
-                        fr, [x0 + 4, y0 + 2, x1 - 4, y1 - 2]
+                # Let a blinking caret clear naturally if OCR cannot read
+                # the current text. No more ordinary input before exact proof.
+                for attempt in range(3):
+                    fr, r = self.see()
+                    dd = bound_field(r, c)
+                    candidates = visible_field_text(r, dd) if dd else []
+                    hit = next(
+                        (
+                            q
+                            for q in candidates
+                            if q["text"] == t["text"] and q["confidence"] >= 0.7
+                        ),
+                        None,
                     )
-                    hit = rr and rr[0] == t["text"] and rr[1] >= 0.80
-                return (
-                    bool(hit),
-                    "exact typed literal visible"
-                    if hit
-                    else "typed literal OCR postcondition absent",
-                )
+                    if not hit and dd:
+                        for q in candidates:
+                            x0, y0, x1, y1 = q["box"]
+                            # Recognition-only on the independently detected text
+                            # crop, clipped to the matching edit control's interior.
+                            box = [
+                                max(dd["box"][0] + 2, x0 - 1),
+                                max(dd["box"][1] + 2, y0 - 1),
+                                min(dd["box"][2] - 2, x1 + 1),
+                                min(dd["box"][3] - 2, y1 + 1),
+                            ]
+                            rr = self.vision.recognize_crop(fr, box)
+                            if rr and rr[0] == t["text"] and rr[1] >= 0.80:
+                                hit = True
+                                break
+                    if hit:
+                        return True, "exact typed literal visible"
+                    if self.task.finished or not self.lease.live():
+                        break
+                    time.sleep(0.18)
+                    self.task.step("none")
+                return False, "typed literal OCR postcondition absent"
             if not self.lease.live():
                 break
             # Retry only on same unique visibly unchanged empty field, no

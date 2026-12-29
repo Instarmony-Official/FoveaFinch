@@ -18,6 +18,41 @@ class CachedVision(Vision):
         self.stats = []
         self.crops = {}
 
+    def text(self, rgb, top):
+        src = rgb.copy()
+        src[:top] = 255
+        up = cv2.resize(src, None, fx=4, fy=4, interpolation=cv2.INTER_CUBIC)
+        res = self.ocr(
+            cv2.cvtColor(up, cv2.COLOR_RGB2BGR),
+            use_det=True,
+            use_cls=False,
+            use_rec=True,
+            text_score=0.35,
+        )
+        words = []
+        for box, txt, score in zip(
+            res.boxes if res.boxes is not None else [],
+            res.txts if res.txts is not None else [],
+            res.scores if res.scores is not None else [],
+        ):
+            box = np.asarray(box, dtype=float) / 4
+            x0, y0 = box.min(axis=0)
+            x1, y1 = box.max(axis=0)
+            if (y0 + y1) / 2 < top or not txt.strip():
+                continue
+            words.append(
+                {
+                    "text": txt.strip(),
+                    "confidence": round(float(score), 4),
+                    "box": [round(float(z), 2) for z in (x0, y0, x1, y1)],
+                    "center": [
+                        round(float((x0 + x1) / 2), 2),
+                        round(float((y0 + y1) / 2), 2),
+                    ],
+                }
+            )
+        return sorted(words, key=lambda q: (q["center"][1], q["center"][0]))
+
     def recognize_crop(self, screen, box):
         start = time.perf_counter()
         h, w = screen.rgb.shape[:2]
@@ -30,7 +65,7 @@ class CachedVision(Vision):
             result = self.crops[key]
             mode = "exact-crop-hit"
         else:
-            scale = max(2, int(48 / max(1, crop.shape[0])))
+            scale = 4
             up = cv2.resize(
                 crop, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC
             )
