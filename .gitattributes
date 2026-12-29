@@ -6,3 +6,8 @@ compiler_lab/*.md text eol=lf
 dispatch_lab/*.py text eol=lf
 dispatch_lab/*.json text eol=lf
 dispatch_lab/*.md text eol=lf
+
+# Preserve exact frozen evidence/method bytes (including mixed original LF/CRLF).
+# No content is re-normalized: the study hashes are over the original file bytes.
+editor_lab/** -text
+docs/editor/** -text
