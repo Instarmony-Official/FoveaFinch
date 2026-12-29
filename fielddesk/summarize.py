@@ -1,6 +1,6 @@
 """Post-run analysis; does not enter the runtime policy."""
 
-import json, statistics
+import json
 from pathlib import Path
 from compiler_lab.metrics import percentile
 

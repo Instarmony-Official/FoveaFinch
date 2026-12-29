@@ -1,6 +1,6 @@
 """Real wall-clock Chrome trials in an isolated profile; no real desktop automation."""
 
-import argparse, json, os, statistics, subprocess, sys, time
+import argparse, json, os, subprocess, sys, time
 from pathlib import Path
 from contextlib import contextmanager
 from urllib.request import urlopen
@@ -275,6 +275,17 @@ def main():
                 p.locator("#confirm").click()
                 wait_state(p, "!fieldState().active", timeout=25000)
                 r = p.evaluate("fieldReport()")
+                assert (
+                    r["status"] == "Mission complete" and len(r["world"]["shots"]) == 3
+                )
+                assert all(x["legal"] for x in r["world"]["shots"])
+                with p.expect_download() as download:
+                    p.locator("#export").click()
+                download.value.save_as(OUT / "fielddesk-export.json")
+                exported = json.loads(
+                    (OUT / "fielddesk-export.json").read_text(encoding="utf8")
+                )
+                assert exported["world"]["shots"] == r["world"]["shots"]
                 save("fielddesk-file.json", r)
                 print("file", r["status"], len(r["world"]["shots"]), flush=True)
                 ctx.close()

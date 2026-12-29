@@ -1,0 +1,1527 @@
+{
+  "seed": 27,
+  "scenario": 0,
+  "version": 2,
+  "generation": 1,
+  "mode": "adaptive",
+  "active": false,
+  "status": "Mission complete",
+  "frameCount": 1017,
+  "firstArmMs": 239.1,
+  "missionStartMs": 239.1,
+  "contract": {
+    "decision": "execute",
+    "slots": [
+      [
+        "circle",
+        "striped",
+        "plain",
+        "dotted"
+      ],
+      [
+        "triangle",
+        "dotted",
+        "plain",
+        "striped"
+      ],
+      [
+        "square",
+        "dotted",
+        "plain",
+        "striped"
+      ]
+    ],
+    "noRepeat": true
+  },
+  "past": [
+    [
+      "circle",
+      "plain"
+    ],
+    [
+      "triangle",
+      "striped"
+    ],
+    [
+      "square",
+      "plain"
+    ]
+  ],
+  "log": [
+    {
+      "at": 0.4,
+      "version": 1,
+      "kind": "revoke",
+      "message": "Review example"
+    },
+    {
+      "at": 239.1,
+      "version": 2,
+      "kind": "confirm",
+      "message": "adaptive",
+      "contract": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "generation": 1
+    },
+    {
+      "at": 248.5,
+      "version": 2,
+      "kind": "pixel state / repair",
+      "message": "circle/striped → triangle/dotted → square/plain",
+      "changed": false
+    },
+    {
+      "at": 624.3,
+      "version": 2,
+      "kind": "pixel state / repair",
+      "message": "circle/plain → triangle/dotted → square/plain",
+      "changed": true
+    },
+    {
+      "at": 2398.4,
+      "version": 2,
+      "kind": "pixel state / repair",
+      "message": "circle/plain → triangle/striped → square/plain",
+      "changed": false
+    },
+    {
+      "at": 2726.7,
+      "version": 2,
+      "kind": "shutter input",
+      "message": "circle/plain"
+    },
+    {
+      "at": 2728.3,
+      "version": 2,
+      "kind": "visible shutter ACK",
+      "message": "circle/plain"
+    },
+    {
+      "at": 2728.3,
+      "version": 2,
+      "kind": "pixel state / repair",
+      "message": "triangle/striped → square/plain",
+      "changed": false
+    },
+    {
+      "at": 4365.7,
+      "version": 2,
+      "kind": "shutter input",
+      "message": "triangle/striped"
+    },
+    {
+      "at": 4368.9,
+      "version": 2,
+      "kind": "visible shutter ACK",
+      "message": "triangle/striped"
+    },
+    {
+      "at": 4368.9,
+      "version": 2,
+      "kind": "pixel state / repair",
+      "message": "square/plain",
+      "changed": false
+    },
+    {
+      "at": 4625,
+      "version": 2,
+      "kind": "shutter input",
+      "message": "square/plain"
+    },
+    {
+      "at": 4627.7,
+      "version": 2,
+      "kind": "visible shutter ACK",
+      "message": "square/plain"
+    },
+    {
+      "at": 4627.7,
+      "version": 2,
+      "kind": "complete"
+    }
+  ],
+  "reads": [
+    {
+      "at": 248.5,
+      "costMs": 2.9,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 237,
+      "safe": true
+    },
+    {
+      "at": 281.9,
+      "costMs": 2.2,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 236,
+      "safe": true
+    },
+    {
+      "at": 411.3,
+      "costMs": 1.8,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 232,
+      "safe": true
+    },
+    {
+      "at": 482.3,
+      "costMs": 1.3,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 230,
+      "safe": true
+    },
+    {
+      "at": 553.3,
+      "costMs": 0.9,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 228,
+      "safe": true
+    },
+    {
+      "at": 624.3,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 226,
+      "safe": true
+    },
+    {
+      "at": 695.3,
+      "costMs": 1.2,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 224,
+      "safe": true
+    },
+    {
+      "at": 766.2,
+      "costMs": 1.4,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 222,
+      "safe": true
+    },
+    {
+      "at": 837.2,
+      "costMs": 0.9,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 221,
+      "safe": true
+    },
+    {
+      "at": 908.1,
+      "costMs": 0.6,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 219,
+      "safe": true
+    },
+    {
+      "at": 979.1,
+      "costMs": 1,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 1050,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 216,
+      "safe": true
+    },
+    {
+      "at": 1121,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 215,
+      "safe": true
+    },
+    {
+      "at": 1191.9,
+      "costMs": 0.6,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 213,
+      "safe": true
+    },
+    {
+      "at": 1263,
+      "costMs": 0.8,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 212,
+      "safe": true
+    },
+    {
+      "at": 1333.9,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 211,
+      "safe": true
+    },
+    {
+      "at": 1404.9,
+      "costMs": 0.6,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 210,
+      "safe": true
+    },
+    {
+      "at": 1475.9,
+      "costMs": 1.1,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 210,
+      "safe": true
+    },
+    {
+      "at": 1546.8,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 209,
+      "safe": true
+    },
+    {
+      "at": 1617.8,
+      "costMs": 0.8,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 209,
+      "safe": true
+    },
+    {
+      "at": 1688.8,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 208,
+      "safe": true
+    },
+    {
+      "at": 1759.7,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 208,
+      "safe": true
+    },
+    {
+      "at": 1830.7,
+      "costMs": 0.6,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 208,
+      "safe": true
+    },
+    {
+      "at": 1901.7,
+      "costMs": 1,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 208,
+      "safe": true
+    },
+    {
+      "at": 1972.7,
+      "costMs": 0.6,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 208,
+      "safe": true
+    },
+    {
+      "at": 2043.6,
+      "costMs": 1,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 209,
+      "safe": true
+    },
+    {
+      "at": 2114.6,
+      "costMs": 1.1,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 209,
+      "safe": true
+    },
+    {
+      "at": 2185.6,
+      "costMs": 0.6,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 210,
+      "safe": true
+    },
+    {
+      "at": 2256.6,
+      "costMs": 0.9,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 211,
+      "safe": true
+    },
+    {
+      "at": 2327.4,
+      "costMs": 0.7,
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 211,
+      "safe": true
+    },
+    {
+      "at": 2398.4,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 212,
+      "safe": true
+    },
+    {
+      "at": 2469.4,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 214,
+      "safe": true
+    },
+    {
+      "at": 2540.4,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 215,
+      "safe": true
+    },
+    {
+      "at": 2586.3,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 216,
+      "safe": true
+    },
+    {
+      "at": 2611.3,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 216,
+      "safe": true
+    },
+    {
+      "at": 2619.8,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 216,
+      "safe": true
+    },
+    {
+      "at": 2628.1,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2632.3,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2636.4,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2640.6,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2644.8,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2649,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2653.1,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2657.3,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2661.5,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2665.6,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2669.8,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 217,
+      "safe": true
+    },
+    {
+      "at": 2674,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2678.1,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2682.4,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2686.5,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2690.7,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2694.8,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2699.1,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2703.2,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2707.4,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2711.6,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2715.7,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 218,
+      "safe": true
+    },
+    {
+      "at": 2719.9,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 219,
+      "safe": true
+    },
+    {
+      "at": 2724.1,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 219,
+      "safe": true
+    },
+    {
+      "at": 2728.3,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 219,
+      "safe": true
+    },
+    {
+      "at": 2799.2,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 220,
+      "safe": true
+    },
+    {
+      "at": 2870.2,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 222,
+      "safe": true
+    },
+    {
+      "at": 2941.1,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 224,
+      "safe": true
+    },
+    {
+      "at": 3012.1,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 226,
+      "safe": true
+    },
+    {
+      "at": 3083,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 228,
+      "safe": true
+    },
+    {
+      "at": 3154,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 230,
+      "safe": true
+    },
+    {
+      "at": 3225,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 232,
+      "safe": true
+    },
+    {
+      "at": 3296,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 234,
+      "safe": true
+    },
+    {
+      "at": 3367,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 236,
+      "safe": true
+    },
+    {
+      "at": 3437.9,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 238,
+      "safe": true
+    },
+    {
+      "at": 3508.9,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 240,
+      "safe": true
+    },
+    {
+      "at": 3575.6,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 242,
+      "safe": true
+    },
+    {
+      "at": 3621.6,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 243,
+      "safe": true
+    },
+    {
+      "at": 3655,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 244,
+      "safe": true
+    },
+    {
+      "at": 3675.9,
+      "costMs": 2.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 245,
+      "safe": true
+    },
+    {
+      "at": 3688.4,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 245,
+      "safe": true
+    },
+    {
+      "at": 3696.8,
+      "costMs": 1.4,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 173,
+      "safe": true
+    },
+    {
+      "at": 3767.7,
+      "costMs": 1.4,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 176,
+      "safe": true
+    },
+    {
+      "at": 3838.7,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 178,
+      "safe": true
+    },
+    {
+      "at": 3909.6,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 180,
+      "safe": true
+    },
+    {
+      "at": 3980.6,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 182,
+      "safe": true
+    },
+    {
+      "at": 4051.6,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 183,
+      "safe": true
+    },
+    {
+      "at": 4110,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 185,
+      "safe": true
+    },
+    {
+      "at": 4147.6,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 186,
+      "safe": true
+    },
+    {
+      "at": 4172.7,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 186,
+      "safe": true
+    },
+    {
+      "at": 4189.4,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 187,
+      "safe": true
+    },
+    {
+      "at": 4197.7,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 187,
+      "safe": true
+    },
+    {
+      "at": 4206.1,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 187,
+      "safe": true
+    },
+    {
+      "at": 4210.2,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 187,
+      "safe": true
+    },
+    {
+      "at": 4214.4,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 187,
+      "safe": true
+    },
+    {
+      "at": 4218.6,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4222.7,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4226.9,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4231.2,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4235.3,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4239.4,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4243.6,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4247.8,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4252,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4256.2,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 188,
+      "safe": true
+    },
+    {
+      "at": 4260.4,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4264.5,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4268.7,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4272.8,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4277,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4281.2,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4285.4,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4289.5,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4293.7,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4297.9,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4302.1,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 189,
+      "safe": true
+    },
+    {
+      "at": 4306.2,
+      "costMs": 2.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4310.5,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4314.6,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4318.8,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4323,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4327.1,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4331.3,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4335.4,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4339.6,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4343.8,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4348,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 190,
+      "safe": true
+    },
+    {
+      "at": 4352.2,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 191,
+      "safe": true
+    },
+    {
+      "at": 4356.3,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 191,
+      "safe": true
+    },
+    {
+      "at": 4360.5,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 191,
+      "safe": true
+    },
+    {
+      "at": 4364.7,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 191,
+      "safe": true
+    },
+    {
+      "at": 4368.9,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 191,
+      "safe": true
+    },
+    {
+      "at": 4435.6,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 192,
+      "safe": true
+    },
+    {
+      "at": 4477.4,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 193,
+      "safe": true
+    },
+    {
+      "at": 4494.1,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 193,
+      "safe": true
+    },
+    {
+      "at": 4506.6,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4515,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4519.1,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4523.3,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4527.5,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4531.7,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4535.9,
+      "costMs": 0.7,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4540,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4544.1,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4548.4,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4552.6,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4556.7,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 194,
+      "safe": true
+    },
+    {
+      "at": 4560.8,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4565.1,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4569.2,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4573.4,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4577.6,
+      "costMs": 0.8,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4581.7,
+      "costMs": 0.6,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4585.9,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4590.1,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4594.3,
+      "costMs": 2.4,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4598.5,
+      "costMs": 1.4,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4602.6,
+      "costMs": 1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4606.8,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4611,
+      "costMs": 1.2,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4615.1,
+      "costMs": 1.1,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4619.3,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 195,
+      "safe": true
+    },
+    {
+      "at": 4623.5,
+      "costMs": 1.3,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 196,
+      "safe": true
+    },
+    {
+      "at": 4627.7,
+      "costMs": 0.9,
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "anchor": 196,
+      "safe": true
+    }
+  ],
+  "repairs": [
+    {
+      "at": 248.5,
+      "costMs": 0.1,
+      "before": null,
+      "next": [
+        [
+          "circle",
+          "striped"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "changed": false
+    },
+    {
+      "at": 624.3,
+      "costMs": 0,
+      "before": [
+        [
+          "circle",
+          "striped"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "next": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "changed": true
+    },
+    {
+      "at": 2398.4,
+      "costMs": 0,
+      "before": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "next": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "changed": false
+    },
+    {
+      "at": 2728.3,
+      "costMs": 0.1,
+      "before": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "next": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "changed": false
+    },
+    {
+      "at": 4368.9,
+      "costMs": 0.1,
+      "before": [
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "next": [
+        [
+          "square",
+          "plain"
+        ]
+      ],
+      "signature": "[true,[\"dotted\"],[\"circle/dotted\",\"circle/plain\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+      "changed": false
+    }
+  ],
+  "inputs": [
+    {
+      "at": 2726.7,
+      "version": 2,
+      "target": [
+        "circle",
+        "plain"
+      ],
+      "slot": 0,
+      "frameAgeMs": 2.6,
+      "observerMs": 0.7
+    },
+    {
+      "at": 4365.7,
+      "version": 2,
+      "target": [
+        "triangle",
+        "striped"
+      ],
+      "slot": 1,
+      "frameAgeMs": 1,
+      "observerMs": 0.8
+    },
+    {
+      "at": 4625,
+      "version": 2,
+      "target": [
+        "square",
+        "plain"
+      ],
+      "slot": 2,
+      "frameAgeMs": 1.5,
+      "observerMs": 1.3
+    }
+  ],
+  "proposals": [],
+  "world": {
+    "events": [
+      {
+        "kind": "withdraw",
+        "target": [
+          "circle",
+          "striped"
+        ],
+        "at": 351.79999999999995
+      },
+      {
+        "kind": "ban",
+        "pattern": "dotted",
+        "at": 2151
+      },
+      {
+        "kind": "gate",
+        "offset": -72,
+        "at": 3453.4
+      }
+    ],
+    "shots": [
+      {
+        "at": 2487.7999999970198,
+        "actual": [
+          "circle",
+          "plain"
+        ],
+        "gate": true,
+        "legal": true,
+        "physical": true,
+        "version": 2,
+        "x": 233,
+        "y": 245,
+        "reactionMs": 19.499999997019586,
+        "frameAgeMs": 2.7999999970197678
+      },
+      {
+        "at": 4126.70000000298,
+        "actual": [
+          "triangle",
+          "striped"
+        ],
+        "gate": true,
+        "legal": true,
+        "physical": true,
+        "version": 2,
+        "x": 204,
+        "y": 515,
+        "reactionMs": 38.70000000298023,
+        "frameAgeMs": 1.1000000029798684
+      },
+      {
+        "at": 4386,
+        "actual": [
+          "square",
+          "plain"
+        ],
+        "gate": true,
+        "legal": true,
+        "physical": true,
+        "version": 2,
+        "x": 210,
+        "y": 83,
+        "reactionMs": 22.5,
+        "frameAgeMs": 1.6000000000003638
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 import json
 from pathlib import Path
-from compiler_lab.metrics import percentile, score
+from compiler_lab.metrics import score
 from compiler_lab.runner_free import verify
 
 ROOT = Path(__file__).resolve().parents[1]

@@ -6,11 +6,10 @@ import os
 import subprocess
 import threading
 import time
-from pathlib import Path
 from http.server import ThreadingHTTPServer
 from playwright.sync_api import sync_playwright
 from .serve import Handler, LlamaProposal, TransformersProposal
-from .test_browser import OUT, ROOT, URL, new_context, save, wait_state
+from .test_browser import OUT, URL, new_context, save, wait_state
 
 
 def transcode(src, dst):

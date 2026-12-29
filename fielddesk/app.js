@@ -11,13 +11,14 @@
     if(clear){contract=null;past=[];plan=null;$('draft').value=''}
     note('revoke',{message:reason});state(reason);
   }
+  function formatContract(d){if(!d||d.decision!=="execute")return JSON.stringify(d,null,2);return ["{", "  "+JSON.stringify("decision")+": "+JSON.stringify(d.decision)+",", "  "+JSON.stringify("slots")+": [", d.slots.map(s=>"    "+JSON.stringify(s)).join(",\n"), "  ],", "  "+JSON.stringify("noRepeat")+": "+JSON.stringify(d.noRepeat), "}"].join("\n");}
   function loadExample(){
     revoke('Review example');
     const shapes=['circle','triangle','square'],p=['plain','striped','dotted'];
     const a=shapes[scenario%3],b=shapes[(scenario+1)%3],c=shapes[(scenario+2)%3],pref=p[(scenario+1)%3],ban=p[(scenario+2)%3];
     const rest=[pref,...p.filter(x=>x!==pref)],r2=[ban,...p.filter(x=>x!==ban)];
     $('goal').value='Photograph a '+a+', then a '+b+', then a '+c+'. Prefer '+pref+' for the first, '+ban+' for the other two; any texture is allowed. Consecutive photographs must not repeat texture.';
-    $('draft').value=JSON.stringify({decision:'execute',slots:[[a,...rest],[b,...r2],[c,...r2]],noRepeat:true},null,2);
+    $('draft').value=formatContract({decision:'execute',slots:[[a,...rest],[b,...r2],[c,...r2]],noRepeat:true});
     $('proposalNote').textContent='Example contract supplied by the operator. No model result. Verify the ranked texture lists.';state('Review example');
   }
   function arm(){
@@ -37,8 +38,8 @@
       if(v!==version||ctl.signal.aborted){note('late proposal discarded');return}
       const roundTrip=now()-t;const proposal={...result,requestedVersion:v,roundTripMs:+roundTrip.toFixed(2)};proposals.push(proposal);
       const d=P.parse(result.contract);
-      $('draft').value=d?JSON.stringify(d,null,2):JSON.stringify(result.contract??{decision:'clarify'},null,2);
-      $('proposalNote').textContent=(result.backend||backendName)+' · '+(roundTrip/1000).toFixed(2)+'s round trip · '+(result.inputTokens??'?')+'/'+(result.outputTokens??'?')+' tokens. '+(d?'Review all fields before confirming.':'Model did not produce an executable contract. Edit manually or clarify.');
+      $('draft').value=d?formatContract(d):JSON.stringify(result.contract??{decision:'invalid'},null,2);
+      $('proposalNote').textContent=(result.backend||backendName)+' · '+(roundTrip/1000).toFixed(2)+'s round trip · '+(result.inputTokens??'?')+'/'+(result.outputTokens??'?')+' tokens. '+(d?'Review all fields before confirming.':'No executable model contract'+(result.finish==='length'?' (length limit)':'')+'. Invalid placeholder if no result; edit manually or clarify.');
       note('proposal ready',{message:d?'Review required':'Not executable',roundTripMs:roundTrip});
     }catch(e){if(v===version){$('proposalNote').textContent='Proposal unavailable: '+String(e.message);note('proposal failed',{message:String(e.message)});}else note('late request discarded')}
     finally{if(v===version){proposalPending=false;abort=null;state('Review required')}}
@@ -99,7 +100,7 @@
   });
   $('example').onclick=loadExample;$('confirm').onclick=arm;$('propose').onclick=propose;$('stop').onclick=()=>revoke('Operator stop');
   $('goal').oninput=()=>{revoke('Goal changed · review required',{clear:true});$('proposalNote').textContent='New instruction revoked every prior action. Propose or edit a new contract.'};
-  $('draft').oninput=()=>revoke('Contract edited · review required');
+  $('draft').oninput=()=>{revoke('Contract edited · review required');$('proposalNote').textContent='Contract manually edited. Confirm only after verifying the typed fields.'};
   $('mode').onchange=()=>revoke('Mode changed · review required');
   $('backend').onchange=()=>revoke('Backend changed · review required');
   document.addEventListener('keydown',e=>{if(e.key==='Escape')revoke('ESC stop')});

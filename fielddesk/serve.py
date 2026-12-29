@@ -1,10 +1,8 @@
 """Local proposal-only server. Host/Origin and asset allowlists; no desktop access."""
 
 import argparse
-import hashlib
 import json
 import mimetypes
-import os
 import secrets
 import socket
 import subprocess
