@@ -49,12 +49,12 @@ def main():
         )
         page.locator("#start").click()
         page.wait_for_function("finchReport().marks.length===1", timeout=160000)
-        page.wait_for_function("finchReport().shots.length>0", timeout=7500)
+        page.wait_for_function("finchReport().shots.length>0", timeout=16000)
         page.screenshot(path=OUT / "phase1.png")
-        page.wait_for_function("finchReport().marks.length===2", timeout=12000)
+        page.wait_for_function("finchReport().marks.length===2", timeout=50000)
         page.wait_for_function(
             "finchReport().shots.some(s=>s.rev===finchReport().marks.at(-1).version)",
-            timeout=7500,
+            timeout=16000,
         )
         page.screenshot(path=OUT / "phase2.png")
         page.wait_for_function("finchReport().status==='双阶段演示完成'", timeout=18000)

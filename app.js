@@ -256,7 +256,7 @@
       if (p) pointer(p);
     }
     if (frame % 4 === 0) drawStats();
-    if (scripted && ms >= 13300) {
+    if (scripted && (ms >= 45000 || (marks.length >= 2 && ms >= Math.max(13300, marks[1].ms + 6000)))) {
       halt("双阶段演示完成");
       return;
     }
