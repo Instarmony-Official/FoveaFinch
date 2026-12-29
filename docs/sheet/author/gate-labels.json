@@ -1,0 +1,95 @@
+[
+  {
+    "id": "gate-01",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "sum",
+          "values": [
+            "Units"
+          ],
+          "where": []
+        }
+      ]
+    },
+    "expected": {
+      "H2": 40
+    },
+    "rationale": "All eight unit quantities contribute."
+  },
+  {
+    "id": "gate-02",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "sum",
+          "values": [
+            "Units",
+            "Price"
+          ],
+          "where": [
+            [
+              {
+                "field": "Status",
+                "op": "eq",
+                "value": "Paid"
+              },
+              {
+                "field": "Region",
+                "op": "eq",
+                "value": "East"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 132
+    },
+    "rationale": "Select paid orders in East, multiply each quantity by its price, then sum."
+  },
+  {
+    "id": "gate-03",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "count",
+          "values": [],
+          "where": [
+            [
+              {
+                "field": "Status",
+                "op": "ne",
+                "value": "Void"
+              },
+              {
+                "field": "Channel",
+                "op": "eq",
+                "value": "Web"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 3
+    },
+    "rationale": "Count only Web rows whose Status is not Void."
+  },
+  {
+    "id": "gate-04",
+    "contract": {
+      "decision": "clarify"
+    },
+    "expected": {},
+    "rationale": "No definition of performance, comparison groups, or numerical measure is provided."
+  }
+]
