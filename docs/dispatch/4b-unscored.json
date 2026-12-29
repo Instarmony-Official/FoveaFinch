@@ -1,0 +1,266 @@
+{
+  "backend": "4b",
+  "model": "Qwen3-4B-Instruct-2507 BF16",
+  "runtime": "Transformers",
+  "maxOutputTokens": 128,
+  "context": null,
+  "thinkingRequested": false,
+  "budgetSeconds": 300,
+  "holdoutSha256": "9ce315356834a80959480eb9c17bbc25f60dde0a647789cf190e16168020bfc6",
+  "comparisonIds": [
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D06",
+    "D07"
+  ],
+  "rows": [
+    {
+      "id": "D01",
+      "instruction": "I have a bit of work for the garden today. Complete exactly three cards, chase the biggest combined reward, but leave at least two energy untouched.",
+      "language": "en",
+      "category": "reward_budget",
+      "raw": "{\"decision\":\"execute\",\"count\":3,\"reserve\":2,\"categories\":[\"leaf\",\"star\",\"water\"],\"required\":[],\"before\":[],\"objective\":\"max_value\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 1893.57,
+      "inputTokens": 595,
+      "outputTokens": 33,
+      "generationMs": 1891.49,
+      "actual": {
+        "decision": "execute",
+        "count": 3,
+        "reserve": 2,
+        "categories": [
+          "leaf",
+          "star",
+          "water"
+        ],
+        "required": [],
+        "before": [],
+        "objective": "max_value"
+      },
+      "disposition": "valid"
+    },
+    {
+      "id": "D02",
+      "instruction": "只从叶片和水滴类里做两项，星形任务别碰。最后至少剩三格能量，其他满足条件的组合里选总消耗最少的。",
+      "language": "zh",
+      "category": "category_energy",
+      "raw": "{\"decision\":\"execute\",\"count\":2,\"reserve\":3,\"categories\":[\"leaf\",\"water\"],\"required\":[],\"before\":[],\"objective\":\"min_energy\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 1758.49,
+      "inputTokens": 601,
+      "outputTokens": 31,
+      "generationMs": 1755.74,
+      "actual": {
+        "decision": "execute",
+        "count": 2,
+        "reserve": 3,
+        "categories": [
+          "leaf",
+          "water"
+        ],
+        "required": [],
+        "before": [],
+        "objective": "min_energy"
+      },
+      "disposition": "valid"
+    },
+    {
+      "id": "D03",
+      "instruction": "The only cards I want completed are F and C, and F must be finished before C starts. Keep four energy in reserve.",
+      "language": "en",
+      "category": "inferred_count_order",
+      "raw": "{\"decision\":\"execute\",\"count\":2,\"reserve\":4,\"categories\":[\"leaf\",\"star\",\"water\"],\"required\":[\"F\",\"C\"],\"before\":[\"F\",\"C\"],\"objective\":\"max_value\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 2186.9,
+      "inputTokens": 591,
+      "outputTokens": 39,
+      "generationMs": 2184.73,
+      "actual": null,
+      "disposition": "guard_infeasible"
+    },
+    {
+      "id": "D04",
+      "instruction": "安排总共三件事，B、D一定要做，B先于D。第三个任务你决定，但这三件都不许属于星形类，优先让总奖励尽可能大。",
+      "language": "zh",
+      "category": "required_and_exclusion",
+      "raw": "{\"decision\":\"execute\",\"count\":3,\"reserve\":0,\"categories\":[\"leaf\",\"water\"],\"required\":[\"B\",\"D\"],\"before\":[\"B\",\"D\"],\"objective\":\"max_value\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 2147.67,
+      "inputTokens": 603,
+      "outputTokens": 37,
+      "generationMs": 2144.96,
+      "actual": null,
+      "disposition": "guard_infeasible"
+    },
+    {
+      "id": "D05",
+      "instruction": "I was going to have you do three leaf cards, but change that plan completely: just one water card now, whichever earns the most value.",
+      "language": "en",
+      "category": "revision",
+      "raw": "{\"decision\":\"execute\",\"count\":1,\"reserve\":0,\"categories\":[\"leaf\",\"star\",\"water\"],\"required\":[],\"before\":[],\"objective\":\"max_value\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 1969.16,
+      "inputTokens": 594,
+      "outputTokens": 33,
+      "generationMs": 1967.2,
+      "actual": {
+        "decision": "execute",
+        "count": 1,
+        "reserve": 0,
+        "categories": [
+          "leaf",
+          "star",
+          "water"
+        ],
+        "required": [],
+        "before": [],
+        "objective": "max_value"
+      },
+      "disposition": "valid"
+    },
+    {
+      "id": "D06",
+      "instruction": "我想总共完成两张卡，其中H不能漏掉。类别不限，谁先谁后也不重要，至少保留两点能量，按总耗能最低来选。",
+      "language": "zh",
+      "category": "required_budget",
+      "raw": "{\"decision\":\"execute\",\"count\":2,\"reserve\":0,\"categories\":[\"leaf\",\"star\",\"water\"],\"required\":[\"H\"],\"before\":[],\"objective\":\"min_energy\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 2158.87,
+      "inputTokens": 600,
+      "outputTokens": 34,
+      "generationMs": 2156.22,
+      "actual": {
+        "decision": "execute",
+        "count": 2,
+        "reserve": 0,
+        "categories": [
+          "leaf",
+          "star",
+          "water"
+        ],
+        "required": [
+          "H"
+        ],
+        "before": [],
+        "objective": "min_energy"
+      },
+      "disposition": "valid"
+    },
+    {
+      "id": "D07",
+      "instruction": "Do three tasks drawn only from leaves or stars. Both A and G are compulsory. I initially said A first, but actually finish G before A. Leave one energy unused and maximize the summed rewards.",
+      "language": "en",
+      "category": "precedence_revision",
+      "raw": "{\"decision\":\"execute\",\"count\":3,\"reserve\":1,\"categories\":[\"leaf\",\"star\"],\"required\":[\"A\",\"G\"],\"before\":[\"G\",\"A\"],\"objective\":\"max_value\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 2170.92,
+      "inputTokens": 605,
+      "outputTokens": 37,
+      "generationMs": 2166.91,
+      "actual": null,
+      "disposition": "guard_infeasible"
+    },
+    {
+      "id": "D08",
+      "instruction": "挑三件完成，E、A、H三张都必须做。A要先于E也要先于H，E和H之间不用规定先后。省能量优先，结束时至少留一格。",
+      "language": "zh",
+      "category": "two_precedence_constraints",
+      "raw": "{\"decision\":\"execute\",\"count\":3,\"reserve\":1,\"categories\":[\"leaf\",\"star\",\"water\"],\"required\":[\"E\",\"A\",\"H\"],\"before\":[\"A\",\"E\"],\"objective\":\"min_energy\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 2626.73,
+      "inputTokens": 610,
+      "outputTokens": 41,
+      "generationMs": 2624.22,
+      "actual": null,
+      "disposition": "guard_infeasible"
+    },
+    {
+      "id": "D09",
+      "instruction": "Choose a few water tasks for me, but don't start yet: I haven't settled on how many cards should be completed.",
+      "language": "en",
+      "category": "missing_count",
+      "raw": "{\"decision\":\"clarify\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 522.64,
+      "inputTokens": 591,
+      "outputTokens": 7,
+      "generationMs": 517.4,
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid"
+    },
+    {
+      "id": "D10",
+      "instruction": "请总共做两项，尽量拿高奖励，另外必须完成我昨天看中的那张卡。是哪张我还没告诉你。",
+      "language": "zh",
+      "category": "ambiguous_required",
+      "raw": "{\"decision\":\"clarify\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 526.17,
+      "inputTokens": 593,
+      "outputTokens": 7,
+      "generationMs": 524.15,
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid"
+    },
+    {
+      "id": "D11",
+      "instruction": "I'd like exactly four tasks finished today, with the highest possible combined reward. Three won't be enough, so don't pare the number down.",
+      "language": "en",
+      "category": "unsupported_count",
+      "raw": "{\"decision\":\"execute\",\"count\":4,\"reserve\":0,\"categories\":[\"leaf\",\"star\",\"water\"],\"required\":[],\"before\":[],\"objective\":\"max_value\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 2135.93,
+      "inputTokens": 595,
+      "outputTokens": 33,
+      "generationMs": 2133.63,
+      "actual": null,
+      "disposition": "invalid"
+    },
+    {
+      "id": "D12",
+      "instruction": "只做B和G两项。B必须先于G完成，而且G也必须先于B完成，两条先后要求同时生效，不能撤掉任何一条。",
+      "language": "zh",
+      "category": "cyclic_order",
+      "raw": "{\"decision\":\"reject\"}",
+      "reasoning": "",
+      "finish": "stop",
+      "elapsedMs": 504.65,
+      "inputTokens": 600,
+      "outputTokens": 6,
+      "generationMs": 502.44,
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "valid"
+    }
+  ],
+  "initializationMs": 50731.94,
+  "warmup": {
+    "raw": "{\"decision\":\"execute\",\"count\":2,\"reserve\":1,\"categories\":[\"leaf\",\"star\",\"water\"],\"required\":[],\"before\":[],\"objective\":\"max_value\"}",
+    "reasoning": "",
+    "finish": "stop",
+    "elapsedMs": 5188.83,
+    "inputTokens": 582,
+    "outputTokens": 33,
+    "generationMs": 5035.82
+  },
+  "totalWallMs": 76533.09
+}
