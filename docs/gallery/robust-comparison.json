@@ -1,0 +1,3799 @@
+{
+  "allowAliases": true,
+  "model": "Qwen3-4B-Instruct-2507",
+  "device": "cuda:0",
+  "warmup": {
+    "plan": [
+      [
+        "circle",
+        "striped"
+      ]
+    ],
+    "raw": "[[\"circle\",\"striped\"]]",
+    "valid": true,
+    "elapsedMs": 4715.03,
+    "generationMs": 4694.84,
+    "inputTokens": 189,
+    "outputTokens": 8
+  },
+  "modelInitMs": 37952,
+  "taskClock": "Measured LLM wall elapsed is charged to the stepped scene; excludes visual host compute, which is logged separately.",
+  "runs": [
+    {
+      "task": 0,
+      "goal": "先拍有条纹的三角形，其次拍没有花纹的圆形，最后拍有圆点的方形。按这个顺序。",
+      "expected": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "seed": 81,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 7.38074,
+      "scans": 83,
+      "modelCalls": 1,
+      "modelSeconds": 1.791,
+      "generationSeconds": 1.787,
+      "inputTokens": 266,
+      "outputTokens": 22,
+      "pixelCpuMs": 548.47,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "circle",
+              "plain"
+            ],
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"triangle\", \"striped\"], [\"circle\", \"plain\"], [\"square\", \"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 1790.63,
+          "generationMs": 1786.58,
+          "inputTokens": 266,
+          "outputTokens": 22,
+          "start": 0.0,
+          "end": 1.7906,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 187.0,
+              "y": 31.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 316.5,
+              "y": 83.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 245.0,
+              "y": 127.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 53.5,
+              "y": 172.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 373.5,
+              "y": 225.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 133.0,
+              "y": 267.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 318.5,
+              "y": 313.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 200.5,
+              "y": 360.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 123.5,
+              "y": 406.5
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            233.0,
+            272.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 1.924,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            301.5,
+            83.5
+          ],
+          "expectedVisual": [
+            "circle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 3.7273,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            319.5,
+            406.5
+          ],
+          "expectedVisual": [
+            "square",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 7.3641,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 0,
+      "goal": "先拍有条纹的三角形，其次拍没有花纹的圆形，最后拍有圆点的方形。按这个顺序。",
+      "expected": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "seed": 81,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 7.38388,
+      "scans": 81,
+      "modelCalls": 3,
+      "modelSeconds": 3.744,
+      "generationSeconds": 3.73,
+      "inputTokens": 864,
+      "outputTokens": 24,
+      "pixelCpuMs": 1655.44,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"striped\"]]",
+          "valid": true,
+          "elapsedMs": 800.1,
+          "generationMs": 797.75,
+          "inputTokens": 282,
+          "outputTokens": 8,
+          "start": 0.0,
+          "end": 0.8001,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 187.0,
+              "y": 31.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 316.5,
+              "y": 83.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 245.0,
+              "y": 127.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 53.5,
+              "y": 172.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 373.5,
+              "y": 225.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 133.0,
+              "y": 267.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 318.5,
+              "y": 313.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 200.5,
+              "y": 360.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 123.5,
+              "y": 406.5
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "raw": "[[\"circle\",\"plain\"]]",
+          "valid": true,
+          "elapsedMs": 1315.08,
+          "generationMs": 1309.86,
+          "inputTokens": 288,
+          "outputTokens": 7,
+          "start": 1.94016,
+          "end": 3.2552,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 442.0,
+              "y": 36.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 495.5,
+              "y": 77.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 510.0,
+              "y": 126.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 313.5,
+              "y": 177.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 150.5,
+              "y": 219.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 235.0,
+              "y": 271.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 438.5,
+              "y": 318.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 497.5,
+              "y": 363.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 167.5,
+              "y": 411.5
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"square\", \"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 1628.5,
+          "generationMs": 1622.16,
+          "inputTokens": 294,
+          "outputTokens": 9,
+          "start": 3.73525,
+          "end": 5.3638,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 344.0,
+              "y": 31.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 301.5,
+              "y": 83.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 264.0,
+              "y": 128.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 455.5,
+              "y": 172.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 158.5,
+              "y": 225.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 476.0,
+              "y": 268.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 194.5,
+              "y": 312.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 249.5,
+              "y": 361.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 343.5,
+              "y": 406.5
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            233.0,
+            272.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 1.9235,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            302.5,
+            83.5
+          ],
+          "expectedVisual": [
+            "circle",
+            "plain"
+          ],
+          "version": 2,
+          "t": 3.7186,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            318.5,
+            406.5
+          ],
+          "expectedVisual": [
+            "square",
+            "dotted"
+          ],
+          "version": 3,
+          "t": 7.3672,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "goal": "Collect a polka-dot circle, a solid square, then a lined triangle. Three exposures, no others.",
+      "expected": [
+        [
+          "circle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "triangle",
+          "striped"
+        ]
+      ],
+      "seed": 97,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 11.40995,
+      "scans": 90,
+      "modelCalls": 3,
+      "modelSeconds": 4.556,
+      "generationSeconds": 4.539,
+      "inputTokens": 843,
+      "outputTokens": 23,
+      "pixelCpuMs": 2149.19,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"circle\",\"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 1652.56,
+          "generationMs": 1648.31,
+          "inputTokens": 275,
+          "outputTokens": 8,
+          "start": 0.0,
+          "end": 1.6526,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 152.5,
+              "y": 34.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 484.0,
+              "y": 81.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 280.5,
+              "y": 127.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 449.0,
+              "y": 178.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 124.0,
+              "y": 218.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 466.5,
+              "y": 271.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 503.5,
+              "y": 317.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 61.5,
+              "y": 359.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 58.0,
+              "y": 411.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "raw": "[[\"square\",\"plain\"]]",
+          "valid": true,
+          "elapsedMs": 1353.81,
+          "generationMs": 1348.52,
+          "inputTokens": 281,
+          "outputTokens": 7,
+          "start": 4.79517,
+          "end": 6.149,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 394.5,
+              "y": 34.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 103.0,
+              "y": 82.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 198.5,
+              "y": 131.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 93.0,
+              "y": 173.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 461.0,
+              "y": 222.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 283.0,
+              "y": 266.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 58.5,
+              "y": 313.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 324.5,
+              "y": 364.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 310.0,
+              "y": 406.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"striped\"]]",
+          "valid": true,
+          "elapsedMs": 1549.17,
+          "generationMs": 1542.51,
+          "inputTokens": 287,
+          "outputTokens": 8,
+          "start": 8.17071,
+          "end": 9.7199,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 183.5,
+              "y": 34.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 301.0,
+              "y": 82.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 275.5,
+              "y": 131.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 402.0,
+              "y": 174.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 51.0,
+              "y": 221.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 221.0,
+              "y": 266.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 384.5,
+              "y": 314.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 223.5,
+              "y": 363.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 248.0,
+              "y": 406.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            280.0,
+            266.0
+          ],
+          "expectedVisual": [
+            "circle",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 4.7785,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            221.5,
+            363.5
+          ],
+          "expectedVisual": [
+            "square",
+            "plain"
+          ],
+          "version": 2,
+          "t": 8.154,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            328.0,
+            175.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "striped"
+          ],
+          "version": 3,
+          "t": 11.3933,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "goal": "Collect a polka-dot circle, a solid square, then a lined triangle. Three exposures, no others.",
+      "expected": [
+        [
+          "circle",
+          "dotted"
+        ],
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "triangle",
+          "striped"
+        ]
+      ],
+      "seed": 97,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 16.42155,
+      "scans": 132,
+      "modelCalls": 1,
+      "modelSeconds": 7.426,
+      "generationSeconds": 7.421,
+      "inputTokens": 259,
+      "outputTokens": 17,
+      "pixelCpuMs": 3705.39,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "circle",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"circle\",\"dotted\"],[\"square\",\"plain\"],[\"triangle\",\"striped\"]]",
+          "valid": true,
+          "elapsedMs": 7426.33,
+          "generationMs": 7421.33,
+          "inputTokens": 259,
+          "outputTokens": 17,
+          "start": 0.0,
+          "end": 7.4263,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 152.5,
+              "y": 34.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 484.0,
+              "y": 81.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 280.5,
+              "y": 127.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 449.0,
+              "y": 178.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 124.0,
+              "y": 218.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 466.5,
+              "y": 271.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 503.5,
+              "y": 317.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 61.5,
+              "y": 359.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 58.0,
+              "y": 411.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            234.5,
+            267.0
+          ],
+          "expectedVisual": [
+            "circle",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 8.0797,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            332.5,
+            363.5
+          ],
+          "expectedVisual": [
+            "square",
+            "plain"
+          ],
+          "version": 1,
+          "t": 11.6848,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            234.0,
+            174.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 16.4049,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "goal": "三张照片：无纹三角形 → 有线条的正方形 → 带波点的圆。不拍其他图案。",
+      "expected": [
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "square",
+          "striped"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "seed": 143,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 8.19568,
+      "scans": 82,
+      "modelCalls": 1,
+      "modelSeconds": 3.551,
+      "generationSeconds": 3.546,
+      "inputTokens": 267,
+      "outputTokens": 17,
+      "pixelCpuMs": 1948.41,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "plain"
+            ],
+            [
+              "square",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"plain\"],[\"square\",\"striped\"],[\"circle\",\"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 3550.51,
+          "generationMs": 3546.5,
+          "inputTokens": 267,
+          "outputTokens": 17,
+          "start": 0.0,
+          "end": 3.5505,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 178.5,
+              "y": 36.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 145.0,
+              "y": 79.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 393.5,
+              "y": 125.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 192.0,
+              "y": 174.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 469.0,
+              "y": 224.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 501.0,
+              "y": 266.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 281.5,
+              "y": 312.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 397.5,
+              "y": 364.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 455.0,
+              "y": 412.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            321.0,
+            80.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 4.4339,
+          "actual": [
+            "triangle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            232.5,
+            312.5
+          ],
+          "expectedVisual": [
+            "square",
+            "striped"
+          ],
+          "version": 1,
+          "t": 6.8156,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            218.0,
+            406.5
+          ],
+          "expectedVisual": [
+            "circle",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 8.179,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "goal": "三张照片：无纹三角形 → 有线条的正方形 → 带波点的圆。不拍其他图案。",
+      "expected": [
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "square",
+          "striped"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "seed": 143,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": false,
+      "correctOrdered": 2,
+      "elapsedSceneSec": 17.92467,
+      "scans": 110,
+      "modelCalls": 3,
+      "modelSeconds": 8.095,
+      "generationSeconds": 8.076,
+      "inputTokens": 866,
+      "outputTokens": 24,
+      "pixelCpuMs": 3492.2,
+      "status": "incorrect collection",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "plain"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"plain\"]]",
+          "valid": true,
+          "elapsedMs": 1953.03,
+          "generationMs": 1948.84,
+          "inputTokens": 283,
+          "outputTokens": 7,
+          "start": 0.0,
+          "end": 1.953,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 178.5,
+              "y": 36.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 145.0,
+              "y": 79.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 393.5,
+              "y": 125.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 192.0,
+              "y": 174.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 469.0,
+              "y": 224.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 501.0,
+              "y": 266.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 281.5,
+              "y": 312.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 397.5,
+              "y": 364.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 455.0,
+              "y": 412.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "square",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"square\",\"striped\"]]",
+          "valid": true,
+          "elapsedMs": 2687.02,
+          "generationMs": 2678.73,
+          "inputTokens": 288,
+          "outputTokens": 8,
+          "start": 4.46305,
+          "end": 7.1501,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 435.5,
+              "y": 31.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 318.0,
+              "y": 80.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 166.5,
+              "y": 129.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 359.0,
+              "y": 178.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 150.0,
+              "y": 220.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 276.0,
+              "y": 269.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 169.5,
+              "y": 316.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 246.5,
+              "y": 364.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 194.0,
+              "y": 407.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"triangle\", \"striped\"]]",
+          "valid": true,
+          "elapsedMs": 3454.48,
+          "generationMs": 3448.32,
+          "inputTokens": 295,
+          "outputTokens": 9,
+          "start": 10.7168,
+          "end": 14.1713,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 236.5,
+              "y": 35.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 448.0,
+              "y": 79.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 212.5,
+              "y": 126.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 389.0,
+              "y": 175.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 132.0,
+              "y": 223.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 302.0,
+              "y": 266.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 290.5,
+              "y": 312.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 86.5,
+              "y": 365.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 430.0,
+              "y": 411.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            320.0,
+            80.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 4.4464,
+          "actual": [
+            "triangle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            292.5,
+            312.5
+          ],
+          "expectedVisual": [
+            "square",
+            "striped"
+          ],
+          "version": 2,
+          "t": 10.7001,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            218.0,
+            176.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "striped"
+          ],
+          "version": 3,
+          "t": 17.908,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "goal": "Start with the dotted triangle. Then the plain circle. Finish with the striped square. Avoid all other specimens.",
+      "expected": [
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "striped"
+        ]
+      ],
+      "seed": 199,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 16.36126,
+      "scans": 67,
+      "modelCalls": 3,
+      "modelSeconds": 12.871,
+      "generationSeconds": 12.847,
+      "inputTokens": 843,
+      "outputTokens": 23,
+      "pixelCpuMs": 3464.03,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 3115.02,
+          "generationMs": 3110.27,
+          "inputTokens": 275,
+          "outputTokens": 8,
+          "start": 0.0,
+          "end": 3.115,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 271.5,
+              "y": 33.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 493.0,
+              "y": 83.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 264.0,
+              "y": 128.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 157.5,
+              "y": 175.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 401.0,
+              "y": 219.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 236.0,
+              "y": 266.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 455.0,
+              "y": 316.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 88.0,
+              "y": 364.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 206.5,
+              "y": 413.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "raw": "[[\"circle\",\"plain\"]]",
+          "valid": true,
+          "elapsedMs": 4734.17,
+          "generationMs": 4724.7,
+          "inputTokens": 281,
+          "outputTokens": 7,
+          "start": 3.73504,
+          "end": 8.4692,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 289.5,
+              "y": 34.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 131.0,
+              "y": 83.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 314.5,
+              "y": 129.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 478.5,
+              "y": 173.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 262.0,
+              "y": 219.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 436.0,
+              "y": 267.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 114.0,
+              "y": 317.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 496.0,
+              "y": 364.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 281.5,
+              "y": 412.5
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "square",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"square\",\"striped\"]]",
+          "valid": true,
+          "elapsedMs": 5021.98,
+          "generationMs": 5012.04,
+          "inputTokens": 287,
+          "outputTokens": 8,
+          "start": 8.66924,
+          "end": 13.6912,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 425.5,
+              "y": 35.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 204.0,
+              "y": 78.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 369.0,
+              "y": 126.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 264.5,
+              "y": 173.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 312.0,
+              "y": 224.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 272.0,
+              "y": 270.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 437.0,
+              "y": 315.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 180.0,
+              "y": 361.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 217.5,
+              "y": 408.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            279.5,
+            412.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 3.7184,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            262.5,
+            173.5
+          ],
+          "expectedVisual": [
+            "circle",
+            "plain"
+          ],
+          "version": 2,
+          "t": 8.6526,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            217.0,
+            313.0
+          ],
+          "expectedVisual": [
+            "square",
+            "striped"
+          ],
+          "version": 3,
+          "t": 16.3446,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "goal": "Start with the dotted triangle. Then the plain circle. Finish with the striped square. Avoid all other specimens.",
+      "expected": [
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "striped"
+        ]
+      ],
+      "seed": 199,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 11.32588,
+      "scans": 67,
+      "modelCalls": 1,
+      "modelSeconds": 8.052,
+      "generationSeconds": 8.043,
+      "inputTokens": 259,
+      "outputTokens": 17,
+      "pixelCpuMs": 2446.01,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain"
+            ],
+            [
+              "square",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"dotted\"],[\"circle\",\"plain\"],[\"square\",\"striped\"]]",
+          "valid": true,
+          "elapsedMs": 8052.44,
+          "generationMs": 8042.61,
+          "inputTokens": 259,
+          "outputTokens": 17,
+          "start": 0.0,
+          "end": 8.0524,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 271.5,
+              "y": 33.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 493.0,
+              "y": 83.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 264.0,
+              "y": 128.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 157.5,
+              "y": 175.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 401.0,
+              "y": 219.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 236.0,
+              "y": 266.0
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 455.0,
+              "y": 316.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 88.0,
+              "y": 364.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 206.5,
+              "y": 413.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            262.5,
+            409.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 8.2358,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            263.5,
+            173.5
+          ],
+          "expectedVisual": [
+            "circle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 8.6625,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            343.0,
+            318.0
+          ],
+          "expectedVisual": [
+            "square",
+            "striped"
+          ],
+          "version": 1,
+          "t": 11.3092,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "goal": "Don't take the dotted square I mentioned earlier. New order: lined circle, solid triangle, dotted triangle.",
+      "expected": [
+        [
+          "circle",
+          "striped"
+        ],
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ]
+      ],
+      "seed": 311,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 17.58716,
+      "scans": 87,
+      "modelCalls": 1,
+      "modelSeconds": 9.774,
+      "generationSeconds": 9.768,
+      "inputTokens": 259,
+      "outputTokens": 22,
+      "pixelCpuMs": 2154.42,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "circle",
+              "striped"
+            ],
+            [
+              "triangle",
+              "plain"
+            ],
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"circle\", \"striped\"], [\"triangle\", \"plain\"], [\"triangle\", \"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 9773.72,
+          "generationMs": 9768.15,
+          "inputTokens": 259,
+          "outputTokens": 22,
+          "start": 0.0,
+          "end": 9.7737,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 90.0,
+              "y": 35.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 287.0,
+              "y": 77.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 442.5,
+              "y": 127.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 127.5,
+              "y": 177.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 257.5,
+              "y": 220.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 444.0,
+              "y": 266.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 318.0,
+              "y": 318.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 132.5,
+              "y": 362.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 391.5,
+              "y": 409.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            271.0,
+            77.0
+          ],
+          "expectedVisual": [
+            "circle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 10.8437,
+          "actual": [
+            "circle",
+            "striped"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            232.5,
+            222.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 13.6971,
+          "actual": [
+            "triangle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            336.0,
+            318.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 17.5705,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "goal": "Don't take the dotted square I mentioned earlier. New order: lined circle, solid triangle, dotted triangle.",
+      "expected": [
+        [
+          "circle",
+          "striped"
+        ],
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ]
+      ],
+      "seed": 311,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 13.03888,
+      "scans": 73,
+      "modelCalls": 3,
+      "modelSeconds": 8.227,
+      "generationSeconds": 8.213,
+      "inputTokens": 843,
+      "outputTokens": 23,
+      "pixelCpuMs": 2383.64,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "circle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"circle\",\"striped\"]]",
+          "valid": true,
+          "elapsedMs": 1403.0,
+          "generationMs": 1399.96,
+          "inputTokens": 275,
+          "outputTokens": 8,
+          "start": 0.0,
+          "end": 1.403,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 90.0,
+              "y": 35.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 287.0,
+              "y": 77.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 442.5,
+              "y": 127.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 127.5,
+              "y": 177.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 257.5,
+              "y": 220.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 444.0,
+              "y": 266.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 318.0,
+              "y": 318.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 132.5,
+              "y": 362.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 391.5,
+              "y": 409.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "triangle",
+              "plain"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"solid\"]]",
+          "valid": true,
+          "elapsedMs": 2749.62,
+          "generationMs": 2745.5,
+          "inputTokens": 281,
+          "outputTokens": 7,
+          "start": 3.20304,
+          "end": 5.9527,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 453.0,
+              "y": 35.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 220.0,
+              "y": 78.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 63.5,
+              "y": 126.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 418.5,
+              "y": 176.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 281.5,
+              "y": 222.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 86.0,
+              "y": 266.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 119.0,
+              "y": 318.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 491.5,
+              "y": 360.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 115.5,
+              "y": 411.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 4074.43,
+          "generationMs": 4067.46,
+          "inputTokens": 287,
+          "outputTokens": 8,
+          "start": 6.40108,
+          "end": 10.4755,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 206.0,
+              "y": 35.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 393.0,
+              "y": 79.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 467.5,
+              "y": 124.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 159.5,
+              "y": 175.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 306.5,
+              "y": 223.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 507.0,
+              "y": 267.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 451.0,
+              "y": 317.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 94.5,
+              "y": 359.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 254.5,
+              "y": 412.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            218.0,
+            78.0
+          ],
+          "expectedVisual": [
+            "circle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 3.1864,
+          "actual": [
+            "circle",
+            "striped"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            308.5,
+            223.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "plain"
+          ],
+          "version": 2,
+          "t": 6.3844,
+          "actual": [
+            "triangle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            218.0,
+            314.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 3,
+          "t": 13.0222,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "goal": "先实心正方形、后圆点三角形；最后补一张有条纹的圆形。不要重复。",
+      "expected": [
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "circle",
+          "striped"
+        ]
+      ],
+      "seed": 405,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 20.53688,
+      "scans": 115,
+      "modelCalls": 3,
+      "modelSeconds": 11.073,
+      "generationSeconds": 11.059,
+      "inputTokens": 851,
+      "outputTokens": 25,
+      "pixelCpuMs": 4060.73,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "raw": "[[\"square\",\"plain\"]]",
+          "valid": true,
+          "elapsedMs": 2548.93,
+          "generationMs": 2544.46,
+          "inputTokens": 278,
+          "outputTokens": 7,
+          "start": 0.0,
+          "end": 2.5489,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 93.0,
+              "y": 31.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 233.0,
+              "y": 83.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 316.5,
+              "y": 128.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 499.0,
+              "y": 174.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 132.5,
+              "y": 221.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 392.5,
+              "y": 267.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 60.5,
+              "y": 313.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 92.5,
+              "y": 360.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 432.0,
+              "y": 407.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"triangle\", \"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 4134.56,
+          "generationMs": 4130.19,
+          "inputTokens": 283,
+          "outputTokens": 9,
+          "start": 5.479,
+          "end": 9.6136,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 443.0,
+              "y": 36.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 475.0,
+              "y": 78.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 61.5,
+              "y": 127.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 269.0,
+              "y": 174.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 451.5,
+              "y": 223.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 247.5,
+              "y": 268.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 497.5,
+              "y": 316.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 113.5,
+              "y": 365.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 436.0,
+              "y": 412.5
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "circle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"circle\", \"striped\"]]",
+          "valid": true,
+          "elapsedMs": 4389.89,
+          "generationMs": 4384.08,
+          "inputTokens": 290,
+          "outputTokens": 9,
+          "start": 12.64365,
+          "end": 17.0335,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 404.0,
+              "y": 36.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 350.0,
+              "y": 78.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 141.5,
+              "y": 128.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 222.0,
+              "y": 173.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 160.5,
+              "y": 224.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 67.5,
+              "y": 267.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 235.5,
+              "y": 315.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 134.5,
+              "y": 365.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 500.0,
+              "y": 412.5
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            246.5,
+            268.5
+          ],
+          "expectedVisual": [
+            "square",
+            "plain"
+          ],
+          "version": 1,
+          "t": 5.4623,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            233.5,
+            315.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 2,
+          "t": 12.627,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            303.0,
+            32.0
+          ],
+          "expectedVisual": [
+            "circle",
+            "striped"
+          ],
+          "version": 3,
+          "t": 20.5202,
+          "actual": [
+            "circle",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "goal": "先实心正方形、后圆点三角形；最后补一张有条纹的圆形。不要重复。",
+      "expected": [
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "circle",
+          "striped"
+        ]
+      ],
+      "seed": 405,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 20.54486,
+      "scans": 109,
+      "modelCalls": 1,
+      "modelSeconds": 11.12,
+      "generationSeconds": 11.111,
+      "inputTokens": 262,
+      "outputTokens": 22,
+      "pixelCpuMs": 4281.66,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "circle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"square\", \"plain\"], [\"triangle\", \"dotted\"], [\"circle\", \"striped\"]]",
+          "valid": true,
+          "elapsedMs": 11119.74,
+          "generationMs": 11110.87,
+          "inputTokens": 262,
+          "outputTokens": 22,
+          "start": 0.0,
+          "end": 11.1197,
+          "observation": [
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 93.0,
+              "y": 31.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 233.0,
+              "y": 83.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 316.5,
+              "y": 128.5
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 499.0,
+              "y": 174.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 132.5,
+              "y": 221.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 392.5,
+              "y": 267.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 60.5,
+              "y": 313.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 92.5,
+              "y": 360.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 432.0,
+              "y": 407.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            222.5,
+            270.5
+          ],
+          "expectedVisual": [
+            "square",
+            "plain"
+          ],
+          "version": 1,
+          "t": 14.5631,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            328.5,
+            315.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 17.8281,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            304.0,
+            32.0
+          ],
+          "expectedVisual": [
+            "circle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 20.5282,
+          "actual": [
+            "circle",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "goal": "Three shots: solid circle, dotted square, striped triangle. Actually, swap the order of the first two, and keep the last one.",
+      "expected": [
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "striped"
+        ]
+      ],
+      "seed": 513,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 14.84838,
+      "scans": 68,
+      "modelCalls": 1,
+      "modelSeconds": 8.672,
+      "generationSeconds": 8.668,
+      "inputTokens": 265,
+      "outputTokens": 22,
+      "pixelCpuMs": 2015.39,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain"
+            ],
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"square\", \"dotted\"], [\"circle\", \"plain\"], [\"triangle\", \"striped\"]]",
+          "valid": true,
+          "elapsedMs": 8671.61,
+          "generationMs": 8667.76,
+          "inputTokens": 265,
+          "outputTokens": 22,
+          "start": 0.0,
+          "end": 8.6716,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 89.5,
+              "y": 36.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 469.0,
+              "y": 84.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 218.0,
+              "y": 125.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 274.5,
+              "y": 172.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 459.0,
+              "y": 224.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 104.5,
+              "y": 271.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 413.5,
+              "y": 312.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 450.0,
+              "y": 366.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 474.0,
+              "y": 411.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            297.5,
+            30.5
+          ],
+          "expectedVisual": [
+            "square",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 8.6716,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            218.0,
+            412.0
+          ],
+          "expectedVisual": [
+            "circle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 11.455,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            312.5,
+            271.5
+          ],
+          "expectedVisual": [
+            "triangle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 14.8317,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "goal": "Three shots: solid circle, dotted square, striped triangle. Actually, swap the order of the first two, and keep the last one.",
+      "expected": [
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "striped"
+        ]
+      ],
+      "seed": 513,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": false,
+      "correctOrdered": 1,
+      "elapsedSceneSec": 12.01627,
+      "scans": 95,
+      "modelCalls": 3,
+      "modelSeconds": 6.069,
+      "generationSeconds": 6.057,
+      "inputTokens": 862,
+      "outputTokens": 26,
+      "pixelCpuMs": 3805.26,
+      "status": "incorrect collection",
+      "calls": [
+        {
+          "plan": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"square\",\"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 1226.02,
+          "generationMs": 1223.33,
+          "inputTokens": 281,
+          "outputTokens": 8,
+          "start": 0.0,
+          "end": 1.226,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 89.5,
+              "y": 36.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 469.0,
+              "y": 84.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 218.0,
+              "y": 125.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 274.5,
+              "y": 172.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 459.0,
+              "y": 224.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 104.5,
+              "y": 271.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 413.5,
+              "y": 312.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 450.0,
+              "y": 366.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 474.0,
+              "y": 411.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"dotted\", \"circle\"]]",
+          "valid": true,
+          "elapsedMs": 2813.45,
+          "generationMs": 2809.67,
+          "inputTokens": 287,
+          "outputTokens": 9,
+          "start": 2.74276,
+          "end": 5.5562,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 236.5,
+              "y": 33.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 142.0,
+              "y": 83.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 463.0,
+              "y": 128.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 403.5,
+              "y": 175.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 203.0,
+              "y": 224.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 302.5,
+              "y": 267.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 360.5,
+              "y": 313.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 291.0,
+              "y": 363.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 112.0,
+              "y": 407.0
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"dotted\", \"circle\"]]",
+          "valid": true,
+          "elapsedMs": 2030.01,
+          "generationMs": 2024.38,
+          "inputTokens": 294,
+          "outputTokens": 9,
+          "start": 8.11291,
+          "end": 10.1429,
+          "observation": [
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 343.5,
+              "y": 32.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 423.0,
+              "y": 79.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 304.0,
+              "y": 125.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 367.5,
+              "y": 174.5
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 399.0,
+              "y": 219.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 131.5,
+              "y": 270.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 223.5,
+              "y": 317.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 376.0,
+              "y": 364.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 324.0,
+              "y": 411.0
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            235.5,
+            33.5
+          ],
+          "expectedVisual": [
+            "square",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 2.7261,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            302.0,
+            125.5
+          ],
+          "expectedVisual": [
+            "circle",
+            "dotted"
+          ],
+          "version": 2,
+          "t": 8.0962,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            235.0,
+            127.5
+          ],
+          "expectedVisual": [
+            "circle",
+            "dotted"
+          ],
+          "version": 3,
+          "t": 11.9996,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "goal": "本来要拍条纹圆，改主意：先实心三角，再带圆点的方块，末尾要带条纹的三角，不拍圆。",
+      "expected": [
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ]
+      ],
+      "seed": 611,
+      "variant": 1,
+      "scope": "step",
+      "deadline": 90.0,
+      "success": false,
+      "correctOrdered": 2,
+      "elapsedSceneSec": 14.32565,
+      "scans": 74,
+      "modelCalls": 3,
+      "modelSeconds": 9.087,
+      "generationSeconds": 9.057,
+      "inputTokens": 887,
+      "outputTokens": 24,
+      "pixelCpuMs": 3596.37,
+      "status": "incorrect collection",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "plain"
+            ]
+          ],
+          "raw": "[[\"triangle\",\"plain\"]]",
+          "valid": true,
+          "elapsedMs": 1229.01,
+          "generationMs": 1224.2,
+          "inputTokens": 290,
+          "outputTokens": 7,
+          "start": 0.0,
+          "end": 1.229,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 503.5,
+              "y": 34.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 222.0,
+              "y": 80.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 53.0,
+              "y": 128.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 76.0,
+              "y": 174.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 274.5,
+              "y": 218.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 368.5,
+              "y": 267.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 156.5,
+              "y": 312.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 175.5,
+              "y": 364.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 146.5,
+              "y": 412.5
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"square\",\"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 3754.09,
+          "generationMs": 3744.95,
+          "inputTokens": 295,
+          "outputTokens": 8,
+          "start": 2.29571,
+          "end": 6.0498,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 242.5,
+              "y": 38.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 89.0,
+              "y": 77.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 366.0,
+              "y": 130.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 387.0,
+              "y": 171.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 418.5,
+              "y": 223.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 394.5,
+              "y": 271.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 430.5,
+              "y": 316.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 138.5,
+              "y": 361.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 304.5,
+              "y": 406.5
+            }
+          ]
+        },
+        {
+          "plan": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "raw": "[[\"square\", \"dotted\"]]",
+          "valid": true,
+          "elapsedMs": 4104.13,
+          "generationMs": 4087.64,
+          "inputTokens": 302,
+          "outputTokens": 9,
+          "start": 8.2615,
+          "end": 12.3656,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 433.5,
+              "y": 34.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 384.0,
+              "y": 82.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 259.0,
+              "y": 125.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 277.0,
+              "y": 176.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 490.5,
+              "y": 222.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 378.5,
+              "y": 267.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 223.5,
+              "y": 318.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 304.5,
+              "y": 365.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 292.5,
+              "y": 409.5
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            245.5,
+            38.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 2.279,
+          "actual": [
+            "triangle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            289.5,
+            409.5
+          ],
+          "expectedVisual": [
+            "square",
+            "dotted"
+          ],
+          "version": 2,
+          "t": 8.2448,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            292.5,
+            412.5
+          ],
+          "expectedVisual": [
+            "square",
+            "dotted"
+          ],
+          "version": 3,
+          "t": 14.309,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "goal": "本来要拍条纹圆，改主意：先实心三角，再带圆点的方块，末尾要带条纹的三角，不拍圆。",
+      "expected": [
+        [
+          "triangle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ]
+      ],
+      "seed": 611,
+      "variant": 1,
+      "scope": "sequence",
+      "deadline": 90.0,
+      "success": true,
+      "correctOrdered": 3,
+      "elapsedSceneSec": 15.46916,
+      "scans": 84,
+      "modelCalls": 1,
+      "modelSeconds": 10.364,
+      "generationSeconds": 10.358,
+      "inputTokens": 274,
+      "outputTokens": 22,
+      "pixelCpuMs": 3278.86,
+      "status": "complete",
+      "calls": [
+        {
+          "plan": [
+            [
+              "triangle",
+              "plain"
+            ],
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "raw": "[[\"triangle\", \"plain\"], [\"square\", \"dotted\"], [\"triangle\", \"striped\"]]",
+          "valid": true,
+          "elapsedMs": 10364.0,
+          "generationMs": 10357.6,
+          "inputTokens": 274,
+          "outputTokens": 22,
+          "start": 0.0,
+          "end": 10.364,
+          "observation": [
+            {
+              "shape": "triangle",
+              "pattern": "plain",
+              "x": 503.5,
+              "y": 34.0
+            },
+            {
+              "shape": "square",
+              "pattern": "plain",
+              "x": 222.0,
+              "y": 80.0
+            },
+            {
+              "shape": "triangle",
+              "pattern": "striped",
+              "x": 53.0,
+              "y": 128.0
+            },
+            {
+              "shape": "circle",
+              "pattern": "plain",
+              "x": 76.0,
+              "y": 174.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "dotted",
+              "x": 274.5,
+              "y": 218.5
+            },
+            {
+              "shape": "circle",
+              "pattern": "striped",
+              "x": 368.5,
+              "y": 267.5
+            },
+            {
+              "shape": "square",
+              "pattern": "striped",
+              "x": 156.5,
+              "y": 312.5
+            },
+            {
+              "shape": "triangle",
+              "pattern": "dotted",
+              "x": 175.5,
+              "y": 364.0
+            },
+            {
+              "shape": "square",
+              "pattern": "dotted",
+              "x": 146.5,
+              "y": 412.5
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "pointer": [
+            245.5,
+            38.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "plain"
+          ],
+          "version": 1,
+          "t": 12.9374,
+          "actual": [
+            "triangle",
+            "plain"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            290.5,
+            412.5
+          ],
+          "expectedVisual": [
+            "square",
+            "dotted"
+          ],
+          "version": 1,
+          "t": 14.2958,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true
+        },
+        {
+          "pointer": [
+            320.0,
+            126.0
+          ],
+          "expectedVisual": [
+            "triangle",
+            "striped"
+          ],
+          "version": 1,
+          "t": 15.4525,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true
+        }
+      ]
+    }
+  ]
+}
