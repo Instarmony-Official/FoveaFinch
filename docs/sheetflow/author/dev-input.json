@@ -1,0 +1,285 @@
+[
+  {
+    "id": "dev-simple1",
+    "stratum": "simple",
+    "rows": [
+      [
+        "A01",
+        "Beta",
+        3,
+        24,
+        "Paid",
+        "West",
+        "Shop"
+      ],
+      [
+        "A02",
+        "Gamma",
+        8,
+        13,
+        "Open",
+        "East",
+        "Web"
+      ],
+      [
+        "A03",
+        "Alpha",
+        2,
+        9,
+        "Void",
+        "North",
+        "Shop"
+      ],
+      [
+        "A04",
+        "Beta",
+        9,
+        32,
+        "Paid",
+        "North",
+        "Web"
+      ],
+      [
+        "A05",
+        "Gamma",
+        1,
+        17,
+        "Open",
+        "West",
+        "Shop"
+      ],
+      [
+        "A06",
+        "Alpha",
+        6,
+        7,
+        "Open",
+        "East",
+        "Shop"
+      ],
+      [
+        "A07",
+        "Beta",
+        4,
+        22,
+        "Void",
+        "East",
+        "Web"
+      ],
+      [
+        "A08",
+        "Gamma",
+        5,
+        11,
+        "Paid",
+        "North",
+        "Web"
+      ]
+    ],
+    "goals": [
+      {
+        "cell": "H2",
+        "text": "Please total the Units for orders in West and put that number in H2."
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "dev-complex1",
+    "stratum": "complex",
+    "rows": [
+      [
+        "A01",
+        "Gamma",
+        4,
+        15,
+        "Open",
+        "North",
+        "Web"
+      ],
+      [
+        "A02",
+        "Beta",
+        9,
+        8,
+        "Paid",
+        "East",
+        "Web"
+      ],
+      [
+        "A03",
+        "Alpha",
+        3,
+        26,
+        "Void",
+        "West",
+        "Shop"
+      ],
+      [
+        "A04",
+        "Gamma",
+        6,
+        21,
+        "Paid",
+        "North",
+        "Shop"
+      ],
+      [
+        "A05",
+        "Beta",
+        5,
+        10,
+        "Open",
+        "North",
+        "Web"
+      ],
+      [
+        "A06",
+        "Alpha",
+        8,
+        17,
+        "Paid",
+        "East",
+        "Shop"
+      ],
+      [
+        "A07",
+        "Gamma",
+        2,
+        33,
+        "Void",
+        "East",
+        "Web"
+      ],
+      [
+        "A08",
+        "Beta",
+        1,
+        19,
+        "Paid",
+        "West",
+        "Shop"
+      ]
+    ],
+    "goals": [
+      {
+        "cell": "H2",
+        "text": "For our North review, count open orders that came through Web. Put the count in H2."
+      },
+      {
+        "cell": "H3",
+        "text": "In H3, give the total value of non-Void North orders (Units times Price per order)."
+      },
+      {
+        "cell": "H4",
+        "text": "In H4, report the lowest Price on a Paid order in North."
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "dev-dynamic1",
+    "stratum": "dynamic",
+    "rows": [
+      [
+        "A01",
+        "Beta",
+        9,
+        32,
+        "Open",
+        "East",
+        "Shop"
+      ],
+      [
+        "A02",
+        "Gamma",
+        2,
+        12,
+        "Paid",
+        "West",
+        "Web"
+      ],
+      [
+        "A03",
+        "Alpha",
+        7,
+        11,
+        "Open",
+        "North",
+        "Web"
+      ],
+      [
+        "A04",
+        "Gamma",
+        4,
+        22,
+        "Void",
+        "East",
+        "Shop"
+      ],
+      [
+        "A05",
+        "Beta",
+        6,
+        8,
+        "Paid",
+        "North",
+        "Shop"
+      ],
+      [
+        "A06",
+        "Alpha",
+        1,
+        29,
+        "Paid",
+        "East",
+        "Web"
+      ],
+      [
+        "A07",
+        "Gamma",
+        5,
+        13,
+        "Open",
+        "West",
+        "Web"
+      ],
+      [
+        "A08",
+        "Beta",
+        3,
+        16,
+        "Paid",
+        "West",
+        "Shop"
+      ]
+    ],
+    "goals": [
+      {
+        "cell": "H2",
+        "text": "How many Paid orders came through Web? Place the count in H2."
+      },
+      {
+        "cell": "H3",
+        "text": "Put the maximum Units from Open orders in H3."
+      }
+    ],
+    "events": [
+      {
+        "kind": "goal",
+        "cell": "H3",
+        "text": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is."
+      },
+      {
+        "kind": "source",
+        "updates": [
+          {
+            "id": "A03",
+            "field": "Status",
+            "value": "Paid"
+          }
+        ]
+      }
+    ]
+  }
+]
