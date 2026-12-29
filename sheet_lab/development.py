@@ -17,7 +17,7 @@ def run(label):
     labs = {
         r["id"]: r
         for r in json.loads(
-            (ROOT / "proof/sheet-author/dev-labels.json").read_text(encoding="utf8")
+            (ROOT / "docs/sheet/author/dev-labels.json").read_text(encoding="utf8")
         )
     }
     t = time.perf_counter()

@@ -8,6 +8,8 @@
 
 **Lab 010, after v0.2:** independently authored JS Paint editor, 8 equal-visible-input pairs: one-step reactive 3/8 exact actual PNG vs independently authored compositional plan 8/8, all 37 editing macros pixel-exact. The plan is a visible-pixel search correctness ceiling, not an LLM score. The separately frozen actual 8B full-thinking comparison completed one pair: both modes failed with no actionable output; all six requests exhausted the original 4096-token budget, and the other pair was explicitly not run. [Real editor evidence and reproduction](editor_lab/README.md) · [actual model counterexample](editor_lab/model-result.md).
 
+**Lab 011, real open semantic goals:** independently authored Jspreadsheet tasks with the identical guarded visual/real formula executor: fast grammar 0/6 (safe abstentions), actual `deepseek-v4.1-flash-1214 max` always/selective 5/6 each, all 12 actual formula edits verified, no inappropriate input. The one missing-field question required clarification but both strong runs rejected. All six goals needed high-level interpretation; selective did not save calls or cost against always-high. [Actual results and reproducible evidence](sheet_lab/RESULTS.md).
+
 **只拍这一瞬。** 先告诉摄影师拍谁；红鸟穿过光带才按快门。半途改主意，旧动作票立即作废，新指令接管。相机只在这个页面里按，不会动你的系统鼠标。
 
 [![The real two-stage local GPU run, with four successful exposures and two decisions](docs/field-desk.png)](docs/demo-short.mp4)

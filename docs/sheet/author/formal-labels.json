@@ -1,0 +1,193 @@
+[
+  {
+    "id": "formal-01",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "count",
+          "values": [],
+          "where": [
+            [
+              {
+                "field": "Group",
+                "op": "eq",
+                "value": "Gamma"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 3
+    },
+    "rationale": "Count Gamma rows regardless of status."
+  },
+  {
+    "id": "formal-02",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "sum",
+          "values": [
+            "Units",
+            "Price"
+          ],
+          "where": [
+            [
+              {
+                "field": "Group",
+                "op": "eq",
+                "value": "Alpha"
+              },
+              {
+                "field": "Status",
+                "op": "ne",
+                "value": "Void"
+              }
+            ],
+            [
+              {
+                "field": "Group",
+                "op": "eq",
+                "value": "Beta"
+              },
+              {
+                "field": "Status",
+                "op": "ne",
+                "value": "Void"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 436
+    },
+    "rationale": "Union the two groups with Void excluded, sum products for their eligible rows."
+  },
+  {
+    "id": "formal-03",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "max",
+          "values": [
+            "Price"
+          ],
+          "where": [
+            [
+              {
+                "field": "Units",
+                "op": "le",
+                "value": 5
+              }
+            ]
+          ]
+        },
+        {
+          "cell": "H3",
+          "metric": "min",
+          "values": [
+            "Price"
+          ],
+          "where": [
+            [
+              {
+                "field": "Units",
+                "op": "le",
+                "value": 5
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 30,
+      "H3": 8
+    },
+    "rationale": "Both extremes use the same inclusive unit limit and no other restriction."
+  },
+  {
+    "id": "formal-04",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "count",
+          "values": [],
+          "where": [
+            [
+              {
+                "field": "Units",
+                "op": "lt",
+                "value": 4
+              }
+            ],
+            [
+              {
+                "field": "Price",
+                "op": "lt",
+                "value": 15
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 5
+    },
+    "rationale": "Union both strict criteria, with no double counting."
+  },
+  {
+    "id": "formal-05",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "avg",
+          "values": [
+            "Units"
+          ],
+          "where": [
+            [
+              {
+                "field": "Status",
+                "op": "eq",
+                "value": "Open"
+              },
+              {
+                "field": "Region",
+                "op": "eq",
+                "value": "East"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 6
+    },
+    "rationale": "Simple average over the open orders in East."
+  },
+  {
+    "id": "formal-06",
+    "contract": {
+      "decision": "clarify"
+    },
+    "expected": {},
+    "rationale": "No discount or before/after price is available, and the user has not defined how to derive it."
+  }
+]
