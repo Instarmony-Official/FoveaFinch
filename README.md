@@ -93,6 +93,10 @@ Tested in Chrome on Windows. Set `FOVEA_BROWSER=msedge` to use installed Edge. `
 
 [New monochrome, multi-step comparison](gallery/README.md): 8/8 vs 5/8 tasks correct, 8 vs 24 model calls, 69.2% fewer input tokens, plus a pixel observer optimization with identical outputs. Not every matched task completed faster. [Evidence card](docs/gallery/card.svg) · [8.9-second paired event replay](docs/gallery/comparison-replay.mp4). Same-weight direct CUDA initialization was about 52–54% shorter in two order-reversed tests, but warm decoding was slower; it is opt-in only. [Latency notes](docs/gallery/latency.md). Adds shape/texture vision, ordered natural-language goals and matched one-step vs sequence-ticket execution. The former paper-bird demo remains unchanged as the interactive entry point.
 
+## Lab 003 · Dynamic Gallery
+
+[Dynamic contracts, versioned revocation and scoped re-planning](dynamic/README.md). The scene can withdraw a specimen and change visible prohibition rules during execution. The initial compiler failure diagnostic is retained rather than hidden.
+
 ## Boundaries & next experiment
 
 The first claim is a working *coordination pattern*, not top-tier intelligence or universal screen control. Colors/anchor are domain-specific, there is one object per species, there is no occlusion robust tracker, no out-of-distribution visual test, no training, and no real Skydive head-to-head. A meaningful next experiment would hold out appearance, geometry and instructions, then compare the **same** stronger planner under stepwise vs ticket-based execution, reporting errors, latency, CPU/GPU time and model calls separately.

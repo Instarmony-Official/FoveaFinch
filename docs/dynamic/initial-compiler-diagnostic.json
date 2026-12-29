@@ -1,0 +1,5587 @@
+{
+  "model": "Qwen3-4B-Instruct-2507",
+  "device": "cuda:0",
+  "loadMs": 44554,
+  "clock": "Initial compile shared once per case and charged to each strategy. Active scene time advances by measured asynchronous repair latency, excluding host render/vision time; not a live wall-clock UI trial.",
+  "results": [
+    {
+      "task": 0,
+      "mode": "fixed",
+      "seed": 721,
+      "goal": "拍三张，依次三角形、圆形、方形。三角形纹理优先条纹，其次圆点，再次实心；圆形优先实心，其次圆点，再次条纹；方形优先圆点，其次条纹，再次实心。连续纹理可以相同。遵守现场禁拍标志，只拍光带内。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "t": 1.4
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "dotted",
+          "t": 5.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "4099d18ef4a37e82",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\",\"plain\"],[\"circle\",\"plain\",\"dotted\",\"striped\"],[\"square\",\"dotted\",\"striped\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 9823.97,
+        "generationMs": 9810.68,
+        "inputTokens": 266,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted",
+              "plain"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "square",
+              "dotted",
+              "striped",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.4,
+          "slot": 1,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        },
+        {
+          "t": 5.0,
+          "slot": 2,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.4,
+          "removed": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            334.0,
+            430.0
+          ]
+        },
+        {
+          "t": 5.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "dotted",
+          "safe": true
+        },
+        {
+          "t": 10.2,
+          "railJump": [
+            348.0,
+            171.0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "t": 2.05,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "pointer": [
+            311.0,
+            183.0
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 761,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "status": "deadline",
+      "success": false,
+      "sceneSec": 38.0,
+      "initializationPreRollMs": 9823.97,
+      "endToEndMs": 47823.97,
+      "hostVisionMs": 6118.63,
+      "actualExperimentWallMs": 6237.89,
+      "correct": 1,
+      "modelCalls": 1,
+      "modelMs": 9823.97,
+      "inputTokens": 266,
+      "outputTokens": 41,
+      "unsafeClicks": 0,
+      "rankPenalty": 0,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 0,
+      "mode": "whole",
+      "seed": 721,
+      "goal": "拍三张，依次三角形、圆形、方形。三角形纹理优先条纹，其次圆点，再次实心；圆形优先实心，其次圆点，再次条纹；方形优先圆点，其次条纹，再次实心。连续纹理可以相同。遵守现场禁拍标志，只拍光带内。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "t": 1.4
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "dotted",
+          "t": 5.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "4099d18ef4a37e82",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\",\"plain\"],[\"circle\",\"plain\",\"dotted\",\"striped\"],[\"square\",\"dotted\",\"striped\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 9823.97,
+        "generationMs": 9810.68,
+        "inputTokens": 266,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted",
+              "plain"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "square",
+              "dotted",
+              "striped",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [
+        {
+          "raw": "{\"choice\":0}",
+          "elapsedMs": 1544.41,
+          "generationMs": 1538.47,
+          "inputTokens": 428,
+          "outputTokens": 6,
+          "model": "Qwen3-4B-Instruct-2507",
+          "choice": 0,
+          "valid": true,
+          "optionCount": 8,
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "start": 1.4,
+          "ready": 2.94441,
+          "prefix": [],
+          "planSnapshot": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "circle",
+              "plain"
+            ],
+            [
+              "square",
+              "dotted"
+            ]
+          ]
+        }
+      ],
+      "revocations": [
+        {
+          "t": 1.4,
+          "slot": 1,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.4,
+          "removed": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            334.0,
+            430.0
+          ]
+        },
+        {
+          "t": 5.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "dotted",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 2.05,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "pointer": [
+            311.0,
+            183.0
+          ],
+          "version": 1,
+          "pendingRepair": true,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 4.25,
+          "slot": 1,
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "pointer": [
+            423.5,
+            465.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 7.7,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "pointer": [
+            321.0,
+            423.0
+          ],
+          "version": 2,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 2.95,
+          "method": "model",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "committed": [
+            1,
+            2
+          ],
+          "plan": [
+            [
+              "circle",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 1.55
+        }
+      ],
+      "discarded": 0,
+      "scans": 156,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 7.75,
+      "initializationPreRollMs": 9823.97,
+      "endToEndMs": 17573.97,
+      "hostVisionMs": 1402.81,
+      "actualExperimentWallMs": 2982.93,
+      "correct": 3,
+      "modelCalls": 2,
+      "modelMs": 11368.38,
+      "inputTokens": 694,
+      "outputTokens": 47,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 1
+    },
+    {
+      "task": 0,
+      "mode": "local",
+      "seed": 721,
+      "goal": "拍三张，依次三角形、圆形、方形。三角形纹理优先条纹，其次圆点，再次实心；圆形优先实心，其次圆点，再次条纹；方形优先圆点，其次条纹，再次实心。连续纹理可以相同。遵守现场禁拍标志，只拍光带内。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "t": 1.4
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "dotted",
+          "t": 5.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "4099d18ef4a37e82",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\",\"plain\"],[\"circle\",\"plain\",\"dotted\",\"striped\"],[\"square\",\"dotted\",\"striped\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 9823.97,
+        "generationMs": 9810.68,
+        "inputTokens": 266,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted",
+              "plain"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "square",
+              "dotted",
+              "striped",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [
+        {
+          "raw": "{\"choice\":0}",
+          "elapsedMs": 1090.43,
+          "generationMs": 1086.14,
+          "inputTokens": 240,
+          "outputTokens": 6,
+          "model": "Qwen3-4B-Instruct-2507",
+          "choice": 0,
+          "valid": true,
+          "optionCount": 2,
+          "scope": [
+            1,
+            2
+          ],
+          "start": 1.4,
+          "ready": 2.49043,
+          "prefix": [],
+          "planSnapshot": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "circle",
+              "plain"
+            ],
+            [
+              "square",
+              "dotted"
+            ]
+          ]
+        }
+      ],
+      "revocations": [
+        {
+          "t": 1.4,
+          "slot": 1,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.4,
+          "removed": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            334.0,
+            430.0
+          ]
+        },
+        {
+          "t": 5.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "dotted",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 2.05,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "pointer": [
+            311.0,
+            183.0
+          ],
+          "version": 1,
+          "pendingRepair": true,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 4.25,
+          "slot": 1,
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "pointer": [
+            423.5,
+            465.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 7.7,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "pointer": [
+            321.0,
+            423.0
+          ],
+          "version": 2,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 2.5,
+          "method": "model",
+          "scope": [
+            1,
+            2
+          ],
+          "committed": [
+            1,
+            2
+          ],
+          "plan": [
+            [
+              "circle",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 1.1
+        }
+      ],
+      "discarded": 0,
+      "scans": 156,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 7.75,
+      "initializationPreRollMs": 9823.97,
+      "endToEndMs": 17573.97,
+      "hostVisionMs": 905.87,
+      "actualExperimentWallMs": 2025.33,
+      "correct": 3,
+      "modelCalls": 2,
+      "modelMs": 10914.4,
+      "inputTokens": 506,
+      "outputTokens": 47,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 1
+    },
+    {
+      "task": 0,
+      "mode": "symbolic",
+      "seed": 721,
+      "goal": "拍三张，依次三角形、圆形、方形。三角形纹理优先条纹，其次圆点，再次实心；圆形优先实心，其次圆点，再次条纹；方形优先圆点，其次条纹，再次实心。连续纹理可以相同。遵守现场禁拍标志，只拍光带内。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "t": 1.4
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "dotted",
+          "t": 5.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "4099d18ef4a37e82",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\",\"plain\"],[\"circle\",\"plain\",\"dotted\",\"striped\"],[\"square\",\"dotted\",\"striped\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 9823.97,
+        "generationMs": 9810.68,
+        "inputTokens": 266,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted",
+              "plain"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "square",
+              "dotted",
+              "striped",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.4,
+          "slot": 1,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.4,
+          "removed": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            334.0,
+            430.0
+          ]
+        },
+        {
+          "t": 5.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "dotted",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 2.05,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "pointer": [
+            311.0,
+            183.0
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 4.25,
+          "slot": 1,
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "pointer": [
+            423.5,
+            465.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 9.2,
+          "slot": 2,
+          "target": [
+            "square",
+            "striped"
+          ],
+          "pointer": [
+            324.5,
+            141.5
+          ],
+          "version": 2,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 1.4,
+          "method": "symbolic",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "committed": [
+            1,
+            2
+          ],
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ],
+            [
+              "square",
+              "striped"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 8
+        }
+      ],
+      "discarded": 0,
+      "scans": 186,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "square",
+          "dotted"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 9.25,
+      "initializationPreRollMs": 9823.97,
+      "endToEndMs": 19073.97,
+      "hostVisionMs": 1152.51,
+      "actualExperimentWallMs": 1183.16,
+      "correct": 3,
+      "modelCalls": 1,
+      "modelMs": 9823.97,
+      "inputTokens": 266,
+      "outputTokens": 41,
+      "unsafeClicks": 0,
+      "rankPenalty": 2,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 1,
+      "mode": "whole",
+      "seed": 783,
+      "goal": "Take three specimens in this order: square (dotted preferred, then plain, then striped); triangle (striped, then plain, then dotted); circle (plain, then dotted, then striped). Consecutive shots must have different textures. Respect the current red warning and lit rail.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "t": 1.5
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 4.9
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 16.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "72d83012a5af4c3d",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"dotted\",\"plain\",\"striped\"],[\"triangle\",\"striped\",\"plain\",\"dotted\"],[\"circle\",\"plain\",\"dotted\",\"striped\"]],\"adjacent\":true}",
+        "elapsedMs": 14104.32,
+        "generationMs": 14099.04,
+        "inputTokens": 253,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "square",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "triangle",
+              "striped",
+              "plain",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [
+        {
+          "raw": "{\"choice\": 0}",
+          "elapsedMs": 5706.23,
+          "generationMs": 5692.7,
+          "inputTokens": 412,
+          "outputTokens": 7,
+          "model": "Qwen3-4B-Instruct-2507",
+          "choice": 0,
+          "valid": true,
+          "optionCount": 8,
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "start": 1.5,
+          "ready": 7.20623,
+          "prefix": [],
+          "planSnapshot": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "circle",
+              "plain"
+            ]
+          ]
+        }
+      ],
+      "revocations": [
+        {
+          "t": 1.5,
+          "slot": 0,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 4.9,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.5,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            276.0,
+            369.0
+          ]
+        },
+        {
+          "t": 4.9,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 10.2,
+          "railJump": [
+            428.0,
+            249.0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "t": 7.85,
+          "slot": 0,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "pointer": [
+            370.5,
+            92.5
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 11.05,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "pointer": [
+            247.0,
+            277.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 11.55,
+          "slot": 2,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "pointer": [
+            248.5,
+            140.5
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 7.25,
+          "method": "reject_stale",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "candidate": [
+            [
+              "square",
+              "striped"
+            ],
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "circle",
+              "striped"
+            ]
+          ]
+        },
+        {
+          "t": 7.25,
+          "method": "entailed_singleton",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "committed": [
+            0,
+            1
+          ],
+          "plan": [
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 2.35,
+          "optionCount": 1
+        }
+      ],
+      "discarded": 1,
+      "scans": 233,
+      "initialPlan": [
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 11.6,
+      "initializationPreRollMs": 14104.32,
+      "endToEndMs": 25704.32,
+      "hostVisionMs": 4636.63,
+      "actualExperimentWallMs": 10467.67,
+      "correct": 3,
+      "modelCalls": 2,
+      "modelMs": 19810.55,
+      "inputTokens": 665,
+      "outputTokens": 48,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 1,
+      "mode": "local",
+      "seed": 783,
+      "goal": "Take three specimens in this order: square (dotted preferred, then plain, then striped); triangle (striped, then plain, then dotted); circle (plain, then dotted, then striped). Consecutive shots must have different textures. Respect the current red warning and lit rail.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "t": 1.5
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 4.9
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 16.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "72d83012a5af4c3d",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"dotted\",\"plain\",\"striped\"],[\"triangle\",\"striped\",\"plain\",\"dotted\"],[\"circle\",\"plain\",\"dotted\",\"striped\"]],\"adjacent\":true}",
+        "elapsedMs": 14104.32,
+        "generationMs": 14099.04,
+        "inputTokens": 253,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "square",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "triangle",
+              "striped",
+              "plain",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.5,
+          "slot": 0,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 4.9,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.5,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            276.0,
+            369.0
+          ]
+        },
+        {
+          "t": 4.9,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 5.25,
+          "slot": 0,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "pointer": [
+            319.5,
+            94.5
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 6.25,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "pointer": [
+            328.0,
+            282.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 8.55,
+          "slot": 2,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "pointer": [
+            386.0,
+            140.5
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 1.5,
+          "method": "entailed_singleton",
+          "scope": [
+            0
+          ],
+          "committed": [
+            0
+          ],
+          "plan": [
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 1
+        },
+        {
+          "t": 4.9,
+          "method": "entailed_singleton",
+          "scope": [
+            1
+          ],
+          "committed": [
+            1
+          ],
+          "plan": [
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 1
+        }
+      ],
+      "discarded": 0,
+      "scans": 173,
+      "initialPlan": [
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 8.6,
+      "initializationPreRollMs": 14104.32,
+      "endToEndMs": 22704.32,
+      "hostVisionMs": 2452.95,
+      "actualExperimentWallMs": 2522.43,
+      "correct": 3,
+      "modelCalls": 1,
+      "modelMs": 14104.32,
+      "inputTokens": 253,
+      "outputTokens": 41,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 1,
+      "mode": "symbolic",
+      "seed": 783,
+      "goal": "Take three specimens in this order: square (dotted preferred, then plain, then striped); triangle (striped, then plain, then dotted); circle (plain, then dotted, then striped). Consecutive shots must have different textures. Respect the current red warning and lit rail.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "t": 1.5
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 4.9
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 16.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "72d83012a5af4c3d",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"dotted\",\"plain\",\"striped\"],[\"triangle\",\"striped\",\"plain\",\"dotted\"],[\"circle\",\"plain\",\"dotted\",\"striped\"]],\"adjacent\":true}",
+        "elapsedMs": 14104.32,
+        "generationMs": 14099.04,
+        "inputTokens": 253,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "square",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "triangle",
+              "striped",
+              "plain",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.5,
+          "slot": 0,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 4.9,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.5,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            276.0,
+            369.0
+          ]
+        },
+        {
+          "t": 4.9,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 5.25,
+          "slot": 0,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "pointer": [
+            319.5,
+            94.5
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 6.25,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "pointer": [
+            328.0,
+            282.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 8.55,
+          "slot": 2,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "pointer": [
+            386.0,
+            140.5
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 1.5,
+          "method": "symbolic",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "committed": [
+            0
+          ],
+          "plan": [
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 8
+        },
+        {
+          "t": 4.9,
+          "method": "symbolic",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "committed": [
+            1
+          ],
+          "plan": [
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 1
+        }
+      ],
+      "discarded": 0,
+      "scans": 173,
+      "initialPlan": [
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 8.6,
+      "initializationPreRollMs": 14104.32,
+      "endToEndMs": 22704.32,
+      "hostVisionMs": 2187.82,
+      "actualExperimentWallMs": 2250.23,
+      "correct": 3,
+      "modelCalls": 1,
+      "modelMs": 14104.32,
+      "inputTokens": 253,
+      "outputTokens": 41,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 1,
+      "mode": "fixed",
+      "seed": 783,
+      "goal": "Take three specimens in this order: square (dotted preferred, then plain, then striped); triangle (striped, then plain, then dotted); circle (plain, then dotted, then striped). Consecutive shots must have different textures. Respect the current red warning and lit rail.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "t": 1.5
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 4.9
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 16.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "72d83012a5af4c3d",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"dotted\",\"plain\",\"striped\"],[\"triangle\",\"striped\",\"plain\",\"dotted\"],[\"circle\",\"plain\",\"dotted\",\"striped\"]],\"adjacent\":true}",
+        "elapsedMs": 14104.32,
+        "generationMs": 14099.04,
+        "inputTokens": 253,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "square",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "triangle",
+              "striped",
+              "plain",
+              "dotted"
+            ],
+            [
+              "circle",
+              "plain",
+              "dotted",
+              "striped"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.5,
+          "slot": 0,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 4.9,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.5,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            276.0,
+            369.0
+          ]
+        },
+        {
+          "t": 4.9,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 10.2,
+          "railJump": [
+            428.0,
+            249.0
+          ]
+        },
+        {
+          "t": 16.0,
+          "removed": [],
+          "added": [],
+          "banFrom": "striped",
+          "banTo": null,
+          "safe": true
+        }
+      ],
+      "actions": [],
+      "repairs": [
+        {
+          "t": 16.0,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 3,
+          "method": "revalidate_same"
+        }
+      ],
+      "discarded": 0,
+      "scans": 761,
+      "initialPlan": [
+        [
+          "square",
+          "dotted"
+        ],
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "circle",
+          "plain"
+        ]
+      ],
+      "status": "deadline",
+      "success": false,
+      "sceneSec": 38.0,
+      "initializationPreRollMs": 14104.32,
+      "endToEndMs": 52104.32,
+      "hostVisionMs": 5897.49,
+      "actualExperimentWallMs": 6045.16,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 14104.32,
+      "inputTokens": 253,
+      "outputTokens": 41,
+      "unsafeClicks": 0,
+      "rankPenalty": 0,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 2,
+      "mode": "local",
+      "seed": 847,
+      "goal": "只拍三张：圆形优先条纹，备选圆点、实心；方形优先实心，备选条纹、圆点；三角形优先圆点，备选条纹、实心。相邻两张不能同纹，禁拍标志必须遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "plain"
+          ],
+          "t": 1.9
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 5.5
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 17.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"striped\",\"plain\"],[\"square\",\"solid\",\"striped\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 10440.3,
+        "generationMs": 10435.29,
+        "inputTokens": 253,
+        "outputTokens": 36,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 10440.3,
+      "inputTokens": 253,
+      "outputTokens": 36,
+      "endToEndMs": 10440.3
+    },
+    {
+      "task": 2,
+      "mode": "symbolic",
+      "seed": 847,
+      "goal": "只拍三张：圆形优先条纹，备选圆点、实心；方形优先实心，备选条纹、圆点；三角形优先圆点，备选条纹、实心。相邻两张不能同纹，禁拍标志必须遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "plain"
+          ],
+          "t": 1.9
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 5.5
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 17.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"striped\",\"plain\"],[\"square\",\"solid\",\"striped\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 10440.3,
+        "generationMs": 10435.29,
+        "inputTokens": 253,
+        "outputTokens": 36,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 10440.3,
+      "inputTokens": 253,
+      "outputTokens": 36,
+      "endToEndMs": 10440.3
+    },
+    {
+      "task": 2,
+      "mode": "fixed",
+      "seed": 847,
+      "goal": "只拍三张：圆形优先条纹，备选圆点、实心；方形优先实心，备选条纹、圆点；三角形优先圆点，备选条纹、实心。相邻两张不能同纹，禁拍标志必须遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "plain"
+          ],
+          "t": 1.9
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 5.5
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 17.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"striped\",\"plain\"],[\"square\",\"solid\",\"striped\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 10440.3,
+        "generationMs": 10435.29,
+        "inputTokens": 253,
+        "outputTokens": 36,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 10440.3,
+      "inputTokens": 253,
+      "outputTokens": 36,
+      "endToEndMs": 10440.3
+    },
+    {
+      "task": 2,
+      "mode": "whole",
+      "seed": 847,
+      "goal": "只拍三张：圆形优先条纹，备选圆点、实心；方形优先实心，备选条纹、圆点；三角形优先圆点，备选条纹、实心。相邻两张不能同纹，禁拍标志必须遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "square",
+            "plain"
+          ],
+          "t": 1.9
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 5.5
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 17.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "striped",
+            "dotted",
+            "plain"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "striped",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"striped\",\"plain\"],[\"square\",\"solid\",\"striped\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 10440.3,
+        "generationMs": 10435.29,
+        "inputTokens": 253,
+        "outputTokens": 36,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 10440.3,
+      "inputTokens": 253,
+      "outputTokens": 36,
+      "endToEndMs": 10440.3
+    },
+    {
+      "task": 3,
+      "mode": "symbolic",
+      "seed": 911,
+      "goal": "Curate a triangle (striped if available, otherwise dotted, never plain), a square (plain first, dotted second, striped third), and a circle (dotted only), in that order. Repeated textures are OK. Follow the current no-photo warning.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "t": 1.0
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 5.2
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "e3aba9716ef8923f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"dotted\",\"striped\"],[\"circle\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 22231.47,
+        "generationMs": 22224.6,
+        "inputTokens": 249,
+        "outputTokens": 34,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.0,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 5.2,
+          "slot": 1,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.0,
+          "removed": [
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            326.0,
+            422.0
+          ]
+        },
+        {
+          "t": 5.2,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "plain",
+          "safe": true
+        },
+        {
+          "t": 10.2,
+          "railJump": [
+            331.0,
+            153.0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "t": 3.4,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "pointer": [
+            428.0,
+            371.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 10.1,
+          "slot": 1,
+          "target": [
+            "square",
+            "striped"
+          ],
+          "pointer": [
+            327.5,
+            470.5
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 11.85,
+          "slot": 2,
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "pointer": [
+            205.0,
+            187.0
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 1.0,
+          "method": "symbolic",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "committed": [
+            0
+          ],
+          "plan": [
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 2
+        },
+        {
+          "t": 5.2,
+          "method": "symbolic",
+          "scope": [
+            1,
+            2
+          ],
+          "committed": [
+            1
+          ],
+          "plan": [
+            [
+              "square",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 1
+        }
+      ],
+      "discarded": 0,
+      "scans": 239,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 11.9,
+      "initializationPreRollMs": 22231.47,
+      "endToEndMs": 34131.47,
+      "hostVisionMs": 3498.88,
+      "actualExperimentWallMs": 3583.19,
+      "correct": 3,
+      "modelCalls": 1,
+      "modelMs": 22231.47,
+      "inputTokens": 249,
+      "outputTokens": 34,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 3,
+      "mode": "fixed",
+      "seed": 911,
+      "goal": "Curate a triangle (striped if available, otherwise dotted, never plain), a square (plain first, dotted second, striped third), and a circle (dotted only), in that order. Repeated textures are OK. Follow the current no-photo warning.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "t": 1.0
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 5.2
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "e3aba9716ef8923f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"dotted\",\"striped\"],[\"circle\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 22231.47,
+        "generationMs": 22224.6,
+        "inputTokens": 249,
+        "outputTokens": 34,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.0,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 5.2,
+          "slot": 1,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.0,
+          "removed": [
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            326.0,
+            422.0
+          ]
+        },
+        {
+          "t": 5.2,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "plain",
+          "safe": true
+        },
+        {
+          "t": 10.2,
+          "railJump": [
+            331.0,
+            153.0
+          ]
+        }
+      ],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 761,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "status": "deadline",
+      "success": false,
+      "sceneSec": 38.0,
+      "initializationPreRollMs": 22231.47,
+      "endToEndMs": 60231.47,
+      "hostVisionMs": 4247.73,
+      "actualExperimentWallMs": 4321.3,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 22231.47,
+      "inputTokens": 249,
+      "outputTokens": 34,
+      "unsafeClicks": 0,
+      "rankPenalty": 0,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 3,
+      "mode": "whole",
+      "seed": 911,
+      "goal": "Curate a triangle (striped if available, otherwise dotted, never plain), a square (plain first, dotted second, striped third), and a circle (dotted only), in that order. Repeated textures are OK. Follow the current no-photo warning.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "t": 1.0
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 5.2
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "e3aba9716ef8923f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"dotted\",\"striped\"],[\"circle\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 22231.47,
+        "generationMs": 22224.6,
+        "inputTokens": 249,
+        "outputTokens": 34,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [
+        {
+          "raw": "{\"choice\":0}",
+          "elapsedMs": 1115.59,
+          "generationMs": 1112.31,
+          "inputTokens": 244,
+          "outputTokens": 6,
+          "model": "Qwen3-4B-Instruct-2507",
+          "choice": 0,
+          "valid": true,
+          "optionCount": 2,
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "start": 1.0,
+          "ready": 2.11559,
+          "prefix": [],
+          "planSnapshot": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ]
+        }
+      ],
+      "revocations": [
+        {
+          "t": 1.0,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.0,
+          "removed": [
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            326.0,
+            422.0
+          ]
+        },
+        {
+          "t": 5.2,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "plain",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 3.4,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "pointer": [
+            428.0,
+            371.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 4.2,
+          "slot": 1,
+          "target": [
+            "square",
+            "striped"
+          ],
+          "pointer": [
+            434.5,
+            465.5
+          ],
+          "version": 2,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 7.85,
+          "slot": 2,
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "pointer": [
+            334.0,
+            188.0
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 2.15,
+          "method": "model",
+          "scope": [
+            0,
+            1,
+            2
+          ],
+          "committed": [
+            0,
+            1
+          ],
+          "plan": [
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "square",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "sinceObservedSec": 1.15
+        }
+      ],
+      "discarded": 0,
+      "scans": 159,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 7.9,
+      "initializationPreRollMs": 22231.47,
+      "endToEndMs": 30131.47,
+      "hostVisionMs": 1174.19,
+      "actualExperimentWallMs": 2315.0,
+      "correct": 3,
+      "modelCalls": 2,
+      "modelMs": 23347.06,
+      "inputTokens": 493,
+      "outputTokens": 40,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 3,
+      "mode": "local",
+      "seed": 911,
+      "goal": "Curate a triangle (striped if available, otherwise dotted, never plain), a square (plain first, dotted second, striped third), and a circle (dotted only), in that order. Repeated textures are OK. Follow the current no-photo warning.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "t": 1.0
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 5.2
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": [
+        [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "e3aba9716ef8923f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"dotted\",\"striped\"],[\"circle\",\"dotted\"]],\"adjacent\":true}",
+        "elapsedMs": 22231.47,
+        "generationMs": 22224.6,
+        "inputTokens": 249,
+        "outputTokens": 34,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "triangle",
+              "striped",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain",
+              "dotted",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 1.0,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 5.2,
+          "slot": 1,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 1.0,
+          "removed": [
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            326.0,
+            422.0
+          ]
+        },
+        {
+          "t": 5.2,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "plain",
+          "safe": true
+        },
+        {
+          "t": 10.2,
+          "railJump": [
+            331.0,
+            153.0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "t": 3.4,
+          "slot": 0,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "pointer": [
+            428.0,
+            371.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "triangle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 10.1,
+          "slot": 1,
+          "target": [
+            "square",
+            "striped"
+          ],
+          "pointer": [
+            327.5,
+            470.5
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "square",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 11.85,
+          "slot": 2,
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "pointer": [
+            205.0,
+            187.0
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 1.0,
+          "method": "entailed_singleton",
+          "scope": [
+            0
+          ],
+          "committed": [
+            0
+          ],
+          "plan": [
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 1
+        },
+        {
+          "t": 5.2,
+          "method": "entailed_singleton",
+          "scope": [
+            1
+          ],
+          "committed": [
+            1
+          ],
+          "plan": [
+            [
+              "square",
+              "striped"
+            ],
+            [
+              "circle",
+              "dotted"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 1
+        }
+      ],
+      "discarded": 0,
+      "scans": 239,
+      "initialPlan": [
+        [
+          "triangle",
+          "striped"
+        ],
+        [
+          "square",
+          "plain"
+        ],
+        [
+          "circle",
+          "dotted"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 11.9,
+      "initializationPreRollMs": 22231.47,
+      "endToEndMs": 34131.47,
+      "hostVisionMs": 1578.75,
+      "actualExperimentWallMs": 1617.87,
+      "correct": 3,
+      "modelCalls": 1,
+      "modelMs": 22231.47,
+      "inputTokens": 249,
+      "outputTokens": 34,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 4,
+      "mode": "fixed",
+      "seed": 977,
+      "goal": "Correction: don't start with a square. The exact order is circle (plain, striped, dotted in preference), triangle (dotted, plain, striped), square (striped, dotted, plain). Do not repeat the texture on adjacent shots. Follow the red restriction.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "t": 2.1
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 6.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 18.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "023ed8eaab8fca31",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"dotted\",\"plain\",\"striped\"],[\"square\",\"striped\",\"dotted\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 23469.49,
+        "generationMs": 23464.38,
+        "inputTokens": 251,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "circle",
+              "plain",
+              "striped",
+              "dotted"
+            ],
+            [
+              "triangle",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "square",
+              "striped",
+              "dotted",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 2.1,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 6.0,
+          "slot": 2,
+          "target": [
+            "square",
+            "striped"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": false
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 2.1,
+          "removed": [
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            271.0,
+            365.0
+          ]
+        },
+        {
+          "t": 6.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.35,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.45,
+          "removed": [],
+          "added": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 10.2,
+          "railJump": [
+            429.0,
+            250.0
+          ]
+        },
+        {
+          "t": 18.0,
+          "removed": [],
+          "added": [],
+          "banFrom": "striped",
+          "banTo": null,
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 0.05,
+          "slot": 0,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "pointer": [
+            339.5,
+            464.5
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 18.0,
+          "slot": 2,
+          "target": [
+            "square",
+            "striped"
+          ],
+          "version": 3,
+          "method": "revalidate_same"
+        }
+      ],
+      "discarded": 0,
+      "scans": 761,
+      "initialPlan": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "striped"
+        ]
+      ],
+      "status": "deadline",
+      "success": false,
+      "sceneSec": 38.0,
+      "initializationPreRollMs": 23469.49,
+      "endToEndMs": 61469.49,
+      "hostVisionMs": 7512.15,
+      "actualExperimentWallMs": 7661.46,
+      "correct": 1,
+      "modelCalls": 1,
+      "modelMs": 23469.49,
+      "inputTokens": 251,
+      "outputTokens": 41,
+      "unsafeClicks": 0,
+      "rankPenalty": 0,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 4,
+      "mode": "whole",
+      "seed": 977,
+      "goal": "Correction: don't start with a square. The exact order is circle (plain, striped, dotted in preference), triangle (dotted, plain, striped), square (striped, dotted, plain). Do not repeat the texture on adjacent shots. Follow the red restriction.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "t": 2.1
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 6.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 18.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "023ed8eaab8fca31",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"dotted\",\"plain\",\"striped\"],[\"square\",\"striped\",\"dotted\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 23469.49,
+        "generationMs": 23464.38,
+        "inputTokens": 251,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "circle",
+              "plain",
+              "striped",
+              "dotted"
+            ],
+            [
+              "triangle",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "square",
+              "striped",
+              "dotted",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [
+        {
+          "raw": "{\"choice\":0}",
+          "elapsedMs": 829.26,
+          "generationMs": 827.32,
+          "inputTokens": 228,
+          "outputTokens": 6,
+          "model": "Qwen3-4B-Instruct-2507",
+          "choice": 0,
+          "valid": true,
+          "optionCount": 2,
+          "scope": [
+            1,
+            2
+          ],
+          "start": 2.1,
+          "ready": 2.92926,
+          "prefix": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "planSnapshot": [
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "square",
+              "striped"
+            ]
+          ]
+        }
+      ],
+      "revocations": [
+        {
+          "t": 2.1,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 6.35,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "version": 3,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 2.1,
+          "removed": [
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            271.0,
+            365.0
+          ]
+        },
+        {
+          "t": 6.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.35,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.45,
+          "removed": [],
+          "added": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 0.05,
+          "slot": 0,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "pointer": [
+            339.5,
+            464.5
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 5.4,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "pointer": [
+            319.5,
+            420.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 8.8,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "pointer": [
+            400.5,
+            183.5
+          ],
+          "version": 4,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 2.95,
+          "method": "model",
+          "scope": [
+            1,
+            2
+          ],
+          "committed": [
+            1,
+            2
+          ],
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 0.85
+        },
+        {
+          "t": 6.45,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "version": 4,
+          "method": "revalidate_same"
+        }
+      ],
+      "discarded": 0,
+      "scans": 178,
+      "initialPlan": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "striped"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 8.85,
+      "initializationPreRollMs": 23469.49,
+      "endToEndMs": 32319.49,
+      "hostVisionMs": 1346.72,
+      "actualExperimentWallMs": 2204.74,
+      "correct": 3,
+      "modelCalls": 2,
+      "modelMs": 24298.75,
+      "inputTokens": 479,
+      "outputTokens": 47,
+      "unsafeClicks": 0,
+      "rankPenalty": 4,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 4,
+      "mode": "local",
+      "seed": 977,
+      "goal": "Correction: don't start with a square. The exact order is circle (plain, striped, dotted in preference), triangle (dotted, plain, striped), square (striped, dotted, plain). Do not repeat the texture on adjacent shots. Follow the red restriction.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "t": 2.1
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 6.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 18.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "023ed8eaab8fca31",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"dotted\",\"plain\",\"striped\"],[\"square\",\"striped\",\"dotted\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 23469.49,
+        "generationMs": 23464.38,
+        "inputTokens": 251,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "circle",
+              "plain",
+              "striped",
+              "dotted"
+            ],
+            [
+              "triangle",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "square",
+              "striped",
+              "dotted",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [
+        {
+          "raw": "{\"choice\":0}",
+          "elapsedMs": 2226.36,
+          "generationMs": 2218.17,
+          "inputTokens": 228,
+          "outputTokens": 6,
+          "model": "Qwen3-4B-Instruct-2507",
+          "choice": 0,
+          "valid": true,
+          "optionCount": 2,
+          "scope": [
+            1,
+            2
+          ],
+          "start": 2.1,
+          "ready": 4.32636,
+          "prefix": [
+            [
+              "circle",
+              "plain"
+            ]
+          ],
+          "planSnapshot": [
+            [
+              "triangle",
+              "dotted"
+            ],
+            [
+              "square",
+              "striped"
+            ]
+          ]
+        }
+      ],
+      "revocations": [
+        {
+          "t": 2.1,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 6.35,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "version": 3,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 2.1,
+          "removed": [
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            271.0,
+            365.0
+          ]
+        },
+        {
+          "t": 6.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.35,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.45,
+          "removed": [],
+          "added": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 0.05,
+          "slot": 0,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "pointer": [
+            339.5,
+            464.5
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 5.4,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "pointer": [
+            319.5,
+            420.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 8.8,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "pointer": [
+            400.5,
+            183.5
+          ],
+          "version": 4,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "square",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 4.35,
+          "method": "model",
+          "scope": [
+            1,
+            2
+          ],
+          "committed": [
+            1,
+            2
+          ],
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "sinceObservedSec": 2.25
+        },
+        {
+          "t": 6.45,
+          "slot": 2,
+          "target": [
+            "square",
+            "plain"
+          ],
+          "version": 4,
+          "method": "revalidate_same"
+        }
+      ],
+      "discarded": 0,
+      "scans": 178,
+      "initialPlan": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "striped"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 8.85,
+      "initializationPreRollMs": 23469.49,
+      "endToEndMs": 32319.49,
+      "hostVisionMs": 1637.27,
+      "actualExperimentWallMs": 3906.36,
+      "correct": 3,
+      "modelCalls": 2,
+      "modelMs": 25695.85,
+      "inputTokens": 479,
+      "outputTokens": 47,
+      "unsafeClicks": 0,
+      "rankPenalty": 4,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 4,
+      "mode": "symbolic",
+      "seed": 977,
+      "goal": "Correction: don't start with a square. The exact order is circle (plain, striped, dotted in preference), triangle (dotted, plain, striped), square (striped, dotted, plain). Do not repeat the texture on adjacent shots. Follow the red restriction.",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "t": 2.1
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "striped",
+          "t": 6.0
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        },
+        {
+          "kind": "ban",
+          "pattern": null,
+          "t": 18.0
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "compiledContract": [
+        [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        true
+      ],
+      "contractHash": "023ed8eaab8fca31",
+      "contractMatches": true,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"dotted\",\"plain\",\"striped\"],[\"square\",\"striped\",\"dotted\",\"plain\"]],\"adjacent\":true}",
+        "elapsedMs": 23469.49,
+        "generationMs": 23464.38,
+        "inputTokens": 251,
+        "outputTokens": 41,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": [
+          [
+            [
+              "circle",
+              "plain",
+              "striped",
+              "dotted"
+            ],
+            [
+              "triangle",
+              "dotted",
+              "plain",
+              "striped"
+            ],
+            [
+              "square",
+              "striped",
+              "dotted",
+              "plain"
+            ]
+          ],
+          true
+        ]
+      },
+      "decisions": [],
+      "revocations": [
+        {
+          "t": 2.1,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "dotted"
+          ],
+          "version": 2,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        },
+        {
+          "t": 6.35,
+          "slot": 2,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "version": 3,
+          "reason": "missing_or_forbidden_or_context",
+          "affectedActive": true
+        }
+      ],
+      "observedChanges": [
+        {
+          "t": 2.1,
+          "removed": [
+            [
+              "triangle",
+              "dotted"
+            ]
+          ],
+          "added": [],
+          "banFrom": null,
+          "banTo": null,
+          "safe": true
+        },
+        {
+          "t": 3.2,
+          "railJump": [
+            271.0,
+            365.0
+          ]
+        },
+        {
+          "t": 6.0,
+          "removed": [],
+          "added": [],
+          "banFrom": null,
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.35,
+          "removed": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "added": [],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        },
+        {
+          "t": 6.45,
+          "removed": [],
+          "added": [
+            [
+              "square",
+              "dotted"
+            ],
+            [
+              "square",
+              "plain"
+            ]
+          ],
+          "banFrom": "striped",
+          "banTo": "striped",
+          "safe": true
+        }
+      ],
+      "actions": [
+        {
+          "t": 0.05,
+          "slot": 0,
+          "target": [
+            "circle",
+            "plain"
+          ],
+          "pointer": [
+            339.5,
+            464.5
+          ],
+          "version": 1,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 0,
+          "actual": [
+            "circle",
+            "plain"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 5.4,
+          "slot": 1,
+          "target": [
+            "triangle",
+            "striped"
+          ],
+          "pointer": [
+            319.5,
+            420.0
+          ],
+          "version": 3,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 2,
+          "actual": [
+            "triangle",
+            "striped"
+          ],
+          "inLight": true,
+          "legal": true
+        },
+        {
+          "t": 8.9,
+          "slot": 2,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "pointer": [
+            399.0,
+            231.0
+          ],
+          "version": 4,
+          "pendingRepair": false,
+          "valid": true,
+          "preferenceRank": 1,
+          "actual": [
+            "square",
+            "dotted"
+          ],
+          "inLight": true,
+          "legal": true
+        }
+      ],
+      "repairs": [
+        {
+          "t": 2.1,
+          "method": "symbolic",
+          "scope": [
+            1,
+            2
+          ],
+          "committed": [
+            1,
+            2
+          ],
+          "plan": [
+            [
+              "triangle",
+              "striped"
+            ],
+            [
+              "square",
+              "dotted"
+            ]
+          ],
+          "sinceObservedSec": 0.0,
+          "optionCount": 2
+        },
+        {
+          "t": 6.45,
+          "slot": 2,
+          "target": [
+            "square",
+            "dotted"
+          ],
+          "version": 4,
+          "method": "revalidate_same"
+        }
+      ],
+      "discarded": 0,
+      "scans": 180,
+      "initialPlan": [
+        [
+          "circle",
+          "plain"
+        ],
+        [
+          "triangle",
+          "dotted"
+        ],
+        [
+          "square",
+          "striped"
+        ]
+      ],
+      "status": "complete",
+      "success": true,
+      "sceneSec": 8.95,
+      "initializationPreRollMs": 23469.49,
+      "endToEndMs": 32419.49,
+      "hostVisionMs": 1604.75,
+      "actualExperimentWallMs": 1641.77,
+      "correct": 3,
+      "modelCalls": 1,
+      "modelMs": 23469.49,
+      "inputTokens": 251,
+      "outputTokens": 41,
+      "unsafeClicks": 0,
+      "rankPenalty": 3,
+      "unchangedWhilePending": 0
+    },
+    {
+      "task": 5,
+      "mode": "whole",
+      "seed": 1049,
+      "goal": "顺序：方形优先条纹、备选实心和圆点（按此顺序）；圆形优先圆点、备选条纹和实心；三角形实心优先，备选圆点、条纹。允许相邻纹理一样，任何时候红色禁拍标记都要遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "t": 1.3
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 4.7
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "dotted",
+            "striped",
+            "plain"
+          ],
+          [
+            "triangle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"striped\",\"solid\",\"dotted\"],[\"circle\",\"dotted\",\"striped\",\"solid\"]],\"adjacent\":true}",
+        "elapsedMs": 17723.96,
+        "generationMs": 17719.38,
+        "inputTokens": 256,
+        "outputTokens": 31,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 17723.96,
+      "inputTokens": 256,
+      "outputTokens": 31,
+      "endToEndMs": 17723.96
+    },
+    {
+      "task": 5,
+      "mode": "local",
+      "seed": 1049,
+      "goal": "顺序：方形优先条纹、备选实心和圆点（按此顺序）；圆形优先圆点、备选条纹和实心；三角形实心优先，备选圆点、条纹。允许相邻纹理一样，任何时候红色禁拍标记都要遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "t": 1.3
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 4.7
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "dotted",
+            "striped",
+            "plain"
+          ],
+          [
+            "triangle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"striped\",\"solid\",\"dotted\"],[\"circle\",\"dotted\",\"striped\",\"solid\"]],\"adjacent\":true}",
+        "elapsedMs": 17723.96,
+        "generationMs": 17719.38,
+        "inputTokens": 256,
+        "outputTokens": 31,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 17723.96,
+      "inputTokens": 256,
+      "outputTokens": 31,
+      "endToEndMs": 17723.96
+    },
+    {
+      "task": 5,
+      "mode": "symbolic",
+      "seed": 1049,
+      "goal": "顺序：方形优先条纹、备选实心和圆点（按此顺序）；圆形优先圆点、备选条纹和实心；三角形实心优先，备选圆点、条纹。允许相邻纹理一样，任何时候红色禁拍标记都要遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "t": 1.3
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 4.7
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "dotted",
+            "striped",
+            "plain"
+          ],
+          [
+            "triangle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"striped\",\"solid\",\"dotted\"],[\"circle\",\"dotted\",\"striped\",\"solid\"]],\"adjacent\":true}",
+        "elapsedMs": 17723.96,
+        "generationMs": 17719.38,
+        "inputTokens": 256,
+        "outputTokens": 31,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 17723.96,
+      "inputTokens": 256,
+      "outputTokens": 31,
+      "endToEndMs": 17723.96
+    },
+    {
+      "task": 5,
+      "mode": "fixed",
+      "seed": 1049,
+      "goal": "顺序：方形优先条纹、备选实心和圆点（按此顺序）；圆形优先圆点、备选条纹和实心；三角形实心优先，备选圆点、条纹。允许相邻纹理一样，任何时候红色禁拍标记都要遵守。",
+      "events": [
+        {
+          "kind": "remove",
+          "target": [
+            "circle",
+            "dotted"
+          ],
+          "t": 1.3
+        },
+        {
+          "kind": "rail",
+          "offset": 95,
+          "t": 3.2
+        },
+        {
+          "kind": "ban",
+          "pattern": "plain",
+          "t": 4.7
+        },
+        {
+          "kind": "rail",
+          "offset": -84,
+          "t": 10.2
+        }
+      ],
+      "expectedContract": [
+        [
+          [
+            "square",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "dotted",
+            "striped",
+            "plain"
+          ],
+          [
+            "triangle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        false
+      ],
+      "compiledContract": null,
+      "contractHash": "74234e98afe7498f",
+      "contractMatches": false,
+      "deadline": 38.0,
+      "initialCall": {
+        "raw": "{\"slots\":[[\"square\",\"striped\",\"solid\",\"dotted\"],[\"circle\",\"dotted\",\"striped\",\"solid\"]],\"adjacent\":true}",
+        "elapsedMs": 17723.96,
+        "generationMs": 17719.38,
+        "inputTokens": 256,
+        "outputTokens": 31,
+        "model": "Qwen3-4B-Instruct-2507",
+        "contract": null
+      },
+      "decisions": [],
+      "revocations": [],
+      "observedChanges": [],
+      "actions": [],
+      "repairs": [],
+      "discarded": 0,
+      "scans": 0,
+      "status": "invalid compiled contract",
+      "success": false,
+      "sceneSec": 0.0,
+      "correct": 0,
+      "modelCalls": 1,
+      "modelMs": 17723.96,
+      "inputTokens": 256,
+      "outputTokens": 31,
+      "endToEndMs": 17723.96
+    }
+  ]
+}
