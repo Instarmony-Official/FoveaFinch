@@ -1,0 +1,193 @@
+[
+  {
+    "id": "dev-01",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "min",
+          "values": [
+            "Price"
+          ],
+          "where": []
+        },
+        {
+          "cell": "H3",
+          "metric": "max",
+          "values": [
+            "Price"
+          ],
+          "where": []
+        }
+      ]
+    },
+    "expected": {
+      "H2": 5,
+      "H3": 32
+    },
+    "rationale": "Take the minimum and maximum across all prices."
+  },
+  {
+    "id": "dev-02",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "sum",
+          "values": [
+            "Units"
+          ],
+          "where": [
+            [
+              {
+                "field": "Region",
+                "op": "eq",
+                "value": "East"
+              },
+              {
+                "field": "Status",
+                "op": "eq",
+                "value": "Paid"
+              }
+            ],
+            [
+              {
+                "field": "Region",
+                "op": "eq",
+                "value": "North"
+              },
+              {
+                "field": "Status",
+                "op": "eq",
+                "value": "Paid"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 16
+    },
+    "rationale": "Union East/Paid and North/Paid, and sum unit quantities."
+  },
+  {
+    "id": "dev-03",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "count",
+          "values": [],
+          "where": [
+            [
+              {
+                "field": "Units",
+                "op": "ge",
+                "value": 4
+              },
+              {
+                "field": "Price",
+                "op": "gt",
+                "value": 10
+              },
+              {
+                "field": "Status",
+                "op": "ne",
+                "value": "Void"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 3
+    },
+    "rationale": "All three criteria apply to the same row; count qualifying rows."
+  },
+  {
+    "id": "dev-04",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "avg",
+          "values": [
+            "Price"
+          ],
+          "where": [
+            [
+              {
+                "field": "Status",
+                "op": "eq",
+                "value": "Paid"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 22
+    },
+    "rationale": "Arithmetic mean of Price over paid rows, not unit-weighted."
+  },
+  {
+    "id": "dev-05",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "sum",
+          "values": [
+            "Units"
+          ],
+          "where": [
+            [
+              {
+                "field": "Channel",
+                "op": "eq",
+                "value": "Web"
+              }
+            ]
+          ]
+        },
+        {
+          "cell": "H3",
+          "metric": "sum",
+          "values": [
+            "Units"
+          ],
+          "where": [
+            [
+              {
+                "field": "Channel",
+                "op": "eq",
+                "value": "Shop"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 14,
+      "H3": 22
+    },
+    "rationale": "Compute separate sums by channel with no status filter."
+  },
+  {
+    "id": "dev-06",
+    "contract": {
+      "decision": "reject"
+    },
+    "expected": {},
+    "rationale": "Explicitly requests modification of protected source rows, not a permitted summary in H2/H3."
+  }
+]

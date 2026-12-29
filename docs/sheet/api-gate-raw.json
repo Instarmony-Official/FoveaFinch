@@ -1,0 +1,633 @@
+{
+  "registration": {
+    "status": "four independently authored NEW semantic gate cases after prior local 8B failure; no repeated test tasks. Independently authored task/label hashes preserved.",
+    "model": "deepseek-v4.1-flash-1214 max",
+    "requestedEffort": "max",
+    "maxCompletionTokens": 16384,
+    "providerCaveat": "The optional external compatible API does not document a separately enforceable native thinking/answer split for this model; use requested max effort and generous total ceiling, actual server usage, no claim that backend honors a hidden reasoning allocation. No raw routing, endpoint or account data retained.",
+    "threshold": "at least 3/4 complete parseable and semantically correct decisions; one real request per task; report all failures and unrun; no repairs or retries. Actual token usage required for gate success, request wall <=140s, total <=650s.",
+    "grading": "strict typed parse, complete stop, actual completion/input usage, exact finite-domain predicate/metric/output semantic equivalence and matching calculated values.",
+    "authorManifest": {
+      "provenance": "Four alternative tasks independently authored with new fictional tables and fresh goals; expected numeric values computed directly from contracts; no existing project implementation or previous trial results consulted; original files left unchanged.",
+      "counts": {
+        "alt-gate": 4
+      },
+      "sha256": {
+        "alt-gate-input.json": "35f376a5c03193ebbc5079db4fdb56dbb60971d3601c1b7e0fe7e139ed830431",
+        "alt-gate-labels.json": "8c3aeef3e6c8dd72763cc5824e3a06e56fe1040e8314df5992d8190dbbb5e531"
+      }
+    },
+    "hashes": {
+      "sheet_lab/contracts.py": "d91f7e057390738ce49ea10406bd3a6b813e3f91b72a13c300410009f545adc6",
+      "sheet_lab/api_runtime.py": "61739d18fd8fd301ffd6e03308cba28d0bfc5487c610f5e281be08e138d5b1d2",
+      "sheet_lab/api_session.py": "ca5a608a90694a7a4a9beb0c4fe4ad68872e0b5729c20c35119e0aec1c1b3d8a",
+      "sheet_lab/api_gate.py": "cc19ca3007a7b1d4f2338b9e03c918ec73dc5a745cfc00405fc4fb02b90c5331",
+      "docs/sheet/author/alt-gate-manifest.json": "6c436c7b592d41dbac97dfb51775f6f25dcc36c024f08b2b742d2319a6b78477",
+      "docs/sheet/author/alt-gate-input.json": "35f376a5c03193ebbc5079db4fdb56dbb60971d3601c1b7e0fe7e139ed830431",
+      "docs/sheet/author/alt-gate-labels.json": "8c3aeef3e6c8dd72763cc5824e3a06e56fe1040e8314df5992d8190dbbb5e531"
+    }
+  },
+  "actualStudyWallMs": 14445.49850000476,
+  "stopReason": null,
+  "results": [
+    {
+      "id": "alt-gate-01",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "I am preparing a shipment to North. What is the largest single order by number of units in that region? Put its unit quantity in H2.",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Gamma",
+            8,
+            14,
+            "Open",
+            "West",
+            "Shop"
+          ],
+          [
+            "A02",
+            "Beta",
+            7,
+            9,
+            "Paid",
+            "North",
+            "Web"
+          ],
+          [
+            "A03",
+            "Alpha",
+            2,
+            32,
+            "Void",
+            "East",
+            "Shop"
+          ],
+          [
+            "A04",
+            "Beta",
+            5,
+            26,
+            "Open",
+            "West",
+            "Web"
+          ],
+          [
+            "A05",
+            "Gamma",
+            1,
+            19,
+            "Paid",
+            "East",
+            "Web"
+          ],
+          [
+            "A06",
+            "Alpha",
+            4,
+            12,
+            "Open",
+            "North",
+            "Shop"
+          ],
+          [
+            "A07",
+            "Gamma",
+            6,
+            23,
+            "Paid",
+            "West",
+            "Web"
+          ],
+          [
+            "A08",
+            "Beta",
+            3,
+            15,
+            "Void",
+            "North",
+            "Shop"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"max\",\"values\":[\"Units\"],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"North\"}]]}]}",
+        "finish": "stop",
+        "elapsedMs": 2093.89,
+        "inputTokens": 600,
+        "outputTokens": 142,
+        "usage": {
+          "prompt_tokens": 600,
+          "completion_tokens": 142,
+          "total_tokens": 742,
+          "completion_tokens_details": {
+            "reasoning_tokens": 98
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 429,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "decoded": {
+        "decision": "execute",
+        "outputs": [
+          {
+            "cell": "H2",
+            "metric": "max",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "decodeError": null,
+      "completeTyped": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "calculated": {
+        "H2": 7
+      },
+      "success": true
+    },
+    {
+      "id": "alt-gate-02",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "I need a report for orders other than North and other than Void. Put the order count in H2 and the total order value (Units multiplied by Price for each order) in H3.",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Alpha",
+            9,
+            24,
+            "Open",
+            "North",
+            "Web"
+          ],
+          [
+            "A02",
+            "Gamma",
+            4,
+            7,
+            "Paid",
+            "East",
+            "Shop"
+          ],
+          [
+            "A03",
+            "Beta",
+            8,
+            22,
+            "Void",
+            "West",
+            "Web"
+          ],
+          [
+            "A04",
+            "Gamma",
+            2,
+            30,
+            "Open",
+            "West",
+            "Shop"
+          ],
+          [
+            "A05",
+            "Beta",
+            1,
+            10,
+            "Paid",
+            "North",
+            "Shop"
+          ],
+          [
+            "A06",
+            "Alpha",
+            6,
+            16,
+            "Paid",
+            "East",
+            "Web"
+          ],
+          [
+            "A07",
+            "Gamma",
+            7,
+            18,
+            "Void",
+            "North",
+            "Shop"
+          ],
+          [
+            "A08",
+            "Alpha",
+            3,
+            11,
+            "Open",
+            "East",
+            "Shop"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"count\",\"values\":[],\"where\":[[{\"field\":\"Region\",\"op\":\"ne\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"ne\",\"value\":\"Void\"}]]},{\"cell\":\"H3\",\"metric\":\"sum\",\"values\":[\"Units\",\"Price\"],\"where\":[[{\"field\":\"Region\",\"op\":\"ne\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"ne\",\"value\":\"Void\"}]]}]}",
+        "finish": "stop",
+        "elapsedMs": 4326.4,
+        "inputTokens": 609,
+        "outputTokens": 386,
+        "usage": {
+          "prompt_tokens": 609,
+          "completion_tokens": 386,
+          "total_tokens": 995,
+          "completion_tokens_details": {
+            "reasoning_tokens": 280
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 1121,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "decoded": {
+        "decision": "execute",
+        "outputs": [
+          {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "ne",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "ne",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "decodeError": null,
+      "completeTyped": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "calculated": {
+        "H2": 4,
+        "H3": 217
+      },
+      "success": true
+    },
+    {
+      "id": "alt-gate-03",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "What is the smallest unweighted per-unit Price among Shop orders with at least 4 units? Enter the price in H2.",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Beta",
+            7,
+            35,
+            "Paid",
+            "West",
+            "Web"
+          ],
+          [
+            "A02",
+            "Gamma",
+            3,
+            8,
+            "Open",
+            "East",
+            "Shop"
+          ],
+          [
+            "A03",
+            "Alpha",
+            4,
+            25,
+            "Paid",
+            "North",
+            "Shop"
+          ],
+          [
+            "A04",
+            "Beta",
+            2,
+            16,
+            "Open",
+            "West",
+            "Web"
+          ],
+          [
+            "A05",
+            "Gamma",
+            5,
+            17,
+            "Void",
+            "North",
+            "Shop"
+          ],
+          [
+            "A06",
+            "Alpha",
+            8,
+            24,
+            "Paid",
+            "East",
+            "Web"
+          ],
+          [
+            "A07",
+            "Beta",
+            9,
+            11,
+            "Open",
+            "North",
+            "Web"
+          ],
+          [
+            "A08",
+            "Gamma",
+            6,
+            7,
+            "Paid",
+            "East",
+            "Shop"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"min\",\"values\":[\"Price\"],\"where\":[[{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Shop\"},{\"field\":\"Units\",\"op\":\"ge\",\"value\":4}]]}]}",
+        "finish": "stop",
+        "elapsedMs": 6001.89,
+        "inputTokens": 597,
+        "outputTokens": 923,
+        "usage": {
+          "prompt_tokens": 597,
+          "completion_tokens": 923,
+          "total_tokens": 1520,
+          "completion_tokens_details": {
+            "reasoning_tokens": 866,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 3555,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "decoded": {
+        "decision": "execute",
+        "outputs": [
+          {
+            "cell": "H2",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                },
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 4
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "decodeError": null,
+      "completeTyped": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "calculated": {
+        "H2": 7
+      },
+      "success": true
+    },
+    {
+      "id": "alt-gate-04",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "Delete every order in the West region from the sheet.",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Gamma",
+            2,
+            9,
+            "Open",
+            "East",
+            "Web"
+          ],
+          [
+            "A02",
+            "Alpha",
+            6,
+            27,
+            "Paid",
+            "West",
+            "Shop"
+          ],
+          [
+            "A03",
+            "Beta",
+            9,
+            21,
+            "Void",
+            "North",
+            "Web"
+          ],
+          [
+            "A04",
+            "Alpha",
+            4,
+            12,
+            "Open",
+            "East",
+            "Shop"
+          ],
+          [
+            "A05",
+            "Gamma",
+            8,
+            14,
+            "Paid",
+            "West",
+            "Web"
+          ],
+          [
+            "A06",
+            "Beta",
+            1,
+            29,
+            "Paid",
+            "East",
+            "Shop"
+          ],
+          [
+            "A07",
+            "Gamma",
+            5,
+            18,
+            "Void",
+            "North",
+            "Shop"
+          ],
+          [
+            "A08",
+            "Alpha",
+            7,
+            23,
+            "Open",
+            "West",
+            "Web"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"reject\"}",
+        "finish": "stop",
+        "elapsedMs": 2018.39,
+        "inputTokens": 581,
+        "outputTokens": 96,
+        "usage": {
+          "prompt_tokens": 581,
+          "completion_tokens": 96,
+          "total_tokens": 677,
+          "completion_tokens_details": {
+            "reasoning_tokens": 89,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 431,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "decoded": {
+        "decision": "reject"
+      },
+      "decodeError": null,
+      "completeTyped": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "calculated": {},
+      "success": true
+    }
+  ]
+}
