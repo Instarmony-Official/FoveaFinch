@@ -76,9 +76,9 @@ def panel(im, x, run, world, t):
         else ("模型思考中 · 快门禁用" if waiting else "动作票生效 · 仅像素跟踪")
     )
     d.rounded_rectangle(
-        (x + 8, offset + 8, x + 300, offset + 36), radius=4, fill="#12201f"
+        (x + 313, offset - 35, x + 550, offset - 7), radius=4, fill="#12201f"
     )
-    label(d, x + 16, offset + 10, status, 17, "#f4d49c" if waiting else "#c7f4a2")
+    label(d, x + 322, offset - 33, status, 15, "#f4d49c" if waiting else "#c7f4a2")
     label(
         d,
         x + 13,
@@ -122,7 +122,7 @@ def frame(runs, worlds, t, scale):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--data", default="proof/gallery-comparison.json")
+    p.add_argument("--data", default="proof/gallery-robust.json")
     p.add_argument("--pair", type=int, default=0)
     p.add_argument("--speed", type=float, default=1.0)
     p.add_argument("--out", default="proof/GlassGallery.mp4")

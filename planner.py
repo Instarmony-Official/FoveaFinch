@@ -43,6 +43,12 @@ def local_model():
     if STATE:
         return STATE
     import torch
+
+    # Bound this dedicated local inference process rather than consuming every CPU core.
+    threads = int(os.getenv("FOVEA_CPU_THREADS", "2"))
+    if not 1 <= threads <= 16:
+        raise ValueError("FOVEA_CPU_THREADS must be in [1,16]")
+    torch.set_num_threads(threads)
     from transformers import AutoTokenizer, AutoModelForCausalLM
 
     start = time.perf_counter()
@@ -56,18 +62,29 @@ def local_model():
         if device.startswith("cuda") and torch.cuda.is_bf16_supported()
         else (torch.float16 if device.startswith("cuda") else torch.float32)
     )
+    load_mode = os.getenv("FOVEA_LOAD_MODE", "copy")
+    if load_mode not in ("copy", "direct"):
+        raise ValueError("FOVEA_LOAD_MODE must be copy or direct")
+    mapping = (
+        {"device_map": {"": device}}
+        if load_mode == "direct" and device.startswith("cuda")
+        else {}
+    )
     model = (
         AutoModelForCausalLM.from_pretrained(
-            path, local_files_only=True, trust_remote_code=False, dtype=dtype
+            path, local_files_only=True, trust_remote_code=False, dtype=dtype, **mapping
         )
         .to(device)
         .eval()
     )
+    if device.startswith("cuda"):
+        torch.cuda.synchronize()
     STATE.update(
         tok=tok,
         model=model,
         device=device,
         path=path,
+        loadMode=load_mode,
         loadMs=round((time.perf_counter() - start) * 1000),
     )
     return STATE
@@ -87,6 +104,10 @@ def validate(text):
         ):
             raise ValueError()
         if op == "direct" and (chosen == "none" or chosen == banned):
+            raise ValueError()
+        if op in ("near", "far") and chosen != "none":
+            raise ValueError()
+        if op == "stop" and (chosen != "none" or banned != "none"):
             raise ValueError()
         return op, COLORS.get(chosen), COLORS.get(banned), True
     except (ValueError, TypeError, KeyError):
@@ -149,4 +170,5 @@ def decide(req):
             "inputTokens": int(n),
             "outputTokens": int(suffix.numel()),
             "modelLoadMs": st["loadMs"],
+            "loadMode": st.get("loadMode", "benchmark override"),
         }

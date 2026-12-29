@@ -91,7 +91,7 @@ Tested in Chrome on Windows. Set `FOVEA_BROWSER=msedge` to use installed Edge. `
 
 ## Lab 002 · Glass Gallery
 
-[New monochrome, multi-step comparison](gallery/README.md). Adds shape/texture vision, ordered natural-language goals and matched one-step vs sequence-ticket execution. The former paper-bird demo remains unchanged as the interactive entry point.
+[New monochrome, multi-step comparison](gallery/README.md): 8/8 vs 5/8 tasks correct, 8 vs 24 model calls, 69.2% fewer input tokens, plus a pixel observer optimization with identical outputs. Not every matched task completed faster. [Evidence card](docs/gallery/card.svg) · [8.9-second paired event replay](docs/gallery/comparison-replay.mp4). Same-weight direct CUDA initialization was about 52–54% shorter in two order-reversed tests, but warm decoding was slower; it is opt-in only. [Latency notes](docs/gallery/latency.md). Adds shape/texture vision, ordered natural-language goals and matched one-step vs sequence-ticket execution. The former paper-bird demo remains unchanged as the interactive entry point.
 
 ## Boundaries & next experiment
 

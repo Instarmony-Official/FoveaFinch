@@ -6,9 +6,16 @@ import numpy as np
 cv2.setNumThreads(1)
 
 
-def read(image):
+def read(image, threshold="opencv"):
     a = np.asarray(image)
-    mask = (a.min(axis=-1) > 157).astype("uint8") * 255
+    # These thresholds are exactly equivalent. inRange avoids a Python-side
+    # reduction over every RGB triplet and uses the compiled OpenCV path.
+    if threshold == "numpy":
+        mask = (a.min(axis=-1) > 157).astype("uint8") * 255
+    elif threshold == "opencv":
+        mask = cv2.inRange(a, (158, 158, 158), (255, 255, 255))
+    else:
+        raise ValueError("unknown threshold implementation")
     # Top rail, identified by its visible golden marker, is not part of any glyph.
     rail = (a[3, :, 0] > 180) & (a[3, :, 1] > 150) & (a[3, :, 2] < 120)
     xs = np.flatnonzero(rail)
