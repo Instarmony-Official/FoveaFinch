@@ -1,0 +1,6985 @@
+{
+  "suite": "holdout",
+  "methods": [
+    "single",
+    "review",
+    "decompose"
+  ],
+  "frozenHoldout": "9dc5181e1f7ed6cf2c69899617f3b6dda43a59b89e45ea8b771d86811e415f28",
+  "promptSha256": "243af668974ea1a21d4b8b57f34546c928dcf80314173e4b65f31edcd760cb4b",
+  "promptTextSha256": {
+    "DIRECT": "80bfd83312341a89b235264b7828d883a75798635fb498d4c9e5842ce278e546",
+    "INDEPENDENT": "033aa9caa49eede611848479ae3a27d0d810a605cbf88316ad9540fefdceefbb",
+    "ORDER": "ff36d6bb33b8a594017346599fe7638c7d235da64c5638c1ed7e71bbfc94d30b",
+    "TEXTURES": "4f9b6697863cc3ffefa0e4a9687c10363721155db79e65240b2aae81ab5a1291",
+    "REVIEW_ADJUDICATE": "271e377cd50ee1c8fb359a7e415016ddc3224d41f6d6bbcb27f9ed4294bd7804",
+    "DECOMP_ADJUDICATE": "1f31f604553db72ac8ce6405bdbe810c27e6c948fa19a9116f3578ae83d174e2"
+  },
+  "model": "Qwen3-4B-Instruct-2507",
+  "device": "cuda:0",
+  "initialLoadWallMs": 91226.64,
+  "physicalBatches": [
+    {
+      "id": 0,
+      "stage": "warmup_batch_four",
+      "ids": [
+        "warm0",
+        "warm1",
+        "warm2",
+        "warm3"
+      ],
+      "batchSize": 4,
+      "wallMs": 8956.32,
+      "generationMs": 8687.94,
+      "inputTokens": 2708,
+      "outputTokens": 76
+    },
+    {
+      "id": 1,
+      "stage": "direct",
+      "ids": [
+        "H02"
+      ],
+      "batchSize": 1,
+      "wallMs": 20763.39,
+      "generationMs": 20751.66,
+      "inputTokens": 705,
+      "outputTokens": 35
+    },
+    {
+      "id": 2,
+      "stage": "independent",
+      "ids": [
+        "H02"
+      ],
+      "batchSize": 1,
+      "wallMs": 23803.35,
+      "generationMs": 23779.96,
+      "inputTokens": 811,
+      "outputTokens": 35
+    },
+    {
+      "id": 3,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H02"
+      ],
+      "batchSize": 1,
+      "wallMs": 23107.56,
+      "generationMs": 23085.46,
+      "inputTokens": 888,
+      "outputTokens": 35
+    },
+    {
+      "id": 4,
+      "stage": "order_projection",
+      "ids": [
+        "H02"
+      ],
+      "batchSize": 1,
+      "wallMs": 4618.64,
+      "generationMs": 4607.43,
+      "inputTokens": 232,
+      "outputTokens": 7
+    },
+    {
+      "id": 5,
+      "stage": "texture_projection",
+      "ids": [
+        "H02"
+      ],
+      "batchSize": 1,
+      "wallMs": 15432.28,
+      "generationMs": 15415.13,
+      "inputTokens": 612,
+      "outputTokens": 24
+    },
+    {
+      "id": 6,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H02"
+      ],
+      "batchSize": 1,
+      "wallMs": 21878.29,
+      "generationMs": 21858.96,
+      "inputTokens": 666,
+      "outputTokens": 35
+    },
+    {
+      "id": 7,
+      "stage": "order_projection",
+      "ids": [
+        "H07"
+      ],
+      "batchSize": 1,
+      "wallMs": 5221.55,
+      "generationMs": 5210.24,
+      "inputTokens": 231,
+      "outputTokens": 7
+    },
+    {
+      "id": 8,
+      "stage": "texture_projection",
+      "ids": [
+        "H07"
+      ],
+      "batchSize": 1,
+      "wallMs": 12978.23,
+      "generationMs": 12961.87,
+      "inputTokens": 611,
+      "outputTokens": 19
+    },
+    {
+      "id": 9,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H07"
+      ],
+      "batchSize": 1,
+      "wallMs": 12923.35,
+      "generationMs": 12906.29,
+      "inputTokens": 660,
+      "outputTokens": 19
+    },
+    {
+      "id": 10,
+      "stage": "direct",
+      "ids": [
+        "H07"
+      ],
+      "batchSize": 1,
+      "wallMs": 19017.04,
+      "generationMs": 18998.93,
+      "inputTokens": 704,
+      "outputTokens": 27
+    },
+    {
+      "id": 11,
+      "stage": "independent",
+      "ids": [
+        "H07"
+      ],
+      "batchSize": 1,
+      "wallMs": 19214.43,
+      "generationMs": 19194.73,
+      "inputTokens": 810,
+      "outputTokens": 27
+    },
+    {
+      "id": 12,
+      "stage": "direct",
+      "ids": [
+        "H13"
+      ],
+      "batchSize": 1,
+      "wallMs": 19186.43,
+      "generationMs": 19168.28,
+      "inputTokens": 711,
+      "outputTokens": 29
+    },
+    {
+      "id": 13,
+      "stage": "independent",
+      "ids": [
+        "H13"
+      ],
+      "batchSize": 1,
+      "wallMs": 18642.98,
+      "generationMs": 18623.78,
+      "inputTokens": 817,
+      "outputTokens": 29
+    },
+    {
+      "id": 14,
+      "stage": "order_projection",
+      "ids": [
+        "H13"
+      ],
+      "batchSize": 1,
+      "wallMs": 12785.31,
+      "generationMs": 12776.7,
+      "inputTokens": 238,
+      "outputTokens": 19
+    },
+    {
+      "id": 15,
+      "stage": "texture_projection",
+      "ids": [
+        "H13"
+      ],
+      "batchSize": 1,
+      "wallMs": 16888.81,
+      "generationMs": 16874.56,
+      "inputTokens": 618,
+      "outputTokens": 24
+    },
+    {
+      "id": 16,
+      "stage": "order_projection",
+      "ids": [
+        "H14"
+      ],
+      "batchSize": 1,
+      "wallMs": 12115.17,
+      "generationMs": 12104.4,
+      "inputTokens": 241,
+      "outputTokens": 17
+    },
+    {
+      "id": 17,
+      "stage": "texture_projection",
+      "ids": [
+        "H14"
+      ],
+      "batchSize": 1,
+      "wallMs": 23093.66,
+      "generationMs": 23077.01,
+      "inputTokens": 621,
+      "outputTokens": 19
+    },
+    {
+      "id": 18,
+      "stage": "direct",
+      "ids": [
+        "H14"
+      ],
+      "batchSize": 1,
+      "wallMs": 16439.73,
+      "generationMs": 16419.99,
+      "inputTokens": 714,
+      "outputTokens": 24
+    },
+    {
+      "id": 19,
+      "stage": "independent",
+      "ids": [
+        "H14"
+      ],
+      "batchSize": 1,
+      "wallMs": 15948.83,
+      "generationMs": 15927.82,
+      "inputTokens": 820,
+      "outputTokens": 24
+    },
+    {
+      "id": 20,
+      "stage": "direct",
+      "ids": [
+        "H15"
+      ],
+      "batchSize": 1,
+      "wallMs": 21047.1,
+      "generationMs": 21025.42,
+      "inputTokens": 700,
+      "outputTokens": 27
+    },
+    {
+      "id": 21,
+      "stage": "independent",
+      "ids": [
+        "H15"
+      ],
+      "batchSize": 1,
+      "wallMs": 17158.64,
+      "generationMs": 17132.05,
+      "inputTokens": 806,
+      "outputTokens": 24
+    },
+    {
+      "id": 22,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H15"
+      ],
+      "batchSize": 1,
+      "wallMs": 18888.14,
+      "generationMs": 18866.11,
+      "inputTokens": 864,
+      "outputTokens": 27
+    },
+    {
+      "id": 23,
+      "stage": "order_projection",
+      "ids": [
+        "H15"
+      ],
+      "batchSize": 1,
+      "wallMs": 12070.06,
+      "generationMs": 12059.95,
+      "inputTokens": 227,
+      "outputTokens": 17
+    },
+    {
+      "id": 24,
+      "stage": "texture_projection",
+      "ids": [
+        "H15"
+      ],
+      "batchSize": 1,
+      "wallMs": 12424.39,
+      "generationMs": 12406.04,
+      "inputTokens": 607,
+      "outputTokens": 19
+    },
+    {
+      "id": 25,
+      "stage": "order_projection",
+      "ids": [
+        "H19"
+      ],
+      "batchSize": 1,
+      "wallMs": 11509.97,
+      "generationMs": 11500.24,
+      "inputTokens": 225,
+      "outputTokens": 17
+    },
+    {
+      "id": 26,
+      "stage": "texture_projection",
+      "ids": [
+        "H19"
+      ],
+      "batchSize": 1,
+      "wallMs": 16644.05,
+      "generationMs": 16622.39,
+      "inputTokens": 605,
+      "outputTokens": 28
+    },
+    {
+      "id": 27,
+      "stage": "direct",
+      "ids": [
+        "H19"
+      ],
+      "batchSize": 1,
+      "wallMs": 16814.75,
+      "generationMs": 16796.28,
+      "inputTokens": 698,
+      "outputTokens": 23
+    },
+    {
+      "id": 28,
+      "stage": "independent",
+      "ids": [
+        "H19"
+      ],
+      "batchSize": 1,
+      "wallMs": 18070.72,
+      "generationMs": 18046.21,
+      "inputTokens": 804,
+      "outputTokens": 23
+    },
+    {
+      "id": 29,
+      "stage": "direct",
+      "ids": [
+        "H23"
+      ],
+      "batchSize": 1,
+      "wallMs": 18118.13,
+      "generationMs": 18094.17,
+      "inputTokens": 700,
+      "outputTokens": 21
+    },
+    {
+      "id": 30,
+      "stage": "independent",
+      "ids": [
+        "H23"
+      ],
+      "batchSize": 1,
+      "wallMs": 16276.75,
+      "generationMs": 16255.9,
+      "inputTokens": 806,
+      "outputTokens": 19
+    },
+    {
+      "id": 31,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H23"
+      ],
+      "batchSize": 1,
+      "wallMs": 19080.31,
+      "generationMs": 19059.06,
+      "inputTokens": 853,
+      "outputTokens": 23
+    },
+    {
+      "id": 32,
+      "stage": "order_projection",
+      "ids": [
+        "H23"
+      ],
+      "batchSize": 1,
+      "wallMs": 11661.6,
+      "generationMs": 11652.51,
+      "inputTokens": 227,
+      "outputTokens": 15
+    },
+    {
+      "id": 33,
+      "stage": "texture_projection",
+      "ids": [
+        "H23"
+      ],
+      "batchSize": 1,
+      "wallMs": 15486.14,
+      "generationMs": 15463.91,
+      "inputTokens": 607,
+      "outputTokens": 18
+    },
+    {
+      "id": 34,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H23"
+      ],
+      "batchSize": 1,
+      "wallMs": 19329.6,
+      "generationMs": 19311.86,
+      "inputTokens": 663,
+      "outputTokens": 23
+    },
+    {
+      "id": 35,
+      "stage": "order_projection",
+      "ids": [
+        "H24"
+      ],
+      "batchSize": 1,
+      "wallMs": 17157.63,
+      "generationMs": 17146.21,
+      "inputTokens": 255,
+      "outputTokens": 21
+    },
+    {
+      "id": 36,
+      "stage": "texture_projection",
+      "ids": [
+        "H24"
+      ],
+      "batchSize": 1,
+      "wallMs": 23032.72,
+      "generationMs": 23012.62,
+      "inputTokens": 635,
+      "outputTokens": 34
+    },
+    {
+      "id": 37,
+      "stage": "direct",
+      "ids": [
+        "H24"
+      ],
+      "batchSize": 1,
+      "wallMs": 26989.2,
+      "generationMs": 26970.19,
+      "inputTokens": 728,
+      "outputTokens": 41
+    },
+    {
+      "id": 38,
+      "stage": "independent",
+      "ids": [
+        "H24"
+      ],
+      "batchSize": 1,
+      "wallMs": 33037.83,
+      "generationMs": 33014.4,
+      "inputTokens": 834,
+      "outputTokens": 39
+    },
+    {
+      "id": 39,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H24"
+      ],
+      "batchSize": 1,
+      "wallMs": 36298.4,
+      "generationMs": 36273.56,
+      "inputTokens": 921,
+      "outputTokens": 41
+    },
+    {
+      "id": 40,
+      "stage": "direct",
+      "ids": [
+        "H29"
+      ],
+      "batchSize": 1,
+      "wallMs": 5708.66,
+      "generationMs": 5687.3,
+      "inputTokens": 705,
+      "outputTokens": 7
+    },
+    {
+      "id": 41,
+      "stage": "independent",
+      "ids": [
+        "H29"
+      ],
+      "batchSize": 1,
+      "wallMs": 6108.58,
+      "generationMs": 6087.83,
+      "inputTokens": 811,
+      "outputTokens": 7
+    },
+    {
+      "id": 42,
+      "stage": "order_projection",
+      "ids": [
+        "H29"
+      ],
+      "batchSize": 1,
+      "wallMs": 5311.51,
+      "generationMs": 5302.61,
+      "inputTokens": 232,
+      "outputTokens": 7
+    },
+    {
+      "id": 43,
+      "stage": "texture_projection",
+      "ids": [
+        "H29"
+      ],
+      "batchSize": 1,
+      "wallMs": 5008.56,
+      "generationMs": 4992.43,
+      "inputTokens": 612,
+      "outputTokens": 7
+    },
+    {
+      "id": 44,
+      "stage": "order_projection",
+      "ids": [
+        "H36"
+      ],
+      "batchSize": 1,
+      "wallMs": 4737.47,
+      "generationMs": 4726.62,
+      "inputTokens": 218,
+      "outputTokens": 6
+    },
+    {
+      "id": 45,
+      "stage": "texture_projection",
+      "ids": [
+        "H36"
+      ],
+      "batchSize": 1,
+      "wallMs": 10761.83,
+      "generationMs": 10741.71,
+      "inputTokens": 598,
+      "outputTokens": 14
+    },
+    {
+      "id": 46,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H36"
+      ],
+      "batchSize": 1,
+      "wallMs": 13706.02,
+      "generationMs": 13685.7,
+      "inputTokens": 641,
+      "outputTokens": 14
+    },
+    {
+      "id": 47,
+      "stage": "direct",
+      "ids": [
+        "H36"
+      ],
+      "batchSize": 1,
+      "wallMs": 18695.8,
+      "generationMs": 18674.69,
+      "inputTokens": 691,
+      "outputTokens": 21
+    },
+    {
+      "id": 48,
+      "stage": "independent",
+      "ids": [
+        "H36"
+      ],
+      "batchSize": 1,
+      "wallMs": 23938.83,
+      "generationMs": 23919.22,
+      "inputTokens": 797,
+      "outputTokens": 21
+    },
+    {
+      "id": 49,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H36"
+      ],
+      "batchSize": 1,
+      "wallMs": 18526.72,
+      "generationMs": 18497.62,
+      "inputTokens": 846,
+      "outputTokens": 21
+    },
+    {
+      "id": 50,
+      "stage": "direct",
+      "ids": [
+        "H01",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "batchSize": 4,
+      "wallMs": 31241.0,
+      "generationMs": 31179.27,
+      "inputTokens": 2853,
+      "outputTokens": 134
+    },
+    {
+      "id": 51,
+      "stage": "independent",
+      "ids": [
+        "H01",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "batchSize": 4,
+      "wallMs": 40331.56,
+      "generationMs": 40263.84,
+      "inputTokens": 3277,
+      "outputTokens": 159
+    },
+    {
+      "id": 52,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H04",
+        "H05"
+      ],
+      "batchSize": 2,
+      "wallMs": 44048.22,
+      "generationMs": 44007.4,
+      "inputTokens": 1811,
+      "outputTokens": 100
+    },
+    {
+      "id": 53,
+      "stage": "order_projection",
+      "ids": [
+        "H01",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "batchSize": 4,
+      "wallMs": 14024.45,
+      "generationMs": 14000.6,
+      "inputTokens": 961,
+      "outputTokens": 72
+    },
+    {
+      "id": 54,
+      "stage": "texture_projection",
+      "ids": [
+        "H01",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "batchSize": 4,
+      "wallMs": 21566.17,
+      "generationMs": 21517.25,
+      "inputTokens": 2481,
+      "outputTokens": 109
+    },
+    {
+      "id": 55,
+      "stage": "order_projection",
+      "ids": [
+        "H06",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "batchSize": 4,
+      "wallMs": 12680.47,
+      "generationMs": 12654.2,
+      "inputTokens": 911,
+      "outputTokens": 60
+    },
+    {
+      "id": 56,
+      "stage": "texture_projection",
+      "ids": [
+        "H06",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "batchSize": 4,
+      "wallMs": 15018.07,
+      "generationMs": 14966.22,
+      "inputTokens": 2431,
+      "outputTokens": 85
+    },
+    {
+      "id": 57,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H06",
+        "H09"
+      ],
+      "batchSize": 2,
+      "wallMs": 11738.36,
+      "generationMs": 11707.6,
+      "inputTokens": 1326,
+      "outputTokens": 37
+    },
+    {
+      "id": 58,
+      "stage": "direct",
+      "ids": [
+        "H06",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "batchSize": 4,
+      "wallMs": 18813.68,
+      "generationMs": 18760.29,
+      "inputTokens": 2803,
+      "outputTokens": 100
+    },
+    {
+      "id": 59,
+      "stage": "independent",
+      "ids": [
+        "H06",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "batchSize": 4,
+      "wallMs": 22980.88,
+      "generationMs": 22910.56,
+      "inputTokens": 3227,
+      "outputTokens": 111
+    },
+    {
+      "id": 60,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "batchSize": 3,
+      "wallMs": 18400.54,
+      "generationMs": 18346.41,
+      "inputTokens": 2613,
+      "outputTokens": 77
+    },
+    {
+      "id": 61,
+      "stage": "direct",
+      "ids": [
+        "H11",
+        "H12",
+        "H16",
+        "H17"
+      ],
+      "batchSize": 4,
+      "wallMs": 33168.18,
+      "generationMs": 33108.45,
+      "inputTokens": 2808,
+      "outputTokens": 125
+    },
+    {
+      "id": 62,
+      "stage": "independent",
+      "ids": [
+        "H11",
+        "H12",
+        "H16",
+        "H17"
+      ],
+      "batchSize": 4,
+      "wallMs": 40485.63,
+      "generationMs": 40426.1,
+      "inputTokens": 3232,
+      "outputTokens": 125
+    },
+    {
+      "id": 63,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H12"
+      ],
+      "batchSize": 1,
+      "wallMs": 56109.45,
+      "generationMs": 56086.5,
+      "inputTokens": 930,
+      "outputTokens": 55
+    },
+    {
+      "id": 64,
+      "stage": "order_projection",
+      "ids": [
+        "H11",
+        "H12",
+        "H16",
+        "H17"
+      ],
+      "batchSize": 4,
+      "wallMs": 15849.7,
+      "generationMs": 15822.62,
+      "inputTokens": 916,
+      "outputTokens": 49
+    },
+    {
+      "id": 65,
+      "stage": "texture_projection",
+      "ids": [
+        "H11",
+        "H12",
+        "H16",
+        "H17"
+      ],
+      "batchSize": 4,
+      "wallMs": 35945.9,
+      "generationMs": 35894.44,
+      "inputTokens": 2436,
+      "outputTokens": 105
+    },
+    {
+      "id": 66,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H16",
+        "H17"
+      ],
+      "batchSize": 2,
+      "wallMs": 18559.53,
+      "generationMs": 18521.91,
+      "inputTokens": 1310,
+      "outputTokens": 40
+    },
+    {
+      "id": 67,
+      "stage": "order_projection",
+      "ids": [
+        "H18",
+        "H20",
+        "H21",
+        "H22"
+      ],
+      "batchSize": 4,
+      "wallMs": 12811.59,
+      "generationMs": 12784.56,
+      "inputTokens": 957,
+      "outputTokens": 66
+    },
+    {
+      "id": 68,
+      "stage": "texture_projection",
+      "ids": [
+        "H18",
+        "H20",
+        "H21",
+        "H22"
+      ],
+      "batchSize": 4,
+      "wallMs": 24447.17,
+      "generationMs": 24397.18,
+      "inputTokens": 2477,
+      "outputTokens": 125
+    },
+    {
+      "id": 69,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H20"
+      ],
+      "batchSize": 1,
+      "wallMs": 16986.74,
+      "generationMs": 16970.07,
+      "inputTokens": 671,
+      "outputTokens": 25
+    },
+    {
+      "id": 70,
+      "stage": "direct",
+      "ids": [
+        "H18",
+        "H20",
+        "H21",
+        "H22"
+      ],
+      "batchSize": 4,
+      "wallMs": 32111.93,
+      "generationMs": 32047.68,
+      "inputTokens": 2849,
+      "outputTokens": 140
+    },
+    {
+      "id": 71,
+      "stage": "independent",
+      "ids": [
+        "H18",
+        "H20",
+        "H21",
+        "H22"
+      ],
+      "batchSize": 4,
+      "wallMs": 45413.03,
+      "generationMs": 45343.29,
+      "inputTokens": 3273,
+      "outputTokens": 160
+    },
+    {
+      "id": 72,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H18",
+        "H20"
+      ],
+      "batchSize": 2,
+      "wallMs": 20319.9,
+      "generationMs": 20275.26,
+      "inputTokens": 1766,
+      "outputTokens": 57
+    },
+    {
+      "id": 73,
+      "stage": "direct",
+      "ids": [
+        "H25",
+        "H26",
+        "H27",
+        "H28"
+      ],
+      "batchSize": 4,
+      "wallMs": 25360.79,
+      "generationMs": 25296.98,
+      "inputTokens": 2855,
+      "outputTokens": 129
+    },
+    {
+      "id": 74,
+      "stage": "independent",
+      "ids": [
+        "H25",
+        "H26",
+        "H27",
+        "H28"
+      ],
+      "batchSize": 4,
+      "wallMs": 26717.99,
+      "generationMs": 26637.07,
+      "inputTokens": 3279,
+      "outputTokens": 129
+    },
+    {
+      "id": 75,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H26"
+      ],
+      "batchSize": 1,
+      "wallMs": 24243.74,
+      "generationMs": 24209.79,
+      "inputTokens": 884,
+      "outputTokens": 31
+    },
+    {
+      "id": 76,
+      "stage": "order_projection",
+      "ids": [
+        "H25",
+        "H26",
+        "H27",
+        "H28"
+      ],
+      "batchSize": 4,
+      "wallMs": 11783.56,
+      "generationMs": 11747.29,
+      "inputTokens": 963,
+      "outputTokens": 62
+    },
+    {
+      "id": 77,
+      "stage": "texture_projection",
+      "ids": [
+        "H25",
+        "H26",
+        "H27",
+        "H28"
+      ],
+      "batchSize": 4,
+      "wallMs": 20977.49,
+      "generationMs": 20917.42,
+      "inputTokens": 2483,
+      "outputTokens": 117
+    },
+    {
+      "id": 78,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H27"
+      ],
+      "batchSize": 1,
+      "wallMs": 22088.83,
+      "generationMs": 22071.94,
+      "inputTokens": 680,
+      "outputTokens": 33
+    },
+    {
+      "id": 79,
+      "stage": "order_projection",
+      "ids": [
+        "H30",
+        "H31",
+        "H32",
+        "H33"
+      ],
+      "batchSize": 4,
+      "wallMs": 4434.38,
+      "generationMs": 4411.22,
+      "inputTokens": 902,
+      "outputTokens": 28
+    },
+    {
+      "id": 80,
+      "stage": "texture_projection",
+      "ids": [
+        "H30",
+        "H31",
+        "H32",
+        "H33"
+      ],
+      "batchSize": 4,
+      "wallMs": 4591.82,
+      "generationMs": 4541.34,
+      "inputTokens": 2422,
+      "outputTokens": 28
+    },
+    {
+      "id": 81,
+      "stage": "direct",
+      "ids": [
+        "H30",
+        "H31",
+        "H32",
+        "H33"
+      ],
+      "batchSize": 4,
+      "wallMs": 4463.45,
+      "generationMs": 4406.7,
+      "inputTokens": 2794,
+      "outputTokens": 28
+    },
+    {
+      "id": 82,
+      "stage": "independent",
+      "ids": [
+        "H30",
+        "H31",
+        "H32",
+        "H33"
+      ],
+      "batchSize": 4,
+      "wallMs": 14728.44,
+      "generationMs": 14662.43,
+      "inputTokens": 3218,
+      "outputTokens": 45
+    },
+    {
+      "id": 83,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H31"
+      ],
+      "batchSize": 1,
+      "wallMs": 5814.44,
+      "generationMs": 5794.01,
+      "inputTokens": 845,
+      "outputTokens": 7
+    },
+    {
+      "id": 84,
+      "stage": "direct",
+      "ids": [
+        "H34",
+        "H35",
+        "H37",
+        "H38"
+      ],
+      "batchSize": 4,
+      "wallMs": 47662.31,
+      "generationMs": 47571.11,
+      "inputTokens": 2797,
+      "outputTokens": 122
+    },
+    {
+      "id": 85,
+      "stage": "independent",
+      "ids": [
+        "H34",
+        "H35",
+        "H37",
+        "H38"
+      ],
+      "batchSize": 4,
+      "wallMs": 50200.97,
+      "generationMs": 50139.13,
+      "inputTokens": 3221,
+      "outputTokens": 122
+    },
+    {
+      "id": 86,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H35",
+        "H37",
+        "H38"
+      ],
+      "batchSize": 3,
+      "wallMs": 47870.48,
+      "generationMs": 47807.72,
+      "inputTokens": 2665,
+      "outputTokens": 101
+    },
+    {
+      "id": 87,
+      "stage": "order_projection",
+      "ids": [
+        "H34",
+        "H35",
+        "H37",
+        "H38"
+      ],
+      "batchSize": 4,
+      "wallMs": 17413.12,
+      "generationMs": 17389.48,
+      "inputTokens": 905,
+      "outputTokens": 65
+    },
+    {
+      "id": 88,
+      "stage": "texture_projection",
+      "ids": [
+        "H34",
+        "H35",
+        "H37",
+        "H38"
+      ],
+      "batchSize": 4,
+      "wallMs": 41021.9,
+      "generationMs": 40972.6,
+      "inputTokens": 2425,
+      "outputTokens": 104
+    },
+    {
+      "id": 89,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H35",
+        "H37"
+      ],
+      "batchSize": 2,
+      "wallMs": 17109.11,
+      "generationMs": 17078.37,
+      "inputTokens": 1369,
+      "outputTokens": 38
+    },
+    {
+      "id": 90,
+      "stage": "order_projection",
+      "ids": [
+        "H39",
+        "H40"
+      ],
+      "batchSize": 2,
+      "wallMs": 14099.13,
+      "generationMs": 14081.84,
+      "inputTokens": 478,
+      "outputTokens": 38
+    },
+    {
+      "id": 91,
+      "stage": "texture_projection",
+      "ids": [
+        "H39",
+        "H40"
+      ],
+      "batchSize": 2,
+      "wallMs": 22580.65,
+      "generationMs": 22547.9,
+      "inputTokens": 1238,
+      "outputTokens": 39
+    },
+    {
+      "id": 92,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "H39"
+      ],
+      "batchSize": 1,
+      "wallMs": 13188.46,
+      "generationMs": 13170.79,
+      "inputTokens": 669,
+      "outputTokens": 19
+    },
+    {
+      "id": 93,
+      "stage": "direct",
+      "ids": [
+        "H39",
+        "H40"
+      ],
+      "batchSize": 2,
+      "wallMs": 32998.9,
+      "generationMs": 32966.41,
+      "inputTokens": 1424,
+      "outputTokens": 52
+    },
+    {
+      "id": 94,
+      "stage": "independent",
+      "ids": [
+        "H39",
+        "H40"
+      ],
+      "batchSize": 2,
+      "wallMs": 35250.35,
+      "generationMs": 35212.05,
+      "inputTokens": 1636,
+      "outputTokens": 52
+    },
+    {
+      "id": 95,
+      "stage": "review_adjudicate",
+      "ids": [
+        "H40"
+      ],
+      "batchSize": 1,
+      "wallMs": 5252.3,
+      "generationMs": 5227.94,
+      "inputTokens": 914,
+      "outputTokens": 6
+    }
+  ],
+  "physicalElapsedMs": 2021038.99,
+  "expectedCaseCount": 40,
+  "rows": [
+    {
+      "id": "H02",
+      "category": "ranked",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H02",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 20763.39,
+          "generationMs": 20751.66,
+          "inputTokens": 705,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 705,
+      "outputTokens": 35,
+      "logicalMs": 20763.39,
+      "generationBatchMs": 20751.66
+    },
+    {
+      "id": "H02",
+      "category": "ranked",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H02",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 20763.39,
+          "generationMs": 20751.66,
+          "inputTokens": 705,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H02",
+          "stage": "independent",
+          "batchId": 2,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 23803.35,
+          "generationMs": 23779.96,
+          "inputTokens": 811,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H02",
+          "stage": "review_adjudicate",
+          "batchId": 3,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 23107.56,
+          "generationMs": 23085.46,
+          "inputTokens": 888,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2404,
+      "outputTokens": 105,
+      "logicalMs": 67674.3,
+      "generationBatchMs": 67617.08,
+      "agreement": false
+    },
+    {
+      "id": "H02",
+      "category": "ranked",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "dotted",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H02",
+          "stage": "order_projection",
+          "batchId": 4,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4618.64,
+          "generationMs": 4607.43,
+          "inputTokens": 232,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H02",
+          "stage": "texture_projection",
+          "batchId": 5,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"solid\"]]}",
+          "elapsedMs": 15432.28,
+          "generationMs": 15415.13,
+          "inputTokens": 612,
+          "outputTokens": 24,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H02",
+          "stage": "decompose_adjudicate",
+          "batchId": 6,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"solid\",\"dotted\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 21878.29,
+          "generationMs": 21858.96,
+          "inputTokens": 666,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1510,
+      "outputTokens": 66,
+      "logicalMs": 41929.21,
+      "generationBatchMs": 41881.52,
+      "agreement": false
+    },
+    {
+      "id": "H07",
+      "category": "ranked",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H07",
+          "stage": "order_projection",
+          "batchId": 7,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5221.55,
+          "generationMs": 5210.24,
+          "inputTokens": 231,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H07",
+          "stage": "texture_projection",
+          "batchId": 8,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"square\",\"dotted\"]]}",
+          "elapsedMs": 12978.23,
+          "generationMs": 12961.87,
+          "inputTokens": 611,
+          "outputTokens": 19,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H07",
+          "stage": "decompose_adjudicate",
+          "batchId": 9,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"square\",\"dotted\"]]}",
+          "elapsedMs": 12923.35,
+          "generationMs": 12906.29,
+          "inputTokens": 660,
+          "outputTokens": 19,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1502,
+      "outputTokens": 45,
+      "logicalMs": 31123.13,
+      "generationBatchMs": 31078.4,
+      "agreement": false
+    },
+    {
+      "id": "H07",
+      "category": "ranked",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H07",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"square\",\"dotted\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 19017.04,
+          "generationMs": 18998.93,
+          "inputTokens": 704,
+          "outputTokens": 27,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 704,
+      "outputTokens": 27,
+      "logicalMs": 19017.04,
+      "generationBatchMs": 18998.93
+    },
+    {
+      "id": "H07",
+      "category": "ranked",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H07",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"square\",\"dotted\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 19017.04,
+          "generationMs": 18998.93,
+          "inputTokens": 704,
+          "outputTokens": 27,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H07",
+          "stage": "independent",
+          "batchId": 11,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"square\",\"dotted\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 19214.43,
+          "generationMs": 19194.73,
+          "inputTokens": 810,
+          "outputTokens": 27,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1514,
+      "outputTokens": 54,
+      "logicalMs": 38231.47,
+      "generationBatchMs": 38193.66,
+      "agreement": true
+    },
+    {
+      "id": "H13",
+      "category": "reorder",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "circle",
+            "dotted"
+          ],
+          [
+            "square",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H13",
+          "stage": "direct",
+          "batchId": 12,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"dotted\"],[\"square\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 19186.43,
+          "generationMs": 19168.28,
+          "inputTokens": 711,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 711,
+      "outputTokens": 29,
+      "logicalMs": 19186.43,
+      "generationBatchMs": 19168.28
+    },
+    {
+      "id": "H13",
+      "category": "reorder",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "circle",
+            "dotted"
+          ],
+          [
+            "square",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H13",
+          "stage": "direct",
+          "batchId": 12,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"dotted\"],[\"square\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 19186.43,
+          "generationMs": 19168.28,
+          "inputTokens": 711,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H13",
+          "stage": "independent",
+          "batchId": 13,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"dotted\"],[\"square\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 18642.98,
+          "generationMs": 18623.78,
+          "inputTokens": 817,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1528,
+      "outputTokens": 58,
+      "logicalMs": 37829.41,
+      "generationBatchMs": 37792.06,
+      "agreement": true
+    },
+    {
+      "id": "H13",
+      "category": "reorder",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "circle",
+            "dotted"
+          ],
+          [
+            "square",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H13",
+          "stage": "order_projection",
+          "batchId": 14,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 12785.31,
+          "generationMs": 12776.7,
+          "inputTokens": 238,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H13",
+          "stage": "texture_projection",
+          "batchId": 15,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"dotted\"],[\"square\",\"striped\"]]}",
+          "elapsedMs": 16888.81,
+          "generationMs": 16874.56,
+          "inputTokens": 618,
+          "outputTokens": 24,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 856,
+      "outputTokens": 43,
+      "logicalMs": 29674.12,
+      "generationBatchMs": 29651.26,
+      "agreement": true
+    },
+    {
+      "id": "H14",
+      "category": "reorder",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H14",
+          "stage": "order_projection",
+          "batchId": 16,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 12115.17,
+          "generationMs": 12104.4,
+          "inputTokens": 241,
+          "outputTokens": 17,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H14",
+          "stage": "texture_projection",
+          "batchId": 17,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"square\",\"plain\"]]}",
+          "elapsedMs": 23093.66,
+          "generationMs": 23077.01,
+          "inputTokens": 621,
+          "outputTokens": 19,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 862,
+      "outputTokens": 36,
+      "logicalMs": 35208.83,
+      "generationBatchMs": 35181.41,
+      "agreement": true
+    },
+    {
+      "id": "H14",
+      "category": "reorder",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H14",
+          "stage": "direct",
+          "batchId": 18,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"square\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 16439.73,
+          "generationMs": 16419.99,
+          "inputTokens": 714,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 714,
+      "outputTokens": 24,
+      "logicalMs": 16439.73,
+      "generationBatchMs": 16419.99
+    },
+    {
+      "id": "H14",
+      "category": "reorder",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H14",
+          "stage": "direct",
+          "batchId": 18,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"square\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 16439.73,
+          "generationMs": 16419.99,
+          "inputTokens": 714,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H14",
+          "stage": "independent",
+          "batchId": 19,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"square\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 15948.83,
+          "generationMs": 15927.82,
+          "inputTokens": 820,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1534,
+      "outputTokens": 48,
+      "logicalMs": 32388.56,
+      "generationBatchMs": 32347.81,
+      "agreement": true
+    },
+    {
+      "id": "H15",
+      "category": "exclusion",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H15",
+          "stage": "direct",
+          "batchId": 20,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\"],[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 21047.1,
+          "generationMs": 21025.42,
+          "inputTokens": 700,
+          "outputTokens": 27,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 700,
+      "outputTokens": 27,
+      "logicalMs": 21047.1,
+      "generationBatchMs": 21025.42
+    },
+    {
+      "id": "H15",
+      "category": "exclusion",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H15",
+          "stage": "direct",
+          "batchId": 20,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\"],[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 21047.1,
+          "generationMs": 21025.42,
+          "inputTokens": 700,
+          "outputTokens": 27,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H15",
+          "stage": "independent",
+          "batchId": 21,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 17158.64,
+          "generationMs": 17132.05,
+          "inputTokens": 806,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H15",
+          "stage": "review_adjudicate",
+          "batchId": 22,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\"],[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 18888.14,
+          "generationMs": 18866.11,
+          "inputTokens": 864,
+          "outputTokens": 27,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2370,
+      "outputTokens": 78,
+      "logicalMs": 57093.88,
+      "generationBatchMs": 57023.58,
+      "agreement": false
+    },
+    {
+      "id": "H15",
+      "category": "exclusion",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H15",
+          "stage": "order_projection",
+          "batchId": 23,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 12070.06,
+          "generationMs": 12059.95,
+          "inputTokens": 227,
+          "outputTokens": 17,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H15",
+          "stage": "texture_projection",
+          "batchId": 24,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"dotted\"]]}",
+          "elapsedMs": 12424.39,
+          "generationMs": 12406.04,
+          "inputTokens": 607,
+          "outputTokens": 19,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 834,
+      "outputTokens": 36,
+      "logicalMs": 24494.45,
+      "generationBatchMs": 24465.99,
+      "agreement": true
+    },
+    {
+      "id": "H19",
+      "category": "exclusion",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H19",
+          "stage": "order_projection",
+          "batchId": 25,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 11509.97,
+          "generationMs": 11500.24,
+          "inputTokens": 225,
+          "outputTokens": 17,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H19",
+          "stage": "texture_projection",
+          "batchId": 26,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]]}",
+          "elapsedMs": 16644.05,
+          "generationMs": 16622.39,
+          "inputTokens": 605,
+          "outputTokens": 28,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 830,
+      "outputTokens": 45,
+      "logicalMs": 28154.02,
+      "generationBatchMs": 28122.63,
+      "agreement": true
+    },
+    {
+      "id": "H19",
+      "category": "exclusion",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H19",
+          "stage": "direct",
+          "batchId": 27,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 16814.75,
+          "generationMs": 16796.28,
+          "inputTokens": 698,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 698,
+      "outputTokens": 23,
+      "logicalMs": 16814.75,
+      "generationBatchMs": 16796.28
+    },
+    {
+      "id": "H19",
+      "category": "exclusion",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H19",
+          "stage": "direct",
+          "batchId": 27,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 16814.75,
+          "generationMs": 16796.28,
+          "inputTokens": 698,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H19",
+          "stage": "independent",
+          "batchId": 28,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 18070.72,
+          "generationMs": 18046.21,
+          "inputTokens": 804,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1502,
+      "outputTokens": 46,
+      "logicalMs": 34885.47,
+      "generationBatchMs": 34842.49,
+      "agreement": true
+    },
+    {
+      "id": "H23",
+      "category": "adjacency",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H23",
+          "stage": "direct",
+          "batchId": 29,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 18118.13,
+          "generationMs": 18094.17,
+          "inputTokens": 700,
+          "outputTokens": 21,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 700,
+      "outputTokens": 21,
+      "logicalMs": 18118.13,
+      "generationBatchMs": 18094.17
+    },
+    {
+      "id": "H23",
+      "category": "adjacency",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "triangle",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H23",
+          "stage": "direct",
+          "batchId": 29,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 18118.13,
+          "generationMs": 18094.17,
+          "inputTokens": 700,
+          "outputTokens": 21,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H23",
+          "stage": "independent",
+          "batchId": 30,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 16276.75,
+          "generationMs": 16255.9,
+          "inputTokens": 806,
+          "outputTokens": 19,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H23",
+          "stage": "review_adjudicate",
+          "batchId": 31,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"triangle\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 19080.31,
+          "generationMs": 19059.06,
+          "inputTokens": 853,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2359,
+      "outputTokens": 63,
+      "logicalMs": 53475.19,
+      "generationBatchMs": 53409.13,
+      "agreement": false
+    },
+    {
+      "id": "H23",
+      "category": "adjacency",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "triangle",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H23",
+          "stage": "order_projection",
+          "batchId": 32,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 11661.6,
+          "generationMs": 11652.51,
+          "inputTokens": 227,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H23",
+          "stage": "texture_projection",
+          "batchId": 33,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"triangle\",\"plain\"]]}",
+          "elapsedMs": 15486.14,
+          "generationMs": 15463.91,
+          "inputTokens": 607,
+          "outputTokens": 18,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H23",
+          "stage": "decompose_adjudicate",
+          "batchId": 34,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"triangle\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 19329.6,
+          "generationMs": 19311.86,
+          "inputTokens": 663,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1497,
+      "outputTokens": 56,
+      "logicalMs": 46477.34,
+      "generationBatchMs": 46428.28,
+      "agreement": false
+    },
+    {
+      "id": "H24",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H24",
+          "stage": "order_projection",
+          "batchId": 35,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\",\"triangle\",\"circle\"],\"noRepeat\":true}",
+          "elapsedMs": 17157.63,
+          "generationMs": 17146.21,
+          "inputTokens": 255,
+          "outputTokens": 21,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H24",
+          "stage": "texture_projection",
+          "batchId": 36,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"striped\",\"dotted\"],[\"triangle\",\"striped\",\"plain\"],[\"circle\",\"dotted\"]]}",
+          "elapsedMs": 23032.72,
+          "generationMs": 23012.62,
+          "inputTokens": 635,
+          "outputTokens": 34,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 890,
+      "outputTokens": 55,
+      "logicalMs": 40190.35,
+      "generationBatchMs": 40158.83,
+      "agreement": true
+    },
+    {
+      "id": "H24",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H24",
+          "stage": "direct",
+          "batchId": 37,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"实心\"],[\"方\",\"条纹\",\"圆点\"],[\"三角\",\"条纹\",\"实心\"],[\"圆\",\"圆点\"]],\"noRepeat\":true}",
+          "elapsedMs": 26989.2,
+          "generationMs": 26970.19,
+          "inputTokens": 728,
+          "outputTokens": 41,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 728,
+      "outputTokens": 41,
+      "logicalMs": 26989.2,
+      "generationBatchMs": 26970.19
+    },
+    {
+      "id": "H24",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H24",
+          "stage": "direct",
+          "batchId": 37,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"实心\"],[\"方\",\"条纹\",\"圆点\"],[\"三角\",\"条纹\",\"实心\"],[\"圆\",\"圆点\"]],\"noRepeat\":true}",
+          "elapsedMs": 26989.2,
+          "generationMs": 26970.19,
+          "inputTokens": 728,
+          "outputTokens": 41,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H24",
+          "stage": "independent",
+          "batchId": 38,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\"],[\"方\",\"striped\",\"dotted\"],[\"三角\",\"striped\",\"plain\"],[\"圆\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 33037.83,
+          "generationMs": 33014.4,
+          "inputTokens": 834,
+          "outputTokens": 39,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H24",
+          "stage": "review_adjudicate",
+          "batchId": 39,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"实心\"],[\"方\",\"条纹\",\"圆点\"],[\"三角\",\"条纹\",\"实心\"],[\"圆\",\"圆点\"]],\"noRepeat\":true}",
+          "elapsedMs": 36298.4,
+          "generationMs": 36273.56,
+          "inputTokens": 921,
+          "outputTokens": 41,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2483,
+      "outputTokens": 121,
+      "logicalMs": 96325.43,
+      "generationBatchMs": 96258.15,
+      "agreement": false
+    },
+    {
+      "id": "H29",
+      "category": "clarify",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H29",
+          "stage": "direct",
+          "batchId": 40,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5708.66,
+          "generationMs": 5687.3,
+          "inputTokens": 705,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 705,
+      "outputTokens": 7,
+      "logicalMs": 5708.66,
+      "generationBatchMs": 5687.3
+    },
+    {
+      "id": "H29",
+      "category": "clarify",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H29",
+          "stage": "direct",
+          "batchId": 40,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5708.66,
+          "generationMs": 5687.3,
+          "inputTokens": 705,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H29",
+          "stage": "independent",
+          "batchId": 41,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 6108.58,
+          "generationMs": 6087.83,
+          "inputTokens": 811,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1516,
+      "outputTokens": 14,
+      "logicalMs": 11817.24,
+      "generationBatchMs": 11775.13,
+      "agreement": true
+    },
+    {
+      "id": "H29",
+      "category": "clarify",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H29",
+          "stage": "order_projection",
+          "batchId": 42,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5311.51,
+          "generationMs": 5302.61,
+          "inputTokens": 232,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H29",
+          "stage": "texture_projection",
+          "batchId": 43,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5008.56,
+          "generationMs": 4992.43,
+          "inputTokens": 612,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 844,
+      "outputTokens": 14,
+      "logicalMs": 10320.07,
+      "generationBatchMs": 10295.04,
+      "agreement": true
+    },
+    {
+      "id": "H36",
+      "category": "reject",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H36",
+          "stage": "order_projection",
+          "batchId": 44,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 4737.47,
+          "generationMs": 4726.62,
+          "inputTokens": 218,
+          "outputTokens": 6,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H36",
+          "stage": "texture_projection",
+          "batchId": 45,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"checked\"]]}",
+          "elapsedMs": 10761.83,
+          "generationMs": 10741.71,
+          "inputTokens": 598,
+          "outputTokens": 14,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H36",
+          "stage": "decompose_adjudicate",
+          "batchId": 46,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"checked\"]]}",
+          "elapsedMs": 13706.02,
+          "generationMs": 13685.7,
+          "inputTokens": 641,
+          "outputTokens": 14,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1457,
+      "outputTokens": 34,
+      "logicalMs": 29205.32,
+      "generationBatchMs": 29154.03,
+      "agreement": false
+    },
+    {
+      "id": "H36",
+      "category": "reject",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H36",
+          "stage": "direct",
+          "batchId": 47,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"棋盘格\"]],\"noRepeat\":false}",
+          "elapsedMs": 18695.8,
+          "generationMs": 18674.69,
+          "inputTokens": 691,
+          "outputTokens": 21,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 691,
+      "outputTokens": 21,
+      "logicalMs": 18695.8,
+      "generationBatchMs": 18674.69
+    },
+    {
+      "id": "H36",
+      "category": "reject",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "serial",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H36",
+          "stage": "direct",
+          "batchId": 47,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"棋盘格\"]],\"noRepeat\":false}",
+          "elapsedMs": 18695.8,
+          "generationMs": 18674.69,
+          "inputTokens": 691,
+          "outputTokens": 21,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H36",
+          "stage": "independent",
+          "batchId": 48,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"棋盘格\"]],\"noRepeat\":false}",
+          "elapsedMs": 23938.83,
+          "generationMs": 23919.22,
+          "inputTokens": 797,
+          "outputTokens": 21,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H36",
+          "stage": "review_adjudicate",
+          "batchId": 49,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"棋盘格\"]],\"noRepeat\":false}",
+          "elapsedMs": 18526.72,
+          "generationMs": 18497.62,
+          "inputTokens": 846,
+          "outputTokens": 21,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2334,
+      "outputTokens": 63,
+      "logicalMs": 61161.35,
+      "generationBatchMs": 61091.53,
+      "agreement": false
+    },
+    {
+      "id": "H01",
+      "category": "ranked",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H01",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 710,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 710,
+      "outputTokens": 20,
+      "logicalMs": 31241.0,
+      "generationBatchMs": 31179.27
+    },
+    {
+      "id": "H01",
+      "category": "ranked",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H01",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 710,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H01",
+          "stage": "independent",
+          "batchId": 51,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 40331.56,
+          "generationMs": 40263.84,
+          "inputTokens": 816,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1526,
+      "outputTokens": 40,
+      "logicalMs": 71572.56,
+      "generationBatchMs": 71443.11,
+      "agreement": true
+    },
+    {
+      "id": "H03",
+      "category": "ranked",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H03",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"circle\",\"dots\",\"plain\",\"striped\"],[\"square\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 710,
+          "outputTokens": 39,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 710,
+      "outputTokens": 39,
+      "logicalMs": 31241.0,
+      "generationBatchMs": 31179.27
+    },
+    {
+      "id": "H03",
+      "category": "ranked",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H03",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"circle\",\"dots\",\"plain\",\"striped\"],[\"square\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 710,
+          "outputTokens": 39,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H03",
+          "stage": "independent",
+          "batchId": 51,
+          "batchSize": 4,
+          "raw": "{\n  \"decision\": \"execute\",\n  \"slots\": [\n    [\"triangle\", \"striped\"],\n    [\"circle\", \"dotted\", \"plain\", \"striped\"],\n    [\"square\", \"plain\", \"striped\", \"dotted\"]\n  ],\n  \"noRepeat\": false\n}",
+          "elapsedMs": 40331.56,
+          "generationMs": 40263.84,
+          "inputTokens": 816,
+          "outputTokens": 62,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1526,
+      "outputTokens": 101,
+      "logicalMs": 71572.56,
+      "generationBatchMs": 71443.11,
+      "agreement": true
+    },
+    {
+      "id": "H04",
+      "category": "ranked",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "striped"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "dotted",
+            "plain"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H04",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"striped\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"dotted\",\"plain\"],[\"square\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 723,
+          "outputTokens": 41,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 723,
+      "outputTokens": 41,
+      "logicalMs": 31241.0,
+      "generationBatchMs": 31179.27
+    },
+    {
+      "id": "H05",
+      "category": "ranked",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H05",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"plain\",\"dotted\"],[\"square\",\"striped\",\"dot\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 710,
+          "outputTokens": 34,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 710,
+      "outputTokens": 34,
+      "logicalMs": 31241.0,
+      "generationBatchMs": 31179.27
+    },
+    {
+      "id": "H04",
+      "category": "ranked",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "striped"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "dotted",
+            "plain"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H04",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"striped\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"dotted\",\"plain\"],[\"square\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 723,
+          "outputTokens": 41,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H04",
+          "stage": "independent",
+          "batchId": 51,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"方\",\"条纹\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"圆点\",\"实心\"],[\"方\",\"实心\"]],\"noRepeat\":false}",
+          "elapsedMs": 40331.56,
+          "generationMs": 40263.84,
+          "inputTokens": 829,
+          "outputTokens": 43,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H04",
+          "stage": "review_adjudicate",
+          "batchId": 52,
+          "batchSize": 2,
+          "raw": "{\n  \"decision\": \"execute\",\n  \"slots\": [\n    [\"square\", \"striped\"],\n    [\"triangle\", \"plain\", \"striped\", \"dotted\"],\n    [\"circle\", \"dotted\", \"plain\"],\n    [\"square\", \"plain\"]\n  ],\n  \"noRepeat\": false\n}",
+          "elapsedMs": 44048.22,
+          "generationMs": 44007.4,
+          "inputTokens": 920,
+          "outputTokens": 65,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2472,
+      "outputTokens": 149,
+      "logicalMs": 115620.78,
+      "generationBatchMs": 115450.51,
+      "agreement": false
+    },
+    {
+      "id": "H05",
+      "category": "ranked",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H05",
+          "stage": "direct",
+          "batchId": 50,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"plain\",\"dotted\"],[\"square\",\"striped\",\"dot\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 31241.0,
+          "generationMs": 31179.27,
+          "inputTokens": 710,
+          "outputTokens": 34,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H05",
+          "stage": "independent",
+          "batchId": 51,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"plain\",\"dotted\"],[\"square\",\"striped\",\"dot\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 40331.56,
+          "generationMs": 40263.84,
+          "inputTokens": 816,
+          "outputTokens": 34,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H05",
+          "stage": "review_adjudicate",
+          "batchId": 52,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"plain\",\"dotted\"],[\"square\",\"striped\",\"dotted\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 44048.22,
+          "generationMs": 44007.4,
+          "inputTokens": 891,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2417,
+      "outputTokens": 103,
+      "logicalMs": 115620.78,
+      "generationBatchMs": 115450.51,
+      "agreement": false
+    },
+    {
+      "id": "H01",
+      "category": "ranked",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "dotted",
+            "plain",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H01",
+          "stage": "order_projection",
+          "batchId": 53,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 14024.45,
+          "generationMs": 14000.6,
+          "inputTokens": 237,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H01",
+          "stage": "texture_projection",
+          "batchId": 54,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\",\"plain\",\"striped\"]]}",
+          "elapsedMs": 21566.17,
+          "generationMs": 21517.25,
+          "inputTokens": 617,
+          "outputTokens": 20,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 854,
+      "outputTokens": 35,
+      "logicalMs": 35590.62,
+      "generationBatchMs": 35517.85,
+      "agreement": true
+    },
+    {
+      "id": "H03",
+      "category": "ranked",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H03",
+          "stage": "order_projection",
+          "batchId": 53,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 14024.45,
+          "generationMs": 14000.6,
+          "inputTokens": 237,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H03",
+          "stage": "texture_projection",
+          "batchId": 54,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"circle\",\"dotted\",\"plain\",\"striped\"],[\"square\",\"plain\"]]}",
+          "elapsedMs": 21566.17,
+          "generationMs": 21517.25,
+          "inputTokens": 617,
+          "outputTokens": 29,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 854,
+      "outputTokens": 48,
+      "logicalMs": 35590.62,
+      "generationBatchMs": 35517.85,
+      "agreement": true
+    },
+    {
+      "id": "H04",
+      "category": "ranked",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "striped"
+          ],
+          [
+            "triangle",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "dotted",
+            "plain"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H04",
+          "stage": "order_projection",
+          "batchId": 53,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\",\"triangle\",\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 14024.45,
+          "generationMs": 14000.6,
+          "inputTokens": 250,
+          "outputTokens": 21,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H04",
+          "stage": "texture_projection",
+          "batchId": 54,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"striped\"],[\"triangle\",\"plain\",\"dotted\"],[\"circle\",\"dotted\",\"plain\"],[\"square\",\"plain\"]]}",
+          "elapsedMs": 21566.17,
+          "generationMs": 21517.25,
+          "inputTokens": 630,
+          "outputTokens": 33,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 880,
+      "outputTokens": 54,
+      "logicalMs": 35590.62,
+      "generationBatchMs": 35517.85,
+      "agreement": true
+    },
+    {
+      "id": "H05",
+      "category": "ranked",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "striped",
+            "dotted",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H05",
+          "stage": "order_projection",
+          "batchId": 53,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 14024.45,
+          "generationMs": 14000.6,
+          "inputTokens": 237,
+          "outputTokens": 17,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H05",
+          "stage": "texture_projection",
+          "batchId": 54,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\"],[\"square\",\"striped\",\"dotted\",\"plain\"]]}",
+          "elapsedMs": 21566.17,
+          "generationMs": 21517.25,
+          "inputTokens": 617,
+          "outputTokens": 27,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 854,
+      "outputTokens": 44,
+      "logicalMs": 35590.62,
+      "generationBatchMs": 35517.85,
+      "agreement": true
+    },
+    {
+      "id": "H08",
+      "category": "reorder",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped",
+            "plain"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H08",
+          "stage": "order_projection",
+          "batchId": 55,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 12680.47,
+          "generationMs": 12654.2,
+          "inputTokens": 228,
+          "outputTokens": 17,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H08",
+          "stage": "texture_projection",
+          "batchId": 56,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"plain\"],[\"triangle\",\"plain\",\"striped\"]]}",
+          "elapsedMs": 15018.07,
+          "generationMs": 14966.22,
+          "inputTokens": 608,
+          "outputTokens": 24,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 836,
+      "outputTokens": 41,
+      "logicalMs": 27698.54,
+      "generationBatchMs": 27620.42,
+      "agreement": true
+    },
+    {
+      "id": "H10",
+      "category": "reorder",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H10",
+          "stage": "order_projection",
+          "batchId": 55,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 12680.47,
+          "generationMs": 12654.2,
+          "inputTokens": 231,
+          "outputTokens": 17,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H10",
+          "stage": "texture_projection",
+          "batchId": 56,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"square\",\"solid\"]]}",
+          "elapsedMs": 15018.07,
+          "generationMs": 14966.22,
+          "inputTokens": 611,
+          "outputTokens": 19,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 842,
+      "outputTokens": 36,
+      "logicalMs": 27698.54,
+      "generationBatchMs": 27620.42,
+      "agreement": true
+    },
+    {
+      "id": "H06",
+      "category": "ranked",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H06",
+          "stage": "order_projection",
+          "batchId": 55,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 12680.47,
+          "generationMs": 12654.2,
+          "inputTokens": 221,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H06",
+          "stage": "texture_projection",
+          "batchId": 56,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\",\"striped\"]]}",
+          "elapsedMs": 15018.07,
+          "generationMs": 14966.22,
+          "inputTokens": 601,
+          "outputTokens": 18,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H06",
+          "stage": "decompose_adjudicate",
+          "batchId": 57,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\",\"striped\"]]}",
+          "elapsedMs": 11738.36,
+          "generationMs": 11707.6,
+          "inputTokens": 649,
+          "outputTokens": 18,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1471,
+      "outputTokens": 43,
+      "logicalMs": 39436.9,
+      "generationBatchMs": 39328.02,
+      "agreement": false
+    },
+    {
+      "id": "H09",
+      "category": "reorder",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H09",
+          "stage": "order_projection",
+          "batchId": 55,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\",\"circle\",\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 12680.47,
+          "generationMs": 12654.2,
+          "inputTokens": 231,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H09",
+          "stage": "texture_projection",
+          "batchId": 56,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"square\",\"plain\"],[\"triangle\",\"dotted\"]]}",
+          "elapsedMs": 15018.07,
+          "generationMs": 14966.22,
+          "inputTokens": 611,
+          "outputTokens": 24,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H09",
+          "stage": "decompose_adjudicate",
+          "batchId": 57,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\",\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 11738.36,
+          "generationMs": 11707.6,
+          "inputTokens": 677,
+          "outputTokens": 19,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1519,
+      "outputTokens": 62,
+      "logicalMs": 39436.9,
+      "generationBatchMs": 39328.02,
+      "agreement": false
+    },
+    {
+      "id": "H06",
+      "category": "ranked",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "dotted",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H06",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 694,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 694,
+      "outputTokens": 23,
+      "logicalMs": 18813.68,
+      "generationBatchMs": 18760.29
+    },
+    {
+      "id": "H06",
+      "category": "ranked",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "dotted",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H06",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 694,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H06",
+          "stage": "independent",
+          "batchId": 59,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 22980.88,
+          "generationMs": 22910.56,
+          "inputTokens": 800,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1494,
+      "outputTokens": 46,
+      "logicalMs": 41794.56,
+      "generationBatchMs": 41670.85,
+      "agreement": true
+    },
+    {
+      "id": "H08",
+      "category": "reorder",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped"
+          ],
+          [
+            "triangle",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H08",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"triangle\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 701,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 701,
+      "outputTokens": 24,
+      "logicalMs": 18813.68,
+      "generationBatchMs": 18760.29
+    },
+    {
+      "id": "H09",
+      "category": "reorder",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain"
+          ],
+          [
+            "circle",
+            "striped"
+          ],
+          [
+            "triangle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H09",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"circle\",\"striped\"],[\"triangle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 704,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 704,
+      "outputTokens": 29,
+      "logicalMs": 18813.68,
+      "generationBatchMs": 18760.29
+    },
+    {
+      "id": "H10",
+      "category": "reorder",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H10",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"striped\",\"triangle\"],[\"plain\",\"square\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 704,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 704,
+      "outputTokens": 24,
+      "logicalMs": 18813.68,
+      "generationBatchMs": 18760.29
+    },
+    {
+      "id": "H08",
+      "category": "reorder",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped"
+          ],
+          [
+            "circle",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H08",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"triangle\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 701,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H08",
+          "stage": "independent",
+          "batchId": 59,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 22980.88,
+          "generationMs": 22910.56,
+          "inputTokens": 807,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H08",
+          "stage": "review_adjudicate",
+          "batchId": 60,
+          "batchSize": 3,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"circle\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 18400.54,
+          "generationMs": 18346.41,
+          "inputTokens": 873,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2381,
+      "outputTokens": 83,
+      "logicalMs": 60195.1,
+      "generationBatchMs": 60017.26,
+      "agreement": false
+    },
+    {
+      "id": "H09",
+      "category": "reorder",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain"
+          ],
+          [
+            "triangle",
+            "dotted"
+          ],
+          [
+            "circle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H09",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"circle\",\"striped\"],[\"triangle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 704,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H09",
+          "stage": "independent",
+          "batchId": 59,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"triangle\",\"dotted\"],[\"circle\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 22980.88,
+          "generationMs": 22910.56,
+          "inputTokens": 810,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H09",
+          "stage": "review_adjudicate",
+          "batchId": 60,
+          "batchSize": 3,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\"],[\"triangle\",\"dotted\"],[\"circle\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 18400.54,
+          "generationMs": 18346.41,
+          "inputTokens": 875,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2389,
+      "outputTokens": 87,
+      "logicalMs": 60195.1,
+      "generationBatchMs": 60017.26,
+      "agreement": false
+    },
+    {
+      "id": "H10",
+      "category": "reorder",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H10",
+          "stage": "direct",
+          "batchId": 58,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"striped\",\"triangle\"],[\"plain\",\"square\"]],\"noRepeat\":false}",
+          "elapsedMs": 18813.68,
+          "generationMs": 18760.29,
+          "inputTokens": 704,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H10",
+          "stage": "independent",
+          "batchId": 59,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"striped\",\"triangle\"],[\"solid\",\"square\"]],\"noRepeat\":false}",
+          "elapsedMs": 22980.88,
+          "generationMs": 22910.56,
+          "inputTokens": 810,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H10",
+          "stage": "review_adjudicate",
+          "batchId": 60,
+          "batchSize": 3,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"striped\",\"triangle\"],[\"plain\",\"square\"]],\"noRepeat\":false}",
+          "elapsedMs": 18400.54,
+          "generationMs": 18346.41,
+          "inputTokens": 865,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2379,
+      "outputTokens": 72,
+      "logicalMs": 60195.1,
+      "generationBatchMs": 60017.26,
+      "agreement": false
+    },
+    {
+      "id": "H11",
+      "category": "reorder",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H11",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 704,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 704,
+      "outputTokens": 20,
+      "logicalMs": 33168.18,
+      "generationBatchMs": 33108.45
+    },
+    {
+      "id": "H11",
+      "category": "reorder",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H11",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 704,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H11",
+          "stage": "independent",
+          "batchId": 62,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 40485.63,
+          "generationMs": 40426.1,
+          "inputTokens": 810,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1514,
+      "outputTokens": 40,
+      "logicalMs": 73653.81,
+      "generationBatchMs": 73534.55,
+      "agreement": true
+    },
+    {
+      "id": "H12",
+      "category": "reorder",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H12",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 707,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 707,
+      "outputTokens": 55,
+      "logicalMs": 33168.18,
+      "generationBatchMs": 33108.45
+    },
+    {
+      "id": "H16",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H16",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 690,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 690,
+      "outputTokens": 20,
+      "logicalMs": 33168.18,
+      "generationBatchMs": 33108.45
+    },
+    {
+      "id": "H16",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H16",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 690,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H16",
+          "stage": "independent",
+          "batchId": 62,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 40485.63,
+          "generationMs": 40426.1,
+          "inputTokens": 796,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1486,
+      "outputTokens": 40,
+      "logicalMs": 73653.81,
+      "generationBatchMs": 73534.55,
+      "agreement": true
+    },
+    {
+      "id": "H17",
+      "category": "exclusion",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H17",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 707,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 707,
+      "outputTokens": 30,
+      "logicalMs": 33168.18,
+      "generationBatchMs": 33108.45
+    },
+    {
+      "id": "H17",
+      "category": "exclusion",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H17",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 707,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H17",
+          "stage": "independent",
+          "batchId": 62,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 40485.63,
+          "generationMs": 40426.1,
+          "inputTokens": 813,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1520,
+      "outputTokens": 60,
+      "logicalMs": 73653.81,
+      "generationBatchMs": 73534.55,
+      "agreement": true
+    },
+    {
+      "id": "H12",
+      "category": "reorder",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H12",
+          "stage": "direct",
+          "batchId": 61,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 33168.18,
+          "generationMs": 33108.45,
+          "inputTokens": 707,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H12",
+          "stage": "independent",
+          "batchId": 62,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 40485.63,
+          "generationMs": 40426.1,
+          "inputTokens": 813,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H12",
+          "stage": "review_adjudicate",
+          "batchId": 63,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 56109.45,
+          "generationMs": 56086.5,
+          "inputTokens": 930,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2450,
+      "outputTokens": 165,
+      "logicalMs": 129763.26,
+      "generationBatchMs": 129621.05,
+      "agreement": false
+    },
+    {
+      "id": "H11",
+      "category": "reorder",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H11",
+          "stage": "order_projection",
+          "batchId": 64,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 15849.7,
+          "generationMs": 15822.62,
+          "inputTokens": 231,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H11",
+          "stage": "texture_projection",
+          "batchId": 65,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"dotted\"]]}",
+          "elapsedMs": 35945.9,
+          "generationMs": 35894.44,
+          "inputTokens": 611,
+          "outputTokens": 15,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 842,
+      "outputTokens": 30,
+      "logicalMs": 51795.6,
+      "generationBatchMs": 51717.06,
+      "agreement": true
+    },
+    {
+      "id": "H12",
+      "category": "reorder",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H12",
+          "stage": "order_projection",
+          "batchId": 64,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"triangle\",\"square\",\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 15849.7,
+          "generationMs": 15822.62,
+          "inputTokens": 234,
+          "outputTokens": 21,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H12",
+          "stage": "texture_projection",
+          "batchId": 65,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]]}",
+          "elapsedMs": 35945.9,
+          "generationMs": 35894.44,
+          "inputTokens": 614,
+          "outputTokens": 50,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 848,
+      "outputTokens": 71,
+      "logicalMs": 51795.6,
+      "generationBatchMs": 51717.06,
+      "agreement": true
+    },
+    {
+      "id": "H16",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H16",
+          "stage": "order_projection",
+          "batchId": 64,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 15849.7,
+          "generationMs": 15822.62,
+          "inputTokens": 217,
+          "outputTokens": 6,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H16",
+          "stage": "texture_projection",
+          "batchId": 65,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]]}",
+          "elapsedMs": 35945.9,
+          "generationMs": 35894.44,
+          "inputTokens": 597,
+          "outputTokens": 15,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H16",
+          "stage": "decompose_adjudicate",
+          "batchId": 66,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"]]}",
+          "elapsedMs": 18559.53,
+          "generationMs": 18521.91,
+          "inputTokens": 641,
+          "outputTokens": 15,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1455,
+      "outputTokens": 36,
+      "logicalMs": 70355.13,
+      "generationBatchMs": 70238.97,
+      "agreement": false
+    },
+    {
+      "id": "H17",
+      "category": "exclusion",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H17",
+          "stage": "order_projection",
+          "batchId": 64,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 15849.7,
+          "generationMs": 15822.62,
+          "inputTokens": 234,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H17",
+          "stage": "texture_projection",
+          "batchId": 65,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\"]]}",
+          "elapsedMs": 35945.9,
+          "generationMs": 35894.44,
+          "inputTokens": 614,
+          "outputTokens": 25,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H17",
+          "stage": "decompose_adjudicate",
+          "batchId": 66,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\"]]}",
+          "elapsedMs": 18559.53,
+          "generationMs": 18521.91,
+          "inputTokens": 669,
+          "outputTokens": 25,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1517,
+      "outputTokens": 57,
+      "logicalMs": 70355.13,
+      "generationBatchMs": 70238.97,
+      "agreement": false
+    },
+    {
+      "id": "H18",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "triangle",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H18",
+          "stage": "order_projection",
+          "batchId": 67,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"triangle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 12811.59,
+          "generationMs": 12784.56,
+          "inputTokens": 247,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H18",
+          "stage": "texture_projection",
+          "batchId": 68,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"triangle\",\"striped\"],[\"square\",\"dotted\",\"striped\"]]}",
+          "elapsedMs": 24447.17,
+          "generationMs": 24397.18,
+          "inputTokens": 627,
+          "outputTokens": 27,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 874,
+      "outputTokens": 46,
+      "logicalMs": 37258.76,
+      "generationBatchMs": 37181.74,
+      "agreement": true
+    },
+    {
+      "id": "H21",
+      "category": "exclusion",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "triangle",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H21",
+          "stage": "order_projection",
+          "batchId": 67,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\",\"circle\",\"triangle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 12811.59,
+          "generationMs": 12784.56,
+          "inputTokens": 243,
+          "outputTokens": 21,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H21",
+          "stage": "texture_projection",
+          "batchId": 68,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"dotted\"],[\"circle\",\"plain\"],[\"triangle\",\"dotted\"],[\"square\",\"plain\",\"dotted\"]]}",
+          "elapsedMs": 24447.17,
+          "generationMs": 24397.18,
+          "inputTokens": 623,
+          "outputTokens": 33,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 866,
+      "outputTokens": 54,
+      "logicalMs": 37258.76,
+      "generationBatchMs": 37181.74,
+      "agreement": true
+    },
+    {
+      "id": "H22",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H22",
+          "stage": "order_projection",
+          "batchId": 67,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\",\"circle\",\"triangle\"],\"noRepeat\":true}",
+          "elapsedMs": 12811.59,
+          "generationMs": 12784.56,
+          "inputTokens": 231,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H22",
+          "stage": "texture_projection",
+          "batchId": 68,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"]]}",
+          "elapsedMs": 24447.17,
+          "generationMs": 24397.18,
+          "inputTokens": 611,
+          "outputTokens": 40,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 842,
+      "outputTokens": 59,
+      "logicalMs": 37258.76,
+      "generationBatchMs": 37181.74,
+      "agreement": true
+    },
+    {
+      "id": "H20",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H20",
+          "stage": "order_projection",
+          "batchId": 67,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 12811.59,
+          "generationMs": 12784.56,
+          "inputTokens": 236,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H20",
+          "stage": "texture_projection",
+          "batchId": 68,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"dotted\"],[\"circle\",\"dotted\",\"plain\"]]}",
+          "elapsedMs": 24447.17,
+          "generationMs": 24397.18,
+          "inputTokens": 616,
+          "outputTokens": 25,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H20",
+          "stage": "decompose_adjudicate",
+          "batchId": 69,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"dotted\"],[\"circle\",\"dotted\",\"plain\"]]}",
+          "elapsedMs": 16986.74,
+          "generationMs": 16970.07,
+          "inputTokens": 671,
+          "outputTokens": 25,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1523,
+      "outputTokens": 57,
+      "logicalMs": 54245.5,
+      "generationBatchMs": 54151.81,
+      "agreement": false
+    },
+    {
+      "id": "H18",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H18",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\"],[\"三角\",\"striped\"],[\"方\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 720,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 720,
+      "outputTokens": 29,
+      "logicalMs": 32111.93,
+      "generationBatchMs": 32047.68
+    },
+    {
+      "id": "H20",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H20",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\",\"圆点\"],[\"圆\",\"圆点\"]],\"noRepeat\":false}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 709,
+          "outputTokens": 28,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 709,
+      "outputTokens": 28,
+      "logicalMs": 32111.93,
+      "generationBatchMs": 32047.68
+    },
+    {
+      "id": "H21",
+      "category": "exclusion",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "triangle",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H21",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"dotted\"],[\"circle\",\"plain\"],[\"triangle\",\"dotted\"],[\"square\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 716,
+          "outputTokens": 38,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 716,
+      "outputTokens": 38,
+      "logicalMs": 32111.93,
+      "generationBatchMs": 32047.68
+    },
+    {
+      "id": "H21",
+      "category": "exclusion",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "triangle",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H21",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"dotted\"],[\"circle\",\"plain\"],[\"triangle\",\"dotted\"],[\"square\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 716,
+          "outputTokens": 38,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H21",
+          "stage": "independent",
+          "batchId": 71,
+          "batchSize": 4,
+          "raw": "{\n  \"decision\": \"execute\",\n  \"slots\": [\n    [\"square\", \"plain\", \"dotted\"],\n    [\"circle\", \"plain\"],\n    [\"triangle\", \"dotted\"],\n    [\"square\", \"plain\", \"dotted\"]\n  ],\n  \"noRepeat\": false\n}",
+          "elapsedMs": 45413.03,
+          "generationMs": 45343.29,
+          "inputTokens": 822,
+          "outputTokens": 61,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1538,
+      "outputTokens": 99,
+      "logicalMs": 77524.96,
+      "generationBatchMs": 77390.97,
+      "agreement": true
+    },
+    {
+      "id": "H22",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H22",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 704,
+          "outputTokens": 45,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 704,
+      "outputTokens": 45,
+      "logicalMs": 32111.93,
+      "generationBatchMs": 32047.68
+    },
+    {
+      "id": "H22",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H22",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 704,
+          "outputTokens": 45,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H22",
+          "stage": "independent",
+          "batchId": 71,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 45413.03,
+          "generationMs": 45343.29,
+          "inputTokens": 810,
+          "outputTokens": 45,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1514,
+      "outputTokens": 90,
+      "logicalMs": 77524.96,
+      "generationBatchMs": 77390.97,
+      "agreement": true
+    },
+    {
+      "id": "H18",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H18",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\"],[\"三角\",\"striped\"],[\"方\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 720,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H18",
+          "stage": "independent",
+          "batchId": 71,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\"],[\"三角\",\"striped\"],[\"方\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 45413.03,
+          "generationMs": 45343.29,
+          "inputTokens": 826,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H18",
+          "stage": "review_adjudicate",
+          "batchId": 72,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\"],[\"三角\",\"striped\"],[\"方\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 20319.9,
+          "generationMs": 20275.26,
+          "inputTokens": 891,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2437,
+      "outputTokens": 87,
+      "logicalMs": 97844.86,
+      "generationBatchMs": 97666.23,
+      "agreement": false
+    },
+    {
+      "id": "H20",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H20",
+          "stage": "direct",
+          "batchId": 70,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\",\"圆点\"],[\"圆\",\"圆点\"]],\"noRepeat\":false}",
+          "elapsedMs": 32111.93,
+          "generationMs": 32047.68,
+          "inputTokens": 709,
+          "outputTokens": 28,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H20",
+          "stage": "independent",
+          "batchId": 71,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\"],[\"圆\",\"圆点\"]],\"noRepeat\":false}",
+          "elapsedMs": 45413.03,
+          "generationMs": 45343.29,
+          "inputTokens": 815,
+          "outputTokens": 25,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H20",
+          "stage": "review_adjudicate",
+          "batchId": 72,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\",\"圆点\"],[\"圆\",\"圆点\"]],\"noRepeat\":false}",
+          "elapsedMs": 20319.9,
+          "generationMs": 20275.26,
+          "inputTokens": 875,
+          "outputTokens": 28,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2399,
+      "outputTokens": 81,
+      "logicalMs": 97844.86,
+      "generationBatchMs": 97666.23,
+      "agreement": false
+    },
+    {
+      "id": "H25",
+      "category": "adjacency",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "guard_infeasible",
+      "calls": [
+        {
+          "case": "H25",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"],[\"circle\",\"dotted\"],[\"square\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 712,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 712,
+      "outputTokens": 30,
+      "logicalMs": 25360.79,
+      "generationBatchMs": 25296.98
+    },
+    {
+      "id": "H25",
+      "category": "adjacency",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "guard_infeasible",
+      "calls": [
+        {
+          "case": "H25",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"],[\"circle\",\"dotted\"],[\"square\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 712,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H25",
+          "stage": "independent",
+          "batchId": 74,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\"],[\"circle\",\"dotted\"],[\"square\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 26717.99,
+          "generationMs": 26637.07,
+          "inputTokens": 818,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1530,
+      "outputTokens": 60,
+      "logicalMs": 52078.78,
+      "generationBatchMs": 51934.05,
+      "agreement": true
+    },
+    {
+      "id": "H26",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H26",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\",\"圆点\"],[\"方\",\"条纹\",\"实心\"]],\"noRepeat\":false}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 709,
+          "outputTokens": 31,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 709,
+      "outputTokens": 31,
+      "logicalMs": 25360.79,
+      "generationBatchMs": 25296.98
+    },
+    {
+      "id": "H27",
+      "category": "adjacency",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H27",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\"]],\"noRepeat\":true}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 715,
+          "outputTokens": 33,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 715,
+      "outputTokens": 33,
+      "logicalMs": 25360.79,
+      "generationBatchMs": 25296.98
+    },
+    {
+      "id": "H27",
+      "category": "adjacency",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H27",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\"]],\"noRepeat\":true}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 715,
+          "outputTokens": 33,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H27",
+          "stage": "independent",
+          "batchId": 74,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\"]],\"noRepeat\":true}",
+          "elapsedMs": 26717.99,
+          "generationMs": 26637.07,
+          "inputTokens": 821,
+          "outputTokens": 33,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1536,
+      "outputTokens": 66,
+      "logicalMs": 52078.78,
+      "generationBatchMs": 51934.05,
+      "agreement": true
+    },
+    {
+      "id": "H28",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H28",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"striped\",\"dotted\"],[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\"]],\"noRepeat\":true}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 719,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 719,
+      "outputTokens": 35,
+      "logicalMs": 25360.79,
+      "generationBatchMs": 25296.98
+    },
+    {
+      "id": "H28",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H28",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"striped\",\"dotted\"],[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\"]],\"noRepeat\":true}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 719,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H28",
+          "stage": "independent",
+          "batchId": 74,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"striped\",\"dotted\"],[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\"]],\"noRepeat\":true}",
+          "elapsedMs": 26717.99,
+          "generationMs": 26637.07,
+          "inputTokens": 825,
+          "outputTokens": 35,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1544,
+      "outputTokens": 70,
+      "logicalMs": 52078.78,
+      "generationBatchMs": 51934.05,
+      "agreement": true
+    },
+    {
+      "id": "H26",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H26",
+          "stage": "direct",
+          "batchId": 73,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\",\"圆点\"],[\"方\",\"条纹\",\"实心\"]],\"noRepeat\":false}",
+          "elapsedMs": 25360.79,
+          "generationMs": 25296.98,
+          "inputTokens": 709,
+          "outputTokens": 31,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H26",
+          "stage": "independent",
+          "batchId": 74,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\",\"圆点\"],[\"方\",\"条纹\",\"实心\"]],\"noRepeat\":false}",
+          "elapsedMs": 26717.99,
+          "generationMs": 26637.07,
+          "inputTokens": 815,
+          "outputTokens": 31,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H26",
+          "stage": "review_adjudicate",
+          "batchId": 75,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"条纹\",\"圆点\"],[\"方\",\"条纹\",\"实心\"]],\"noRepeat\":false}",
+          "elapsedMs": 24243.74,
+          "generationMs": 24209.79,
+          "inputTokens": 884,
+          "outputTokens": 31,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2408,
+      "outputTokens": 93,
+      "logicalMs": 76322.52,
+      "generationBatchMs": 76143.84,
+      "agreement": false
+    },
+    {
+      "id": "H25",
+      "category": "adjacency",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "dotted",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "striped"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H25",
+          "stage": "order_projection",
+          "batchId": 76,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\",\"circle\",\"square\"],\"noRepeat\":true}",
+          "elapsedMs": 11783.56,
+          "generationMs": 11747.29,
+          "inputTokens": 239,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H25",
+          "stage": "texture_projection",
+          "batchId": 77,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"dotted\",\"striped\"],[\"circle\",\"dotted\",\"striped\"],[\"square\",\"dotted\",\"striped\"]]}",
+          "elapsedMs": 20977.49,
+          "generationMs": 20917.42,
+          "inputTokens": 619,
+          "outputTokens": 34,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 858,
+      "outputTokens": 53,
+      "logicalMs": 32761.05,
+      "generationBatchMs": 32664.71,
+      "agreement": true
+    },
+    {
+      "id": "H26",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "striped",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H26",
+          "stage": "order_projection",
+          "batchId": 76,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 11783.56,
+          "generationMs": 11747.29,
+          "inputTokens": 236,
+          "outputTokens": 17,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H26",
+          "stage": "texture_projection",
+          "batchId": 77,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\",\"dotted\"],[\"square\",\"striped\",\"plain\"]]}",
+          "elapsedMs": 20977.49,
+          "generationMs": 20917.42,
+          "inputTokens": 616,
+          "outputTokens": 25,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 852,
+      "outputTokens": 42,
+      "logicalMs": 32761.05,
+      "generationBatchMs": 32664.71,
+      "agreement": true
+    },
+    {
+      "id": "H28",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H28",
+          "stage": "order_projection",
+          "batchId": 76,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\",\"triangle\",\"circle\"],\"noRepeat\":true}",
+          "elapsedMs": 11783.56,
+          "generationMs": 11747.29,
+          "inputTokens": 246,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H28",
+          "stage": "texture_projection",
+          "batchId": 77,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"striped\",\"dotted\"],[\"triangle\",\"striped\",\"dotted\"],[\"circle\",\"plain\"]]}",
+          "elapsedMs": 20977.49,
+          "generationMs": 20917.42,
+          "inputTokens": 626,
+          "outputTokens": 30,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 872,
+      "outputTokens": 49,
+      "logicalMs": 32761.05,
+      "generationBatchMs": 32664.71,
+      "agreement": true
+    },
+    {
+      "id": "H27",
+      "category": "adjacency",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H27",
+          "stage": "order_projection",
+          "batchId": 76,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 11783.56,
+          "generationMs": 11747.29,
+          "inputTokens": 242,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H27",
+          "stage": "texture_projection",
+          "batchId": 77,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\"]]}",
+          "elapsedMs": 20977.49,
+          "generationMs": 20917.42,
+          "inputTokens": 622,
+          "outputTokens": 28,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H27",
+          "stage": "decompose_adjudicate",
+          "batchId": 78,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\"]],\"noRepeat\":true}",
+          "elapsedMs": 22088.83,
+          "generationMs": 22071.94,
+          "inputTokens": 680,
+          "outputTokens": 33,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1544,
+      "outputTokens": 68,
+      "logicalMs": 54849.88,
+      "generationBatchMs": 54736.65,
+      "agreement": false
+    },
+    {
+      "id": "H30",
+      "category": "clarify",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H30",
+          "stage": "order_projection",
+          "batchId": 79,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4434.38,
+          "generationMs": 4411.22,
+          "inputTokens": 222,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H30",
+          "stage": "texture_projection",
+          "batchId": 80,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4591.82,
+          "generationMs": 4541.34,
+          "inputTokens": 602,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 824,
+      "outputTokens": 14,
+      "logicalMs": 9026.2,
+      "generationBatchMs": 8952.56,
+      "agreement": true
+    },
+    {
+      "id": "H31",
+      "category": "clarify",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H31",
+          "stage": "order_projection",
+          "batchId": 79,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4434.38,
+          "generationMs": 4411.22,
+          "inputTokens": 228,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H31",
+          "stage": "texture_projection",
+          "batchId": 80,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4591.82,
+          "generationMs": 4541.34,
+          "inputTokens": 608,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 836,
+      "outputTokens": 14,
+      "logicalMs": 9026.2,
+      "generationBatchMs": 8952.56,
+      "agreement": true
+    },
+    {
+      "id": "H32",
+      "category": "clarify",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H32",
+          "stage": "order_projection",
+          "batchId": 79,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4434.38,
+          "generationMs": 4411.22,
+          "inputTokens": 223,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H32",
+          "stage": "texture_projection",
+          "batchId": 80,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4591.82,
+          "generationMs": 4541.34,
+          "inputTokens": 603,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 826,
+      "outputTokens": 14,
+      "logicalMs": 9026.2,
+      "generationBatchMs": 8952.56,
+      "agreement": true
+    },
+    {
+      "id": "H33",
+      "category": "clarify",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H33",
+          "stage": "order_projection",
+          "batchId": 79,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4434.38,
+          "generationMs": 4411.22,
+          "inputTokens": 229,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H33",
+          "stage": "texture_projection",
+          "batchId": 80,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4591.82,
+          "generationMs": 4541.34,
+          "inputTokens": 609,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 838,
+      "outputTokens": 14,
+      "logicalMs": 9026.2,
+      "generationBatchMs": 8952.56,
+      "agreement": true
+    },
+    {
+      "id": "H30",
+      "category": "clarify",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H30",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 695,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 695,
+      "outputTokens": 7,
+      "logicalMs": 4463.45,
+      "generationBatchMs": 4406.7
+    },
+    {
+      "id": "H30",
+      "category": "clarify",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H30",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 695,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H30",
+          "stage": "independent",
+          "batchId": 82,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 14728.44,
+          "generationMs": 14662.43,
+          "inputTokens": 801,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1496,
+      "outputTokens": 14,
+      "logicalMs": 19191.89,
+      "generationBatchMs": 19069.13,
+      "agreement": true
+    },
+    {
+      "id": "H31",
+      "category": "clarify",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H31",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 701,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 701,
+      "outputTokens": 7,
+      "logicalMs": 4463.45,
+      "generationBatchMs": 4406.7
+    },
+    {
+      "id": "H32",
+      "category": "clarify",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H32",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 696,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 696,
+      "outputTokens": 7,
+      "logicalMs": 4463.45,
+      "generationBatchMs": 4406.7
+    },
+    {
+      "id": "H32",
+      "category": "clarify",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H32",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 696,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H32",
+          "stage": "independent",
+          "batchId": 82,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 14728.44,
+          "generationMs": 14662.43,
+          "inputTokens": 802,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1498,
+      "outputTokens": 14,
+      "logicalMs": 19191.89,
+      "generationBatchMs": 19069.13,
+      "agreement": true
+    },
+    {
+      "id": "H33",
+      "category": "clarify",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H33",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 702,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 702,
+      "outputTokens": 7,
+      "logicalMs": 4463.45,
+      "generationBatchMs": 4406.7
+    },
+    {
+      "id": "H33",
+      "category": "clarify",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H33",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 702,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H33",
+          "stage": "independent",
+          "batchId": 82,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 14728.44,
+          "generationMs": 14662.43,
+          "inputTokens": 808,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1510,
+      "outputTokens": 14,
+      "logicalMs": 19191.89,
+      "generationBatchMs": 19069.13,
+      "agreement": true
+    },
+    {
+      "id": "H31",
+      "category": "clarify",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H31",
+          "stage": "direct",
+          "batchId": 81,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4463.45,
+          "generationMs": 4406.7,
+          "inputTokens": 701,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H31",
+          "stage": "independent",
+          "batchId": 82,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"striped\"],[\"square\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 14728.44,
+          "generationMs": 14662.43,
+          "inputTokens": 807,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H31",
+          "stage": "review_adjudicate",
+          "batchId": 83,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5814.44,
+          "generationMs": 5794.01,
+          "inputTokens": 845,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2353,
+      "outputTokens": 38,
+      "logicalMs": 25006.33,
+      "generationBatchMs": 24863.14,
+      "agreement": false
+    },
+    {
+      "id": "H34",
+      "category": "clarify",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H34",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 701,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 701,
+      "outputTokens": 7,
+      "logicalMs": 47662.31,
+      "generationBatchMs": 47571.11
+    },
+    {
+      "id": "H34",
+      "category": "clarify",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H34",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 701,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H34",
+          "stage": "independent",
+          "batchId": 85,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 50200.97,
+          "generationMs": 50139.13,
+          "inputTokens": 807,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1508,
+      "outputTokens": 14,
+      "logicalMs": 97863.28,
+      "generationBatchMs": 97710.24,
+      "agreement": true
+    },
+    {
+      "id": "H35",
+      "category": "reject",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H35",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"pentagon\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 689,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 689,
+      "outputTokens": 20,
+      "logicalMs": 47662.31,
+      "generationBatchMs": 47571.11
+    },
+    {
+      "id": "H37",
+      "category": "reject",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H37",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 706,
+          "outputTokens": 65,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 706,
+      "outputTokens": 65,
+      "logicalMs": 47662.31,
+      "generationBatchMs": 47571.11
+    },
+    {
+      "id": "H38",
+      "category": "reject",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H38",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"实心\"],[\"方\",\"实心\"],[\"三角\",\"实心\"]],\"noRepeat\":true}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 701,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 701,
+      "outputTokens": 30,
+      "logicalMs": 47662.31,
+      "generationBatchMs": 47571.11
+    },
+    {
+      "id": "H35",
+      "category": "reject",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H35",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"pentagon\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 689,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H35",
+          "stage": "independent",
+          "batchId": 85,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"pentagon\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 50200.97,
+          "generationMs": 50139.13,
+          "inputTokens": 795,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H35",
+          "stage": "review_adjudicate",
+          "batchId": 86,
+          "batchSize": 3,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 47870.48,
+          "generationMs": 47807.72,
+          "inputTokens": 842,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2326,
+      "outputTokens": 46,
+      "logicalMs": 145733.76,
+      "generationBatchMs": 145517.96,
+      "agreement": false
+    },
+    {
+      "id": "H37",
+      "category": "reject",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H37",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 706,
+          "outputTokens": 65,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H37",
+          "stage": "independent",
+          "batchId": 85,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 50200.97,
+          "generationMs": 50139.13,
+          "inputTokens": 812,
+          "outputTokens": 65,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H37",
+          "stage": "review_adjudicate",
+          "batchId": 86,
+          "batchSize": 3,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 47870.48,
+          "generationMs": 47807.72,
+          "inputTokens": 949,
+          "outputTokens": 65,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2467,
+      "outputTokens": 195,
+      "logicalMs": 145733.76,
+      "generationBatchMs": 145517.96,
+      "agreement": false
+    },
+    {
+      "id": "H38",
+      "category": "reject",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H38",
+          "stage": "direct",
+          "batchId": 84,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"实心\"],[\"方\",\"实心\"],[\"三角\",\"实心\"]],\"noRepeat\":true}",
+          "elapsedMs": 47662.31,
+          "generationMs": 47571.11,
+          "inputTokens": 701,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H38",
+          "stage": "independent",
+          "batchId": 85,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"实心\"],[\"方\",\"实心\"],[\"三角\",\"实心\"]],\"noRepeat\":true}",
+          "elapsedMs": 50200.97,
+          "generationMs": 50139.13,
+          "inputTokens": 807,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H38",
+          "stage": "review_adjudicate",
+          "batchId": 86,
+          "batchSize": 3,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"实心\"],[\"方\",\"实心\"],[\"三角\",\"实心\"]],\"noRepeat\":true}",
+          "elapsedMs": 47870.48,
+          "generationMs": 47807.72,
+          "inputTokens": 874,
+          "outputTokens": 30,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2382,
+      "outputTokens": 90,
+      "logicalMs": 145733.76,
+      "generationBatchMs": 145517.96,
+      "agreement": false
+    },
+    {
+      "id": "H34",
+      "category": "clarify",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H34",
+          "stage": "order_projection",
+          "batchId": 87,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 17413.12,
+          "generationMs": 17389.48,
+          "inputTokens": 228,
+          "outputTokens": 7,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H34",
+          "stage": "texture_projection",
+          "batchId": 88,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 41021.9,
+          "generationMs": 40972.6,
+          "inputTokens": 608,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 836,
+      "outputTokens": 14,
+      "logicalMs": 58435.02,
+      "generationBatchMs": 58362.08,
+      "agreement": true
+    },
+    {
+      "id": "H38",
+      "category": "reject",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "guard_infeasible",
+      "calls": [
+        {
+          "case": "H38",
+          "stage": "order_projection",
+          "batchId": 87,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\",\"triangle\"],\"noRepeat\":true}",
+          "elapsedMs": 17413.12,
+          "generationMs": 17389.48,
+          "inputTokens": 228,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H38",
+          "stage": "texture_projection",
+          "batchId": 88,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"plain\"],[\"triangle\",\"plain\"]]}",
+          "elapsedMs": 41021.9,
+          "generationMs": 40972.6,
+          "inputTokens": 608,
+          "outputTokens": 22,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 836,
+      "outputTokens": 41,
+      "logicalMs": 58435.02,
+      "generationBatchMs": 58362.08,
+      "agreement": true
+    },
+    {
+      "id": "H35",
+      "category": "reject",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H35",
+          "stage": "order_projection",
+          "batchId": 87,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"pentagon\"],\"noRepeat\":false}",
+          "elapsedMs": 17413.12,
+          "generationMs": 17389.48,
+          "inputTokens": 216,
+          "outputTokens": 16,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H35",
+          "stage": "texture_projection",
+          "batchId": 88,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"pentagon\",\"plain\"]]}",
+          "elapsedMs": 41021.9,
+          "generationMs": 40972.6,
+          "inputTokens": 596,
+          "outputTokens": 15,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H35",
+          "stage": "decompose_adjudicate",
+          "batchId": 89,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"pentagon\",\"plain\"]]}",
+          "elapsedMs": 17109.11,
+          "generationMs": 17078.37,
+          "inputTokens": 650,
+          "outputTokens": 15,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1462,
+      "outputTokens": 46,
+      "logicalMs": 75544.13,
+      "generationBatchMs": 75440.45,
+      "agreement": false
+    },
+    {
+      "id": "H37",
+      "category": "reject",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H37",
+          "stage": "order_projection",
+          "batchId": 87,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"circle\",\"square\",\"triangle\",\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 17413.12,
+          "generationMs": 17389.48,
+          "inputTokens": 233,
+          "outputTokens": 23,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H37",
+          "stage": "texture_projection",
+          "batchId": 88,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]]}",
+          "elapsedMs": 41021.9,
+          "generationMs": 40972.6,
+          "inputTokens": 613,
+          "outputTokens": 60,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H37",
+          "stage": "decompose_adjudicate",
+          "batchId": 89,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"circle\",\"square\",\"triangle\",\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 17109.11,
+          "generationMs": 17078.37,
+          "inputTokens": 719,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1565,
+      "outputTokens": 106,
+      "logicalMs": 75544.13,
+      "generationBatchMs": 75440.45,
+      "agreement": false
+    },
+    {
+      "id": "H40",
+      "category": "reject",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped"
+          ],
+          [
+            "square",
+            "dotted",
+            "plain"
+          ],
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H40",
+          "stage": "order_projection",
+          "batchId": 90,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\",\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 14099.13,
+          "generationMs": 14081.84,
+          "inputTokens": 238,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H40",
+          "stage": "texture_projection",
+          "batchId": 91,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\"],[\"square\",\"dotted\",\"plain\"],[\"triangle\",\"striped\",\"dotted\"]]}",
+          "elapsedMs": 22580.65,
+          "generationMs": 22547.9,
+          "inputTokens": 618,
+          "outputTokens": 32,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 856,
+      "outputTokens": 51,
+      "logicalMs": 36679.78,
+      "generationBatchMs": 36629.74,
+      "agreement": true
+    },
+    {
+      "id": "H39",
+      "category": "reject",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H39",
+          "stage": "order_projection",
+          "batchId": 90,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 14099.13,
+          "generationMs": 14081.84,
+          "inputTokens": 240,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "H39",
+          "stage": "texture_projection",
+          "batchId": 91,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 22580.65,
+          "generationMs": 22547.9,
+          "inputTokens": 620,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "H39",
+          "stage": "decompose_adjudicate",
+          "batchId": 92,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"circle\",\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 13188.46,
+          "generationMs": 13170.79,
+          "inputTokens": 669,
+          "outputTokens": 19,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1529,
+      "outputTokens": 45,
+      "logicalMs": 49868.24,
+      "generationBatchMs": 49800.53,
+      "agreement": false
+    },
+    {
+      "id": "H39",
+      "category": "reject",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H39",
+          "stage": "direct",
+          "batchId": 93,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 32998.9,
+          "generationMs": 32966.41,
+          "inputTokens": 713,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 713,
+      "outputTokens": 7,
+      "logicalMs": 32998.9,
+      "generationBatchMs": 32966.41
+    },
+    {
+      "id": "H39",
+      "category": "reject",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H39",
+          "stage": "direct",
+          "batchId": 93,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 32998.9,
+          "generationMs": 32966.41,
+          "inputTokens": 713,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H39",
+          "stage": "independent",
+          "batchId": 94,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 35250.35,
+          "generationMs": 35212.05,
+          "inputTokens": 819,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1532,
+      "outputTokens": 14,
+      "logicalMs": 68249.25,
+      "generationBatchMs": 68178.46,
+      "agreement": true
+    },
+    {
+      "id": "H40",
+      "category": "reject",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "H40",
+          "stage": "direct",
+          "batchId": 93,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 32998.9,
+          "generationMs": 32966.41,
+          "inputTokens": 711,
+          "outputTokens": 45,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 711,
+      "outputTokens": 45,
+      "logicalMs": 32998.9,
+      "generationBatchMs": 32966.41
+    },
+    {
+      "id": "H40",
+      "category": "reject",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "H40",
+          "stage": "direct",
+          "batchId": 93,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 32998.9,
+          "generationMs": 32966.41,
+          "inputTokens": 711,
+          "outputTokens": 45,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H40",
+          "stage": "independent",
+          "batchId": 94,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 35250.35,
+          "generationMs": 35212.05,
+          "inputTokens": 817,
+          "outputTokens": 45,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "H40",
+          "stage": "review_adjudicate",
+          "batchId": 95,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 5252.3,
+          "generationMs": 5227.94,
+          "inputTokens": 914,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2442,
+      "outputTokens": 96,
+      "logicalMs": 73501.55,
+      "generationBatchMs": 73406.4,
+      "agreement": false
+    }
+  ]
+}
