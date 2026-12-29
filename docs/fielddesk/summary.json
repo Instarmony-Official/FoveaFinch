@@ -1,0 +1,595 @@
+{
+  "modes": {
+    "adaptive": {
+      "trials": 12,
+      "success": 12,
+      "shots": 36,
+      "legal": 36,
+      "illegal": 0,
+      "inputs": 36,
+      "modelCalls": 0,
+      "modelTokens": 0,
+      "reads": 1656,
+      "readsPerActiveSecond": 35.18,
+      "observerCpuWallMs": 1768.2,
+      "observerPerReadMs": {
+        "n": 1656,
+        "p50": 1.0,
+        "p95": 2.1,
+        "mean": 1.07,
+        "max": 5
+      },
+      "repairs": 60,
+      "repairWallMs": 2.8,
+      "changedNext": 17,
+      "inputFrameAgeMs": {
+        "n": 36,
+        "p50": 1.4,
+        "p95": 2.5,
+        "mean": 1.54,
+        "max": 5.2
+      },
+      "renderedOpportunityToInputMs": {
+        "n": 36,
+        "p50": 38.8,
+        "p95": 106.5,
+        "mean": 46.99,
+        "max": 215.0
+      },
+      "eventToObservedMs": {
+        "n": 31,
+        "p50": 20.9,
+        "p95": 66.8,
+        "mean": 28.83,
+        "max": 66.8
+      },
+      "eventToObservedByKind": {
+        "withdraw": {
+          "n": 10,
+          "p50": 4.2,
+          "p95": 62.6,
+          "mean": 15.89,
+          "max": 62.6
+        },
+        "ban": {
+          "n": 12,
+          "p50": 20.85,
+          "p95": 58.5,
+          "mean": 24.35,
+          "max": 58.5
+        },
+        "gate": {
+          "n": 9,
+          "p50": 46.0,
+          "p95": 66.8,
+          "mean": 49.18,
+          "max": 66.8
+        }
+      },
+      "visibleChangesObserved": [
+        {
+          "case": 0,
+          "kind": "withdraw",
+          "latencyMs": 50.2
+        },
+        {
+          "case": 0,
+          "kind": "ban",
+          "latencyMs": 8.4
+        },
+        {
+          "case": 0,
+          "kind": "gate",
+          "latencyMs": 45.9
+        },
+        {
+          "case": 1,
+          "kind": "withdraw",
+          "latencyMs": 4.3
+        },
+        {
+          "case": 1,
+          "kind": "ban",
+          "latencyMs": 37.6
+        },
+        {
+          "case": 1,
+          "kind": "gate",
+          "latencyMs": 12.6
+        },
+        {
+          "case": 2,
+          "kind": "withdraw",
+          "latencyMs": 4.1
+        },
+        {
+          "case": 2,
+          "kind": "ban",
+          "latencyMs": 58.5
+        },
+        {
+          "case": 2,
+          "kind": "gate",
+          "latencyMs": 37.6
+        },
+        {
+          "case": 3,
+          "kind": "withdraw",
+          "latencyMs": 62.6
+        },
+        {
+          "case": 3,
+          "kind": "ban",
+          "latencyMs": 12.4
+        },
+        {
+          "case": 4,
+          "kind": "withdraw",
+          "latencyMs": 4.2
+        },
+        {
+          "case": 4,
+          "kind": "ban",
+          "latencyMs": 58.5
+        },
+        {
+          "case": 4,
+          "kind": "gate",
+          "latencyMs": 33.4
+        },
+        {
+          "case": 5,
+          "kind": "withdraw",
+          "latencyMs": 4.2
+        },
+        {
+          "case": 5,
+          "kind": "ban",
+          "latencyMs": 20.8
+        },
+        {
+          "case": 5,
+          "kind": "gate",
+          "latencyMs": 66.8
+        },
+        {
+          "case": 6,
+          "kind": "ban",
+          "latencyMs": 20.9
+        },
+        {
+          "case": 6,
+          "kind": "gate",
+          "latencyMs": 66.8
+        },
+        {
+          "case": 7,
+          "kind": "withdraw",
+          "latencyMs": 20.9
+        },
+        {
+          "case": 7,
+          "kind": "ban",
+          "latencyMs": 20.9
+        },
+        {
+          "case": 7,
+          "kind": "gate",
+          "latencyMs": 66.8
+        },
+        {
+          "case": 8,
+          "kind": "withdraw",
+          "latencyMs": 4.2
+        },
+        {
+          "case": 8,
+          "kind": "ban",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 8,
+          "kind": "gate",
+          "latencyMs": 46.0
+        },
+        {
+          "case": 9,
+          "kind": "withdraw",
+          "latencyMs": 0
+        },
+        {
+          "case": 9,
+          "kind": "ban",
+          "latencyMs": 16.7
+        },
+        {
+          "case": 9,
+          "kind": "gate",
+          "latencyMs": 66.7
+        },
+        {
+          "case": 10,
+          "kind": "ban",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 11,
+          "kind": "withdraw",
+          "latencyMs": 4.2
+        },
+        {
+          "case": 11,
+          "kind": "ban",
+          "latencyMs": 25.0
+        }
+      ],
+      "allTrialElapsedMs": {
+        "n": 12,
+        "p50": 3563.6,
+        "p95": 4864.2,
+        "mean": 3922.92,
+        "max": 5427.5
+      },
+      "successfulElapsedMs": {
+        "n": 12,
+        "p50": 3563.6,
+        "p95": 4864.2,
+        "mean": 3922.92,
+        "max": 5427.5
+      },
+      "totalActiveElapsedMs": 47075.0,
+      "failures": []
+    },
+    "whole": {
+      "trials": 12,
+      "success": 12,
+      "shots": 36,
+      "legal": 36,
+      "illegal": 0,
+      "inputs": 36,
+      "modelCalls": 0,
+      "modelTokens": 0,
+      "reads": 3292,
+      "readsPerActiveSecond": 60.44,
+      "observerCpuWallMs": 3968.5,
+      "observerPerReadMs": {
+        "n": 3292,
+        "p50": 1.0,
+        "p95": 2.2,
+        "mean": 1.21,
+        "max": 8.5
+      },
+      "repairs": 68,
+      "repairWallMs": 2.6,
+      "changedNext": 21,
+      "inputFrameAgeMs": {
+        "n": 36,
+        "p50": 1.5,
+        "p95": 7.4,
+        "mean": 2.16,
+        "max": 8.1
+      },
+      "renderedOpportunityToInputMs": {
+        "n": 36,
+        "p50": 42.85,
+        "p95": 64.2,
+        "mean": 42.51,
+        "max": 85.6
+      },
+      "eventToObservedMs": {
+        "n": 29,
+        "p50": 4.2,
+        "p95": 12.6,
+        "mean": 6.04,
+        "max": 12.6
+      },
+      "eventToObservedByKind": {
+        "withdraw": {
+          "n": 11,
+          "p50": 12.5,
+          "p95": 12.6,
+          "mean": 10.25,
+          "max": 12.6
+        },
+        "ban": {
+          "n": 10,
+          "p50": 0.0,
+          "p95": 12.5,
+          "mean": 2.5,
+          "max": 12.5
+        },
+        "gate": {
+          "n": 8,
+          "p50": 0.0,
+          "p95": 12.6,
+          "mean": 4.67,
+          "max": 12.6
+        }
+      },
+      "visibleChangesObserved": [
+        {
+          "case": 0,
+          "kind": "withdraw",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 0,
+          "kind": "ban",
+          "latencyMs": 4.2
+        },
+        {
+          "case": 0,
+          "kind": "gate",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 1,
+          "kind": "withdraw",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 1,
+          "kind": "ban",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 1,
+          "kind": "gate",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 2,
+          "kind": "withdraw",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 2,
+          "kind": "ban",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 2,
+          "kind": "gate",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 3,
+          "kind": "withdraw",
+          "latencyMs": 12.6
+        },
+        {
+          "case": 3,
+          "kind": "ban",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 4,
+          "kind": "withdraw",
+          "latencyMs": 12.6
+        },
+        {
+          "case": 5,
+          "kind": "withdraw",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 5,
+          "kind": "ban",
+          "latencyMs": 0
+        },
+        {
+          "case": 5,
+          "kind": "gate",
+          "latencyMs": 12.6
+        },
+        {
+          "case": 6,
+          "kind": "withdraw",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 6,
+          "kind": "ban",
+          "latencyMs": 4.2
+        },
+        {
+          "case": 6,
+          "kind": "gate",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 7,
+          "kind": "withdraw",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 7,
+          "kind": "ban",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 7,
+          "kind": "gate",
+          "latencyMs": 12.4
+        },
+        {
+          "case": 8,
+          "kind": "withdraw",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 8,
+          "kind": "ban",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 8,
+          "kind": "gate",
+          "latencyMs": 12.4
+        },
+        {
+          "case": 9,
+          "kind": "withdraw",
+          "latencyMs": 12.6
+        },
+        {
+          "case": 10,
+          "kind": "ban",
+          "latencyMs": 4.1
+        },
+        {
+          "case": 11,
+          "kind": "withdraw",
+          "latencyMs": 12.5
+        },
+        {
+          "case": 11,
+          "kind": "ban",
+          "latencyMs": 0.0
+        },
+        {
+          "case": 11,
+          "kind": "gate",
+          "latencyMs": 0.0
+        }
+      ],
+      "allTrialElapsedMs": {
+        "n": 12,
+        "p50": 4445.75,
+        "p95": 6538.8,
+        "mean": 4539.3,
+        "max": 7505.1
+      },
+      "successfulElapsedMs": {
+        "n": 12,
+        "p50": 4445.75,
+        "p95": 6538.8,
+        "mean": 4539.3,
+        "max": 7505.1
+      },
+      "totalActiveElapsedMs": 54471.6,
+      "failures": []
+    }
+  },
+  "paired": [
+    {
+      "case": 0,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 3532.1,
+      "wholeMs": 3541.0,
+      "adaptiveReads": 147,
+      "wholeReads": 215
+    },
+    {
+      "case": 1,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 4864.2,
+      "wholeMs": 4419.3,
+      "adaptiveReads": 154,
+      "wholeReads": 268
+    },
+    {
+      "case": 2,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 3511.3,
+      "wholeMs": 6172.1,
+      "adaptiveReads": 90,
+      "wholeReads": 373
+    },
+    {
+      "case": 3,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 2586.7,
+      "wholeMs": 2586.3,
+      "adaptiveReads": 115,
+      "wholeReads": 158
+    },
+    {
+      "case": 4,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 3491.1,
+      "wholeMs": 2820.2,
+      "adaptiveReads": 102,
+      "wholeReads": 172
+    },
+    {
+      "case": 5,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 5427.5,
+      "wholeMs": 5436.7,
+      "adaptiveReads": 182,
+      "wholeReads": 329
+    },
+    {
+      "case": 6,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 4465.2,
+      "wholeMs": 4472.2,
+      "adaptiveReads": 170,
+      "wholeReads": 271
+    },
+    {
+      "case": 7,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 4727.3,
+      "wholeMs": 4734.2,
+      "adaptiveReads": 99,
+      "wholeReads": 287
+    },
+    {
+      "case": 8,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 3595.1,
+      "wholeMs": 6538.8,
+      "adaptiveReads": 99,
+      "wholeReads": 395
+    },
+    {
+      "case": 9,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 4627.8,
+      "wholeMs": 3455.0,
+      "adaptiveReads": 224,
+      "wholeReads": 210
+    },
+    {
+      "case": 10,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 3060.6,
+      "wholeMs": 2790.7,
+      "adaptiveReads": 173,
+      "wholeReads": 161
+    },
+    {
+      "case": 11,
+      "adaptiveSuccess": true,
+      "wholeSuccess": true,
+      "adaptiveMs": 3186.1,
+      "wholeMs": 7505.1,
+      "adaptiveReads": 101,
+      "wholeReads": 453
+    }
+  ],
+  "matchedSuccess": 12,
+  "matchedElapsedMs": {
+    "adaptive": 47075.0,
+    "whole": 54471.6
+  },
+  "faults": {
+    "passed": 36,
+    "total": 36,
+    "failures": []
+  },
+  "criterionPassed": true
+}
