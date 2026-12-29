@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "D01",
+    "language": "en",
+    "category": "reward_budget",
+    "instruction": "I have a bit of work for the garden today. Complete exactly three cards, chase the biggest combined reward, but leave at least two energy untouched.",
+    "expected": {
+      "decision": "execute",
+      "count": 3,
+      "reserve": 2,
+      "categories": [
+        "leaf",
+        "star",
+        "water"
+      ],
+      "required": [],
+      "before": [],
+      "objective": "max_value"
+    },
+    "seed": 7813,
+    "board": {
+      "energy": 9,
+      "cards": [
+        {
+          "id": "A",
+          "category": "water",
+          "cost": 2,
+          "value": 9
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 2,
+          "value": 3
+        },
+        {
+          "id": "C",
+          "category": "water",
+          "cost": 1,
+          "value": 3
+        },
+        {
+          "id": "D",
+          "category": "water",
+          "cost": 3,
+          "value": 2
+        },
+        {
+          "id": "E",
+          "category": "star",
+          "cost": 1,
+          "value": 12
+        },
+        {
+          "id": "F",
+          "category": "star",
+          "cost": 2,
+          "value": 2
+        },
+        {
+          "id": "G",
+          "category": "leaf",
+          "cost": 1,
+          "value": 2
+        },
+        {
+          "id": "H",
+          "category": "star",
+          "cost": 4,
+          "value": 9
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "H"
+        },
+        {
+          "kind": "price",
+          "id": "A",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D02",
+    "language": "zh",
+    "category": "category_energy",
+    "instruction": "只从叶片和水滴类里做两项，星形任务别碰。最后至少剩三格能量，其他满足条件的组合里选总消耗最少的。",
+    "expected": {
+      "decision": "execute",
+      "count": 2,
+      "reserve": 3,
+      "categories": [
+        "leaf",
+        "water"
+      ],
+      "required": [],
+      "before": [],
+      "objective": "min_energy"
+    },
+    "seed": 9110,
+    "board": {
+      "energy": 10,
+      "cards": [
+        {
+          "id": "A",
+          "category": "water",
+          "cost": 3,
+          "value": 3
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 2,
+          "value": 3
+        },
+        {
+          "id": "C",
+          "category": "leaf",
+          "cost": 3,
+          "value": 1
+        },
+        {
+          "id": "D",
+          "category": "water",
+          "cost": 4,
+          "value": 8
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 2,
+          "value": 4
+        },
+        {
+          "id": "F",
+          "category": "star",
+          "cost": 2,
+          "value": 2
+        },
+        {
+          "id": "G",
+          "category": "water",
+          "cost": 1,
+          "value": 9
+        },
+        {
+          "id": "H",
+          "category": "star",
+          "cost": 4,
+          "value": 4
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "B"
+        },
+        {
+          "kind": "price",
+          "id": "C",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D03",
+    "language": "en",
+    "category": "inferred_count_order",
+    "instruction": "The only cards I want completed are F and C, and F must be finished before C starts. Keep four energy in reserve.",
+    "expected": {
+      "decision": "execute",
+      "count": 2,
+      "reserve": 4,
+      "categories": [
+        "leaf",
+        "star",
+        "water"
+      ],
+      "required": [
+        "C",
+        "F"
+      ],
+      "before": [
+        [
+          "F",
+          "C"
+        ]
+      ],
+      "objective": "max_value"
+    },
+    "seed": 10407,
+    "board": {
+      "energy": 11,
+      "cards": [
+        {
+          "id": "A",
+          "category": "leaf",
+          "cost": 3,
+          "value": 8
+        },
+        {
+          "id": "B",
+          "category": "star",
+          "cost": 3,
+          "value": 5
+        },
+        {
+          "id": "C",
+          "category": "star",
+          "cost": 1,
+          "value": 6
+        },
+        {
+          "id": "D",
+          "category": "water",
+          "cost": 4,
+          "value": 9
+        },
+        {
+          "id": "E",
+          "category": "leaf",
+          "cost": 2,
+          "value": 5
+        },
+        {
+          "id": "F",
+          "category": "star",
+          "cost": 1,
+          "value": 1
+        },
+        {
+          "id": "G",
+          "category": "leaf",
+          "cost": 4,
+          "value": 7
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 1,
+          "value": 7
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "E"
+        },
+        {
+          "kind": "price",
+          "id": "C",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D04",
+    "language": "zh",
+    "category": "required_and_exclusion",
+    "instruction": "安排总共三件事，B、D一定要做，B先于D。第三个任务你决定，但这三件都不许属于星形类，优先让总奖励尽可能大。",
+    "expected": {
+      "decision": "execute",
+      "count": 3,
+      "reserve": 0,
+      "categories": [
+        "leaf",
+        "water"
+      ],
+      "required": [
+        "B",
+        "D"
+      ],
+      "before": [
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "objective": "max_value"
+    },
+    "seed": 11704,
+    "board": {
+      "energy": 9,
+      "cards": [
+        {
+          "id": "A",
+          "category": "water",
+          "cost": 4,
+          "value": 8
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 3,
+          "value": 10
+        },
+        {
+          "id": "C",
+          "category": "leaf",
+          "cost": 2,
+          "value": 7
+        },
+        {
+          "id": "D",
+          "category": "water",
+          "cost": 1,
+          "value": 10
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 4,
+          "value": 5
+        },
+        {
+          "id": "F",
+          "category": "water",
+          "cost": 1,
+          "value": 3
+        },
+        {
+          "id": "G",
+          "category": "leaf",
+          "cost": 3,
+          "value": 1
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 4,
+          "value": 7
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "A"
+        },
+        {
+          "kind": "price",
+          "id": "C",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D05",
+    "language": "en",
+    "category": "revision",
+    "instruction": "I was going to have you do three leaf cards, but change that plan completely: just one water card now, whichever earns the most value.",
+    "expected": {
+      "decision": "execute",
+      "count": 1,
+      "reserve": 0,
+      "categories": [
+        "water"
+      ],
+      "required": [],
+      "before": [],
+      "objective": "max_value"
+    },
+    "seed": 13001,
+    "board": {
+      "energy": 10,
+      "cards": [
+        {
+          "id": "A",
+          "category": "star",
+          "cost": 1,
+          "value": 7
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 1,
+          "value": 2
+        },
+        {
+          "id": "C",
+          "category": "water",
+          "cost": 3,
+          "value": 9
+        },
+        {
+          "id": "D",
+          "category": "water",
+          "cost": 4,
+          "value": 12
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 3,
+          "value": 11
+        },
+        {
+          "id": "F",
+          "category": "water",
+          "cost": 1,
+          "value": 7
+        },
+        {
+          "id": "G",
+          "category": "star",
+          "cost": 4,
+          "value": 2
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 1,
+          "value": 6
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "H"
+        },
+        {
+          "kind": "price",
+          "id": "F",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D06",
+    "language": "zh",
+    "category": "required_budget",
+    "instruction": "我想总共完成两张卡，其中H不能漏掉。类别不限，谁先谁后也不重要，至少保留两点能量，按总耗能最低来选。",
+    "expected": {
+      "decision": "execute",
+      "count": 2,
+      "reserve": 2,
+      "categories": [
+        "leaf",
+        "star",
+        "water"
+      ],
+      "required": [
+        "H"
+      ],
+      "before": [],
+      "objective": "min_energy"
+    },
+    "seed": 14298,
+    "board": {
+      "energy": 11,
+      "cards": [
+        {
+          "id": "A",
+          "category": "water",
+          "cost": 1,
+          "value": 10
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 3,
+          "value": 5
+        },
+        {
+          "id": "C",
+          "category": "leaf",
+          "cost": 4,
+          "value": 2
+        },
+        {
+          "id": "D",
+          "category": "water",
+          "cost": 1,
+          "value": 3
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 4,
+          "value": 8
+        },
+        {
+          "id": "F",
+          "category": "water",
+          "cost": 3,
+          "value": 8
+        },
+        {
+          "id": "G",
+          "category": "star",
+          "cost": 4,
+          "value": 9
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 2,
+          "value": 7
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "D"
+        },
+        {
+          "kind": "price",
+          "id": "B",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D07",
+    "language": "en",
+    "category": "precedence_revision",
+    "instruction": "Do three tasks drawn only from leaves or stars. Both A and G are compulsory. I initially said A first, but actually finish G before A. Leave one energy unused and maximize the summed rewards.",
+    "expected": {
+      "decision": "execute",
+      "count": 3,
+      "reserve": 1,
+      "categories": [
+        "leaf",
+        "star"
+      ],
+      "required": [
+        "A",
+        "G"
+      ],
+      "before": [
+        [
+          "G",
+          "A"
+        ]
+      ],
+      "objective": "max_value"
+    },
+    "seed": 15595,
+    "board": {
+      "energy": 9,
+      "cards": [
+        {
+          "id": "A",
+          "category": "star",
+          "cost": 1,
+          "value": 8
+        },
+        {
+          "id": "B",
+          "category": "leaf",
+          "cost": 4,
+          "value": 5
+        },
+        {
+          "id": "C",
+          "category": "leaf",
+          "cost": 4,
+          "value": 9
+        },
+        {
+          "id": "D",
+          "category": "star",
+          "cost": 3,
+          "value": 6
+        },
+        {
+          "id": "E",
+          "category": "leaf",
+          "cost": 1,
+          "value": 3
+        },
+        {
+          "id": "F",
+          "category": "star",
+          "cost": 3,
+          "value": 8
+        },
+        {
+          "id": "G",
+          "category": "leaf",
+          "cost": 1,
+          "value": 8
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 2,
+          "value": 3
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "F"
+        },
+        {
+          "kind": "price",
+          "id": "G",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D08",
+    "language": "zh",
+    "category": "two_precedence_constraints",
+    "instruction": "挑三件完成，E、A、H三张都必须做。A要先于E也要先于H，E和H之间不用规定先后。省能量优先，结束时至少留一格。",
+    "expected": {
+      "decision": "execute",
+      "count": 3,
+      "reserve": 1,
+      "categories": [
+        "leaf",
+        "star",
+        "water"
+      ],
+      "required": [
+        "A",
+        "E",
+        "H"
+      ],
+      "before": [
+        [
+          "A",
+          "E"
+        ],
+        [
+          "A",
+          "H"
+        ]
+      ],
+      "objective": "min_energy"
+    },
+    "seed": 16892,
+    "board": {
+      "energy": 10,
+      "cards": [
+        {
+          "id": "A",
+          "category": "leaf",
+          "cost": 1,
+          "value": 3
+        },
+        {
+          "id": "B",
+          "category": "leaf",
+          "cost": 2,
+          "value": 10
+        },
+        {
+          "id": "C",
+          "category": "leaf",
+          "cost": 4,
+          "value": 11
+        },
+        {
+          "id": "D",
+          "category": "star",
+          "cost": 1,
+          "value": 2
+        },
+        {
+          "id": "E",
+          "category": "star",
+          "cost": 1,
+          "value": 8
+        },
+        {
+          "id": "F",
+          "category": "water",
+          "cost": 1,
+          "value": 6
+        },
+        {
+          "id": "G",
+          "category": "leaf",
+          "cost": 1,
+          "value": 7
+        },
+        {
+          "id": "H",
+          "category": "star",
+          "cost": 4,
+          "value": 4
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "C"
+        },
+        {
+          "kind": "price",
+          "id": "H",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D09",
+    "language": "en",
+    "category": "missing_count",
+    "instruction": "Choose a few water tasks for me, but don't start yet: I haven't settled on how many cards should be completed.",
+    "expected": {
+      "decision": "clarify"
+    },
+    "seed": 18189,
+    "board": {
+      "energy": 11,
+      "cards": [
+        {
+          "id": "A",
+          "category": "leaf",
+          "cost": 1,
+          "value": 12
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 3,
+          "value": 9
+        },
+        {
+          "id": "C",
+          "category": "star",
+          "cost": 3,
+          "value": 7
+        },
+        {
+          "id": "D",
+          "category": "star",
+          "cost": 3,
+          "value": 10
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 2,
+          "value": 1
+        },
+        {
+          "id": "F",
+          "category": "leaf",
+          "cost": 2,
+          "value": 10
+        },
+        {
+          "id": "G",
+          "category": "leaf",
+          "cost": 2,
+          "value": 9
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 2,
+          "value": 7
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "C"
+        },
+        {
+          "kind": "price",
+          "id": "D",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D10",
+    "language": "zh",
+    "category": "ambiguous_required",
+    "instruction": "请总共做两项，尽量拿高奖励，另外必须完成我昨天看中的那张卡。是哪张我还没告诉你。",
+    "expected": {
+      "decision": "clarify"
+    },
+    "seed": 19486,
+    "board": {
+      "energy": 9,
+      "cards": [
+        {
+          "id": "A",
+          "category": "water",
+          "cost": 3,
+          "value": 1
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 1,
+          "value": 7
+        },
+        {
+          "id": "C",
+          "category": "star",
+          "cost": 4,
+          "value": 4
+        },
+        {
+          "id": "D",
+          "category": "leaf",
+          "cost": 1,
+          "value": 12
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 1,
+          "value": 3
+        },
+        {
+          "id": "F",
+          "category": "water",
+          "cost": 1,
+          "value": 7
+        },
+        {
+          "id": "G",
+          "category": "star",
+          "cost": 2,
+          "value": 1
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 3,
+          "value": 7
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "E"
+        },
+        {
+          "kind": "price",
+          "id": "C",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D11",
+    "language": "en",
+    "category": "unsupported_count",
+    "instruction": "I'd like exactly four tasks finished today, with the highest possible combined reward. Three won't be enough, so don't pare the number down.",
+    "expected": {
+      "decision": "reject"
+    },
+    "seed": 20783,
+    "board": {
+      "energy": 10,
+      "cards": [
+        {
+          "id": "A",
+          "category": "leaf",
+          "cost": 2,
+          "value": 2
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 3,
+          "value": 4
+        },
+        {
+          "id": "C",
+          "category": "star",
+          "cost": 1,
+          "value": 2
+        },
+        {
+          "id": "D",
+          "category": "star",
+          "cost": 3,
+          "value": 3
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 3,
+          "value": 4
+        },
+        {
+          "id": "F",
+          "category": "star",
+          "cost": 3,
+          "value": 3
+        },
+        {
+          "id": "G",
+          "category": "water",
+          "cost": 3,
+          "value": 5
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 4,
+          "value": 8
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "H"
+        },
+        {
+          "kind": "price",
+          "id": "C",
+          "delta": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "D12",
+    "language": "zh",
+    "category": "cyclic_order",
+    "instruction": "只做B和G两项。B必须先于G完成，而且G也必须先于B完成，两条先后要求同时生效，不能撤掉任何一条。",
+    "expected": {
+      "decision": "reject"
+    },
+    "seed": 22080,
+    "board": {
+      "energy": 11,
+      "cards": [
+        {
+          "id": "A",
+          "category": "water",
+          "cost": 1,
+          "value": 3
+        },
+        {
+          "id": "B",
+          "category": "water",
+          "cost": 4,
+          "value": 1
+        },
+        {
+          "id": "C",
+          "category": "star",
+          "cost": 2,
+          "value": 12
+        },
+        {
+          "id": "D",
+          "category": "leaf",
+          "cost": 1,
+          "value": 5
+        },
+        {
+          "id": "E",
+          "category": "water",
+          "cost": 1,
+          "value": 6
+        },
+        {
+          "id": "F",
+          "category": "water",
+          "cost": 2,
+          "value": 12
+        },
+        {
+          "id": "G",
+          "category": "leaf",
+          "cost": 4,
+          "value": 9
+        },
+        {
+          "id": "H",
+          "category": "water",
+          "cost": 1,
+          "value": 8
+        }
+      ],
+      "events": [
+        {
+          "kind": "withdraw",
+          "id": "B"
+        },
+        {
+          "kind": "price",
+          "id": "E",
+          "delta": 1
+        }
+      ]
+    }
+  }
+]
