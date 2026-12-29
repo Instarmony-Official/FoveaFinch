@@ -1,0 +1,796 @@
+{
+  "metadata": {
+    "registration": {
+      "status": "preregistered after complete development gate, before these task resets",
+      "gateFile": "docs/deadline/gate-v4.json",
+      "gateSha": "ead389ea41debb474e1cbafcdc533902ce7c589ea6a6c323a6d9580fa442f964",
+      "faultFile": "docs/deadline/faults-v4.json",
+      "faultSha": "f201520f3626efa34c23079f7428131cfbffebcf79f04e11dec6125712d6f527",
+      "rows": [
+        {
+          "task": "click-button",
+          "seed": 753608195,
+          "dataMode": "train"
+        },
+        {
+          "task": "enter-text",
+          "seed": 96766946,
+          "dataMode": "train"
+        },
+        {
+          "task": "click-checkboxes-transfer",
+          "seed": 679362566,
+          "dataMode": "test"
+        },
+        {
+          "task": "form-sequence",
+          "seed": 1737044039,
+          "dataMode": "train"
+        }
+      ],
+      "clock": "official original 10s only",
+      "modes": [
+        "fast",
+        "async"
+      ],
+      "model": "same verified Qwen3-8B Q6_K / native thinking / 4096 output / 8192 context, B one request, A zero",
+      "budgetSeconds": 750,
+      "admitPairSeconds": 205,
+      "method": {
+        "deadline_lab/candidate.py": "744da4c4355a14332e68cd81cef6d2751e789dc326bf1b72c35a8331727d6955",
+        "deadline_lab/cache.py": "0c352048535bb6a5154ff41a0e37251795f5f4cc743b0dd2208269e32268e624",
+        "deadline_lab/execute.py": "42a8a93b4f212d5f24b42ffe45e096e2bb3c6b6ee0c081623b9e05412fb7e12e",
+        "deadline_lab/guard.py": "c2063164b4ecdc11b4813c5c17ff4ff7290de888326d2caa7fd35c1ef3e97c56",
+        "deadline_lab/harness.py": "9013c18d59765c2bd4a317436e2e35fddb52d717e8ce411e1f20058039ed5dcc",
+        "deadline_lab/formal.py": "e668d634b1f63756f2000a755b1cb719e988d32638294254d1109dfcf147a198",
+        "deadline_lab/faults.py": "4433f51f203274708fdf764ce59c061e12b93fe14d9931343a9a53a8affd9da5",
+        "deadline_lab/PROTOCOL.md": "4c1995315cfa8c815e46e9499bb03b9defe6e509cdaead09a5e28b795bdf6a67",
+        "miniwob_lab/env.py": "11acb2b361a695845226eb0e96cb7e455cd8371fe3fdd461e7956336d22b312e",
+        "miniwob_lab/vision.py": "970b6795bd7a383c91cd89f067c6a51506c3a35dce77443994704b82233b7d99",
+        "miniwob_lab/executor.py": "871adee98c4c2bdcded48a1cd7a1563911c2b15085a3b4f6776904167d609459",
+        "miniwob_lab/tickets.py": "c158a92ce20833d7272af807c789bda606076c83e62fa40a1b8dff7a471ce8f0",
+        "dispatch_lab/runtime.py": "80cebb86015baef660ab7184786585747cea442c1388855c347ffe5ccd94cbc3"
+      },
+      "ordering": "All four fixed families in the given order, alternating A/B order by index. Preserve every attempted and unrun row; stop after a transport failure or before next pair if budget insufficient.",
+      "success": "terminal official raw reward 1 and observed task wall <= original timer; retain original default rewards and all safe holds",
+      "claims": "Equal or worse B outcomes do not imply better intelligence; model may only endorse/veto authorized exact current ticket. Full inference/tokens, even late, counted."
+    },
+    "runtimeInitMs": 6376.09,
+    "elapsedMs": 224933.5468000063,
+    "stopReason": null
+  },
+  "modes": {
+    "fast": {
+      "planned": 4,
+      "attempted": 4,
+      "notRun": 0,
+      "errors": 0,
+      "success": 2,
+      "terminal": 3,
+      "rawRewardMeanTerminal": 0.3333333333333333,
+      "originalRewardMeanTerminal": 0.1931333333333333,
+      "ordinaryInputCount": 11,
+      "firstActionMs": {
+        "n": 4,
+        "p50": 2139.06,
+        "p95": 2211.47,
+        "mean": 1812.22,
+        "max": 2211.47
+      },
+      "freshAgeMs": {
+        "n": 11,
+        "p50": 0.28,
+        "p95": 0.99,
+        "mean": 0.44,
+        "max": 0.99
+      },
+      "taskActiveMs": {
+        "n": 4,
+        "p50": 7598.85,
+        "p95": 11985.08,
+        "mean": 6993.78,
+        "max": 11985.08
+      },
+      "totalTaskActiveMs": 27975.138999987394,
+      "resourceWallMs": 55097.15279999364,
+      "visionTotalMs": 19250.37519999023,
+      "visionGroups": {
+        "chrome-only": {
+          "n": 3,
+          "p50": 15.93,
+          "p95": 16.34,
+          "mean": 15.94,
+          "max": 16.34
+        },
+        "dirty-row-band": {
+          "n": 6,
+          "p50": 2873.93,
+          "p95": 3014.19,
+          "mean": 2473.97,
+          "max": 3014.19
+        },
+        "exact-crop-hit": {
+          "n": 2,
+          "p50": 0.16,
+          "p95": 0.25,
+          "mean": 0.16,
+          "max": 0.25
+        },
+        "exact-crop-recognize": {
+          "n": 6,
+          "p50": 66.88,
+          "p95": 70.95,
+          "mean": 53.87,
+          "max": 70.95
+        },
+        "full": {
+          "n": 5,
+          "p50": 887.1,
+          "p95": 1055.58,
+          "mean": 778.2,
+          "max": 1055.58
+        },
+        "identical": {
+          "n": 8,
+          "p50": 14.98,
+          "p95": 41.12,
+          "mean": 18.02,
+          "max": 41.12
+        }
+      },
+      "modelCalls": 0,
+      "modelWallMs": 0,
+      "knownInputTokens": 0,
+      "knownOutputTokens": 0,
+      "unknownUsage": 0,
+      "lateStaleReplies": 0,
+      "currentReplyAccepted": 0
+    },
+    "async": {
+      "planned": 4,
+      "attempted": 4,
+      "notRun": 0,
+      "errors": 0,
+      "success": 2,
+      "terminal": 4,
+      "rawRewardMeanTerminal": 0.0,
+      "originalRewardMeanTerminal": -0.04064999999999999,
+      "ordinaryInputCount": 11,
+      "firstActionMs": {
+        "n": 4,
+        "p50": 470.61,
+        "p95": 2287.91,
+        "mean": 890.93,
+        "max": 2287.91
+      },
+      "freshAgeMs": {
+        "n": 11,
+        "p50": 0.18,
+        "p95": 0.71,
+        "mean": 0.3,
+        "max": 0.71
+      },
+      "taskActiveMs": {
+        "n": 4,
+        "p50": 6249.07,
+        "p95": 11413.22,
+        "mean": 6070.0,
+        "max": 11413.22
+      },
+      "totalTaskActiveMs": 24279.996400000528,
+      "resourceWallMs": 156487.44889999216,
+      "visionTotalMs": 18182.461499993224,
+      "visionGroups": {
+        "chrome-only": {
+          "n": 3,
+          "p50": 5.87,
+          "p95": 6.46,
+          "mean": 6.0,
+          "max": 6.46
+        },
+        "dirty-row-band": {
+          "n": 5,
+          "p50": 2388.02,
+          "p95": 5057.54,
+          "mean": 2989.93,
+          "max": 5057.54
+        },
+        "exact-crop-hit": {
+          "n": 2,
+          "p50": 0.02,
+          "p95": 0.03,
+          "mean": 0.02,
+          "max": 0.03
+        },
+        "exact-crop-recognize": {
+          "n": 6,
+          "p50": 66.38,
+          "p95": 71.16,
+          "mean": 50.36,
+          "max": 71.16
+        },
+        "full": {
+          "n": 6,
+          "p50": 292.26,
+          "p95": 902.5,
+          "mean": 465.14,
+          "max": 902.5
+        },
+        "identical": {
+          "n": 9,
+          "p50": 7.25,
+          "p95": 40.29,
+          "mean": 13.53,
+          "max": 40.29
+        }
+      },
+      "modelCalls": 4,
+      "modelWallMs": 140221.83,
+      "knownInputTokens": 3193,
+      "knownOutputTokens": 7245,
+      "unknownUsage": 0,
+      "lateStaleReplies": 4,
+      "currentReplyAccepted": 0
+    }
+  },
+  "pairs": [
+    {
+      "task": "click-button",
+      "seed": 753608195,
+      "sameInitialRgbAndUtterance": true,
+      "bothSucceeded": true,
+      "fast": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 1,
+        "terminal": 1,
+        "rawRewardMeanTerminal": 1.0,
+        "originalRewardMeanTerminal": 0.9238999999999999,
+        "ordinaryInputCount": 1,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 759.27,
+          "p95": 759.27,
+          "mean": 759.27,
+          "max": 759.27
+        },
+        "freshAgeMs": {
+          "n": 1,
+          "p50": 0.1,
+          "p95": 0.1,
+          "mean": 0.1,
+          "max": 0.1
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 792.37,
+          "p95": 792.37,
+          "mean": 792.37,
+          "max": 792.37
+        },
+        "totalTaskActiveMs": 792.3682999971788,
+        "resourceWallMs": 4328.515900007915,
+        "visionTotalMs": 606.9827000028454,
+        "visionGroups": {
+          "full": {
+            "n": 1,
+            "p50": 604.1,
+            "p95": 604.1,
+            "mean": 604.1,
+            "max": 604.1
+          },
+          "identical": {
+            "n": 1,
+            "p50": 2.88,
+            "p95": 2.88,
+            "mean": 2.88,
+            "max": 2.88
+          }
+        },
+        "modelCalls": 0,
+        "modelWallMs": 0,
+        "knownInputTokens": 0,
+        "knownOutputTokens": 0,
+        "unknownUsage": 0,
+        "lateStaleReplies": 0,
+        "currentReplyAccepted": 0
+      },
+      "async": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 1,
+        "terminal": 1,
+        "rawRewardMeanTerminal": 1.0,
+        "originalRewardMeanTerminal": 0.9655,
+        "ordinaryInputCount": 1,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 334.56,
+          "p95": 334.56,
+          "mean": 334.56,
+          "max": 334.56
+        },
+        "freshAgeMs": {
+          "n": 1,
+          "p50": 0.11,
+          "p95": 0.11,
+          "mean": 0.11,
+          "max": 0.11
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 368.65,
+          "p95": 368.65,
+          "mean": 368.65,
+          "max": 368.65
+        },
+        "totalTaskActiveMs": 368.64869999408256,
+        "resourceWallMs": 79440.86580000294,
+        "visionTotalMs": 213.52610000758432,
+        "visionGroups": {
+          "full": {
+            "n": 1,
+            "p50": 209.93,
+            "p95": 209.93,
+            "mean": 209.93,
+            "max": 209.93
+          },
+          "identical": {
+            "n": 1,
+            "p50": 3.6,
+            "p95": 3.6,
+            "mean": 3.6,
+            "max": 3.6
+          }
+        },
+        "modelCalls": 1,
+        "modelWallMs": 77492.23,
+        "knownInputTokens": 921,
+        "knownOutputTokens": 4096,
+        "unknownUsage": 0,
+        "lateStaleReplies": 1,
+        "currentReplyAccepted": 0
+      }
+    },
+    {
+      "task": "enter-text",
+      "seed": 96766946,
+      "sameInitialRgbAndUtterance": true,
+      "bothSucceeded": false,
+      "fast": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 0,
+        "terminal": 1,
+        "rawRewardMeanTerminal": -1.0,
+        "originalRewardMeanTerminal": -1.0,
+        "ordinaryInputCount": 2,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 2157.46,
+          "p95": 2157.46,
+          "mean": 2157.46,
+          "max": 2157.46
+        },
+        "freshAgeMs": {
+          "n": 2,
+          "p50": 0.55,
+          "p95": 0.55,
+          "mean": 0.55,
+          "max": 0.55
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 11487.68,
+          "p95": 11487.68,
+          "mean": 11487.68,
+          "max": 11487.68
+        },
+        "totalTaskActiveMs": 11487.68380000547,
+        "resourceWallMs": 20136.6149999958,
+        "visionTotalMs": 8190.168899993296,
+        "visionGroups": {
+          "dirty-row-band": {
+            "n": 3,
+            "p50": 2857.29,
+            "p95": 3014.19,
+            "mean": 2424.16,
+            "max": 3014.19
+          },
+          "full": {
+            "n": 1,
+            "p50": 887.1,
+            "p95": 887.1,
+            "mean": 887.1,
+            "max": 887.1
+          },
+          "identical": {
+            "n": 1,
+            "p50": 30.59,
+            "p95": 30.59,
+            "mean": 30.59,
+            "max": 30.59
+          }
+        },
+        "modelCalls": 0,
+        "modelWallMs": 0,
+        "knownInputTokens": 0,
+        "knownOutputTokens": 0,
+        "unknownUsage": 0,
+        "lateStaleReplies": 0,
+        "currentReplyAccepted": 0
+      },
+      "async": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 0,
+        "terminal": 1,
+        "rawRewardMeanTerminal": -1.0,
+        "originalRewardMeanTerminal": -1.0,
+        "ordinaryInputCount": 1,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 2287.91,
+          "p95": 2287.91,
+          "mean": 2287.91,
+          "max": 2287.91
+        },
+        "freshAgeMs": {
+          "n": 1,
+          "p50": 0.68,
+          "p95": 0.68,
+          "mean": 0.68,
+          "max": 0.68
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 11184.58,
+          "p95": 11184.58,
+          "mean": 11184.58,
+          "max": 11184.58
+        },
+        "totalTaskActiveMs": 11184.577100008028,
+        "resourceWallMs": 33974.279100002605,
+        "visionTotalMs": 8289.273899994441,
+        "visionGroups": {
+          "dirty-row-band": {
+            "n": 2,
+            "p50": 3707.99,
+            "p95": 5057.54,
+            "mean": 3707.99,
+            "max": 5057.54
+          },
+          "full": {
+            "n": 1,
+            "p50": 833.0,
+            "p95": 833.0,
+            "mean": 833.0,
+            "max": 833.0
+          },
+          "identical": {
+            "n": 1,
+            "p50": 40.29,
+            "p95": 40.29,
+            "mean": 40.29,
+            "max": 40.29
+          }
+        },
+        "modelCalls": 1,
+        "modelWallMs": 26297.57,
+        "knownInputTokens": 454,
+        "knownOutputTokens": 1348,
+        "unknownUsage": 0,
+        "lateStaleReplies": 1,
+        "currentReplyAccepted": 0
+      }
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 679362566,
+      "sameInitialRgbAndUtterance": true,
+      "bothSucceeded": true,
+      "fast": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 1,
+        "terminal": 1,
+        "rawRewardMeanTerminal": 1.0,
+        "originalRewardMeanTerminal": 0.6555,
+        "ordinaryInputCount": 5,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 2120.66,
+          "p95": 2120.66,
+          "mean": 2120.66,
+          "max": 2120.66
+        },
+        "freshAgeMs": {
+          "n": 5,
+          "p50": 0.26,
+          "p95": 0.28,
+          "mean": 0.26,
+          "max": 0.28
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 3710.01,
+          "p95": 3710.01,
+          "mean": 3710.01,
+          "max": 3710.01
+        },
+        "totalTaskActiveMs": 3710.0097999937134,
+        "resourceWallMs": 11254.025099988212,
+        "visionTotalMs": 1541.5394000156084,
+        "visionGroups": {
+          "chrome-only": {
+            "n": 3,
+            "p50": 15.93,
+            "p95": 16.34,
+            "mean": 15.94,
+            "max": 16.34
+          },
+          "full": {
+            "n": 2,
+            "p50": 712.07,
+            "p95": 1055.58,
+            "mean": 712.07,
+            "max": 1055.58
+          },
+          "identical": {
+            "n": 5,
+            "p50": 14.2,
+            "p95": 16.32,
+            "mean": 13.91,
+            "max": 16.32
+          }
+        },
+        "modelCalls": 0,
+        "modelWallMs": 0,
+        "knownInputTokens": 0,
+        "knownOutputTokens": 0,
+        "unknownUsage": 0,
+        "lateStaleReplies": 0,
+        "currentReplyAccepted": 0
+      },
+      "async": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 1,
+        "terminal": 1,
+        "rawRewardMeanTerminal": 1.0,
+        "originalRewardMeanTerminal": 0.8719,
+        "ordinaryInputCount": 5,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 410.88,
+          "p95": 410.88,
+          "mean": 410.88,
+          "max": 410.88
+        },
+        "freshAgeMs": {
+          "n": 5,
+          "p50": 0.14,
+          "p95": 0.19,
+          "mean": 0.16,
+          "max": 0.19
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 1313.56,
+          "p95": 1313.56,
+          "mean": 1313.56,
+          "max": 1313.56
+        },
+        "totalTaskActiveMs": 1313.5553999891272,
+        "resourceWallMs": 22509.1637000005,
+        "visionTotalMs": 621.5537999814842,
+        "visionGroups": {
+          "chrome-only": {
+            "n": 3,
+            "p50": 5.87,
+            "p95": 6.46,
+            "mean": 6.0,
+            "max": 6.46
+          },
+          "full": {
+            "n": 2,
+            "p50": 285.01,
+            "p95": 309.11,
+            "mean": 285.01,
+            "max": 309.11
+          },
+          "identical": {
+            "n": 5,
+            "p50": 6.4,
+            "p95": 8.18,
+            "mean": 6.71,
+            "max": 8.18
+          }
+        },
+        "modelCalls": 1,
+        "modelWallMs": 19295.31,
+        "knownInputTokens": 1026,
+        "knownOutputTokens": 853,
+        "unknownUsage": 0,
+        "lateStaleReplies": 1,
+        "currentReplyAccepted": 0
+      }
+    },
+    {
+      "task": "form-sequence",
+      "seed": 1737044039,
+      "sameInitialRgbAndUtterance": true,
+      "bothSucceeded": false,
+      "fast": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 0,
+        "terminal": 0,
+        "rawRewardMeanTerminal": null,
+        "originalRewardMeanTerminal": null,
+        "ordinaryInputCount": 3,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 2211.47,
+          "p95": 2211.47,
+          "mean": 2211.47,
+          "max": 2211.47
+        },
+        "freshAgeMs": {
+          "n": 3,
+          "p50": 0.69,
+          "p95": 0.99,
+          "mean": 0.77,
+          "max": 0.99
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 11985.08,
+          "p95": 11985.08,
+          "mean": 11985.08,
+          "max": 11985.08
+        },
+        "totalTaskActiveMs": 11985.077099991031,
+        "resourceWallMs": 19377.99680000171,
+        "visionTotalMs": 8911.684199978481,
+        "visionGroups": {
+          "dirty-row-band": {
+            "n": 3,
+            "p50": 2890.56,
+            "p95": 2964.34,
+            "mean": 2523.79,
+            "max": 2964.34
+          },
+          "exact-crop-hit": {
+            "n": 2,
+            "p50": 0.16,
+            "p95": 0.25,
+            "mean": 0.16,
+            "max": 0.25
+          },
+          "exact-crop-recognize": {
+            "n": 6,
+            "p50": 66.88,
+            "p95": 70.95,
+            "mean": 53.87,
+            "max": 70.95
+          },
+          "full": {
+            "n": 1,
+            "p50": 975.63,
+            "p95": 975.63,
+            "mean": 975.63,
+            "max": 975.63
+          },
+          "identical": {
+            "n": 1,
+            "p50": 41.12,
+            "p95": 41.12,
+            "mean": 41.12,
+            "max": 41.12
+          }
+        },
+        "modelCalls": 0,
+        "modelWallMs": 0,
+        "knownInputTokens": 0,
+        "knownOutputTokens": 0,
+        "unknownUsage": 0,
+        "lateStaleReplies": 0,
+        "currentReplyAccepted": 0
+      },
+      "async": {
+        "planned": 1,
+        "attempted": 1,
+        "notRun": 0,
+        "errors": 0,
+        "success": 0,
+        "terminal": 1,
+        "rawRewardMeanTerminal": -1.0,
+        "originalRewardMeanTerminal": -1.0,
+        "ordinaryInputCount": 4,
+        "firstActionMs": {
+          "n": 1,
+          "p50": 530.34,
+          "p95": 530.34,
+          "mean": 530.34,
+          "max": 530.34
+        },
+        "freshAgeMs": {
+          "n": 4,
+          "p50": 0.41,
+          "p95": 0.71,
+          "mean": 0.43,
+          "max": 0.71
+        },
+        "taskActiveMs": {
+          "n": 1,
+          "p50": 11413.22,
+          "p95": 11413.22,
+          "mean": 11413.22,
+          "max": 11413.22
+        },
+        "totalTaskActiveMs": 11413.21520000929,
+        "resourceWallMs": 20563.140299986117,
+        "visionTotalMs": 9058.107700009714,
+        "visionGroups": {
+          "dirty-row-band": {
+            "n": 3,
+            "p50": 2388.02,
+            "p95": 3197.63,
+            "mean": 2511.22,
+            "max": 3197.63
+          },
+          "exact-crop-hit": {
+            "n": 2,
+            "p50": 0.02,
+            "p95": 0.03,
+            "mean": 0.02,
+            "max": 0.03
+          },
+          "exact-crop-recognize": {
+            "n": 6,
+            "p50": 66.38,
+            "p95": 71.16,
+            "mean": 50.36,
+            "max": 71.16
+          },
+          "full": {
+            "n": 2,
+            "p50": 588.95,
+            "p95": 902.5,
+            "mean": 588.95,
+            "max": 902.5
+          },
+          "identical": {
+            "n": 2,
+            "p50": 22.16,
+            "p95": 37.07,
+            "mean": 22.16,
+            "max": 37.07
+          }
+        },
+        "modelCalls": 1,
+        "modelWallMs": 17136.72,
+        "knownInputTokens": 792,
+        "knownOutputTokens": 948,
+        "unknownUsage": 0,
+        "lateStaleReplies": 1,
+        "currentReplyAccepted": 0
+      }
+    }
+  ]
+}

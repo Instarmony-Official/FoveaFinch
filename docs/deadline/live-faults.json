@@ -1,0 +1,589 @@
+{
+  "scope": "live official local browser transport; injected bad representation/lease; development only",
+  "rows": [
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "revoked",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "click",
+            "text": "ok"
+          }
+        }
+      ],
+      "atMs": 119.63629999081604
+    },
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "expired",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "click",
+            "text": "ok"
+          }
+        }
+      ],
+      "atMs": 120.18840000382625
+    },
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "wrongTicket",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "not current authorized ticket",
+          "ticket": {
+            "op": "click",
+            "text": "UNAUTHORIZED"
+          }
+        }
+      ],
+      "atMs": 120.55809999583289
+    },
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "wrongCoordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate differs from bound visual target",
+          "ticket": {
+            "op": "click",
+            "text": "ok"
+          }
+        }
+      ],
+      "atMs": 120.8794999984093
+    },
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "stalePixel",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "click",
+            "text": "ok"
+          }
+        }
+      ],
+      "atMs": 185.67239999538288
+    },
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "wrongUtterance",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "utterance changed",
+          "ticket": {
+            "op": "click",
+            "text": "ok"
+          }
+        }
+      ],
+      "atMs": 186.24199999612756
+    },
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "outOfBounds",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate outside frame",
+          "ticket": {
+            "op": "click",
+            "text": "ok"
+          }
+        }
+      ],
+      "atMs": 251.5413999935845
+    },
+    {
+      "task": "click-button",
+      "seed": 101,
+      "fault": "asyncVeto",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "click",
+            "text": "ok"
+          }
+        }
+      ],
+      "atMs": 299.7634999919683
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "revoked",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Sergio"
+          }
+        }
+      ],
+      "atMs": 88.91500000027008
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "expired",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Sergio"
+          }
+        }
+      ],
+      "atMs": 89.55929998774081
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "wrongTicket",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "not current authorized ticket",
+          "ticket": {
+            "op": "click",
+            "text": "UNAUTHORIZED"
+          }
+        }
+      ],
+      "atMs": 90.01109999371693
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "wrongCoordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate differs from bound visual target",
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Sergio"
+          }
+        }
+      ],
+      "atMs": 90.45619999233168
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "stalePixel",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Sergio"
+          }
+        }
+      ],
+      "atMs": 161.22069999983069
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "wrongUtterance",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "utterance changed",
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Sergio"
+          }
+        }
+      ],
+      "atMs": 161.79299999203067
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "outOfBounds",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate outside frame",
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Sergio"
+          }
+        }
+      ],
+      "atMs": 227.48499999579508
+    },
+    {
+      "task": "enter-text",
+      "seed": 101,
+      "fault": "asyncVeto",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Sergio"
+          }
+        }
+      ],
+      "atMs": 277.1922999963863
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "revoked",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "check",
+            "label": "s3u09"
+          }
+        }
+      ],
+      "atMs": 125.79970000660978
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "expired",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "check",
+            "label": "s3u09"
+          }
+        }
+      ],
+      "atMs": 127.05290000303648
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "wrongTicket",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "not current authorized ticket",
+          "ticket": {
+            "op": "click",
+            "text": "UNAUTHORIZED"
+          }
+        }
+      ],
+      "atMs": 127.97780000255443
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "wrongCoordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate differs from bound visual target",
+          "ticket": {
+            "op": "check",
+            "label": "s3u09"
+          }
+        }
+      ],
+      "atMs": 128.56100000499282
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "stalePixel",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "check",
+            "label": "s3u09"
+          }
+        }
+      ],
+      "atMs": 214.76879999681842
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "wrongUtterance",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "utterance changed",
+          "ticket": {
+            "op": "check",
+            "label": "s3u09"
+          }
+        }
+      ],
+      "atMs": 215.78559999761637
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "outOfBounds",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate outside frame",
+          "ticket": {
+            "op": "check",
+            "label": "s3u09"
+          }
+        }
+      ],
+      "atMs": 279.94829999806825
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 202,
+      "fault": "asyncVeto",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "check",
+            "label": "s3u09"
+          }
+        }
+      ],
+      "atMs": 365.83819999941625
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "revoked",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "slider",
+            "value": -6
+          }
+        }
+      ],
+      "atMs": 92.78479999920819
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "expired",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "terminal/cancelled/deadline",
+          "ticket": {
+            "op": "slider",
+            "value": -6
+          }
+        }
+      ],
+      "atMs": 93.82779999577906
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "wrongTicket",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "not current authorized ticket",
+          "ticket": {
+            "op": "click",
+            "text": "UNAUTHORIZED"
+          }
+        }
+      ],
+      "atMs": 94.22359999734908
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "wrongCoordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate differs from bound visual target",
+          "ticket": {
+            "op": "slider",
+            "value": -6
+          }
+        }
+      ],
+      "atMs": 94.68039999774192
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "stalePixel",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "slider",
+            "value": -6
+          }
+        }
+      ],
+      "atMs": 161.8982999934815
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "wrongUtterance",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "utterance changed",
+          "ticket": {
+            "op": "slider",
+            "value": -6
+          }
+        }
+      ],
+      "atMs": 162.339599992265
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "outOfBounds",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "coordinate outside frame",
+          "ticket": {
+            "op": "slider",
+            "value": -6
+          }
+        }
+      ],
+      "atMs": 230.72289999981876
+    },
+    {
+      "task": "form-sequence",
+      "seed": 202,
+      "fault": "asyncVeto",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "guard": [
+        {
+          "accepted": false,
+          "reason": "lease, utterance, or pixels changed",
+          "ticket": {
+            "op": "slider",
+            "value": -6
+          }
+        }
+      ],
+      "atMs": 278.0717999994522
+    }
+  ],
+  "ordinaryInputs": 0
+}
