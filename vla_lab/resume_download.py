@@ -139,15 +139,32 @@ def save_checkpoint(receipt, row, size, digest):
         "partialOnlyUntilExactFullSegmentSha":True,
     })
 
-def one_part(url, folder, row, control, report):
+def one_part(url, folder, row, control, report, total_bytes=None, require_original_part_sha=True):
+    total_bytes = t.TOTAL if total_bytes is None else total_bytes
     dst = folder/row["file"]
+    expected_sha = row["sha256"]
     report.update(index=row["index"],expectedBytes=row["bytes"],attempts=[],verified=False,bytes=0,newNetworkBytes=0)
     try:
         control.check()
+        if require_original_part_sha and expected_sha is None:
+            raise ValueError("Original fixed part SHA required")
+        report["officialOriginalPartShaAvailable"] = expected_sha is not None
         if dst.exists():
-            if dst.is_symlink() or dst.stat().st_size != row["bytes"] or t.digest(dst) != row["sha256"]:
+            if dst.is_symlink() or dst.stat().st_size != row["bytes"]:
+                raise ValueError("Existing final segment identity mismatch")
+            actual_sha = t.digest(dst)
+            if expected_sha is None:
+                # An observed digest is only local transport provenance, not
+                # upstream authenticity: full pinned LFS hash remains mandatory.
+                receipt=folder/(row["file"]+".checkpoint.json")
+                state=json.loads(receipt.read_text("utf8"))
+                if (state.get("index"),state.get("offset"),state.get("expectedBytes"),state.get("expectedSha256"),
+                    state.get("checkpointBytes"),state.get("checkpointSha256")) != (
+                    row["index"],row["offset"],row["bytes"],None,row["bytes"],actual_sha):
+                    raise ValueError("Completed segment checkpoint mismatch")
+            elif actual_sha != expected_sha:
                 raise ValueError("Existing final segment hash mismatch")
-            report.update(verified=True,bytes=row["bytes"],cached=True)
+            report.update(verified=True,bytes=row["bytes"],sha256=actual_sha,cached=True)
             return
         part, receipt, size, digest = load_checkpoint(folder,row)
         report["bytes"] = size
@@ -179,7 +196,7 @@ def one_part(url, folder, row, control, report):
                             retry_after = response.headers.get("Retry-After")
                             attempt["error"] = "transient_http"
                         elif (response.status_code != 206 or response.headers.get("Content-Range") !=
-                              f"bytes {first}-{last}/{t.TOTAL}" or response.headers.get("Content-Encoding","identity").lower() not in ("","identity")
+                              f"bytes {first}-{last}/{total_bytes}" or response.headers.get("Content-Encoding","identity").lower() not in ("","identity")
                               or urlsplit(response.url).scheme != "https"):
                             raise ValueError("Unverified range/response encoding")
                         else:
@@ -229,10 +246,12 @@ def one_part(url, folder, row, control, report):
         finally:
             session.close()
         control.check()
-        if size != row["bytes"] or digest.hexdigest()!=row["sha256"] or t.digest(part)!=row["sha256"]:
-            raise ValueError("Frozen segment SHA mismatch")
+        actual_sha=digest.hexdigest()
+        if size != row["bytes"] or t.digest(part)!=actual_sha or (expected_sha is not None and actual_sha!=expected_sha):
+            raise ValueError("Segment SHA/length mismatch")
+        save_checkpoint(receipt,row,size,actual_sha)
         t.promote_noreplace(part,dst)
-        report.update(verified=True,bytes=size,sha256=row["sha256"],cached=False)
+        report.update(verified=True,bytes=size,sha256=actual_sha,cached=False)
     except StopDownload:
         report["error"] = control.reason or "stopped"
     except Exception as exc:
