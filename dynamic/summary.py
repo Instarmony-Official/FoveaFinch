@@ -108,6 +108,28 @@ def summarize(data):
                 sum(len(r["expectedContract"][0]) for r in rr),
             ],
             contractMatches=sum(r["contractMatches"] for r in rr),
+            exactIntentAndSuccess=sum(
+                r["contractMatches"] and r["success"] for r in rr
+            ),
+            repairModelCalls=sum(len(r["decisions"]) for r in rr),
+            repairInputTokens=sum(c["inputTokens"] for r in rr for c in r["decisions"]),
+            repairOutputTokens=sum(
+                c["outputTokens"] for r in rr for c in r["decisions"]
+            ),
+            repairModelMs=round(
+                sum(c["elapsedMs"] for r in rr for c in r["decisions"]), 3
+            ),
+            requestedModelScopeSlots=pct(
+                [len(c["scope"]) for r in rr for c in r["decisions"]]
+            ),
+            contractOnlyModelMs=round(
+                sum(r["initialCall"]["elapsedMs"] for r in rr), 3
+            ),
+            repairedWithNoModel=sum(
+                rp["method"] in ("symbolic", "entailed_singleton")
+                for r in rr
+                for rp in r["repairs"]
+            ),
             **{k: round(sum(r.get(k, 0) for r in rr), 3) for k in KEYS},
             sceneAllSec=round(sum(r["sceneSec"] for r in rr), 3),
             endToEndAllMs=round(sum(r["endToEndMs"] for r in rr), 3),

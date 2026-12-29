@@ -95,10 +95,10 @@ Tested in Chrome on Windows. Set `FOVEA_BROWSER=msedge` to use installed Edge. `
 
 ## Lab 003 · Dynamic Gallery
 
-[Dynamic contracts, versioned revocation and scoped re-planning](dynamic/README.md). The scene can withdraw a specimen and change visible prohibition rules during execution. The initial compiler failure diagnostic is retained rather than hidden.
+[Dynamic contracts, versioned revocation and scoped re-planning](dynamic/README.md). The scene can withdraw a specimen and change visible prohibition rules during execution. Across 32 attempts, fixed 0/8 vs whole/scoped/symbolic 6/8 exact successful tasks, zero illegal exposures. Scoped repair used 52.7% fewer repair input tokens than whole, with similar model time; exact symbolic needed no repair calls. The two incorrect initial contracts and first compiler failure diagnostic are retained. [Evidence card](docs/dynamic/card.svg) · [19.94-second four-way event replay](docs/dynamic/comparison-replay.mp4).
 
 ## Boundaries & next experiment
 
-The first claim is a working *coordination pattern*, not top-tier intelligence or universal screen control. Colors/anchor are domain-specific, there is one object per species, there is no occlusion robust tracker, no out-of-distribution visual test, no training, and no real Skydive head-to-head. A meaningful next experiment would hold out appearance, geometry and instructions, then compare the **same** stronger planner under stepwise vs ticket-based execution, reporting errors, latency, CPU/GPU time and model calls separately.
+The first claim is a working *coordination pattern*, not top-tier intelligence or universal screen control. Colors/anchor are domain-specific, there is one object per species, there is no occlusion robust tracker, no out-of-distribution visual test, no training, and no real Skydive head-to-head. A meaningful next experiment is independent verification of initial intent contracts, then a richer live browser interaction with perceptual changes, measuring actual wall-clock latency and safety. Keep exact symbolic repair as a strong baseline whenever the finite contract allows it.
 
 **Original project: Instarmony-Official and FoveaFinch contributors.** Distributed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [third-party attributions](THIRD_PARTY.md). This lab does not access or embed a private product workspace. Contributions: [CONTRIBUTING.md](CONTRIBUTING.md). Local safety: [SECURITY.md](SECURITY.md). Models are separately licensed by their publishers; they are not included in this repository.
