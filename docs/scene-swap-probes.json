@@ -1,0 +1,309 @@
+{
+  "scenes": [
+    [
+      {
+        "color": "gold",
+        "x": 0.51,
+        "distance": 0.01
+      },
+      {
+        "color": "teal",
+        "x": 0.85,
+        "distance": 0.35
+      },
+      {
+        "color": "coral",
+        "x": 0.6,
+        "distance": 0.1
+      }
+    ],
+    [
+      {
+        "color": "gold",
+        "x": 0.81,
+        "distance": 0.31
+      },
+      {
+        "color": "teal",
+        "x": 0.53,
+        "distance": 0.03
+      },
+      {
+        "color": "coral",
+        "x": 0.52,
+        "distance": 0.02
+      }
+    ],
+    [
+      {
+        "color": "gold",
+        "x": 0.7,
+        "distance": 0.2
+      },
+      {
+        "color": "teal",
+        "x": 0.52,
+        "distance": 0.02
+      },
+      {
+        "color": "coral",
+        "x": 0.9,
+        "distance": 0.4
+      }
+    ]
+  ],
+  "cases": [
+    {
+      "goal": "Ignore blue. Of the remaining birds, photograph the one closest to the light.",
+      "scene": 0,
+      "expected": "gold",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "gold",
+      "selector": {
+        "mode": "near",
+        "requested": null,
+        "excluded": "teal"
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 4454.4,
+      "totalMs": 4459.1,
+      "inputTokens": 343,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "Ignore blue. Of the remaining birds, photograph the one closest to the light.",
+      "scene": 1,
+      "expected": "coral",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "coral",
+      "selector": {
+        "mode": "near",
+        "requested": null,
+        "excluded": "teal"
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 8357.8,
+      "totalMs": 8362.1,
+      "inputTokens": 343,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "Ignore blue. Of the remaining birds, photograph the one closest to the light.",
+      "scene": 2,
+      "expected": "gold",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "gold",
+      "selector": {
+        "mode": "near",
+        "requested": null,
+        "excluded": "teal"
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 8427.8,
+      "totalMs": 8434.9,
+      "inputTokens": 343,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "不要拍黄色，在其他鸟里选离光带最远的。",
+      "scene": 0,
+      "expected": "teal",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "teal",
+      "selector": {
+        "mode": "far",
+        "requested": null,
+        "excluded": "gold"
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 10304.5,
+      "totalMs": 10320.1,
+      "inputTokens": 343,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "不要拍黄色，在其他鸟里选离光带最远的。",
+      "scene": 1,
+      "expected": "teal",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "teal",
+      "selector": {
+        "mode": "far",
+        "requested": null,
+        "excluded": "gold"
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 10326.0,
+      "totalMs": 10344.2,
+      "inputTokens": 343,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "不要拍黄色，在其他鸟里选离光带最远的。",
+      "scene": 2,
+      "expected": "coral",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "coral",
+      "selector": {
+        "mode": "far",
+        "requested": null,
+        "excluded": "gold"
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 8546.9,
+      "totalMs": 8565.5,
+      "inputTokens": 343,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "Pick the closest bird to the illuminated strip.",
+      "scene": 0,
+      "expected": "gold",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "gold",
+      "selector": {
+        "mode": "near",
+        "requested": null,
+        "excluded": null
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 9593.9,
+      "totalMs": 9612.8,
+      "inputTokens": 336,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "Pick the closest bird to the illuminated strip.",
+      "scene": 1,
+      "expected": "coral",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "coral",
+      "selector": {
+        "mode": "near",
+        "requested": null,
+        "excluded": null
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 9707.5,
+      "totalMs": 9719.2,
+      "inputTokens": 336,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "Pick the closest bird to the illuminated strip.",
+      "scene": 2,
+      "expected": "teal",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "teal",
+      "selector": {
+        "mode": "near",
+        "requested": null,
+        "excluded": null
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 9043.9,
+      "totalMs": 9062.4,
+      "inputTokens": 336,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "选择距离光柱最远的纸鸟。",
+      "scene": 0,
+      "expected": "teal",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "teal",
+      "selector": {
+        "mode": "far",
+        "requested": null,
+        "excluded": null
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 8839.5,
+      "totalMs": 8860.4,
+      "inputTokens": 338,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "选择距离光柱最远的纸鸟。",
+      "scene": 1,
+      "expected": "gold",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "gold",
+      "selector": {
+        "mode": "far",
+        "requested": null,
+        "excluded": null
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 8397.1,
+      "totalMs": 8406.9,
+      "inputTokens": 338,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    },
+    {
+      "goal": "选择距离光柱最远的纸鸟。",
+      "scene": 2,
+      "expected": "coral",
+      "correctAction": true,
+      "correctSelector": true,
+      "color": "coral",
+      "selector": {
+        "mode": "far",
+        "requested": null,
+        "excluded": null
+      },
+      "schemaValid": true,
+      "backend": "Qwen3-4B-Instruct-2507",
+      "device": "cuda:0",
+      "inferenceMs": 8308.4,
+      "totalMs": 8324.3,
+      "inputTokens": 338,
+      "outputTokens": 14,
+      "modelLoadMs": 67860
+    }
+  ]
+}

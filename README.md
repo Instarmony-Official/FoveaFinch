@@ -66,6 +66,10 @@ Adaptive read **74% fewer full frames** than 60 Hz at equal capture count and p5
 
 On the **16 disclosed development probes**, the final local 4B JSON planner produced the expected target or stop action 16/16. The cases include Chinese/English revisions, cancellation, nearest/farthest swaps, and explicit exclusions. These small synthetic tasks guided development; they are not independent general-language validation. [All prompts, scenes, model identity, token counts and observed answers](docs/semantic-probes.json).
 
+**Scene-swap check:** four additional utterances × three visual layouts. The words stay fixed while the nearest/farthest eligible bird changes. The local 4B planner selected the expected target in **12/12** and preserved both the intended relation and excluded color in **12/12**. The test scores both to avoid rewarding a lucky color guess. [Independent scene-swap cases and per-case results](docs/scene-swap-probes.json). These are still hand-authored toy scenes with a shared vocabulary, not a broad capability benchmark.
+
+The restarted 4B browser test separately checked two goals, four exposures, PNG download, a typed stop instruction and Esc. Browser safety tests also passed for the direct-file entry, narrow mobile viewport, blur/offline stops, live elapsed wait, and rejection of a deliberately late response after cancellation. The stub in that negative test is **only** for revocation, never used to score language capability.
+
 An initial letter-decoding 0.6B prototype passed only 5/16. A stronger 4B with a poorly factored single-token interface still passed just 7/16. Often it treated a desired color as the banned color. Generating the **whole JSON selector**, then rejecting invalid schemas, fixed these observed cases. Better hardware/model size alone did not fix the interface. A GPU query, screenshots and plausible-looking prose are not evidence that a target was actually selected.
 
 ## Reproduce
