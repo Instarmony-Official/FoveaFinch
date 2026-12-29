@@ -1,0 +1,365 @@
+{
+  "rows": [
+    {
+      "seed": 715,
+      "scenario": 11,
+      "version": 2,
+      "generation": 1,
+      "mode": "adaptive",
+      "active": true,
+      "status": "Armed · pixel loop",
+      "frameCount": 8,
+      "firstArmMs": 3803,
+      "missionStartMs": 3803,
+      "contract": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "past": [],
+      "log": [
+        {
+          "at": 8.5,
+          "version": 1,
+          "kind": "revoke",
+          "message": "Review example"
+        },
+        {
+          "at": 3803,
+          "version": 2,
+          "kind": "confirm",
+          "message": "adaptive",
+          "contract": {
+            "decision": "execute",
+            "slots": [
+              [
+                "square",
+                "plain",
+                "striped",
+                "dotted"
+              ],
+              [
+                "circle",
+                "striped",
+                "plain",
+                "dotted"
+              ],
+              [
+                "triangle",
+                "striped",
+                "plain",
+                "dotted"
+              ]
+            ],
+            "noRepeat": true
+          },
+          "generation": 1
+        },
+        {
+          "at": 4858,
+          "version": 2,
+          "kind": "pixel state / repair",
+          "message": "square/striped → circle/plain → triangle/striped",
+          "changed": false
+        }
+      ],
+      "reads": [
+        {
+          "at": 4858,
+          "costMs": 22.7,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 210,
+          "safe": true
+        }
+      ],
+      "repairs": [
+        {
+          "at": 4858,
+          "costMs": 0.9,
+          "before": null,
+          "next": [
+            [
+              "square",
+              "striped"
+            ],
+            [
+              "circle",
+              "plain"
+            ],
+            [
+              "triangle",
+              "striped"
+            ]
+          ],
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "changed": false
+        }
+      ],
+      "inputs": [],
+      "proposals": [],
+      "world": {
+        "events": [
+          {
+            "kind": "withdraw",
+            "target": [
+              "square",
+              "plain"
+            ],
+            "at": 1055
+          }
+        ],
+        "shots": []
+      },
+      "case": 12,
+      "requestedMode": "adaptive",
+      "errors": [
+        "Error"
+      ],
+      "success": false
+    },
+    {
+      "seed": 715,
+      "scenario": 11,
+      "version": 3,
+      "generation": 1,
+      "mode": "whole",
+      "active": true,
+      "status": "Armed · pixel loop",
+      "frameCount": 49,
+      "firstArmMs": 978.5,
+      "missionStartMs": 978.5,
+      "contract": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "striped",
+            "plain",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "past": [],
+      "log": [
+        {
+          "at": 8.7,
+          "version": 1,
+          "kind": "revoke",
+          "message": "Review example"
+        },
+        {
+          "at": 551.3,
+          "version": 2,
+          "kind": "revoke",
+          "message": "Mode changed · review required"
+        },
+        {
+          "at": 978.5,
+          "version": 3,
+          "kind": "confirm",
+          "message": "whole",
+          "contract": {
+            "decision": "execute",
+            "slots": [
+              [
+                "square",
+                "plain",
+                "striped",
+                "dotted"
+              ],
+              [
+                "circle",
+                "striped",
+                "plain",
+                "dotted"
+              ],
+              [
+                "triangle",
+                "striped",
+                "plain",
+                "dotted"
+              ]
+            ],
+            "noRepeat": true
+          },
+          "generation": 1
+        },
+        {
+          "at": 963.7,
+          "version": 3,
+          "kind": "pixel state / repair",
+          "message": "square/plain → circle/striped → triangle/plain",
+          "changed": false
+        }
+      ],
+      "reads": [
+        {
+          "at": 963.7,
+          "costMs": 19.4,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 214,
+          "safe": true
+        },
+        {
+          "at": 1022.2,
+          "costMs": 14.7,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 213,
+          "safe": true
+        },
+        {
+          "at": 1051.4,
+          "costMs": 9.4,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 212,
+          "safe": true
+        },
+        {
+          "at": 1068,
+          "costMs": 7.3,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 212,
+          "safe": true
+        },
+        {
+          "at": 1084.7,
+          "costMs": 6.1,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 212,
+          "safe": true
+        },
+        {
+          "at": 1097.2,
+          "costMs": 6,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 212,
+          "safe": true
+        },
+        {
+          "at": 1109.8,
+          "costMs": 6.7,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 211,
+          "safe": true
+        },
+        {
+          "at": 1122.8,
+          "costMs": 7.4,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 211,
+          "safe": true
+        },
+        {
+          "at": 1134.9,
+          "costMs": 7,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 211,
+          "safe": true
+        },
+        {
+          "at": 1151.5,
+          "costMs": 7.7,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 211,
+          "safe": true
+        },
+        {
+          "at": 1172.6,
+          "costMs": 10,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 211,
+          "safe": true
+        },
+        {
+          "at": 1193.2,
+          "costMs": 7.3,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 210,
+          "safe": true
+        },
+        {
+          "at": 1239.2,
+          "costMs": 8.2,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 210,
+          "safe": true
+        },
+        {
+          "at": 1255.8,
+          "costMs": 6.6,
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "anchor": 210,
+          "safe": true
+        }
+      ],
+      "repairs": [
+        {
+          "at": 963.7,
+          "costMs": 0.7,
+          "before": null,
+          "next": [
+            [
+              "square",
+              "plain"
+            ],
+            [
+              "circle",
+              "striped"
+            ],
+            [
+              "triangle",
+              "plain"
+            ]
+          ],
+          "signature": "[true,[],[\"circle/dotted\",\"circle/plain\",\"circle/striped\",\"square/dotted\",\"square/plain\",\"square/striped\",\"triangle/dotted\",\"triangle/plain\",\"triangle/striped\"]]",
+          "changed": false
+        }
+      ],
+      "inputs": [],
+      "proposals": [],
+      "world": {
+        "events": [],
+        "shots": []
+      },
+      "case": 12,
+      "requestedMode": "whole",
+      "errors": [
+        "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: default-src 'self'\".\n",
+        "Error"
+      ],
+      "success": false
+    }
+  ]
+}

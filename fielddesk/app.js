@@ -44,7 +44,7 @@
     finally{if(v===version){proposalPending=false;abort=null;state('Review required')}}
   }
   function report(){return{seed,scenario,version,generation,mode,active,status:stopReason,frameCount:frames,firstArmMs:firstArm===null?null:elapsed(firstArm),missionStartMs:start===null?null:elapsed(start),contract,past:structuredClone(past),log:structuredClone(log),reads:structuredClone(reads),repairs:structuredClone(repairs),inputs:structuredClone(inputs),proposals:structuredClone(proposals),world:world.report()}}
-  globalThis.fieldReport=report;
+  globalThis.fieldReport=report;globalThis.fieldState=()=>({active,generation,status:stopReason,version,proposalPending});
   function tick(t){
     frames++;lastFrame=t;world.render(t);
     if(active){
@@ -80,7 +80,7 @@
               note('shutter input',{message:target.join('/')},at);
             }
           }
-          next=t+P.interval(v,plan?.[0],mode);
+          next=mode==='whole'?Math.max(t,next+1000/60):t+P.interval(v,plan?.[0],mode);
         }
         $('sighting').textContent=v.items.length+' specimens · '+(v.ban?'BANNED '+v.ban:'all textures open')+(v.safe?'':' · unsafe perception');
         $('plan').textContent=plan?.length?plan.map(a=>a.join(' / ')).join(' → '):(active?'Hold: no feasible suffix':'No pending action');

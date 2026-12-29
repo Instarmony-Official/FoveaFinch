@@ -69,7 +69,7 @@ globalThis.FieldPolicy=(()=>{
    return{x:a.x,y:a.y};
  }
  function interval(v,target,mode){
-   if(mode==='whole'||!target||!v.safe||v.anchor===null)return 0;
+   if(mode==='whole')return 1000/60;if(!target||!v.safe||v.anchor===null)return 0;
    const a=v.items.find(x=>x.shape===target[0]&&x.pattern===target[1]);if(!a)return 0;
    // A conservative pixel-motion bound and a hard 67ms cap. A sudden gate shift
    // may violate the prior; only a fresh observation can authorize an input.

@@ -57,6 +57,15 @@ def local_server(backend="manual"):
                 proc.wait()
 
 
+def wait_state(page, expression, timeout=5000):
+    deadline = time.monotonic() + timeout / 1000
+    while time.monotonic() < deadline:
+        if page.evaluate(expression):
+            return
+        page.wait_for_timeout(50)
+    raise TimeoutError("browser state timeout: " + expression)
+
+
 def new_context(browser, **kw):
     return browser.new_context(
         viewport={"width": 1160, "height": 940}, device_scale_factor=1, **kw
@@ -82,10 +91,10 @@ def run_trials(browser, ids, tag):
             p.on("pageerror", lambda exc: errors.append(str(exc)))
             try:
                 p.locator("#confirm").click(timeout=4000)
-                p.wait_for_function("fieldReport().generation===1", timeout=3000)
-                p.wait_for_function("!fieldReport().active", timeout=25000)
+                wait_state(p, "fieldState().generation===1", timeout=3000)
+                wait_state(p, "!fieldState().active", timeout=25000)
             except Exception as exc:
-                errors.append(type(exc).__name__)
+                errors.append(str(exc))
             r = p.evaluate("fieldReport()")
             shots = r["world"]["shots"]
             r["case"] = i
@@ -182,9 +191,7 @@ def fault_trials(browser, tag):
             err = []
             p.on("pageerror", lambda x: err.append(str(x)))
             if fault in ("late-after-stop", "malformed"):
-                p.wait_for_function(
-                    "!document.querySelector('#backend').options[1].disabled"
-                )
+                wait_state(p, "!document.querySelector('#backend').options[1].disabled")
                 p.locator("#backend").select_option("local")
                 p.locator("#propose").click()
                 p.wait_for_timeout(650)
@@ -199,7 +206,7 @@ def fault_trials(browser, tag):
                 before = 0
             else:
                 p.locator("#confirm").click()
-                p.wait_for_function("fieldReport().active")
+                wait_state(p, "fieldState().active")
                 p.wait_for_timeout(90 + rep * 40)
                 if fault == "esc":
                     p.keyboard.press("Escape")
@@ -247,7 +254,12 @@ def main():
         b = pw.chromium.launch(
             channel=os.getenv("FOVEA_BROWSER", "chrome"),
             headless=True,
-            args=["--no-first-run"],
+            args=[
+                "--no-first-run",
+                "--disable-background-timer-throttling",
+                "--disable-renderer-backgrounding",
+                "--disable-backgrounding-occluded-windows",
+            ],
         )
         try:
             if a.suite == "dev":
@@ -261,7 +273,7 @@ def main():
                 p = ctx.new_page()
                 p.goto((ROOT / "fielddesk/index.html").as_uri())
                 p.locator("#confirm").click()
-                p.wait_for_function("!fieldReport().active", timeout=25000)
+                wait_state(p, "!fieldState().active", timeout=25000)
                 r = p.evaluate("fieldReport()")
                 save("fielddesk-file.json", r)
                 print("file", r["status"], len(r["world"]["shots"]), flush=True)
