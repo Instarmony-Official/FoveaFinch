@@ -38,7 +38,14 @@ def verify():
     assert calls<=36, "preregistered request budget"
     native=PUBLIC/"native-audit.json"
     if native.is_file():
-        json.loads(native.read_text(encoding="utf8"))
+        audit=json.loads(native.read_text(encoding="utf8"))
+        assert {r["id"] for r in audit["rows"]} >= {r["id"] for r in rows if r["status"]=="measured"}
+        hashes=PUBLIC/"audit-sha256.json"
+        if hashes.is_file():
+            for filename,expected in json.loads(hashes.read_text(encoding="utf8")).items():assert sha((PUBLIC/"audit"/filename).read_bytes())==expected
+    media=PUBLIC/"media-sha256.json"
+    if media.is_file():
+        for filename,expected in json.loads(media.read_text(encoding="utf8")).items():assert sha((PUBLIC.parent/filename).read_bytes())==expected
     print("Verified",sum(r["status"]=="measured" for r in rows),"recorded episodes,",calls,"actual requests incl probe,",events,"bounded input events.")
     print("Native visible outcome remains independent visual evidence; hashes/guards do not establish score or safety in untested applications.")
 if __name__=="__main__":verify()

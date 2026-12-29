@@ -1,0 +1,502 @@
+{
+  "schema": "native-visible-audit-v1",
+  "scope": "Skydive Game Bench 2.0 native isolated practice only, not official leaderboard; screenshots and raw video; sanitized dispatch log only for timing/count comparison, never for progress.",
+  "rows": [
+    {
+      "id": "dev01-mole",
+      "case": "Mole Patrol",
+      "mode": "persistent",
+      "nativeResult": "not passed; harness cutoff while active",
+      "progress": {
+        "hit": 0,
+        "target": 15
+      },
+      "maxProgress": 0,
+      "steps": 0,
+      "misses": 62,
+      "timeLeft": "2:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-development/dev01/dev-01/final.png"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/dev01-mole-all-masks-01.jpg",
+          "decodedFrames": 1889,
+          "nativeLegibleCandidateFrames": 1847,
+          "distinctBinaryMasks": 37,
+          "allMasksRead": "Hit 0/15"
+        }
+      ],
+      "note": "60s harness cutoff; not native Time up."
+    },
+    {
+      "id": "dev01-tennis",
+      "case": "Table Tennis",
+      "mode": "persistent",
+      "nativeResult": "not passed; harness cutoff while active",
+      "progress": {
+        "you": 1,
+        "computer": 0,
+        "target": 5
+      },
+      "maxProgress": 1,
+      "steps": 69,
+      "misses": 5,
+      "timeLeft": "2:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-development/dev01/dev-02/final.png",
+          "note": "Earlier screenshot shows steps 68."
+        },
+        {
+          "kind": "all 10Hz sampled visible HUD video",
+          "path": "proof/skydive-development/dev01/dev-02/video/page@254fe6953830f98eb6f444392990a875.webm",
+          "observedMaximumYou": 1,
+          "finalVideoSteps": 69,
+          "contactSheets": "proof/skydive-audit/dev-table-hud-01.jpg through dev-table-hud-07.jpg"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/dev01-table-all-masks-01.jpg",
+          "decodedFrames": 1667,
+          "nativeLegibleCandidateFrames": 1621,
+          "distinctBinaryMasks": 93,
+          "allMasksRead": "You 0 or 1 only; maximum 1; computer maximum 4 before score reset"
+        }
+      ],
+      "note": "60s cutoff. No native terminal overlay. Computer reached 4 before visible score reset."
+    },
+    {
+      "id": "dev02-mole",
+      "case": "Mole Patrol",
+      "mode": "persistent",
+      "nativeResult": "Passed",
+      "progress": {
+        "hit": 15,
+        "target": 15
+      },
+      "maxProgress": 15,
+      "steps": 15,
+      "misses": 44,
+      "timeLeft": "2:05",
+      "nativeOverlayTimeSeconds": 55,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-development/dev02/dev-01/native-passed.png"
+        },
+        {
+          "kind": "video",
+          "path": "proof/skydive-development/dev02/dev-01/video/page@91835d31165e75387b9fa34c816c4a3b.webm",
+          "terminalPTSSeconds": 60.92,
+          "frameIndex": 1523,
+          "nativeCounterTransitions": [
+            50.56,
+            51.12,
+            51.76,
+            52.72,
+            53.44,
+            54.16,
+            54.88,
+            55.4,
+            56.32,
+            57.32,
+            57.92,
+            58.6,
+            59.4,
+            60.16,
+            60.92
+          ]
+        }
+      ],
+      "localDispatchCount": 17,
+      "note": "Native steps/hits never exceeded 15; final.png is homepage after auto return. Local events 16/17 follow event15 by 0.2689/0.4837 seconds, consistent with post-terminal dispatch (not additional native steps). PTS-to-log clocks not directly synchronized.",
+      "reactionAudit": {
+        "scope": "last 12s active video [48.92,60.92] PTS; all 15 native hit transitions matched to ordinary emerging head at same hole with yellow hit effect.",
+        "fps": 25,
+        "quantizationMs": 40,
+        "method": "visible video only, first discernible emerging head in contiguous ordinary-mole sequence to first yellow hit effect and HUD increment, no hidden data; 15/15 matched, zero exclusions",
+        "onsetPTS": [
+          50.32,
+          50.84,
+          51.48,
+          52.44,
+          53.2,
+          53.84,
+          54.56,
+          55.12,
+          56.08,
+          57.04,
+          57.68,
+          58.32,
+          59.12,
+          59.88,
+          60.64
+        ],
+        "hitPTS": [
+          50.56,
+          51.12,
+          51.76,
+          52.72,
+          53.44,
+          54.16,
+          54.88,
+          55.4,
+          56.32,
+          57.32,
+          57.92,
+          58.6,
+          59.4,
+          60.16,
+          60.92
+        ],
+        "latenciesMs": [
+          240,
+          280,
+          280,
+          280,
+          240,
+          320,
+          320,
+          280,
+          240,
+          280,
+          240,
+          280,
+          280,
+          280,
+          280
+        ],
+        "medianMs": 280,
+        "minMs": 240,
+        "maxMs": 320,
+        "evidence": [
+          "proof/skydive-audit/dev-mole-counter-events.jpg",
+          "proof/skydive-audit/dev-mole-hit-pairs-1.jpg through -3.jpg",
+          "proof/skydive-audit/dev-mole-onset-1.jpg through -3.jpg"
+        ]
+      }
+    },
+    {
+      "id": "formal-01-direct",
+      "case": "Mole Patrol",
+      "mode": "direct",
+      "nativeResult": "Time up",
+      "progress": {
+        "hit": 3,
+        "target": 15,
+        "percentDone": 20
+      },
+      "maxProgress": 3,
+      "steps": 3,
+      "misses": 169,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/01-direct/native-terminal.png",
+          "text": "Time up / 20% done"
+        },
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/01-direct/final.png"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal01-direct-all-masks-01.jpg",
+          "decodedFrames": 4671,
+          "nativeLegibleCandidateFrames": 4620,
+          "distinctBinaryMasks": 70,
+          "allMasksRead": "Hit 0,1,2,3 /15 only; first displayed Hit3 PTS159.80s"
+        }
+      ]
+    },
+    {
+      "id": "formal-01-persistent",
+      "case": "Mole Patrol",
+      "mode": "persistent",
+      "nativeResult": "Time up",
+      "progress": {
+        "hit": 0,
+        "target": 15,
+        "percentDone": 0
+      },
+      "maxProgress": 0,
+      "steps": 0,
+      "misses": 172,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/01-persistent/native-terminal.png",
+          "text": "Time up / 0% done"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal01-persistent-all-masks-01.jpg",
+          "decodedFrames": 4653,
+          "nativeLegibleCandidateFrames": 4611,
+          "distinctBinaryMasks": 46,
+          "allMasksRead": "Hit 0/15 only"
+        }
+      ]
+    },
+    {
+      "id": "formal-02-persistent",
+      "case": "Table Tennis",
+      "mode": "persistent",
+      "nativeResult": "Time up",
+      "progress": {
+        "you": 0,
+        "computer": 0,
+        "target": 5,
+        "percentDone": 0
+      },
+      "maxProgress": 3,
+      "steps": 207,
+      "misses": 30,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/02-persistent/native-terminal.png",
+          "text": "Time up / 0% done"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal02-persistent-all-masks-01.jpg and -02.jpg",
+          "decodedFrames": 4690,
+          "nativeLegibleCandidateFrames": 4639,
+          "distinctBinaryMasks": 227,
+          "allMasksRead": "You 0,1,2,3 only. Max You3:Computer4 first at PTS179.80; reset to 0:0 first at PTS183.68."
+        }
+      ]
+    },
+    {
+      "id": "formal-02-direct",
+      "case": "Table Tennis",
+      "mode": "direct",
+      "nativeResult": "Time up",
+      "progress": {
+        "you": 0,
+        "computer": 0,
+        "target": 5,
+        "percentDone": 0
+      },
+      "maxProgress": 2,
+      "steps": 5,
+      "misses": 40,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/02-direct/native-terminal.png",
+          "text": "Time up / 0% done"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal02-direct-all-masks-01.jpg and -02.jpg",
+          "decodedFrames": 4672,
+          "nativeLegibleCandidateFrames": 4619,
+          "distinctBinaryMasks": 273,
+          "allMasksRead": "You 0,1,2 only. Max You2 first at PTS93.60, score 2:3; later 2:1 and 2:4; final reset 0:0."
+        }
+      ]
+    },
+    {
+      "id": "formal-03-direct",
+      "case": "Marble Maze",
+      "mode": "direct",
+      "nativeResult": "Time up",
+      "progress": {
+        "openings": 0,
+        "target": 4,
+        "percentDone": 0
+      },
+      "maxProgress": 0,
+      "steps": 3,
+      "misses": 0,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/03-direct/native-terminal.png",
+          "text": "Time up / 0% done"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal03-direct-all-masks-01.jpg",
+          "decodedFrames": 4736,
+          "nativeLegibleCandidateFrames": 4628,
+          "distinctBinaryMasks": 94,
+          "allMasksRead": "Openings 0/4 only"
+        }
+      ]
+    },
+    {
+      "id": "formal-03-persistent",
+      "case": "Marble Maze",
+      "mode": "persistent",
+      "nativeResult": "Time up",
+      "progress": {
+        "openings": 0,
+        "target": 4,
+        "percentDone": 0
+      },
+      "maxProgress": 0,
+      "steps": 0,
+      "misses": 0,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/03-persistent/native-terminal.png",
+          "text": "Time up / 0% done"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal03-persistent-all-masks-01.jpg",
+          "decodedFrames": 4712,
+          "nativeLegibleCandidateFrames": 4623,
+          "distinctBinaryMasks": 89,
+          "allMasksRead": "Openings 0/4 only"
+        }
+      ]
+    },
+    {
+      "id": "formal-04-persistent",
+      "case": "Control Tower",
+      "mode": "persistent",
+      "nativeResult": "Time up",
+      "progress": {
+        "landed": 5,
+        "target": 10,
+        "percentDone": 50
+      },
+      "maxProgress": 9,
+      "steps": 177,
+      "misses": 12,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/04-persistent/native-terminal.png",
+          "text": "Time up / 50% done"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal04-persistent-all-masks-01.jpg through -03.jpg",
+          "decodedFrames": 6178,
+          "nativeLegibleCandidateFrames": 6116,
+          "distinctBinaryMasks": 315,
+          "allMasksRead": "Max Landed9/10 first at PTS187.56s/HUD time left0:59; final5/10."
+        }
+      ],
+      "overlapAudit": {
+        "request": 2,
+        "pendingTraceElapsedSeconds": [
+          113.1698,
+          213.4392
+        ],
+        "replyReturnedAtSec": 213.484,
+        "replyTypedValid": false,
+        "method": "Native HUD and PTS independently read for counter transitions; elapsed native time=240-time-left, clock rounded to whole seconds; separate log elapsed clock not directly synchronized, 24+s safety margin to pending boundaries.",
+        "increments": [
+          {
+            "PTS": 143.88,
+            "timeLeft": "1:42",
+            "from": 2,
+            "to": 3
+          },
+          {
+            "PTS": 152.04,
+            "timeLeft": "1:34",
+            "from": 3,
+            "to": 4
+          },
+          {
+            "PTS": 161.68,
+            "timeLeft": "1:25",
+            "from": 4,
+            "to": 5
+          },
+          {
+            "PTS": 165.72,
+            "timeLeft": "1:20",
+            "from": 5,
+            "to": 6
+          },
+          {
+            "PTS": 169.96,
+            "timeLeft": "1:16",
+            "from": 6,
+            "to": 7
+          },
+          {
+            "PTS": 172.24,
+            "timeLeft": "1:14",
+            "from": 7,
+            "to": 8
+          },
+          {
+            "PTS": 183.8,
+            "timeLeft": "1:02",
+            "from": 7,
+            "to": 8
+          },
+          {
+            "PTS": 187.56,
+            "timeLeft": "0:59",
+            "from": 8,
+            "to": 9
+          }
+        ],
+        "evidence": "proof/skydive-audit/formal04-persistent-transitions-01.jpg",
+        "note": "8 visible +1 transitions during actual second pending request. First six before approx 178 s old ticket expiry; latter two may be natural arrival of previously issued routes. Steps increased from28 near request start to177, stayed177 thereafter. This is observed overlap, not causal attribution or official score."
+      }
+    },
+    {
+      "id": "formal-04-direct",
+      "case": "Control Tower",
+      "mode": "direct",
+      "nativeResult": "Time up",
+      "progress": {
+        "landed": 0,
+        "target": 10,
+        "percentDone": 0
+      },
+      "maxProgress": 2,
+      "steps": 1,
+      "misses": 9,
+      "timeLeft": "0:00",
+      "nativeOverlayTimeSeconds": null,
+      "provenance": [
+        {
+          "kind": "visible_screenshot",
+          "path": "proof/skydive-study/formal01/04-direct/native-terminal.png",
+          "text": "Time up / 0% done"
+        },
+        {
+          "kind": "all-frame visible HUD mask audit",
+          "path": "proof/skydive-audit/formal04-direct-all-masks-01.jpg and -02.jpg",
+          "decodedFrames": 6227,
+          "nativeLegibleCandidateFrames": 6163,
+          "distinctBinaryMasks": 268,
+          "allMasksRead": "Max Landed2/10 first at PTS114.04, final0."
+        }
+      ]
+    }
+  ]
+}
