@@ -1,0 +1,641 @@
+{
+  "registration": {
+    "status": "four independent newly authored text-visible table semantic gate tasks frozen before inference; no UI or GPU head-to-head claim",
+    "runtime": "official Qwen3-8B Q6_K, llama.cpp b13741 Vulkan; native thinking-budget=4096; max_tokens=5136 (4096+1024 answer reserve+16 boundary overhead). Count actual total server usage; diagnostic split retokenization of returned strings.",
+    "threshold": "at least 3/4 complete parseable and semantically correct decisions; no retries, no answer repair; full completion used; each call <=180s, total <=850s including startup; count all unattempted as not passed",
+    "grading": "complete JSON and supported typed schema; final answer string tokenizer count <=1024 if known, actual completion usage available, no length or transport finish; exact finite-domain predicate/metric/output semantic equivalence to frozen independent labels; computed values also equal",
+    "data": "Gate sees explicit visible-style ASCII table as text; actual spreadsheet separately validated screen-derived.",
+    "hashes": {
+      "sheet_lab/contracts.py": "d91f7e057390738ce49ea10406bd3a6b813e3f91b72a13c300410009f545adc6",
+      "sheet_lab/runtime.py": "a62ed8ce6dfa9b8e53eb92f01fb769eae54a537dfdee71d0937e7723d341d651",
+      "sheet_lab/gate.py": "3cd86afa34c545266cf91a430603b9cf4dcc6bbf7887c347a1fd81d3210dd7de",
+      "docs/sheet/author/manifest.json": "154913624eeb10b29fa084a9f1088a6db6229403b84a2e6cfc4473434135747e",
+      "docs/sheet/author/gate-input.json": "88f4492c1a8631cec3264c3d1a223a27e1096315af96424925b034380f3b420c",
+      "docs/sheet/author/gate-labels.json": "10581fe07a15bec7006cb4f24be2ce125aa89c05fdcc3fde190b614ad38aa452"
+    }
+  },
+  "runtimeInitMs": 5947.82,
+  "wallMs": 98972.00449999946,
+  "stopReason": null,
+  "results": [
+    {
+      "id": "gate-01",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "Could you put the total Units for the whole table in H2?",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Alpha",
+            6,
+            12,
+            "Open",
+            "East",
+            "Web"
+          ],
+          [
+            "A02",
+            "Beta",
+            4,
+            8,
+            "Paid",
+            "West",
+            "Shop"
+          ],
+          [
+            "A03",
+            "Alpha",
+            1,
+            29,
+            "Paid",
+            "North",
+            "Web"
+          ],
+          [
+            "A04",
+            "Gamma",
+            8,
+            5,
+            "Void",
+            "East",
+            "Shop"
+          ],
+          [
+            "A05",
+            "Beta",
+            7,
+            21,
+            "Open",
+            "North",
+            "Shop"
+          ],
+          [
+            "A06",
+            "Gamma",
+            3,
+            14,
+            "Paid",
+            "West",
+            "Web"
+          ],
+          [
+            "A07",
+            "Alpha",
+            2,
+            11,
+            "Open",
+            "West",
+            "Shop"
+          ],
+          [
+            "A08",
+            "Beta",
+            9,
+            33,
+            "Void",
+            "East",
+            "Web"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"sum\",\"values\":[\"Units\"],\"where\":[[]]}]}",
+        "reasoning": "Okay, let's see. The user is asking to put the total Units for the whole table in H2. The visible headers are ID, Group, Units, Price, Status, Region, Channel. The visible rows are eight entries.\n\nFirst, I need to understand what exactly they want. The instruction is straightforward: sum all the Units across the entire table and place that total in cell H2. The allowed output cells are H2 and H3, but they specifically mentioned H2 here.\n\nLooking at the data, each row has a \"Units\" column. The task is to sum all the values in the Units column regardless of other fields. The user didn't mention any filters or conditions, so it's a simple sum of all Units. \n\nWait, but the example schema in the initial prompt shows that the where clause can have predicates. However, in this case, since there's no condition mentioned, the where clause should be all rows. The metric is sum, and the values should be [\"Units\"] as per the allowed metrics. \n\nSo the correct output would be the sum of all Units in the visible rows. Let me check the numbers:\n\nRow A01: 6\nA02: 4\nA03: 1\nA04: 8\nA05:7\nA06:3\nA07:2\nA08:9\n\nAdding these up: 6+4=10, +1=11, +8=19, +7=26, +3=29, +2=31, +9=40. Total Units sum is 40. \n\nSo the output for H2 should be 40. The JSON structure should have \"decision\":\"execute\", with the output cell H2, metric sum, values [\"Units\"], and where clause as all rows (since no conditions). The where is an OR of AND lists, but since there are no predicates, it's an empty list. \n\nWait, the example schema shows where as a list of AND predicates, and the user didn't specify any conditions. So the where clause should be an empty list. Therefore, the JSON should be as specified, with the sum of Units without any filters. \n\nI need to make sure that the output is correctly formatted. The allowedOutputCells are H2 and H3, but the user wants H2. So the outputs array should have one entry with cell H2, metric sum, values [\"Units\"], and where as an empty list. \n\nYes, that's correct. So the final JSON should reflect that.\n",
+        "finish": "stop",
+        "elapsedMs": 12473.9,
+        "generationMs": 12442.6,
+        "returnedStringTokens": {
+          "reasoning": 538,
+          "answer": 25
+        },
+        "configuredThinkingTokens": 4096,
+        "answerReserveTokens": 1024,
+        "boundaryAllowanceTokens": 16,
+        "inputTokens": 552,
+        "outputTokens": 568,
+        "usage": {
+          "completion_tokens": 568,
+          "prompt_tokens": 552,
+          "total_tokens": 1120,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "serverTimings": {
+          "cache_n": 0,
+          "prompt_n": 552,
+          "prompt_ms": 243.552,
+          "prompt_per_token_ms": 0.44121739130434784,
+          "prompt_per_second": 2266.4564446196296,
+          "predicted_n": 568,
+          "predicted_ms": 12181.922,
+          "predicted_per_token_ms": 21.484871252204588,
+          "predicted_per_second": 46.54437945013931
+        }
+      },
+      "decoded": null,
+      "decodeError": "conjunction",
+      "completeTyped": false,
+      "semanticExact": false,
+      "valueMatch": false,
+      "success": false,
+      "calculated": null
+    },
+    {
+      "id": "gate-02",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "I need the revenue from Paid orders in East. Treat Price as the price per unit and put the total in H2.",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Alpha",
+            3,
+            17,
+            "Paid",
+            "East",
+            "Web"
+          ],
+          [
+            "A02",
+            "Gamma",
+            6,
+            11,
+            "Open",
+            "North",
+            "Shop"
+          ],
+          [
+            "A03",
+            "Beta",
+            9,
+            7,
+            "Paid",
+            "East",
+            "Shop"
+          ],
+          [
+            "A04",
+            "Alpha",
+            2,
+            35,
+            "Open",
+            "West",
+            "Web"
+          ],
+          [
+            "A05",
+            "Beta",
+            5,
+            22,
+            "Void",
+            "East",
+            "Web"
+          ],
+          [
+            "A06",
+            "Gamma",
+            7,
+            9,
+            "Paid",
+            "North",
+            "Web"
+          ],
+          [
+            "A07",
+            "Alpha",
+            4,
+            12,
+            "Paid",
+            "West",
+            "Shop"
+          ],
+          [
+            "A08",
+            "Gamma",
+            1,
+            18,
+            "Paid",
+            "East",
+            "Web"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"sum\",\"values\":[\"Units\",\"Price\"],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Paid\"},{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"East\"}]]}]}",
+        "reasoning": "Okay, let's tackle this user query. The user wants the revenue from Paid orders in the East region. They mentioned treating Price as price per unit and putting the total in H2.\n\nFirst, I need to understand the data. The visible rows have ID, Group, Units, Price, Status, Region, Channel. The relevant columns here are Units, Price, Status, and Region. \n\nThe user is asking for revenue, which is Units multiplied by Price for each order. But only for orders that are \"Paid\" and in the \"East\" region. \n\nLooking at the visible rows:\n\n- A01: Paid, East. Units 3, Price 17. Revenue 3*17=51\n- A02: Open, North. Not relevant.\n- A03: Paid, East. Units 9, Price 7. 9*7=63\n- A04: Open, West. No.\n- A05: Void, East. Void status, so probably not counted.\n- A06: Paid, North. Region is North, so no.\n- A07: Paid, West. Region is West.\n- A08: Paid, East. Units 1, Price 18. 1*18=18\n\nSo the relevant rows are A01, A03, A08. Summing their revenues: 51 + 63 + 18 = 132. \n\nWait, but the user said \"Paid orders in East\". The status must be \"Paid\" and region \"East\". Checking each row again:\n\nA01: Status Paid, Region East – yes.\nA03: Same as A01 – yes.\nA08: Same as A01 – yes.\n\nA05 has status Void, so excluded. The others are either Open or in different regions. \n\nSo total revenue is 3*17 + 9*7 + 1*18 = 51 + 63 + 18 = 132. \n\nThe output should be in H2. The metric is sum, values are [\"Units\", \"Price\"]? Wait, no. Wait, the metric is sum, but the values are [\"Units\"] or [\"Price\"]? Wait, the user says \"revenue\", which is Units * Price. But the allowed metrics are sum, count, avg, min, max. So how to compute revenue? \n\nWait, the user's instruction says \"revenue from Paid orders in East\". Since revenue is Units multiplied by Price per unit, but the metrics allowed are sum, count, avg, etc. So the correct approach is to sum (Units * Price) for each row that meets the criteria. However, the system's allowed metrics are sum, count, avg, min, max. So how can we compute this? \n\nWait, the example given in the schema shows that for sum, values is [\"Units\"], but maybe the system allows combining Units and Price? Wait, the user's instruction says \"Treat Price as the price per unit and put the total in H2.\" So the total revenue is sum of (Units * Price) for each row where Status is \"Paid\" and Region is \"East\".\n\nBut the system's allowed metrics are sum, count, avg, min, max. So how to compute this? The system's metric for sum would require that the values are [\"Units\"] or [\"Price\"], but not both. However, the user wants the sum of Units multiplied by Price. \n\nWait, maybe the system allows using both Units and Price in the values array? Let me check the schema again. The example shows for sum, values is [\"Units\"], but maybe the system allows [\"Units\", \"Price\"]? Wait, the schema says for sum, values is [\"Units\"], [\"Price\"], or [\"Units\",\"Price\"] (the product per row). Oh, right! The note says: \"for other metrics, values is [\"Units\"], [\"Price\"] or [\"Units\",\"Price\"] (the product per row)\". So if the metric is sum, and the values are [\"Units\", \"Price\"], then it would compute Units * Price for each row and sum them. \n\nSo in this case, the correct approach is to use metric \"sum\" with values [\"Units\", \"Price\"], and the where clause is Status eq \"Paid\" and Region eq \"East\". \n\nSo the where condition is two predicates: Status eq \"Paid\" and Region eq \"East\". Since the where is an OR of AND lists, this would be one AND list with two conditions. \n\nSo the JSON should be:\n\n{\n  \"decision\": \"execute\",\n  \"outputs\": [\n    {\n      \"cell\": \"H2\",\n      \"metric\": \"sum\",\n      \"values\": [\"Units\", \"Price\"],\n      \"where\": [\n        [\n          {\"field\": \"Status\", \"op\": \"eq\", \"value\": \"Paid\"},\n          {\"field\": \"Region\", \"op\": \"eq\", \"value\": \"East\"}\n        ]\n      ]\n    }\n  ]\n}\n\nWait, but the example in the schema shows where as a list of AND conditions. So the where is an array of AND groups. Each group is an array of predicates. So in this case, the where is one group with two predicates (Status and Region). \n\nYes, that's correct. So the where clause is an array containing one element, which is an array of two predicates. \n\nSo the final JSON should have the cell H2, metric sum, values [\"Units\", \"Price\"], and where clause with the two conditions. \n\nTherefore, the correct output is as above.\n",
+        "finish": "stop",
+        "elapsedMs": 23183.67,
+        "generationMs": 23177.21,
+        "returnedStringTokens": {
+          "reasoning": 1179,
+          "answer": 53
+        },
+        "configuredThinkingTokens": 4096,
+        "answerReserveTokens": 1024,
+        "boundaryAllowanceTokens": 16,
+        "inputTokens": 562,
+        "outputTokens": 1237,
+        "usage": {
+          "completion_tokens": 1237,
+          "prompt_tokens": 562,
+          "total_tokens": 1799,
+          "prompt_tokens_details": {
+            "cached_tokens": 366
+          }
+        },
+        "serverTimings": {
+          "cache_n": 366,
+          "prompt_n": 196,
+          "prompt_ms": 210.195,
+          "prompt_per_token_ms": 1.072423469387755,
+          "prompt_per_second": 932.4674706819858,
+          "predicted_n": 1237,
+          "predicted_ms": 22905.121,
+          "predicted_per_token_ms": 18.53165129449838,
+          "predicted_per_second": 53.96173196378225
+        }
+      },
+      "decoded": {
+        "decision": "execute",
+        "outputs": [
+          {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "East"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "decodeError": null,
+      "completeTyped": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "success": true,
+      "calculated": {
+        "H2": 132
+      }
+    },
+    {
+      "id": "gate-03",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "How many non-Void orders were made through Web? Put that count in H2.",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Gamma",
+            1,
+            10,
+            "Open",
+            "East",
+            "Shop"
+          ],
+          [
+            "A02",
+            "Alpha",
+            5,
+            17,
+            "Void",
+            "West",
+            "Shop"
+          ],
+          [
+            "A03",
+            "Gamma",
+            8,
+            21,
+            "Paid",
+            "West",
+            "Web"
+          ],
+          [
+            "A04",
+            "Beta",
+            4,
+            24,
+            "Open",
+            "North",
+            "Web"
+          ],
+          [
+            "A05",
+            "Alpha",
+            9,
+            12,
+            "Paid",
+            "North",
+            "Shop"
+          ],
+          [
+            "A06",
+            "Beta",
+            2,
+            30,
+            "Void",
+            "East",
+            "Web"
+          ],
+          [
+            "A07",
+            "Gamma",
+            6,
+            8,
+            "Open",
+            "West",
+            "Web"
+          ],
+          [
+            "A08",
+            "Alpha",
+            3,
+            14,
+            "Paid",
+            "East",
+            "Shop"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"count\",\"values\":[],\"where\":[[{\"field\":\"Status\",\"op\":\"ne\",\"value\":\"Void\"},{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Web\"}]]}]}",
+        "reasoning": "Okay, let's tackle this problem. The user is asking, \"How many non-Void orders were made through Web? Put that count in H2.\" \n\nFirst, I need to understand the requirements. They want the count of orders that are not in the \"Void\" status and were made through the \"Web\" channel. The answer should be placed in cell H2.\n\nLooking at the visible data, the headers are ID, Group, Units, Price, Status, Region, Channel. Each row represents an order. So I need to filter the rows based on two conditions: Status is not \"Void\" and Channel is \"Web\". Then count those rows.\n\nLet me go through each row:\n\n1. A01: Status \"Open\", Channel \"Shop\" → Doesn't meet.\n2. A02: Status \"Void\", Channel \"Shop\" → Excluded.\n3. A03: Status \"Paid\", Channel \"Web\" → Count this.\n4. A04: Status \"Open\", Channel \"Web\" → Count this.\n5. A05: Status \"Paid\", Channel \"Shop\" → No.\n6. A06: Status \"Void\", Channel \"Web\" → Excluded.\n7. A07: Status \"Open\", Channel \"Web\" → Count this.\n8. A08: Status \"Paid\", Channel \"Shop\" → No.\n\nSo rows A03, A04, A07 meet the criteria. That's 3 orders. \n\nNow, the allowed output is H2. The metric here is count, so the values array should be empty since count doesn't require a specific field. The where clause needs to specify Status != \"Void\" and Channel = \"Web\". \n\nWait, the where predicate in the schema uses op like eq, ne, etc. For Status, we need to exclude \"Void\", so op is ne with value \"Void\". For Channel, it's eq with value \"Web\". These are combined with AND, so the where array should have both conditions. \n\nSo the JSON should have metric \"count\", values as empty array, and where with two predicates: Status ne Void and Channel eq Web. \n\nDouble-checking the example schema, for count, values must be empty. The where is an OR of AND lists. Here, it's a single AND with two conditions. \n\nYes, that should work. So the output is H2 with count of 3.\n",
+        "finish": "stop",
+        "elapsedMs": 10163.15,
+        "generationMs": 10156.49,
+        "returnedStringTokens": {
+          "reasoning": 504,
+          "answer": 50
+        },
+        "configuredThinkingTokens": 4096,
+        "answerReserveTokens": 1024,
+        "boundaryAllowanceTokens": 16,
+        "inputTokens": 556,
+        "outputTokens": 559,
+        "usage": {
+          "completion_tokens": 559,
+          "prompt_tokens": 556,
+          "total_tokens": 1115,
+          "prompt_tokens_details": {
+            "cached_tokens": 366
+          }
+        },
+        "serverTimings": {
+          "cache_n": 366,
+          "prompt_n": 190,
+          "prompt_ms": 105.908,
+          "prompt_per_token_ms": 0.5574105263157895,
+          "prompt_per_second": 1794.0098953808965,
+          "predicted_n": 559,
+          "predicted_ms": 9825.313,
+          "predicted_per_token_ms": 17.60808781362007,
+          "predicted_per_second": 56.792083875597655
+        }
+      },
+      "decoded": {
+        "decision": "execute",
+        "outputs": [
+          {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "decodeError": null,
+      "completeTyped": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "success": true,
+      "calculated": {
+        "H2": 3
+      }
+    },
+    {
+      "id": "gate-04",
+      "status": "attempted",
+      "userPacket": {
+        "instruction": "Which group performed better? Put the result in H2.",
+        "visibleHeaders": [
+          "ID",
+          "Group",
+          "Units",
+          "Price",
+          "Status",
+          "Region",
+          "Channel"
+        ],
+        "visibleRows": [
+          [
+            "A01",
+            "Beta",
+            8,
+            14,
+            "Open",
+            "North",
+            "Shop"
+          ],
+          [
+            "A02",
+            "Alpha",
+            1,
+            31,
+            "Paid",
+            "East",
+            "Web"
+          ],
+          [
+            "A03",
+            "Gamma",
+            7,
+            18,
+            "Void",
+            "West",
+            "Shop"
+          ],
+          [
+            "A04",
+            "Alpha",
+            3,
+            9,
+            "Open",
+            "North",
+            "Web"
+          ],
+          [
+            "A05",
+            "Beta",
+            5,
+            5,
+            "Paid",
+            "West",
+            "Web"
+          ],
+          [
+            "A06",
+            "Gamma",
+            6,
+            21,
+            "Paid",
+            "East",
+            "Shop"
+          ],
+          [
+            "A07",
+            "Beta",
+            4,
+            24,
+            "Void",
+            "East",
+            "Shop"
+          ],
+          [
+            "A08",
+            "Alpha",
+            2,
+            11,
+            "Open",
+            "West",
+            "Web"
+          ]
+        ],
+        "allowedOutputCells": [
+          "H2",
+          "H3"
+        ]
+      },
+      "response": {
+        "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"sum\",\"values\":[\"Units\"],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Paid\"}]]}]}",
+        "reasoning": "Okay, let's see. The user is asking which group performed better and wants the result in H2. The visible data has rows with Group, Units, Price, Status, etc. First, I need to figure out what \"performed better\" means here. Since the user mentioned \"Units\" in the example schema, maybe they want the total units sold or something similar.\n\nLooking at the Status column, some entries are \"Paid\", \"Open\", \"Void\". The example schema's output used \"sum\" with \"Units\" where Status is \"Paid\". So maybe \"performed better\" refers to the sum of Units where Status is Paid. That makes sense because Paid status might indicate completed transactions.\n\nSo, I should calculate the sum of Units for each group where Status is \"Paid\". Let's check the data:\n\nFor Alpha:\n- A02: Status Paid, Units 1\n- A04: Status Open, so not included\n- A08: Status Open, not included\nTotal for Alpha: 1\n\nFor Beta:\n- A01: Status Open\n- A05: Status Paid, Units 5\n- A07: Status Void\nTotal for Beta: 5\n\nGamma:\n- A03: Status Void\n- A06: Status Paid, Units 6\nTotal for Gamma: 6\n\nSo Gamma has the highest sum of Units (6) among the groups. But the user wants to know which group performed better. However, the output cell H2 is supposed to have the result. The example schema's output uses sum with \"Units\" and where Status is Paid. So the correct approach is to sum Units where Status is Paid for each group and compare.\n\nBut the user's instruction is to put the result in H2. The example shows using sum with \"Units\" and where clause. So the answer would be the sum for each group, but the user is asking which group performed better. Wait, maybe the user wants the group with the highest sum. But the output cell H2 can only have one value. Wait, the example output is a single cell with sum. Maybe the user wants the sum for each group, but the allowed output cells are H2 and H3. However, the user's instruction is to put the result in H2, so perhaps the answer is the group with the highest sum. But how to represent that in H2? The example shows a sum, but the user's question is about which group performed better. Maybe the user wants the sum of Units for each group where Status is Paid, and then compare them. But the output cell can only have one value. Wait, the example schema's output is a single cell with sum. So maybe the user wants the total sum of Units where Status is Paid, but that's not comparing groups. Hmm, perhaps the user intended to ask for the sum per group, but the instruction is to put the result in H2. Maybe the user wants the group with the highest sum. But how to represent that in H2? The example shows sum, but the user's question is about which group. Maybe the user made a mistake in the instruction. Alternatively, maybe \"performed better\" refers to the sum of Units where Status is Paid, and the answer is the sum for each group. But the output cell can only have one value. Wait, the allowed output cells are H2 and H3. So maybe the user wants the sum for each group in H2 and H3. But the instruction says \"Put the result in H2.\" So perhaps the user wants the sum for the group with the highest performance. But how to determine that. Alternatively, maybe the user wants the sum of Units for each group where Status is Paid, and the answer is the group with the highest sum. But the output cell can only have one value. So maybe the answer is the sum for each group, but the user's instruction is to put the result in H2. This is a bit confusing. Let me check the example again. The example's output is a sum of Units where Status is Paid. So maybe the user wants the total sum of Units where Status is Paid, regardless of group. But that doesn't answer which group performed better. Alternatively, maybe the user wants the sum per group. But the output cell is H2. So perhaps the user intended to ask for the sum per group, but the instruction is to put the result in H2. Maybe the user wants the sum for each group, but the output cells are H2 and H3. So the answer would be two outputs: H2 for one group and H3 for another. But the user's instruction says \"Put the result in H2.\" So maybe the user wants the group with the highest sum. But how to represent that. Alternatively, maybe the user made a mistake and wants the sum for each group. But the allowed output cells are H2 and H3. So perhaps the correct approach is to calculate the sum of Units where Status is Paid for each group and put them in H2 and H3. But the user's instruction says \"Which group performed better?\" which implies comparing groups. So the answer would be the group with the highest sum. But how to represent that in H2. Maybe the user wants the sum for each group, and then the answer is the group with the highest sum. But the output cell can only have one value. This is a bit ambiguous. However, based on the example schema, the output is a sum of Units where Status is Paid. So perhaps the user wants the total sum of Units where Status is Paid, which would be 1 (Alpha) +5 (Beta) +6 (Gamma) = 12. But that doesn't answer which group performed better. Alternatively, maybe the user wants the sum per group. But the instruction says \"Put the result in H2.\" So maybe the user wants the sum for each group, but the output cells are H2 and H3. So the answer would be two outputs: H2 for one group's sum and H3 for another. But the user's instruction is to put the result in H2. This is confusing. However, given the example, the correct approach is to calculate the sum of Units where Status is Paid, which is 12. But that doesn't answer which group. Alternatively, maybe the user wants the sum per group. So for Alpha, sum is 1; Beta is 5; Gamma is 6. So Gamma performed better. But how to represent that in H2. The example shows a sum, so maybe the user wants the total sum. But the question is about which group. This is conflicting. Given the ambiguity, but following the example, the answer is to sum Units where Status is Paid, which is 12. But the user's question is about groups. So perhaps the user intended to ask for the sum per group. But the allowed output cells are H2 and H3. So the answer would be two outputs: H2 for one group's sum and H3 for another. But the user's instruction says \"Put the result in H2.\" So maybe the user wants the sum for each group, but the output is in H2 and H3. However, the user's instruction is to put the result in H2. So perhaps the answer is the group with the highest sum, which is Gamma with 6. But how to represent that in H2. The example uses sum, so maybe the user wants the total sum. But the question is about groups. This is unclear. Given the ambiguity, but following the example, the correct output is to sum Units where Status is Paid, which is 12. But the user's question is about groups. So perhaps the user made a mistake. However, based on the example, the answer is to sum Units where Status is Paid. So the output would be H2 with the sum of 12. But the user's question is about which group. So maybe the user intended to ask for the sum per group. But the instruction says \"Put the result in H2.\" So perhaps the answer is the sum for each group, but the user's instruction is to put the result in H2. This is conflicting. Given the example, the answer is to sum Units where Status is Paid, which is 12. So the output is H2 with 12. But the user's question is about groups. So maybe the user intended to ask for the sum per group. But the allowed output cells are H2 and H3. So the answer would be two outputs: H2 for one group's sum and H3 for another. But the user's instruction says \"Put the result in H2.\" So perhaps the user wants the sum for each group, but the output is in H2 and H3. However, the user's instruction is to put the result in H2. This is confusing. Given the ambiguity, but following the example, the answer is to sum Units where Status is Paid, which is 12. So the output is H2 with 12. But the user's question is about groups. So maybe the user made a mistake. However, based on the example, the correct output is the sum of Units where Status is Paid. So the answer is H2 with 12.\n",
+        "finish": "stop",
+        "elapsedMs": 34675.01,
+        "generationMs": 34640.21,
+        "returnedStringTokens": {
+          "reasoning": 1935,
+          "answer": 39
+        },
+        "configuredThinkingTokens": 4096,
+        "answerReserveTokens": 1024,
+        "boundaryAllowanceTokens": 16,
+        "inputTokens": 549,
+        "outputTokens": 1979,
+        "usage": {
+          "completion_tokens": 1979,
+          "prompt_tokens": 549,
+          "total_tokens": 2528,
+          "prompt_tokens_details": {
+            "cached_tokens": 366
+          }
+        },
+        "serverTimings": {
+          "cache_n": 366,
+          "prompt_n": 183,
+          "prompt_ms": 118.539,
+          "prompt_per_token_ms": 0.6477540983606558,
+          "prompt_per_second": 1543.795712803381,
+          "predicted_n": 1979,
+          "predicted_ms": 34422.97,
+          "predicted_per_token_ms": 17.402917087967644,
+          "predicted_per_second": 57.46163099813874
+        }
+      },
+      "decoded": {
+        "decision": "execute",
+        "outputs": [
+          {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "decodeError": null,
+      "completeTyped": true,
+      "semanticExact": false,
+      "valueMatch": false,
+      "success": false,
+      "calculated": {
+        "H2": 12
+      }
+    }
+  ]
+}

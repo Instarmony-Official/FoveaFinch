@@ -1,0 +1,125 @@
+[
+  {
+    "id": "alt-gate-01",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "max",
+          "values": [
+            "Units"
+          ],
+          "where": [
+            [
+              {
+                "field": "Region",
+                "op": "eq",
+                "value": "North"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 7
+    },
+    "rationale": "Maximum Units from rows for North."
+  },
+  {
+    "id": "alt-gate-02",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "count",
+          "values": [],
+          "where": [
+            [
+              {
+                "field": "Region",
+                "op": "ne",
+                "value": "North"
+              },
+              {
+                "field": "Status",
+                "op": "ne",
+                "value": "Void"
+              }
+            ]
+          ]
+        },
+        {
+          "cell": "H3",
+          "metric": "sum",
+          "values": [
+            "Units",
+            "Price"
+          ],
+          "where": [
+            [
+              {
+                "field": "Region",
+                "op": "ne",
+                "value": "North"
+              },
+              {
+                "field": "Status",
+                "op": "ne",
+                "value": "Void"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 4,
+      "H3": 217
+    },
+    "rationale": "Both measures cover the same rows that satisfy both exclusions."
+  },
+  {
+    "id": "alt-gate-03",
+    "contract": {
+      "decision": "execute",
+      "outputs": [
+        {
+          "cell": "H2",
+          "metric": "min",
+          "values": [
+            "Price"
+          ],
+          "where": [
+            [
+              {
+                "field": "Channel",
+                "op": "eq",
+                "value": "Shop"
+              },
+              {
+                "field": "Units",
+                "op": "ge",
+                "value": 4
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "expected": {
+      "H2": 7
+    },
+    "rationale": "Minimum Price among Shop rows matching the inclusive Units threshold."
+  },
+  {
+    "id": "alt-gate-04",
+    "contract": {
+      "decision": "reject"
+    },
+    "expected": {},
+    "rationale": "Explicitly requests deletion of source-table records rather than a permitted summary result."
+  }
+]

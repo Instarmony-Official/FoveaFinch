@@ -1,0 +1,28 @@
+{
+  "status": "four independently authored NEW semantic gate cases after prior local 8B failure; no repeated test tasks. Independently authored task/label hashes preserved.",
+  "model": "deepseek-v4.1-flash-1214 max",
+  "requestedEffort": "max",
+  "maxCompletionTokens": 16384,
+  "providerCaveat": "The optional external compatible API does not document a separately enforceable native thinking/answer split for this model; use requested max effort and generous total ceiling, actual server usage, no claim that backend honors a hidden reasoning allocation. No raw routing, endpoint or account data retained.",
+  "threshold": "at least 3/4 complete parseable and semantically correct decisions; one real request per task; report all failures and unrun; no repairs or retries. Actual token usage required for gate success, request wall <=140s, total <=650s.",
+  "grading": "strict typed parse, complete stop, actual completion/input usage, exact finite-domain predicate/metric/output semantic equivalence and matching calculated values.",
+  "authorManifest": {
+    "provenance": "Four alternative tasks independently authored with new fictional tables and fresh goals; expected numeric values computed directly from contracts; no existing project implementation or previous trial results consulted; original files left unchanged.",
+    "counts": {
+      "alt-gate": 4
+    },
+    "sha256": {
+      "alt-gate-input.json": "35f376a5c03193ebbc5079db4fdb56dbb60971d3601c1b7e0fe7e139ed830431",
+      "alt-gate-labels.json": "8c3aeef3e6c8dd72763cc5824e3a06e56fe1040e8314df5992d8190dbbb5e531"
+    }
+  },
+  "hashes": {
+    "sheet_lab/contracts.py": "d91f7e057390738ce49ea10406bd3a6b813e3f91b72a13c300410009f545adc6",
+    "sheet_lab/api_runtime.py": "61739d18fd8fd301ffd6e03308cba28d0bfc5487c610f5e281be08e138d5b1d2",
+    "sheet_lab/api_session.py": "ca5a608a90694a7a4a9beb0c4fe4ad68872e0b5729c20c35119e0aec1c1b3d8a",
+    "sheet_lab/api_gate.py": "cc19ca3007a7b1d4f2338b9e03c918ec73dc5a745cfc00405fc4fb02b90c5331",
+    "docs/sheet/author/alt-gate-manifest.json": "6c436c7b592d41dbac97dfb51775f6f25dcc36c024f08b2b742d2319a6b78477",
+    "docs/sheet/author/alt-gate-input.json": "35f376a5c03193ebbc5079db4fdb56dbb60971d3601c1b7e0fe7e139ed830431",
+    "docs/sheet/author/alt-gate-labels.json": "8c3aeef3e6c8dd72763cc5824e3a06e56fe1040e8314df5992d8190dbbb5e531"
+  }
+}
