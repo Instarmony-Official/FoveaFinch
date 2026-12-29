@@ -6,6 +6,8 @@
 
 **Lab 016 actual inference:** the complete exact official 0.8B fallback was ultimately verified and loaded locally via the new ModelScope source. The 30 real proposals failed the frozen semantic and speed gates (0/26 meaningful, p95 2811.203ms). [Actual negative result, all proposals and independent audit](RESULTS_08B.md). Historical statements below describe Lab 014 at its completion, not current model availability.
 
+**Lab 017**: genuine pinned local 2B and 0.8B on independently frozen new18, same stop reuse and same blind reviewer, meaningful 1/16 versus0/16; both fail semantic and speed gate. Separate 4 matched calibration pairs verified exactly equal token/logits/stops with faster criterion reuse. See [full scale-up negative result](RESULTS_2B.md).
+
 ## What is now independently reproducible
 
 - **30 actual independent fresh native practice instances**, six noncompetitive safe original Skydive v2.0 titles × 5: Mole Patrol, Falling Notes, Road Crossing, Big Fish (Small Fish), Table Tennis, Control Tower. Three titles are new to the project's previous four-title formal experiment, all 30 captures freshly launched. Original distribution exact pinned as Lab 013, UI navigation only; no game input, game code/DOM, internal state, score or seed hook. Actual 180 PNG screen frames and 30 original rule shots all hash verified, no retakes, synthetic frames, or hidden answers. Timing variation (PNG capture cadence) preserved; planned 200ms history spacing was in practice often 200–400+ms. Actual native timer not manipulated.

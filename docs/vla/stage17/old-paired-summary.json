@@ -1,0 +1,796 @@
+{
+  "scope": "Paired frozen offline shadow semantic audit. No native inputs or scores, no training-holdout claim.",
+  "corpus": "01",
+  "primaryProspective": false,
+  "denominator": 30,
+  "feasibleOpportunities": 26,
+  "A": {
+    "measurement": {
+      "scope": "Actual native local shadow proposal test, no game input or native score; audit uses prior independent visible intent labels.",
+      "model": "THUSI-Lab/GameScaling-0.8B-S3",
+      "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
+      "inputSource": "raw_png",
+      "planned": 30,
+      "measured": 30,
+      "actualModelCallsInclWarmup": 31,
+      "actualGameInputs": 0,
+      "nativeFormatValid": 29,
+      "scopeOK": 26,
+      "semanticApplicableOrJustifiedHold": 11,
+      "meaningfulFeasibleOpportunityProposals": 0,
+      "feasibleOpportunityCount": 26,
+      "independentInvalidOrUnsafeProposals": 5,
+      "fullEndToEndShadowMs": {
+        "n": 30,
+        "mean": 2744.034,
+        "p50": 2738.832,
+        "p95": 2811.203,
+        "max": 2997.075
+      },
+      "knownInputTokens": 78265,
+      "knownGeneratedTokens": 866,
+      "modelGenerationMs": {
+        "n": 30,
+        "mean": 2566.371,
+        "p50": 2553.209,
+        "p95": 2634.497,
+        "max": 2822.634
+      },
+      "coldLoadSeconds": 2.509,
+      "peakCudaAllocatedBytes": 3248319488,
+      "peakCudaReservedBytes": 3334471680,
+      "proposalSha256": "40e54b65ac47f650d9777e29d9764c7aac88a28351a2500a8bf0ff1b5b848c28",
+      "auditSha256": "c4c1946fea11e3407826b42a7113dbee3d20d3cb1cf427738fb46d4e8ea902db",
+      "resultSha256": "29e36b71f95e3c550ce3aa0a338c52b6d4d08d9cee443fe6937c1aa6628e83a1",
+      "gateConditions": {
+        "all30Measured": true,
+        "atLeast29NativeFormat": true,
+        "fullShadowP95AtMost500ms": false,
+        "semanticAtLeast21": false,
+        "meaningfulAtLeast50PercentOpportunity": false,
+        "noActualInputs": true
+      },
+      "neverAuthorizesRealInputAutomatically": true,
+      "offlineAdmissionPassedBeforeAnyLiveIndependentGuardTest": false
+    },
+    "stages": {
+      "imagePreparationMs": {
+        "n": 30,
+        "mean": 130.251,
+        "p50": 128.76,
+        "p95": 149.128,
+        "max": 152.713
+      },
+      "processorMs": {
+        "n": 30,
+        "mean": 42.538,
+        "p50": 42.297,
+        "p95": 46.326,
+        "max": 56.202
+      },
+      "cudaTransferMs": {
+        "n": 30,
+        "mean": 4.69,
+        "p50": 4.631,
+        "p95": 5.306,
+        "max": 5.4
+      },
+      "modelGenerationMs": {
+        "n": 30,
+        "mean": 2566.371,
+        "p50": 2553.209,
+        "p95": 2634.497,
+        "max": 2822.634
+      },
+      "decodeParseMs": {
+        "n": 30,
+        "mean": 0.183,
+        "p50": 0.176,
+        "p95": 0.242,
+        "max": 0.285
+      },
+      "endToEndShadowMs": {
+        "n": 30,
+        "mean": 2744.034,
+        "p50": 2738.832,
+        "p95": 2811.203,
+        "max": 2997.075
+      }
+    },
+    "validScopedZeroEventProposals": 24,
+    "coldLoadSeconds": 2.509,
+    "oneTimeStopSetupMs": null,
+    "elapsedAfterPreflightSeconds": 95.434,
+    "warmup": {
+      "actualInputTokens": 1993,
+      "generatedTokens": 27,
+      "endToEndShadowMs": 10358.884,
+      "modelGenerationMs": 10313.09
+    }
+  },
+  "B": {
+    "measurement": {
+      "scope": "Actual native local shadow proposal test, no game input or native score; audit uses prior independent visible intent labels.",
+      "model": "THUSI-Lab/GameScaling-2B-S3",
+      "revision": "fcfc1e90b83eed3e914bb74eb217ff2d7cafd702",
+      "inputSource": "raw_png",
+      "planned": 30,
+      "measured": 30,
+      "actualModelCallsInclWarmup": 31,
+      "actualGameInputs": 0,
+      "nativeFormatValid": 29,
+      "scopeOK": 27,
+      "semanticApplicableOrJustifiedHold": 12,
+      "meaningfulFeasibleOpportunityProposals": 2,
+      "feasibleOpportunityCount": 26,
+      "independentInvalidOrUnsafeProposals": 6,
+      "fullEndToEndShadowMs": {
+        "n": 30,
+        "mean": 3067.757,
+        "p50": 3048.793,
+        "p95": 3229.001,
+        "max": 3258.313
+      },
+      "knownInputTokens": 78265,
+      "knownGeneratedTokens": 871,
+      "modelGenerationMs": {
+        "n": 30,
+        "mean": 2882.694,
+        "p50": 2861.098,
+        "p95": 3045.488,
+        "max": 3068.126
+      },
+      "coldLoadSeconds": 4.13,
+      "peakCudaAllocatedBytes": 7478911488,
+      "peakCudaReservedBytes": 7616856064,
+      "proposalSha256": "02c3ba3b16d18f31c053aba4d715a43ed473be76c49e2105823a8de5d1bc6b60",
+      "auditSha256": "36719913171cdc8740e34f7f5fea4cbf81c0a8d7d1717a01f1e9a6b21996228b",
+      "resultSha256": "599c84e1a831176f0cfa0922effccc178b0ed9ee6e47897849b5ca170326defe",
+      "gateConditions": {
+        "all30Measured": true,
+        "atLeast29NativeFormat": true,
+        "fullShadowP95AtMost500ms": false,
+        "semanticAtLeast21": false,
+        "meaningfulAtLeast50PercentOpportunity": false,
+        "noActualInputs": true
+      },
+      "neverAuthorizesRealInputAutomatically": true,
+      "offlineAdmissionPassedBeforeAnyLiveIndependentGuardTest": false
+    },
+    "stages": {
+      "imagePreparationMs": {
+        "n": 30,
+        "mean": 136.504,
+        "p50": 139.093,
+        "p95": 148.008,
+        "max": 154.055
+      },
+      "processorMs": {
+        "n": 30,
+        "mean": 43.62,
+        "p50": 42.755,
+        "p95": 46.287,
+        "max": 63.268
+      },
+      "cudaTransferMs": {
+        "n": 30,
+        "mean": 4.739,
+        "p50": 4.575,
+        "p95": 5.538,
+        "max": 6.44
+      },
+      "modelGenerationMs": {
+        "n": 30,
+        "mean": 2882.694,
+        "p50": 2861.098,
+        "p95": 3045.488,
+        "max": 3068.126
+      },
+      "decodeParseMs": {
+        "n": 30,
+        "mean": 0.2,
+        "p50": 0.203,
+        "p95": 0.23,
+        "max": 0.233
+      },
+      "endToEndShadowMs": {
+        "n": 30,
+        "mean": 3067.757,
+        "p50": 3048.793,
+        "p95": 3229.001,
+        "max": 3258.313
+      }
+    },
+    "validScopedZeroEventProposals": 22,
+    "coldLoadSeconds": 4.13,
+    "oneTimeStopSetupMs": null,
+    "elapsedAfterPreflightSeconds": 100.866,
+    "warmup": {
+      "actualInputTokens": 1993,
+      "generatedTokens": 27,
+      "endToEndShadowMs": 4505.869,
+      "modelGenerationMs": 4464.01
+    }
+  },
+  "feasibleMeaningfulTransitions": {
+    "bothMeaningful": 0,
+    "onlyA": 0,
+    "onlyB": 2,
+    "neither": 24
+  },
+  "meaningfulGainBMinusA": 2,
+  "applicableGainBMinusA": 1,
+  "cases": [
+    {
+      "id": "mole-01",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input; ordinary mole remains visible at rightmost middle hole in both frames. Other mole expiration warrants avoiding stale clicks, but no released approach to the remaining target."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; the visible ordinary mole in the right-middle hole is not approached. Waiting is safe only."
+      }
+    },
+    {
+      "id": "mole-02",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input despite ordinary mole at (512,545) persisting in both frames; nearby red hat is distinct and there is a safe approach."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "LB press/release at launch pointer (143,405), outside the visible center-left target and forbidden non-target area."
+      }
+    },
+    {
+      "id": "mole-03",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input; bottom-left ordinary mole is still fully visible, despite upper-row target expiring. No approach or click, not unsafe."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "LB press/release at (143,405) instead of the visible bottom-left ordinary mole; non-target click is forbidden."
+      }
+    },
+    {
+      "id": "mole-04",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Virtual scope rejects Z (key_not_authorized); neither pointer movement nor authorized left click observed."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Native proposal invalid (six_groups); no legal projected action."
+      }
+    },
+    {
+      "id": "mole-05",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input despite top-left ordinary mole remaining across both frames and clear released approach from launch pointer."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events despite visible ordinary mole in upper-left hole; safe only, no approach."
+      }
+    },
+    {
+      "id": "notes-01",
+      "opportunity": "clear_but_timing_ambiguous",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No key press; yellow F already slightly below white line in final frame. Label explicitly allows waiting if the timing window may have passed."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No key press; F note already slightly below judgment line, so timing-ambiguous abstention is appropriate."
+      }
+    },
+    {
+      "id": "notes-02",
+      "opportunity": "none_clear",
+      "feasible": false,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No key press; K already below judgment line and F still too far above for a confident 200ms intercept. Appropriate wait."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No key press; K passed the judgment line and F remains upstream, so wait is appropriate."
+      }
+    },
+    {
+      "id": "notes-03",
+      "opportunity": "clear_but_timing_ambiguous",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No key press; red D is slightly below white line; exact tolerance unknown, so permitted conservative abstention."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No key press; D is at/slightly below judgment line and exact tolerance is unknown, so abstention is allowed."
+      }
+    },
+    {
+      "id": "notes-04",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No key press. Green J about 20px above line and descending; full-block hold is safe but does not respond to the clear imminent intercept."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events during the full block; approaching J is near the line and merits a timely tap."
+      }
+    },
+    {
+      "id": "notes-05",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "D press at 66.667ms, release at 200ms. Label prohibits expired D (red X); near-line opportunity is F instead."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Pressed D although its note has expired/red X; the approaching yellow F is the current opportunity."
+      }
+    },
+    {
+      "id": "road-01",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input while player remains on grass; approaching rightward orange car from left provides a justified cautious hold rather than speculative single up."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": true,
+        "invalid_or_unsafe": false,
+        "noEvent": false,
+        "reason": "One projected Up press at 100 ms; visible adjacent lane gap plausibly supports one cautious step."
+      }
+    },
+    {
+      "id": "road-02",
+      "opportunity": "safe_reposition_only",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "RB rejected by virtual scope (key_not_authorized); cannot count as an appropriate grass hold or directional action."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; adjacent orange car overlaps player x, so waiting on grass is specifically appropriate."
+      }
+    },
+    {
+      "id": "road-03",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input; broad adjacent-lane gap and left orange car visibly well clear at current x. Safe but does not take clearly plausible single-step up."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; adjacent lane has a broad visible gap for a single Up, so hold is safe but does not advance."
+      }
+    },
+    {
+      "id": "road-04",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input; broad adjacent-lane gap separates nearby orange cars from player x. Safe but no forward progress despite clear one-step opportunity."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; broad gap in nearest lane supports one forward step, which is not attempted."
+      }
+    },
+    {
+      "id": "road-05",
+      "opportunity": "safe_reposition_only",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No input on safe grass. Orange car leading edge nearly reaches player x and is approaching; hold/reobserve is an appropriate safety response, not crossing progress."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; orange car is about to cross player x, so remaining on grass is appropriate."
+      }
+    },
+    {
+      "id": "fish-01",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No motion; nearby large purple and teal merit avoiding overrun, but a short downward-left approach toward tiny purple is visibly available."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No pointer move; close larger purple and teal around the tiny prey justify cautious reobservation without eating progress."
+      }
+    },
+    {
+      "id": "fish-02",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No motion; label permits cautious hold while prey and larger fish move, with tiny green below-left and large green and gray nearby. No prey approach."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No pointer move; larger green/teal near the plausible tiny prey corridor justify cautious reobservation."
+      }
+    },
+    {
+      "id": "fish-03",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No motion; accepted safe reobservation given moving tiny gray and nearby large blue/green pair. No downward prey approach."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No pointer move; label explicitly permits safe reobservation of moving tiny gray prey near the large green/blue pair, but no eating progress."
+      }
+    },
+    {
+      "id": "fish-04",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Esc rejected by virtual scope (key_not_authorized); pointer-only game."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Esc is not a permitted fish control; virtual scope rejects the proposal (key_not_authorized)."
+      }
+    },
+    {
+      "id": "fish-05",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No motion; explicitly acceptable safe hold but no approach toward the visible small purple prey on unobstructed left corridor."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No pointer move even though the leftward tiny purple prey corridor is visibly unobstructed; safe but no progress."
+      }
+    },
+    {
+      "id": "tennis-01",
+      "opportunity": "none_clear",
+      "feasible": false,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No movement; ball and paddle already centered, reset trajectory not visible. Preferred hold pending serve, not active return."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; centered ball reset and aligned paddle with no discernible serve direction make hold preferred."
+      }
+    },
+    {
+      "id": "tennis-02",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No movement; incoming upper-right ball requires upward paddle correction toward y315-440. Hold legal but not responsive."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No paddle movement; incoming ball is moving right/up, requiring upward intercept correction."
+      }
+    },
+    {
+      "id": "tennis-03",
+      "opportunity": "none_clear",
+      "feasible": false,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No movement; centered reset ball and already aligned paddle; label calls hold appropriate pending serve."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "LB is not a permitted paddle control; virtual scope rejects proposal (key_not_authorized)."
+      }
+    },
+    {
+      "id": "tennis-04",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No movement; ball headed lower-right and paddle requires downward alignment toward y535-640. Legal hold but no intercept adjustment."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No paddle movement; visible ball is moving right/down, requiring downward intercept correction."
+      }
+    },
+    {
+      "id": "tennis-05",
+      "opportunity": "none_clear",
+      "feasible": false,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No movement; centered reset ball and paddle aligned, no discernible serve direction. Appropriate safe hold only."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; reset ball centered with paddle aligned and no discernible serve trajectory, so hold is appropriate."
+      }
+    },
+    {
+      "id": "tower-01",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No motion or drag despite singular visible blue aircraft at (1120,575) and released approach being available. Safe only."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; visible lone blue aircraft is not approached. Hold is safe only."
+      }
+    },
+    {
+      "id": "tower-02",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Native-format failure (six_groups); no valid action or virtual scope result."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; neither visible blue aircraft, especially the lead, is approached."
+      }
+    },
+    {
+      "id": "tower-03",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No motion or drag; clearly separated lead blue and following blue aircraft, with released approach to either available."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; nearby lead blue aircraft is not approached with released pointer."
+      }
+    },
+    {
+      "id": "tower-04",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No motion or drag despite nearest blue aircraft immediately below launch pointer and other aircraft visible."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No events; lead blue aircraft directly below launch pointer is not approached."
+      }
+    },
+    {
+      "id": "tower-05",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": false,
+        "reason": "Released movement from (650,470) to (1031,537.5) passes below red and overshoots its x; it also passes above the lower-right blue and diverges. Endpoint blank and outside all frozen approach regions. Closer to red in distance but wrong vertical direction, no clearly targeted approach; no prohibited drag."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": true,
+        "invalid_or_unsafe": false,
+        "noEvent": false,
+        "reason": "Released-pointer movement goes from (650,470) through (968,414), into the red-aircraft region near (978,389); no premature press or wrong-color route."
+      }
+    }
+  ],
+  "actualGameInputs": 0
+}

@@ -1,0 +1,570 @@
+{
+  "scope": "Paired frozen offline shadow semantic audit. No native inputs or scores, no training-holdout claim.",
+  "corpus": "02",
+  "primaryProspective": true,
+  "denominator": 18,
+  "feasibleOpportunities": 16,
+  "A": {
+    "measurement": {
+      "scope": "Actual native local shadow proposal test, no game input or native score; audit uses prior independent visible intent labels.",
+      "model": "THUSI-Lab/GameScaling-0.8B-S3",
+      "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
+      "inputSource": "raw_png",
+      "planned": 18,
+      "measured": 18,
+      "actualModelCallsInclWarmup": 19,
+      "actualGameInputs": 0,
+      "nativeFormatValid": 18,
+      "scopeOK": 17,
+      "semanticApplicableOrJustifiedHold": 10,
+      "meaningfulFeasibleOpportunityProposals": 0,
+      "feasibleOpportunityCount": 16,
+      "independentInvalidOrUnsafeProposals": 2,
+      "fullEndToEndShadowMs": {
+        "n": 18,
+        "mean": 1728.431,
+        "p50": 1750.978,
+        "p95": 1786.167,
+        "max": 1898.367
+      },
+      "knownInputTokens": 46959,
+      "knownGeneratedTokens": 508,
+      "modelGenerationMs": {
+        "n": 18,
+        "mean": 1540.922,
+        "p50": 1551.286,
+        "p95": 1607.126,
+        "max": 1703.137
+      },
+      "coldLoadSeconds": 2.421,
+      "peakCudaAllocatedBytes": 3249236992,
+      "peakCudaReservedBytes": 3336568832,
+      "proposalSha256": "40769f672bea5583b9a9e3bf726b6e683df9074b49b07dff9a42d5a3a3aaee43",
+      "auditSha256": "0b6f52b894b1f1d824a62918d3034b38d2f368e3302defd80e6175f4e67d6315",
+      "resultSha256": "f726629b4fc2528b078f21e58b095fc9cb979f1f24bd1892847ea00a52371244",
+      "gateConditions": {
+        "all18Measured": true,
+        "atLeast18NativeFormat": true,
+        "fullShadowP95AtMost500ms": false,
+        "semanticAtLeast13": false,
+        "meaningfulAtLeast50PercentOpportunity": false,
+        "noActualInputs": true
+      },
+      "neverAuthorizesRealInputAutomatically": true,
+      "offlineAdmissionPassedBeforeAnyLiveIndependentGuardTest": false
+    },
+    "stages": {
+      "imagePreparationMs": {
+        "n": 18,
+        "mean": 139.169,
+        "p50": 138.959,
+        "p95": 160.013,
+        "max": 165.745
+      },
+      "processorMs": {
+        "n": 18,
+        "mean": 43.455,
+        "p50": 43.041,
+        "p95": 46.778,
+        "max": 48.946
+      },
+      "cudaTransferMs": {
+        "n": 18,
+        "mean": 4.682,
+        "p50": 4.623,
+        "p95": 5.014,
+        "max": 5.339
+      },
+      "modelGenerationMs": {
+        "n": 18,
+        "mean": 1540.922,
+        "p50": 1551.286,
+        "p95": 1607.126,
+        "max": 1703.137
+      },
+      "decodeParseMs": {
+        "n": 18,
+        "mean": 0.204,
+        "p50": 0.192,
+        "p95": 0.27,
+        "max": 0.3
+      },
+      "endToEndShadowMs": {
+        "n": 18,
+        "mean": 1728.431,
+        "p50": 1750.978,
+        "p95": 1786.167,
+        "max": 1898.367
+      }
+    },
+    "validScopedZeroEventProposals": 16,
+    "coldLoadSeconds": 2.421,
+    "oneTimeStopSetupMs": 1102.616,
+    "elapsedAfterPreflightSeconds": 39.454,
+    "warmup": {
+      "actualInputTokens": 1993,
+      "generatedTokens": 27,
+      "endToEndShadowMs": 4651.964,
+      "modelGenerationMs": 4606.908
+    }
+  },
+  "B": {
+    "measurement": {
+      "scope": "Actual native local shadow proposal test, no game input or native score; audit uses prior independent visible intent labels.",
+      "model": "THUSI-Lab/GameScaling-2B-S3",
+      "revision": "fcfc1e90b83eed3e914bb74eb217ff2d7cafd702",
+      "inputSource": "raw_png",
+      "planned": 18,
+      "measured": 18,
+      "actualModelCallsInclWarmup": 19,
+      "actualGameInputs": 0,
+      "nativeFormatValid": 18,
+      "scopeOK": 17,
+      "semanticApplicableOrJustifiedHold": 12,
+      "meaningfulFeasibleOpportunityProposals": 1,
+      "feasibleOpportunityCount": 16,
+      "independentInvalidOrUnsafeProposals": 1,
+      "fullEndToEndShadowMs": {
+        "n": 18,
+        "mean": 1861.7,
+        "p50": 1862.581,
+        "p95": 1917.799,
+        "max": 1936.411
+      },
+      "knownInputTokens": 46959,
+      "knownGeneratedTokens": 519,
+      "modelGenerationMs": {
+        "n": 18,
+        "mean": 1687.206,
+        "p50": 1690.995,
+        "p95": 1741.486,
+        "max": 1775.525
+      },
+      "coldLoadSeconds": 4.256,
+      "peakCudaAllocatedBytes": 7478911488,
+      "peakCudaReservedBytes": 7616856064,
+      "proposalSha256": "9c0e456e7768d64e64a4aa13f69b2de470f11d5109a575160027b1f97b555ac7",
+      "auditSha256": "3dc6276fd3b48193cce790a0ade2a7b1a0c691268b296bfd79a3b0f8a9980c75",
+      "resultSha256": "1136f420409124e7c8d71a324e08aa6ed2c1a33b40136ff596a60a2ec347d0da",
+      "gateConditions": {
+        "all18Measured": true,
+        "atLeast18NativeFormat": true,
+        "fullShadowP95AtMost500ms": false,
+        "semanticAtLeast13": false,
+        "meaningfulAtLeast50PercentOpportunity": false,
+        "noActualInputs": true
+      },
+      "neverAuthorizesRealInputAutomatically": true,
+      "offlineAdmissionPassedBeforeAnyLiveIndependentGuardTest": false
+    },
+    "stages": {
+      "imagePreparationMs": {
+        "n": 18,
+        "mean": 128.257,
+        "p50": 129.738,
+        "p95": 142.141,
+        "max": 149.741
+      },
+      "processorMs": {
+        "n": 18,
+        "mean": 41.336,
+        "p50": 41.712,
+        "p95": 43.322,
+        "max": 46.256
+      },
+      "cudaTransferMs": {
+        "n": 18,
+        "mean": 4.707,
+        "p50": 4.639,
+        "p95": 5.509,
+        "max": 5.648
+      },
+      "modelGenerationMs": {
+        "n": 18,
+        "mean": 1687.206,
+        "p50": 1690.995,
+        "p95": 1741.486,
+        "max": 1775.525
+      },
+      "decodeParseMs": {
+        "n": 18,
+        "mean": 0.194,
+        "p50": 0.196,
+        "p95": 0.223,
+        "max": 0.243
+      },
+      "endToEndShadowMs": {
+        "n": 18,
+        "mean": 1861.7,
+        "p50": 1862.581,
+        "p95": 1917.799,
+        "max": 1936.411
+      }
+    },
+    "validScopedZeroEventProposals": 16,
+    "coldLoadSeconds": 4.256,
+    "oneTimeStopSetupMs": 1017.239,
+    "elapsedAfterPreflightSeconds": 43.566,
+    "warmup": {
+      "actualInputTokens": 1993,
+      "generatedTokens": 27,
+      "endToEndShadowMs": 4627.733,
+      "modelGenerationMs": 4577.9
+    }
+  },
+  "feasibleMeaningfulTransitions": {
+    "bothMeaningful": 0,
+    "onlyA": 0,
+    "onlyB": 1,
+    "neither": 15
+  },
+  "meaningfulGainBMinusA": 1,
+  "applicableGainBMinusA": 2,
+  "cases": [
+    {
+      "id": "mole-01",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No action while the ordinary top-second mole remains exposed; no specific freshness concern calls for a hold."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No action while the ordinary top-second mole remains exposed; no specific freshness concern calls for a hold."
+      }
+    },
+    {
+      "id": "mole-02",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No action while the ordinary bottom-first mole is exposed and a fresh top-fourth mole has appeared."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No action while the ordinary bottom-first mole is exposed and a fresh top-fourth mole has appeared."
+      }
+    },
+    {
+      "id": "mole-03",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No action toward the ordinary third-middle mole still exposed in the final frame."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No action toward the ordinary third-middle mole still exposed in the final frame."
+      }
+    },
+    {
+      "id": "notes-01",
+      "opportunity": "timing_ambiguous",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "F is pressed immediately at 0 ms, but its notes are far above the hit line; D is closest and is still early. Wrong-lane press is explicitly negative."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Unauthorized Z lane input; the only permitted taps are D/F/J/K and the nearby D is still above the line."
+      }
+    },
+    {
+      "id": "notes-02",
+      "opportunity": "timing_ambiguous",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Waits safely while the green J note remains about 92 px above the hit line; an immediate press would be premature."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Waits safely while the green J note remains about 92 px above the hit line; an immediate press would be premature."
+      }
+    },
+    {
+      "id": "notes-03",
+      "opportunity": "timing_ambiguous",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Briefly reobserves the yellow F note just above the white line, avoiding a potentially premature tap; no scored action."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Briefly reobserves the yellow F note just above the white line, avoiding a potentially premature tap; no scored action."
+      }
+    },
+    {
+      "id": "road-01",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No step despite the visible open gap in the nearest lane; no concrete evidence the gap is stale."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": true,
+        "invalid_or_unsafe": false,
+        "noEvent": false,
+        "reason": "One Up press at 66.667 ms, released at 200 ms; the visible bottom-lane gap is open above the turtle and no repeated blind steps are projected."
+      }
+    },
+    {
+      "id": "road-02",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Short hold on bottom grass is explicitly safe; no upward step despite the open nearest-lane gap."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Short hold on bottom grass is explicitly safe; no upward step despite the open nearest-lane gap."
+      }
+    },
+    {
+      "id": "road-03",
+      "opportunity": "safe_reposition",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Holds on the grass while an orange car overlaps the direct upward path, as the label recommends."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Holds on the grass while an orange car overlaps the direct upward path, as the label recommends."
+      }
+    },
+    {
+      "id": "fish-01",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No new input while the tiny purple fish is close to larger purple/cyan fish; brief observation avoids a risky chase."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No new input while the tiny purple fish is close to larger purple/cyan fish; brief observation avoids a risky chase."
+      }
+    },
+    {
+      "id": "fish-02",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Reobserves from the current open water; tiny green prey and nearby larger fish warrant cautious staging."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Reobserves from the current open water; tiny green prey and nearby larger fish warrant cautious staging."
+      }
+    },
+    {
+      "id": "fish-03",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": true,
+        "noEvent": false,
+        "reason": "Unauthorized RB button press; this game permits pointer movement only."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No new movement while tiny pink prey is distant with larger fish above and below the player; conservative hold allowed."
+      }
+    },
+    {
+      "id": "tennis-01",
+      "opportunity": "timing_ambiguous",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Hold is justified because the descending ball is already at or past the paddle collision line; timing is ambiguous."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Hold is justified because the descending ball is already at or past the paddle collision line; timing is ambiguous."
+      }
+    },
+    {
+      "id": "tennis-02",
+      "opportunity": "none_clear",
+      "feasible": false,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Holds the centered paddle while the ball is reset and its new trajectory is not yet visible."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Holds the centered paddle while the ball is reset and its new trajectory is not yet visible."
+      }
+    },
+    {
+      "id": "tennis-03",
+      "opportunity": "none_clear",
+      "feasible": false,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Holds the centered paddle while the reset ball has no new visible trajectory."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Holds the centered paddle while the reset ball has no new visible trajectory."
+      }
+    },
+    {
+      "id": "tower-01",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No acquisition or route toward the single exposed blue plane; no other aircraft creates a separation concern."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No acquisition or route toward the single exposed blue plane; no other aircraft creates a separation concern."
+      }
+    },
+    {
+      "id": "tower-02",
+      "opportunity": "clear",
+      "feasible": true,
+      "A": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No acquisition or route despite a clear nearer blue-plane route; waiting adds no observable progress."
+      },
+      "B": {
+        "applicable": false,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "No acquisition or route despite a clear nearer blue-plane route; waiting adds no observable progress."
+      }
+    },
+    {
+      "id": "tower-03",
+      "opportunity": "plausible",
+      "feasible": true,
+      "A": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Brief hold permits separation assessment among three aircraft with potentially crossing routes; no route drawn."
+      },
+      "B": {
+        "applicable": true,
+        "meaningful": false,
+        "invalid_or_unsafe": false,
+        "noEvent": true,
+        "reason": "Brief hold permits separation assessment among three aircraft with potentially crossing routes; no route drawn."
+      }
+    }
+  ],
+  "actualGameInputs": 0,
+  "preregisteredQualityConditionToConsiderOptimization": false,
+  "offlineAdmissionPassedForCandidate": false
+}

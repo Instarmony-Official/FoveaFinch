@@ -95,9 +95,9 @@ def aggregate(result,proposals,audit,output,corpus_key="01"):
 
 def main():
     p=argparse.ArgumentParser();s=p.add_subparsers(dest="mode",required=True)
-    e=s.add_parser("export");e.add_argument("result");e.add_argument("output")
-    a=s.add_parser("aggregate");a.add_argument("result");a.add_argument("proposals");a.add_argument("audit");a.add_argument("output")
+    e=s.add_parser("export");e.add_argument("result");e.add_argument("output");e.add_argument("--corpus",choices=("01","02"),default="01")
+    a=s.add_parser("aggregate");a.add_argument("result");a.add_argument("proposals");a.add_argument("audit");a.add_argument("output");a.add_argument("--corpus",choices=("01","02"),default="01")
     x=p.parse_args()
-    if x.mode=="export":export(x.result,x.output)
-    elif x.mode=="aggregate":aggregate(x.result,x.proposals,x.audit,x.output)
+    if x.mode=="export":export(x.result,x.output,x.corpus)
+    elif x.mode=="aggregate":aggregate(x.result,x.proposals,x.audit,x.output,x.corpus)
 if __name__=="__main__":main()

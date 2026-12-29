@@ -27,3 +27,7 @@ The highest-value next prerequisite remains one complete authentic local checkpo
 ## Lab 016: actual action-model admission failed
 
 The domestic exact-weight transfer succeeded and the genuine 0.8B model produced 30 actual proposals. 29/30 native format, 26/30 scope, 0/26 meaningful independently audited, p95 2811.203ms. No real input. See [actual full results and next priorities](../vla_lab/RESULTS_08B.md). Keep the independent negative result unchanged. Next priority is a small same-criterion host-overhead A/B and more capable same-family 2B semantic admission on an additional independently frozen set, not blind low-layer actuation or speed-only optimization. Exact 2B ModelScope metadata matched upstream; no 2B weight download or inference performed in this phase.
+
+## Lab 017: genuine 2B did not change the decision
+
+Both actual pinned 0.8B/2B models produced 18 prospective independent action proposals with same stop reuse; blinded meaningful 0/16 vs1/16, both fail speed and semantic gate. Disclosed old30 replication 0/26 vs2/26. No actual input. [Complete data and bounded next anchor-tracking proposal](../vla_lab/RESULTS_2B.md). Do not blindly scale to 9B or repeatedly download new models. Next first prove a correctly grounded oracle-anchor short-horizon generic tracker, then existing visual model sparse anchor quality; a public Qwen3-VL-2B-Instruct grounding source is only metadata-qualified, not yet downloaded or tested.

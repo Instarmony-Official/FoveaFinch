@@ -1,0 +1,48 @@
+{
+  "scope": "Actual native local shadow proposal test, no game input or native score; audit uses prior independent visible intent labels.",
+  "model": "THUSI-Lab/GameScaling-2B-S3",
+  "revision": "fcfc1e90b83eed3e914bb74eb217ff2d7cafd702",
+  "inputSource": "raw_png",
+  "planned": 18,
+  "measured": 18,
+  "actualModelCallsInclWarmup": 19,
+  "actualGameInputs": 0,
+  "nativeFormatValid": 18,
+  "scopeOK": 17,
+  "semanticApplicableOrJustifiedHold": 12,
+  "meaningfulFeasibleOpportunityProposals": 1,
+  "feasibleOpportunityCount": 16,
+  "independentInvalidOrUnsafeProposals": 1,
+  "fullEndToEndShadowMs": {
+    "n": 18,
+    "mean": 1861.7,
+    "p50": 1862.581,
+    "p95": 1917.799,
+    "max": 1936.411
+  },
+  "knownInputTokens": 46959,
+  "knownGeneratedTokens": 519,
+  "modelGenerationMs": {
+    "n": 18,
+    "mean": 1687.206,
+    "p50": 1690.995,
+    "p95": 1741.486,
+    "max": 1775.525
+  },
+  "coldLoadSeconds": 4.256,
+  "peakCudaAllocatedBytes": 7478911488,
+  "peakCudaReservedBytes": 7616856064,
+  "proposalSha256": "9c0e456e7768d64e64a4aa13f69b2de470f11d5109a575160027b1f97b555ac7",
+  "auditSha256": "3dc6276fd3b48193cce790a0ade2a7b1a0c691268b296bfd79a3b0f8a9980c75",
+  "resultSha256": "1136f420409124e7c8d71a324e08aa6ed2c1a33b40136ff596a60a2ec347d0da",
+  "gateConditions": {
+    "all18Measured": true,
+    "atLeast18NativeFormat": true,
+    "fullShadowP95AtMost500ms": false,
+    "semanticAtLeast13": false,
+    "meaningfulAtLeast50PercentOpportunity": false,
+    "noActualInputs": true
+  },
+  "neverAuthorizesRealInputAutomatically": true,
+  "offlineAdmissionPassedBeforeAnyLiveIndependentGuardTest": false
+}
