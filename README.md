@@ -1,8 +1,14 @@
 # FoveaFinch · 帧雀
 
-[v0.2.0 research preview and independent reproduction](RESEARCH_PREVIEW_V02.md) · [v0.1 experiment index](RESEARCH_PREVIEW.md) · [Apache-2.0](LICENSE) · [Safety](SECURITY.md)
+[v0.3.0 research preview](RESEARCH_PREVIEW_V03.md) · [offline visual preview](research-preview.html) · [v0.2 evidence](RESEARCH_PREVIEW_V02.md) · [v0.1 experiment index](RESEARCH_PREVIEW.md) · [Apache-2.0](LICENSE) · [Safety](SECURITY.md)
 
 **Pick the moment, not just the next frame.** A local-first experiment in combining a revisable high-level decision with a fast, bounded, screen-only action loop. A roughly 13-second paper-bird photography scene is the first test, not a claim of general-purpose desktop intelligence.
+
+**v0.3 research result — Think globally. Act while thinking.** Same actual `deepseek-v4.1-flash-1214 max`, same independent real spreadsheet and verified local execution, same strict **9/9 vs 9/9** matched task success. Global contract batching reduced calls **42.1%** (19→11), total reported tokens **42.8%** (16,605→9,505) and actual total task wall **23.9%** (50.697s→38.595s); complex three-output tasks saved **46.0%** task wall. Both modes could actually update stable local results during real pending high-model requests. In one global dynamic example, visible source change→first input was 146.8ms and real result verification finished before high reply. No simple-case call savings, first input not faster, no actual dollar/Skydive claim. [Complete matched evidence](sheetflow_lab/RESULTS.md) · [Open-Research-Preview.cmd](Open-Research-Preview.cmd) · [Verify-Research-Preview.cmd](Verify-Research-Preview.cmd).
+
+[![Real high and fast local overlap; 9/9 matched workflows](docs/sheetflow/card.png)](docs/sheetflow/video/dynamic1-global-full.mp4)
+
+[9.52s actual uncut global clip](docs/sheetflow/video/dynamic1-global-full.mp4) · [9.88s actual uncut direct clip](docs/sheetflow/video/dynamic1-direct-full.mp4). On Windows, double-click `Open-Research-Preview.cmd` for an offline interactive evidence page, no model/API.
 
 **v0.2 research result:** On four new independent, native-step BabyAI MiniBossLevel puzzle seeds, fast-only visible-pixel search, always-start-8B, and selective-8B each achieved **4/4** actual official success. Selective used 25% fewer model calls and 23.6% fewer output tokens than always-strong, but **added no quality over fast-only** (same 174 steps, mean reward .8275, and zero model calls). Earlier controlled Garden Dispatch matched-task sparse execution saved 87.9% measured wall time and 88.2% output tokens. In the independently authored MiniWoB++ native 10s clock tests, synchronous full planning 0/4 vs 0/4, then fast-only/async fast path 2/4 vs 2/4 with all strong reviews stale. These are bounded, reproducible positive and negative results, **not** a generalized CUA or Skydive win. [Evidence, limits and reproduction](RESEARCH_PREVIEW_V02.md).
 

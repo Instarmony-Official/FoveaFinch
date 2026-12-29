@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FoveaFinch · v0.3 Research Preview</title>
+<style>
+:root{color-scheme:dark;--bg:#081526;--panel:#11263e;--edge:#25435e;--text:#eaf4ff;--sub:#a9bdd2;--green:#7ce3c2;--blue:#82baff;--amber:#ffcb98}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#16334f 0,transparent 48%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,a{outline-offset:4px}a:focus-visible,button:focus-visible{outline:2px solid var(--green)}
+.wrap{max-width:1220px;margin:auto;padding:0 30px 70px}.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:28px 0;border-bottom:1px solid var(--edge)}.brand{font-weight:800;letter-spacing:-.04em;font-size:22px}.brand span{color:var(--green)}
+.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--sub)}.navlinks a{color:var(--sub)}
+.hero{padding:76px 0 32px}.label{font-weight:700;letter-spacing:.14em;color:var(--blue);font-size:12px;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,79px);line-height:1.04;letter-spacing:-.055em;margin:17px 0 23px;max-width:1000px}.hero h1 span{color:var(--green)}.hero p{font-size:19px;color:var(--sub);max-width:850px;margin:0 0 24px}.hero p strong{color:white}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:15px 0 30px}.stat,.panel{border:1px solid var(--edge);background:linear-gradient(135deg,#132b44,var(--panel));border-radius:16px}.stat{padding:20px 18px}.stat small{color:var(--sub);display:block;font-weight:600}.stat strong{font-size:clamp(30px,3.6vw,48px);line-height:1.1;color:var(--green);display:block;letter-spacing:-.04em;margin:10px 0}.stat span{font-size:14px;color:var(--sub)}
+.note{font-size:14px;color:var(--sub);line-height:1.6}.note strong{color:var(--amber)}.section{margin-top:56px}.section h2{font-size:34px;line-height:1.12;letter-spacing:-.035em;margin:10px 0}.section .lead{color:var(--sub);margin:0 0 22px;max-width:900px;font-size:17px}
+.demo{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:16px}.player{padding:17px}.switch{display:flex;gap:7px;margin:0 0 14px;flex-wrap:wrap}button{color:var(--sub);background:#091b2f;border:1px solid #35516d;border-radius:8px;padding:9px 12px;font:inherit;font-size:14px;cursor:pointer}button[aria-pressed=true]{background:#183b43;color:var(--green);border-color:var(--green);font-weight:700}
+video{width:100%;display:block;aspect-ratio:5/3;background:#0a1320;border-radius:7px}.caption{font-size:14px;color:var(--sub);margin:10px 0 0}.events{padding:22px}.events h3{font-size:20px;margin:8px 0}.events p{margin:7px 0;color:var(--sub);font-size:15px}.timebars{margin:25px 0}.track{position:relative;height:12px;margin:9px 0 14px;border-radius:8px;background:#0a1829}.bar{position:absolute;height:12px;border-radius:8px;left:var(--left);width:var(--width);background:var(--c)}.lane{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--sub)}.lane strong{color:var(--text)}.ticks{display:flex;justify-content:space-between;gap:10px;margin:2px 0 18px;color:var(--sub);font-size:12px}.big{font-size:40px;font-weight:800;line-height:1.1;color:var(--green);letter-spacing:-.04em}
+.tablewrap{overflow-x:auto;border:1px solid var(--edge);border-radius:13px;background:var(--panel)}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:15px 17px;border-bottom:1px solid var(--edge);font-size:14px}th{background:#18324b;color:var(--sub)}tr:last-child td{border-bottom:0}td strong{color:var(--green)}.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{padding:23px}.card h3{margin:0 0 9px;font-size:20px}.card p{color:var(--sub);margin:8px 0}.links{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px}.footer{padding-top:28px;border-top:1px solid var(--edge);margin-top:56px;color:var(--sub);font-size:13px}
+@media(max-width:900px){.metrics{grid-template-columns:1fr 1fr}.demo{grid-template-columns:1fr}.hero{padding-top:48px}.wrap{padding:0 18px 40px}}@media(max-width:560px){.metrics{gap:8px}.stat{padding:14px 12px}.hero p{font-size:17px}.section h2{font-size:29px}.cards{grid-template-columns:1fr}.navlinks{gap:13px}.events{padding:17px}.wrap{padding:0 14px 35px}.hero h1{font-size:47px}.stat strong{font-size:33px}}
+@media(max-width:560px){.tablewrap{overflow:hidden}table,tbody{display:block;width:100%;min-width:0}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tr{display:block;padding:12px 14px;border-bottom:1px solid var(--edge)}tr:last-child{border:0}td{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border:0;width:100%;font-size:13px}td:first-child{display:block;font-size:15px;font-weight:700;margin-bottom:4px}td:nth-child(2):before{content:"Strict quality";color:var(--sub)}td:nth-child(3):before{content:"Real calls";color:var(--sub)}td:nth-child(4):before{content:"Task wall";color:var(--sub)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<nav class="nav"><div class="brand">FoveaFinch <span>帧雀</span></div><div class="navlinks"><a href="#watch">Watch the real run</a><a href="#results">Measurements</a><a href="RESEARCH_PREVIEW_V03.md">Reproduce</a></div></nav>
+<header class="hero">
+<div class="label">v0.3 research preview · 2026-12-29</div>
+<h1>Think globally.<br><span>Act while thinking.</span></h1>
+<p>A local-first agent experiment. A strong model compiles the user’s current intent; fast, versioned local contracts turn it into verified action. <strong>Same actual high-level model, same independently authored real spreadsheet workflow, same strict quality.</strong></p>
+<div class="metrics">
+<div class="stat"><small>Matched quality</small><strong>9/9</strong><span>Both high modes</span></div>
+<div class="stat"><small>Actual model calls</small><strong>−42.1%</strong><span>19 → 11</span></div>
+<div class="stat"><small>Total reported tokens</small><strong>−42.8%</strong><span>16,605 → 9,505</span></div>
+<div class="stat"><small>Measured task wall</small><strong>−23.9%</strong><span>50.70s → 38.60s</span></div>
+</div>
+<p class="note"><strong>Scope:</strong> nine complete matched mixed-workflow pairs in a narrow fictional local spreadsheet; all 27 actual trials retained. Token counts are resource proxies, not verified monetary charges. No broader CUA or Skydive comparison.</p>
+</header>
+<section id="watch" class="section">
+<div class="label">actual dynamic browser recording</div><h2>Watch the local layer keep going.</h2>
+<p class="lead">A user revises H3. A source update changes still-authorized H2. The high model really waits; the local layer verifies the new H2 result before the high reply. Nothing is sped up or simulated in these clips.</p>
+<div class="demo">
+<div class="panel player"><div class="switch" role="group" aria-label="Choose original uncut dynamic recording"><button id="global-btn" type="button" aria-pressed="true">Global contract · 2 requests</button><button id="direct-btn" type="button" aria-pressed="false">Direct next-output · 3 requests</button></div>
+<video id="clip" controls preload="metadata" playsinline poster="docs/sheetflow/formal-evidence/formal-dynamic1-global/result-04-H2.png" src="docs/sheetflow/video/dynamic1-global-full.mp4">Your browser cannot play the local MP4. <a href="docs/sheetflow/video/dynamic1-global-full.mp4">Open original-length global clip</a>.</video>
+<p class="caption" id="clip-label">9.52s uncut actual global recording. 8.095s measured task wall after editor-ready. Actual time includes genuine wait; original WebM retained.</p></div>
+<div class="panel events"><div class="label">formal dynamic 1 · global</div><h3>Measured overlap, not a timeline animation.</h3>
+<div class="timebars" role="img" aria-label="Actual model request 2 from 5.432 to 7.288 seconds; local H2 update from 5.894 to 6.616 seconds, fully inside model request.">
+<div class="lane"><strong>High request 2</strong><span>5.432 → 7.288s</span></div><div class="track"><div class="bar" style="--left:13.94%;--width:59.87%;--c:#4e92d6"></div></div>
+<div class="lane"><strong>Local H2 update</strong><span>5.894 → 6.616s</span></div><div class="track"><div class="bar" style="--left:28.84%;--width:23.29%;--c:#77dfba"></div></div>
+<div class="ticks"><span>5s</span><span>6s</span><span>7s</span><span>8.1s</span></div>
+</div><div class="big">146.8ms</div><p>Actual source observation → first ordinary UI input. Verified H2 = 2 at 6.616s; new high reply arrived at 7.288s. The other dynamic case also showed concurrent input.</p><p class="note">Both policies share this fast local mechanism. On the two dynamic cases each started 3 local refreshes during actual high wait; 2 each finished before its reply.</p></div></div>
+</section>
+<section id="results" class="section"><div class="label">quality matched · all selected cases</div><h2>Where the savings actually come from.</h2><p class="lead">Global contract batching reduces repeated high requests for complex goals. It does not accelerate the model’s first answer or manufacture a cost benefit on simple goals.</p>
+<div class="tablewrap"><table><thead><tr><th>Frozen stratum</th><th>Strict quality (direct/global)</th><th>Real calls (direct → global)</th><th>Task wall (direct → global)</th></tr></thead><tbody><tr><td>Simple · 4 cases</td><td>4/4 · 4/4</td><td>4 → 4</td><td>10.017 → 9.277s</td></tr><tr><td>Complex 3-output · 3</td><td>3/3 · 3/3</td><td><strong>9 → 3</strong></td><td><strong>24.048 → 12.985s</strong></td></tr><tr><td>Dynamic · 2</td><td>2/2 · 2/2</td><td>6 → 4</td><td>16.632 → 16.333s</td></tr></tbody></table></div><p class="note">Both high modes verified all 21 real formula edits, with no out-of-scope input rows. Fast-only had 0/9 full strict successes (safe abstentions/partial result). First real input p50: 2.174s direct, 2.420s global. All task wall values include actual model waits, from ready editor; browser setup measured separately.</p>
+</section>
+<section class="section"><div class="label">local-first and inspectable</div><h2>Reproduce the evidence. Challenge the scope.</h2>
+<div class="cards"><div class="panel card"><h3>Actual published evidence</h3><p>Independent candidate allocation and labels, actual sanitized model final outputs, input receipts, 156 screenshots and 27 attempted workflow rows. Unselected candidates and all previous negative results preserved.</p><div class="links"><a href="sheetflow_lab/RESULTS.md">Full results</a><a href="docs/sheetflow/formal-raw.json">Raw trials</a><a href="docs/sheetflow/formal-scored.json">Paired scores</a><a href="docs/sheetflow/video/manifest.json">Video durations/hashes</a><a href="docs/sheetflow/card.png">Shareable card</a></div></div>
+<div class="panel card"><h3>Try the research preview</h3><p>This offline page launches no model or API. Run the actual screenshot verifier and real known-reference worksheet with the documented local dependencies. An optional authorized high-level experiment is separately configured and can consume service credits.</p><div class="links"><a href="RESEARCH_PREVIEW_V03.md">Quick start</a><a href="sheetflow_lab/README.md">Workflow reproduction</a><a href="CONTRIBUTING.md">Contribution guide</a><a href="SECURITY.md">Safety boundaries</a></div></div></div>
+</section>
+<footer class="footer">FoveaFinch · 帧雀 · Instarmony-Official · Apache-2.0 research code. Actual independently authored Jspreadsheet editor assets installed under their upstream licenses. No user files, accounts or arbitrary desktop automation in this preview.</footer>
+</main>
+<script>
+(function(){
+const clip=document.getElementById("clip"),label=document.getElementById("clip-label");
+const global=document.getElementById("global-btn"),direct=document.getElementById("direct-btn");
+function choose(isGlobal){clip.pause();clip.src=isGlobal?"docs/sheetflow/video/dynamic1-global-full.mp4":"docs/sheetflow/video/dynamic1-direct-full.mp4";
+clip.poster=isGlobal?"docs/sheetflow/formal-evidence/formal-dynamic1-global/result-04-H2.png":"docs/sheetflow/formal-evidence/formal-dynamic1-direct/result-04-H2.png";
+global.setAttribute("aria-pressed",String(isGlobal));direct.setAttribute("aria-pressed",String(!isGlobal));
+label.textContent=isGlobal?"9.52s uncut actual global recording. 8.095s measured task wall after editor-ready. Actual time includes genuine wait; original WebM retained.":"9.88s uncut actual direct recording. 8.484s measured task wall after editor-ready. Actual time includes genuine wait; original WebM retained.";clip.load();}
+global.addEventListener("click",()=>choose(true));direct.addEventListener("click",()=>choose(false));
+})();
+</script>
+</body>
+</html>

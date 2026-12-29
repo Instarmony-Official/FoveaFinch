@@ -1,0 +1,1124 @@
+[
+  {
+    "id": "formal-simple1",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "max",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 32
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-simple2",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Beta"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-simple3",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "avg",
+            "values": [
+              "Price"
+            ],
+            "where": []
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 17.13
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-simple4",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {},
+        "decision": "clarify",
+        "expected": {}
+      }
+    ]
+  },
+  {
+    "id": "formal-complex1",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                },
+                {
+                  "field": "Price",
+                  "op": "ge",
+                  "value": 16
+                }
+              ]
+            ]
+          },
+          "H4": {
+            "cell": "H4",
+            "metric": "max",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 3,
+          "H3": 15,
+          "H4": 13
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-complex2",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "East"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ],
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "East"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "East"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          },
+          "H4": {
+            "cell": "H4",
+            "metric": "avg",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "East"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 19,
+          "H3": 298,
+          "H4": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-complex3",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 6
+                },
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Alpha"
+                }
+              ],
+              [
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 6
+                },
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Gamma"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 6
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          "H4": {
+            "cell": "H4",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 6
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 4,
+          "H3": 10,
+          "H4": 233
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-complex4",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "ne",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Units",
+                  "op": "gt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Price",
+                  "op": "gt",
+                  "value": 25
+                }
+              ]
+            ]
+          },
+          "H4": {
+            "cell": "H4",
+            "metric": "avg",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 11,
+          "H3": 2,
+          "H4": 16.5
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-dynamic1",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ],
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Alpha"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 3,
+          "H3": 11
+        }
+      },
+      {
+        "afterEvent": 0,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ],
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "avg",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Alpha"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 3,
+          "H3": 22.5
+        }
+      },
+      {
+        "afterEvent": 1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ],
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "avg",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Alpha"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 2,
+          "H3": 22.5
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-dynamic2",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "max",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 11,
+          "H3": 31
+        }
+      },
+      {
+        "afterEvent": 0,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "max",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          },
+          "H4": {
+            "cell": "H4",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "East"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 11,
+          "H3": 31,
+          "H4": 205
+        }
+      },
+      {
+        "afterEvent": 1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "max",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          },
+          "H4": {
+            "cell": "H4",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "East"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 18,
+          "H3": 31,
+          "H4": 205
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-dynamic3",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Beta"
+                },
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 5
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 2,
+          "H3": 17
+        }
+      },
+      {
+        "afterEvent": 0,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Beta"
+                },
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 5
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Price",
+                  "op": "lt",
+                  "value": 20
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 2,
+          "H3": 7
+        }
+      },
+      {
+        "afterEvent": 1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Beta"
+                },
+                {
+                  "field": "Units",
+                  "op": "ge",
+                  "value": 5
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Price",
+                  "op": "lt",
+                  "value": 20
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 3,
+          "H3": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "formal-dynamic4",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Gamma"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 17,
+          "H3": 1
+        }
+      },
+      {
+        "afterEvent": 0,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "max",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Gamma"
+                },
+                {
+                  "field": "Units",
+                  "op": "gt",
+                  "value": 2
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 16,
+          "H3": 1
+        }
+      },
+      {
+        "afterEvent": 1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "max",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Group",
+                  "op": "eq",
+                  "value": "Gamma"
+                },
+                {
+                  "field": "Units",
+                  "op": "gt",
+                  "value": 2
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 16,
+          "H3": 2
+        }
+      }
+    ]
+  }
+]
