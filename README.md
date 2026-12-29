@@ -89,6 +89,10 @@ python capture.py
 
 Tested in Chrome on Windows. Set `FOVEA_BROWSER=msedge` to use installed Edge. `FOVEA_URL` can select another **loopback** test port. The interactive round uses browser wall time (first inference is pre-roll); the reproducible benchmark is stepped at a fixed simulated 60 Hz. Full local diagnostics and video are written to `proof/`, which is not uploaded by default.
 
+## Lab 002 · Glass Gallery
+
+[New monochrome, multi-step comparison](gallery/README.md). Adds shape/texture vision, ordered natural-language goals and matched one-step vs sequence-ticket execution. The former paper-bird demo remains unchanged as the interactive entry point.
+
 ## Boundaries & next experiment
 
 The first claim is a working *coordination pattern*, not top-tier intelligence or universal screen control. Colors/anchor are domain-specific, there is one object per species, there is no occlusion robust tracker, no out-of-distribution visual test, no training, and no real Skydive head-to-head. A meaningful next experiment would hold out appearance, geometry and instructions, then compare the **same** stronger planner under stepwise vs ticket-based execution, reporting errors, latency, CPU/GPU time and model calls separately.
