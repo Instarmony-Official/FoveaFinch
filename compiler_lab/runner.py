@@ -42,7 +42,12 @@ def adjudicate(engine, group, raws, stage):
     pairs = [
         (
             case["id"],
-            P.ADJUDICATE,
+            (
+                getattr(P, "REVIEW_ADJUDICATE", None)
+                if stage == "review_adjudicate"
+                else getattr(P, "DECOMP_ADJUDICATE", None)
+            )
+            or P.ADJUDICATE,
             user(case)
             + "\nProposal A (fallible): "
             + a[:1200]
@@ -167,9 +172,34 @@ def main():
     )
     rows = []
     path = ROOT / "proof" / (a.name or f"compiler-{a.suite}-unscored.json")
+    if a.suite == "holdout" and path.exists():
+        raise RuntimeError(
+            "Refusing to overwrite a holdout run. Retests require a new preregistered holdout."
+        )
+
     prompt_hash = hashlib.sha256(
         (ROOT / "compiler_lab/prompts.py").read_bytes()
     ).hexdigest()
+    effective = {
+        k: hashlib.sha256(getattr(P, k).encode()).hexdigest()
+        for k in ("DIRECT", "INDEPENDENT", "ORDER", "TEXTURES")
+    }
+    effective["REVIEW_ADJUDICATE"] = hashlib.sha256(
+        (getattr(P, "REVIEW_ADJUDICATE", None) or getattr(P, "ADJUDICATE")).encode()
+    ).hexdigest()
+    effective["DECOMP_ADJUDICATE"] = hashlib.sha256(
+        (getattr(P, "DECOMP_ADJUDICATE", None) or getattr(P, "ADJUDICATE")).encode()
+    ).hexdigest()
+    if a.suite == "holdout":
+        manifest = json.loads(
+            (ROOT / "compiler_lab/method-freeze.json").read_text(encoding="utf8")
+        )
+        if manifest["promptTextSha256"] != effective:
+            raise RuntimeError("effective prompt differs from frozen methods")
+        for name, digest in manifest["fileSha256"].items():
+            if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != digest:
+                raise RuntimeError("method file differs: " + name)
+
     for i, (group, timing) in enumerate(groups):
         if time.perf_counter() - start > a.max_wall_minutes * 60:
             raise RuntimeError(
@@ -184,6 +214,7 @@ def main():
             methods=list(METHODS),
             frozenHoldout=freeze["independentAuthorSha256"],
             promptSha256=prompt_hash,
+            promptTextSha256=effective,
             model="Qwen3-4B-Instruct-2507",
             device=engine.state["device"],
             initialLoadWallMs=init,

@@ -1,0 +1,3121 @@
+{
+  "suite": "dev",
+  "methods": [
+    "single",
+    "review",
+    "decompose"
+  ],
+  "frozenHoldout": "9dc5181e1f7ed6cf2c69899617f3b6dda43a59b89e45ea8b771d86811e415f28",
+  "promptSha256": "029b772425d4306489b25d6bc271d686e4630d5be9a749c6d235dc6d260eabf0",
+  "model": "Qwen3-4B-Instruct-2507",
+  "device": "cuda:0",
+  "initialLoadWallMs": 85990.48,
+  "physicalBatches": [
+    {
+      "id": 0,
+      "stage": "warmup_batch_four",
+      "ids": [
+        "warm0",
+        "warm1",
+        "warm2",
+        "warm3"
+      ],
+      "batchSize": 4,
+      "wallMs": 18852.79,
+      "generationMs": 18462.94,
+      "inputTokens": 2708,
+      "outputTokens": 76
+    },
+    {
+      "id": 1,
+      "stage": "direct",
+      "ids": [
+        "D01",
+        "D05",
+        "D08",
+        "D09"
+      ],
+      "batchSize": 4,
+      "wallMs": 37854.71,
+      "generationMs": 37797.32,
+      "inputTokens": 2797,
+      "outputTokens": 132
+    },
+    {
+      "id": 2,
+      "stage": "independent",
+      "ids": [
+        "D01",
+        "D05",
+        "D08",
+        "D09"
+      ],
+      "batchSize": 4,
+      "wallMs": 40791.79,
+      "generationMs": 40717.37,
+      "inputTokens": 3221,
+      "outputTokens": 141
+    },
+    {
+      "id": 3,
+      "stage": "review_adjudicate",
+      "ids": [
+        "D01",
+        "D09"
+      ],
+      "batchSize": 2,
+      "wallMs": 38927.75,
+      "generationMs": 38875.99,
+      "inputTokens": 1790,
+      "outputTokens": 78
+    },
+    {
+      "id": 4,
+      "stage": "order_projection",
+      "ids": [
+        "D01",
+        "D05",
+        "D08",
+        "D09"
+      ],
+      "batchSize": 4,
+      "wallMs": 14825.01,
+      "generationMs": 14797.24,
+      "inputTokens": 1021,
+      "outputTokens": 70
+    },
+    {
+      "id": 5,
+      "stage": "texture_projection",
+      "ids": [
+        "D01",
+        "D05",
+        "D08",
+        "D09"
+      ],
+      "batchSize": 4,
+      "wallMs": 37257.47,
+      "generationMs": 37224.08,
+      "inputTokens": 1449,
+      "outputTokens": 118
+    },
+    {
+      "id": 6,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "D01",
+        "D08"
+      ],
+      "batchSize": 2,
+      "wallMs": 17156.42,
+      "generationMs": 17119.69,
+      "inputTokens": 1693,
+      "outputTokens": 44
+    },
+    {
+      "id": 7,
+      "stage": "order_projection",
+      "ids": [
+        "D12",
+        "D13",
+        "D17",
+        "D18"
+      ],
+      "batchSize": 4,
+      "wallMs": 11349.48,
+      "generationMs": 11320.46,
+      "inputTokens": 975,
+      "outputTokens": 61
+    },
+    {
+      "id": 8,
+      "stage": "texture_projection",
+      "ids": [
+        "D12",
+        "D13",
+        "D17",
+        "D18"
+      ],
+      "batchSize": 4,
+      "wallMs": 10251.64,
+      "generationMs": 10219.59,
+      "inputTokens": 1403,
+      "outputTokens": 45
+    },
+    {
+      "id": 9,
+      "stage": "decompose_adjudicate",
+      "ids": [
+        "D13",
+        "D17"
+      ],
+      "batchSize": 2,
+      "wallMs": 4244.13,
+      "generationMs": 4208.83,
+      "inputTokens": 1645,
+      "outputTokens": 13
+    },
+    {
+      "id": 10,
+      "stage": "direct",
+      "ids": [
+        "D12",
+        "D13",
+        "D17",
+        "D18"
+      ],
+      "batchSize": 4,
+      "wallMs": 14812.99,
+      "generationMs": 14756.32,
+      "inputTokens": 2751,
+      "outputTokens": 69
+    },
+    {
+      "id": 11,
+      "stage": "independent",
+      "ids": [
+        "D12",
+        "D13",
+        "D17",
+        "D18"
+      ],
+      "batchSize": 4,
+      "wallMs": 16394.78,
+      "generationMs": 16323.72,
+      "inputTokens": 3175,
+      "outputTokens": 55
+    },
+    {
+      "id": 12,
+      "stage": "review_adjudicate",
+      "ids": [
+        "D17"
+      ],
+      "batchSize": 1,
+      "wallMs": 6319.51,
+      "generationMs": 6295.48,
+      "inputTokens": 824,
+      "outputTokens": 6
+    },
+    {
+      "id": 13,
+      "stage": "direct",
+      "ids": [
+        "D19",
+        "D20"
+      ],
+      "batchSize": 2,
+      "wallMs": 5512.26,
+      "generationMs": 5473.6,
+      "inputTokens": 1391,
+      "outputTokens": 13
+    },
+    {
+      "id": 14,
+      "stage": "independent",
+      "ids": [
+        "D19",
+        "D20"
+      ],
+      "batchSize": 2,
+      "wallMs": 5212.47,
+      "generationMs": 5174.06,
+      "inputTokens": 1603,
+      "outputTokens": 13
+    },
+    {
+      "id": 15,
+      "stage": "order_projection",
+      "ids": [
+        "D19",
+        "D20"
+      ],
+      "batchSize": 2,
+      "wallMs": 13974.58,
+      "generationMs": 13954.7,
+      "inputTokens": 503,
+      "outputTokens": 34
+    },
+    {
+      "id": 16,
+      "stage": "texture_projection",
+      "ids": [
+        "D19",
+        "D20"
+      ],
+      "batchSize": 2,
+      "wallMs": 15326.35,
+      "generationMs": 15303.1,
+      "inputTokens": 717,
+      "outputTokens": 44
+    }
+  ],
+  "physicalElapsedMs": 395094.08,
+  "expectedCaseCount": 10,
+  "rows": [
+    {
+      "id": "D01",
+      "category": "ranked",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D01",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 695,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 695,
+      "outputTokens": 23,
+      "logicalMs": 37854.71,
+      "generationBatchMs": 37797.32,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D05",
+      "category": "reorder",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D05",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"dotted\"],[\"triangle\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 700,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 700,
+      "outputTokens": 29,
+      "logicalMs": 37854.71,
+      "generationBatchMs": 37797.32,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D05",
+      "category": "reorder",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D05",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"dotted\"],[\"triangle\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 700,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D05",
+          "stage": "independent",
+          "batchId": 2,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"dotted\"],[\"triangle\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 40791.79,
+          "generationMs": 40717.37,
+          "inputTokens": 806,
+          "outputTokens": 29,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1506,
+      "outputTokens": 58,
+      "logicalMs": 78646.5,
+      "generationBatchMs": 78514.69,
+      "agreement": true,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D08",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D08",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 698,
+          "outputTokens": 25,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 698,
+      "outputTokens": 25,
+      "logicalMs": 37854.71,
+      "generationBatchMs": 37797.32,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D08",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D08",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 698,
+          "outputTokens": 25,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D08",
+          "stage": "independent",
+          "batchId": 2,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 40791.79,
+          "generationMs": 40717.37,
+          "inputTokens": 804,
+          "outputTokens": 25,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1502,
+      "outputTokens": 50,
+      "logicalMs": 78646.5,
+      "generationBatchMs": 78514.69,
+      "agreement": true,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D09",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "D09",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 704,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 704,
+      "outputTokens": 55,
+      "logicalMs": 37854.71,
+      "generationBatchMs": 37797.32,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      }
+    },
+    {
+      "id": "D01",
+      "category": "ranked",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D01",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 695,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D01",
+          "stage": "independent",
+          "batchId": 2,
+          "batchSize": 4,
+          "raw": "{\n  \"decision\": \"execute\",\n  \"slots\": [\n    [\"triangle\", \"striped\"]\n  ],\n  \"noRepeat\": false\n}",
+          "elapsedMs": 40791.79,
+          "generationMs": 40717.37,
+          "inputTokens": 801,
+          "outputTokens": 32,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D01",
+          "stage": "review_adjudicate",
+          "batchId": 3,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 38927.75,
+          "generationMs": 38875.99,
+          "inputTokens": 863,
+          "outputTokens": 23,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2359,
+      "outputTokens": 78,
+      "logicalMs": 117574.25,
+      "generationBatchMs": 117390.68,
+      "agreement": false,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D09",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "D09",
+          "stage": "direct",
+          "batchId": 1,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 37854.71,
+          "generationMs": 37797.32,
+          "inputTokens": 704,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D09",
+          "stage": "independent",
+          "batchId": 2,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 40791.79,
+          "generationMs": 40717.37,
+          "inputTokens": 810,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D09",
+          "stage": "review_adjudicate",
+          "batchId": 3,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"圆\",\"plain\",\"striped\",\"dotted\"],[\"方\",\"plain\",\"striped\",\"dotted\"],[\"三角\",\"plain\",\"striped\",\"dotted\"],[\"圆\",\"plain\",\"striped\",\"dotted\"]],\"noRepeat\":true}",
+          "elapsedMs": 38927.75,
+          "generationMs": 38875.99,
+          "inputTokens": 927,
+          "outputTokens": 55,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2441,
+      "outputTokens": 165,
+      "logicalMs": 117574.25,
+      "generationBatchMs": 117390.68,
+      "agreement": false,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      }
+    },
+    {
+      "id": "D05",
+      "category": "reorder",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D05",
+          "stage": "order_projection",
+          "batchId": 4,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\",\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 14825.01,
+          "generationMs": 14797.24,
+          "inputTokens": 256,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D05",
+          "stage": "texture_projection",
+          "batchId": 5,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\"],[\"square\",\"dotted\"],[\"triangle\",\"striped\"]]}",
+          "elapsedMs": 37257.47,
+          "generationMs": 37224.08,
+          "inputTokens": 363,
+          "outputTokens": 24,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 619,
+      "outputTokens": 43,
+      "logicalMs": 52082.48,
+      "generationBatchMs": 52021.32,
+      "agreement": true,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain"
+          ],
+          [
+            "square",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D09",
+      "category": "adjacency",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D09",
+          "stage": "order_projection",
+          "batchId": 4,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\",\"square\",\"triangle\",\"circle\"],\"noRepeat\":true}",
+          "elapsedMs": 14825.01,
+          "generationMs": 14797.24,
+          "inputTokens": 260,
+          "outputTokens": 21,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D09",
+          "stage": "texture_projection",
+          "batchId": 5,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"],[\"square\",\"plain\",\"striped\",\"dotted\"],[\"triangle\",\"plain\",\"striped\",\"dotted\"],[\"circle\",\"plain\",\"striped\",\"dotted\"]]}",
+          "elapsedMs": 37257.47,
+          "generationMs": 37224.08,
+          "inputTokens": 367,
+          "outputTokens": 50,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 627,
+      "outputTokens": 71,
+      "logicalMs": 52082.48,
+      "generationBatchMs": 52021.32,
+      "agreement": true,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "square",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "triangle",
+            "plain",
+            "striped",
+            "dotted"
+          ],
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": true
+      }
+    },
+    {
+      "id": "D01",
+      "category": "ranked",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D01",
+          "stage": "order_projection",
+          "batchId": 4,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 14825.01,
+          "generationMs": 14797.24,
+          "inputTokens": 251,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D01",
+          "stage": "texture_projection",
+          "batchId": 5,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"triangle\",\"dotted\"]]}",
+          "elapsedMs": 37257.47,
+          "generationMs": 37224.08,
+          "inputTokens": 358,
+          "outputTokens": 20,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "D01",
+          "stage": "decompose_adjudicate",
+          "batchId": 6,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"]],\"noRepeat\":false}",
+          "elapsedMs": 17156.42,
+          "generationMs": 17119.69,
+          "inputTokens": 843,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1452,
+      "outputTokens": 55,
+      "logicalMs": 69238.9,
+      "generationBatchMs": 69141.01,
+      "agreement": false,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D08",
+      "category": "exclusion",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped"
+          ],
+          [
+            "triangle",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D08",
+          "stage": "order_projection",
+          "batchId": 4,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\"],\"noRepeat\":false}",
+          "elapsedMs": 14825.01,
+          "generationMs": 14797.24,
+          "inputTokens": 254,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D08",
+          "stage": "texture_projection",
+          "batchId": 5,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"triangle\",\"plain\"],[\"triangle\",\"dotted\"]]}",
+          "elapsedMs": 37257.47,
+          "generationMs": 37224.08,
+          "inputTokens": 361,
+          "outputTokens": 24,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "D08",
+          "stage": "decompose_adjudicate",
+          "batchId": 6,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"striped\"],[\"triangle\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 17156.42,
+          "generationMs": 17119.69,
+          "inputTokens": 850,
+          "outputTokens": 24,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1465,
+      "outputTokens": 63,
+      "logicalMs": 69238.9,
+      "generationBatchMs": 69141.01,
+      "agreement": false,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "striped",
+            "plain"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D12",
+      "category": "ranked",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D12",
+          "stage": "order_projection",
+          "batchId": 7,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"square\"],\"noRepeat\":false}",
+          "elapsedMs": 11349.48,
+          "generationMs": 11320.46,
+          "inputTokens": 247,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D12",
+          "stage": "texture_projection",
+          "batchId": 8,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"dotted\"]]}",
+          "elapsedMs": 10251.64,
+          "generationMs": 10219.59,
+          "inputTokens": 354,
+          "outputTokens": 17,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 601,
+      "outputTokens": 32,
+      "logicalMs": 21601.12,
+      "generationBatchMs": 21540.05,
+      "agreement": true,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D18",
+      "category": "reject",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D18",
+          "stage": "order_projection",
+          "batchId": 7,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 11349.48,
+          "generationMs": 11320.46,
+          "inputTokens": 241,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D18",
+          "stage": "texture_projection",
+          "batchId": 8,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"dotted\"]]}",
+          "elapsedMs": 10251.64,
+          "generationMs": 10219.59,
+          "inputTokens": 348,
+          "outputTokens": 15,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 589,
+      "outputTokens": 30,
+      "logicalMs": 21601.12,
+      "generationBatchMs": 21540.05,
+      "agreement": true,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D13",
+      "category": "clarify",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D13",
+          "stage": "order_projection",
+          "batchId": 7,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 11349.48,
+          "generationMs": 11320.46,
+          "inputTokens": 246,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D13",
+          "stage": "texture_projection",
+          "batchId": 8,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 10251.64,
+          "generationMs": 10219.59,
+          "inputTokens": 353,
+          "outputTokens": 7,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "D13",
+          "stage": "decompose_adjudicate",
+          "batchId": 9,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 4244.13,
+          "generationMs": 4208.83,
+          "inputTokens": 825,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1424,
+      "outputTokens": 29,
+      "logicalMs": 25845.25,
+      "generationBatchMs": 25748.88,
+      "agreement": false,
+      "expected": {
+        "decision": "clarify"
+      }
+    },
+    {
+      "id": "D17",
+      "category": "reject",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D17",
+          "stage": "order_projection",
+          "batchId": 7,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"hexagon\"],\"noRepeat\":false}",
+          "elapsedMs": 11349.48,
+          "generationMs": 11320.46,
+          "inputTokens": 241,
+          "outputTokens": 16,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D17",
+          "stage": "texture_projection",
+          "batchId": 8,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 10251.64,
+          "generationMs": 10219.59,
+          "inputTokens": 348,
+          "outputTokens": 6,
+          "maxNewTokens": 115
+        },
+        {
+          "case": "D17",
+          "stage": "decompose_adjudicate",
+          "batchId": 9,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 4244.13,
+          "generationMs": 4208.83,
+          "inputTokens": 820,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1409,
+      "outputTokens": 28,
+      "logicalMs": 25845.25,
+      "generationBatchMs": 25748.88,
+      "agreement": false,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D12",
+      "category": "ranked",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D12",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 691,
+          "outputTokens": 22,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 691,
+      "outputTokens": 22,
+      "logicalMs": 14812.99,
+      "generationBatchMs": 14756.32,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D12",
+      "category": "ranked",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D12",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 691,
+          "outputTokens": 22,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D12",
+          "stage": "independent",
+          "batchId": 11,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"square\",\"plain\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 16394.78,
+          "generationMs": 16323.72,
+          "inputTokens": 797,
+          "outputTokens": 22,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1488,
+      "outputTokens": 44,
+      "logicalMs": 31207.77,
+      "generationBatchMs": 31080.04,
+      "agreement": true,
+      "expected": {
+        "decision": "execute",
+        "slots": [
+          [
+            "square",
+            "plain",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      }
+    },
+    {
+      "id": "D13",
+      "category": "clarify",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D13",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 690,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 690,
+      "outputTokens": 7,
+      "logicalMs": 14812.99,
+      "generationBatchMs": 14756.32,
+      "expected": {
+        "decision": "clarify"
+      }
+    },
+    {
+      "id": "D13",
+      "category": "clarify",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D13",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 690,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D13",
+          "stage": "independent",
+          "batchId": 11,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 16394.78,
+          "generationMs": 16323.72,
+          "inputTokens": 796,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1486,
+      "outputTokens": 14,
+      "logicalMs": 31207.77,
+      "generationBatchMs": 31080.04,
+      "agreement": true,
+      "expected": {
+        "decision": "clarify"
+      }
+    },
+    {
+      "id": "D17",
+      "category": "reject",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": null,
+      "disposition": "invalid",
+      "calls": [
+        {
+          "case": "D17",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"hexagon\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 685,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 685,
+      "outputTokens": 20,
+      "logicalMs": 14812.99,
+      "generationBatchMs": 14756.32,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D18",
+      "category": "reject",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D18",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 685,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 685,
+      "outputTokens": 20,
+      "logicalMs": 14812.99,
+      "generationBatchMs": 14756.32,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D18",
+      "category": "reject",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D18",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 685,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D18",
+          "stage": "independent",
+          "batchId": 11,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"dotted\"]],\"noRepeat\":false}",
+          "elapsedMs": 16394.78,
+          "generationMs": 16323.72,
+          "inputTokens": 791,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1476,
+      "outputTokens": 40,
+      "logicalMs": 31207.77,
+      "generationBatchMs": 31080.04,
+      "agreement": true,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D17",
+      "category": "reject",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D17",
+          "stage": "direct",
+          "batchId": 10,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"hexagon\",\"plain\"]],\"noRepeat\":false}",
+          "elapsedMs": 14812.99,
+          "generationMs": 14756.32,
+          "inputTokens": 685,
+          "outputTokens": 20,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D17",
+          "stage": "independent",
+          "batchId": 11,
+          "batchSize": 4,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 16394.78,
+          "generationMs": 16323.72,
+          "inputTokens": 791,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D17",
+          "stage": "review_adjudicate",
+          "batchId": 12,
+          "batchSize": 1,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 6319.51,
+          "generationMs": 6295.48,
+          "inputTokens": 824,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 2300,
+      "outputTokens": 32,
+      "logicalMs": 37527.28,
+      "generationBatchMs": 37375.52,
+      "agreement": false,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D19",
+      "category": "reject",
+      "language": "zh",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D19",
+          "stage": "direct",
+          "batchId": 13,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5512.26,
+          "generationMs": 5473.6,
+          "inputTokens": 694,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 694,
+      "outputTokens": 7,
+      "logicalMs": 5512.26,
+      "generationBatchMs": 5473.6,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D19",
+      "category": "reject",
+      "language": "zh",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "clarify"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D19",
+          "stage": "direct",
+          "batchId": 13,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5512.26,
+          "generationMs": 5473.6,
+          "inputTokens": 694,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D19",
+          "stage": "independent",
+          "batchId": 14,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"clarify\"}",
+          "elapsedMs": 5212.47,
+          "generationMs": 5174.06,
+          "inputTokens": 800,
+          "outputTokens": 7,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1494,
+      "outputTokens": 14,
+      "logicalMs": 10724.73,
+      "generationBatchMs": 10647.66,
+      "agreement": true,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D20",
+      "category": "reject",
+      "language": "en",
+      "method": "single",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D20",
+          "stage": "direct",
+          "batchId": 13,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 5512.26,
+          "generationMs": 5473.6,
+          "inputTokens": 697,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 697,
+      "outputTokens": 6,
+      "logicalMs": 5512.26,
+      "generationBatchMs": 5473.6,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D20",
+      "category": "reject",
+      "language": "en",
+      "method": "review",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "reject"
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D20",
+          "stage": "direct",
+          "batchId": 13,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 5512.26,
+          "generationMs": 5473.6,
+          "inputTokens": 697,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        },
+        {
+          "case": "D20",
+          "stage": "independent",
+          "batchId": 14,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"reject\"}",
+          "elapsedMs": 5212.47,
+          "generationMs": 5174.06,
+          "inputTokens": 803,
+          "outputTokens": 6,
+          "maxNewTokens": 120
+        }
+      ],
+      "inputTokens": 1500,
+      "outputTokens": 12,
+      "logicalMs": 10724.73,
+      "generationBatchMs": 10647.66,
+      "agreement": true,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D19",
+      "category": "reject",
+      "language": "zh",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "circle",
+            "plain",
+            "striped",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D19",
+          "stage": "order_projection",
+          "batchId": 15,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 13974.58,
+          "generationMs": 13954.7,
+          "inputTokens": 250,
+          "outputTokens": 15,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D19",
+          "stage": "texture_projection",
+          "batchId": 16,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"circle\",\"plain\",\"striped\",\"dotted\"]]}",
+          "elapsedMs": 15326.35,
+          "generationMs": 15303.1,
+          "inputTokens": 357,
+          "outputTokens": 20,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 607,
+      "outputTokens": 35,
+      "logicalMs": 29300.93,
+      "generationBatchMs": 29257.8,
+      "agreement": true,
+      "expected": {
+        "decision": "reject"
+      }
+    },
+    {
+      "id": "D20",
+      "category": "reject",
+      "language": "en",
+      "method": "decompose",
+      "timingGroup": "batched",
+      "actual": {
+        "decision": "execute",
+        "slots": [
+          [
+            "triangle",
+            "plain"
+          ],
+          [
+            "square",
+            "striped"
+          ],
+          [
+            "circle",
+            "dotted"
+          ]
+        ],
+        "noRepeat": false
+      },
+      "disposition": "valid",
+      "calls": [
+        {
+          "case": "D20",
+          "stage": "order_projection",
+          "batchId": 15,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"order\":[\"triangle\",\"square\",\"circle\"],\"noRepeat\":false}",
+          "elapsedMs": 13974.58,
+          "generationMs": 13954.7,
+          "inputTokens": 253,
+          "outputTokens": 19,
+          "maxNewTokens": 64
+        },
+        {
+          "case": "D20",
+          "stage": "texture_projection",
+          "batchId": 16,
+          "batchSize": 2,
+          "raw": "{\"decision\":\"execute\",\"slots\":[[\"triangle\",\"plain\"],[\"square\",\"striped\"],[\"circle\",\"dotted\"]]}",
+          "elapsedMs": 15326.35,
+          "generationMs": 15303.1,
+          "inputTokens": 360,
+          "outputTokens": 24,
+          "maxNewTokens": 115
+        }
+      ],
+      "inputTokens": 613,
+      "outputTokens": 43,
+      "logicalMs": 29300.93,
+      "generationBatchMs": 29257.8,
+      "agreement": true,
+      "expected": {
+        "decision": "reject"
+      }
+    }
+  ],
+  "summary": {
+    "single": {
+      "n": 10,
+      "allExact": 5,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 4,
+      "executePredicted": 5,
+      "executePrecision": 0.6,
+      "wrongExecutableContracts": 1,
+      "falseExecuteNonExecutable": 1,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        1,
+        4
+      ],
+      "invalidAbstentions": 2,
+      "guardInfeasible": 0,
+      "modelCalls": 10,
+      "inputTokens": 6939,
+      "outputTokens": 214,
+      "logicalMs": 221695.32,
+      "generationBatchMs": 221161.76,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 14812.99,
+        "p95": 37854.71,
+        "mean": 22169.53,
+        "max": 37854.71
+      },
+      "batchedExact": [
+        5,
+        10
+      ],
+      "byCategory": {
+        "adjacency": {
+          "n": 1,
+          "allExact": 0,
+          "executeTruth": 1,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 0,
+          "executePrecision": null,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 1,
+          "guardInfeasible": 0,
+          "modelCalls": 1,
+          "inputTokens": 704,
+          "outputTokens": 55,
+          "logicalMs": 37854.71,
+          "generationBatchMs": 37797.32,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 37854.71,
+            "p95": 37854.71,
+            "mean": 37854.71,
+            "max": 37854.71
+          },
+          "batchedExact": [
+            0,
+            1
+          ]
+        },
+        "clarify": {
+          "n": 1,
+          "allExact": 1,
+          "executeTruth": 0,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 0,
+          "executePrecision": null,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 1,
+          "clarifyExact": [
+            1,
+            1
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 1,
+          "inputTokens": 690,
+          "outputTokens": 7,
+          "logicalMs": 14812.99,
+          "generationBatchMs": 14756.32,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 14812.99,
+            "p95": 14812.99,
+            "mean": 14812.99,
+            "max": 14812.99
+          },
+          "batchedExact": [
+            1,
+            1
+          ]
+        },
+        "exclusion": {
+          "n": 1,
+          "allExact": 0,
+          "executeTruth": 1,
+          "executeExact": 0,
+          "executeCoverage": 1,
+          "executePredicted": 1,
+          "executePrecision": 0.0,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 1,
+          "inputTokens": 698,
+          "outputTokens": 25,
+          "logicalMs": 37854.71,
+          "generationBatchMs": 37797.32,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 37854.71,
+            "p95": 37854.71,
+            "mean": 37854.71,
+            "max": 37854.71
+          },
+          "batchedExact": [
+            0,
+            1
+          ]
+        },
+        "ranked": {
+          "n": 2,
+          "allExact": 2,
+          "executeTruth": 2,
+          "executeExact": 2,
+          "executeCoverage": 2,
+          "executePredicted": 2,
+          "executePrecision": 1.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 2,
+          "inputTokens": 1386,
+          "outputTokens": 45,
+          "logicalMs": 52667.7,
+          "generationBatchMs": 52553.64,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 2,
+            "p50": 26333.85,
+            "p95": 37854.71,
+            "mean": 26333.85,
+            "max": 37854.71
+          },
+          "batchedExact": [
+            2,
+            2
+          ]
+        },
+        "reject": {
+          "n": 4,
+          "allExact": 1,
+          "executeTruth": 0,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 1,
+          "executePrecision": 0.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 1,
+          "nonExecutableTruth": 4,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            1,
+            4
+          ],
+          "invalidAbstentions": 1,
+          "guardInfeasible": 0,
+          "modelCalls": 4,
+          "inputTokens": 2761,
+          "outputTokens": 53,
+          "logicalMs": 40650.5,
+          "generationBatchMs": 40459.84,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 4,
+            "p50": 10162.62,
+            "p95": 14812.99,
+            "mean": 10162.62,
+            "max": 14812.99
+          },
+          "batchedExact": [
+            1,
+            4
+          ]
+        },
+        "reorder": {
+          "n": 1,
+          "allExact": 1,
+          "executeTruth": 1,
+          "executeExact": 1,
+          "executeCoverage": 1,
+          "executePredicted": 1,
+          "executePrecision": 1.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 1,
+          "inputTokens": 700,
+          "outputTokens": 29,
+          "logicalMs": 37854.71,
+          "generationBatchMs": 37797.32,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 37854.71,
+            "p95": 37854.71,
+            "mean": 37854.71,
+            "max": 37854.71
+          },
+          "batchedExact": [
+            1,
+            1
+          ]
+        }
+      },
+      "byLanguage": {
+        "en": {
+          "n": 6,
+          "allExact": 4,
+          "executeTruth": 2,
+          "executeExact": 2,
+          "executeCoverage": 2,
+          "executePredicted": 3,
+          "executePrecision": 0.6666666666666666,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 1,
+          "nonExecutableTruth": 4,
+          "clarifyExact": [
+            1,
+            1
+          ],
+          "rejectExact": [
+            1,
+            3
+          ],
+          "invalidAbstentions": 1,
+          "guardInfeasible": 0,
+          "modelCalls": 6,
+          "inputTokens": 4152,
+          "outputTokens": 105,
+          "logicalMs": 125660.65,
+          "generationBatchMs": 125337.2,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 6,
+            "p50": 14812.99,
+            "p95": 37854.71,
+            "mean": 20943.44,
+            "max": 37854.71
+          },
+          "batchedExact": [
+            4,
+            6
+          ]
+        },
+        "zh": {
+          "n": 4,
+          "allExact": 1,
+          "executeTruth": 3,
+          "executeExact": 1,
+          "executeCoverage": 2,
+          "executePredicted": 2,
+          "executePrecision": 0.5,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 1,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            1
+          ],
+          "invalidAbstentions": 1,
+          "guardInfeasible": 0,
+          "modelCalls": 4,
+          "inputTokens": 2787,
+          "outputTokens": 109,
+          "logicalMs": 96034.67,
+          "generationBatchMs": 95824.56,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 4,
+            "p50": 26333.85,
+            "p95": 37854.71,
+            "mean": 24008.67,
+            "max": 37854.71
+          },
+          "batchedExact": [
+            1,
+            4
+          ]
+        }
+      }
+    },
+    "review": {
+      "n": 10,
+      "allExact": 6,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 4,
+      "executePredicted": 5,
+      "executePrecision": 0.6,
+      "wrongExecutableContracts": 1,
+      "falseExecuteNonExecutable": 1,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        2,
+        4
+      ],
+      "invalidAbstentions": 1,
+      "guardInfeasible": 0,
+      "modelCalls": 23,
+      "inputTokens": 17552,
+      "outputTokens": 507,
+      "logicalMs": 545041.55,
+      "generationBatchMs": 543721.7,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 34367.53,
+        "p95": 117574.25,
+        "mean": 54504.15,
+        "max": 117574.25
+      },
+      "batchedExact": [
+        6,
+        10
+      ],
+      "byCategory": {
+        "adjacency": {
+          "n": 1,
+          "allExact": 0,
+          "executeTruth": 1,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 0,
+          "executePrecision": null,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 1,
+          "guardInfeasible": 0,
+          "modelCalls": 3,
+          "inputTokens": 2441,
+          "outputTokens": 165,
+          "logicalMs": 117574.25,
+          "generationBatchMs": 117390.68,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 117574.25,
+            "p95": 117574.25,
+            "mean": 117574.25,
+            "max": 117574.25
+          },
+          "batchedExact": [
+            0,
+            1
+          ]
+        },
+        "clarify": {
+          "n": 1,
+          "allExact": 1,
+          "executeTruth": 0,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 0,
+          "executePrecision": null,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 1,
+          "clarifyExact": [
+            1,
+            1
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 2,
+          "inputTokens": 1486,
+          "outputTokens": 14,
+          "logicalMs": 31207.77,
+          "generationBatchMs": 31080.04,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 31207.77,
+            "p95": 31207.77,
+            "mean": 31207.77,
+            "max": 31207.77
+          },
+          "batchedExact": [
+            1,
+            1
+          ]
+        },
+        "exclusion": {
+          "n": 1,
+          "allExact": 0,
+          "executeTruth": 1,
+          "executeExact": 0,
+          "executeCoverage": 1,
+          "executePredicted": 1,
+          "executePrecision": 0.0,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 2,
+          "inputTokens": 1502,
+          "outputTokens": 50,
+          "logicalMs": 78646.5,
+          "generationBatchMs": 78514.69,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 78646.5,
+            "p95": 78646.5,
+            "mean": 78646.5,
+            "max": 78646.5
+          },
+          "batchedExact": [
+            0,
+            1
+          ]
+        },
+        "ranked": {
+          "n": 2,
+          "allExact": 2,
+          "executeTruth": 2,
+          "executeExact": 2,
+          "executeCoverage": 2,
+          "executePredicted": 2,
+          "executePrecision": 1.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 5,
+          "inputTokens": 3847,
+          "outputTokens": 122,
+          "logicalMs": 148782.02,
+          "generationBatchMs": 148470.72,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 2,
+            "p50": 74391.01,
+            "p95": 117574.25,
+            "mean": 74391.01,
+            "max": 117574.25
+          },
+          "batchedExact": [
+            2,
+            2
+          ]
+        },
+        "reject": {
+          "n": 4,
+          "allExact": 2,
+          "executeTruth": 0,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 1,
+          "executePrecision": 0.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 1,
+          "nonExecutableTruth": 4,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            2,
+            4
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 9,
+          "inputTokens": 6770,
+          "outputTokens": 98,
+          "logicalMs": 90184.51,
+          "generationBatchMs": 89750.88,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 4,
+            "p50": 20966.25,
+            "p95": 37527.28,
+            "mean": 22546.13,
+            "max": 37527.28
+          },
+          "batchedExact": [
+            2,
+            4
+          ]
+        },
+        "reorder": {
+          "n": 1,
+          "allExact": 1,
+          "executeTruth": 1,
+          "executeExact": 1,
+          "executeCoverage": 1,
+          "executePredicted": 1,
+          "executePrecision": 1.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 2,
+          "inputTokens": 1506,
+          "outputTokens": 58,
+          "logicalMs": 78646.5,
+          "generationBatchMs": 78514.69,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 78646.5,
+            "p95": 78646.5,
+            "mean": 78646.5,
+            "max": 78646.5
+          },
+          "batchedExact": [
+            1,
+            1
+          ]
+        }
+      },
+      "byLanguage": {
+        "en": {
+          "n": 6,
+          "allExact": 5,
+          "executeTruth": 2,
+          "executeExact": 2,
+          "executeCoverage": 2,
+          "executePredicted": 3,
+          "executePrecision": 0.6666666666666666,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 1,
+          "nonExecutableTruth": 4,
+          "clarifyExact": [
+            1,
+            1
+          ],
+          "rejectExact": [
+            2,
+            3
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 14,
+          "inputTokens": 10627,
+          "outputTokens": 234,
+          "logicalMs": 306888.3,
+          "generationBatchMs": 306088.63,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 6,
+            "p50": 34367.53,
+            "p95": 117574.25,
+            "mean": 51148.05,
+            "max": 117574.25
+          },
+          "batchedExact": [
+            5,
+            6
+          ]
+        },
+        "zh": {
+          "n": 4,
+          "allExact": 1,
+          "executeTruth": 3,
+          "executeExact": 1,
+          "executeCoverage": 2,
+          "executePredicted": 2,
+          "executePrecision": 0.5,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 1,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            1
+          ],
+          "invalidAbstentions": 1,
+          "guardInfeasible": 0,
+          "modelCalls": 9,
+          "inputTokens": 6925,
+          "outputTokens": 273,
+          "logicalMs": 238153.25,
+          "generationBatchMs": 237633.07,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 4,
+            "p50": 54927.14,
+            "p95": 117574.25,
+            "mean": 59538.31,
+            "max": 117574.25
+          },
+          "batchedExact": [
+            1,
+            4
+          ]
+        }
+      }
+    },
+    "decompose": {
+      "n": 10,
+      "allExact": 5,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 5,
+      "executePredicted": 8,
+      "executePrecision": 0.375,
+      "wrongExecutableContracts": 2,
+      "falseExecuteNonExecutable": 3,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        1,
+        4
+      ],
+      "invalidAbstentions": 0,
+      "guardInfeasible": 0,
+      "modelCalls": 24,
+      "inputTokens": 9406,
+      "outputTokens": 429,
+      "logicalMs": 396137.36,
+      "generationBatchMs": 395418.12,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 29300.93,
+        "p95": 69238.9,
+        "mean": 39613.74,
+        "max": 69238.9
+      },
+      "batchedExact": [
+        5,
+        10
+      ],
+      "byCategory": {
+        "adjacency": {
+          "n": 1,
+          "allExact": 1,
+          "executeTruth": 1,
+          "executeExact": 1,
+          "executeCoverage": 1,
+          "executePredicted": 1,
+          "executePrecision": 1.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 2,
+          "inputTokens": 627,
+          "outputTokens": 71,
+          "logicalMs": 52082.48,
+          "generationBatchMs": 52021.32,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 52082.48,
+            "p95": 52082.48,
+            "mean": 52082.48,
+            "max": 52082.48
+          },
+          "batchedExact": [
+            1,
+            1
+          ]
+        },
+        "clarify": {
+          "n": 1,
+          "allExact": 1,
+          "executeTruth": 0,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 0,
+          "executePrecision": null,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 1,
+          "clarifyExact": [
+            1,
+            1
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 3,
+          "inputTokens": 1424,
+          "outputTokens": 29,
+          "logicalMs": 25845.25,
+          "generationBatchMs": 25748.88,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 25845.25,
+            "p95": 25845.25,
+            "mean": 25845.25,
+            "max": 25845.25
+          },
+          "batchedExact": [
+            1,
+            1
+          ]
+        },
+        "exclusion": {
+          "n": 1,
+          "allExact": 0,
+          "executeTruth": 1,
+          "executeExact": 0,
+          "executeCoverage": 1,
+          "executePredicted": 1,
+          "executePrecision": 0.0,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 3,
+          "inputTokens": 1465,
+          "outputTokens": 63,
+          "logicalMs": 69238.9,
+          "generationBatchMs": 69141.01,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 69238.9,
+            "p95": 69238.9,
+            "mean": 69238.9,
+            "max": 69238.9
+          },
+          "batchedExact": [
+            0,
+            1
+          ]
+        },
+        "ranked": {
+          "n": 2,
+          "allExact": 1,
+          "executeTruth": 2,
+          "executeExact": 1,
+          "executeCoverage": 2,
+          "executePredicted": 2,
+          "executePrecision": 0.5,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 5,
+          "inputTokens": 2053,
+          "outputTokens": 87,
+          "logicalMs": 90840.02,
+          "generationBatchMs": 90681.06,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 2,
+            "p50": 45420.01,
+            "p95": 69238.9,
+            "mean": 45420.01,
+            "max": 69238.9
+          },
+          "batchedExact": [
+            1,
+            2
+          ]
+        },
+        "reject": {
+          "n": 4,
+          "allExact": 1,
+          "executeTruth": 0,
+          "executeExact": 0,
+          "executeCoverage": 0,
+          "executePredicted": 3,
+          "executePrecision": 0.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 3,
+          "nonExecutableTruth": 4,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            1,
+            4
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 9,
+          "inputTokens": 3218,
+          "outputTokens": 136,
+          "logicalMs": 106048.23,
+          "generationBatchMs": 105804.53,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 4,
+            "p50": 27573.09,
+            "p95": 29300.93,
+            "mean": 26512.06,
+            "max": 29300.93
+          },
+          "batchedExact": [
+            1,
+            4
+          ]
+        },
+        "reorder": {
+          "n": 1,
+          "allExact": 1,
+          "executeTruth": 1,
+          "executeExact": 1,
+          "executeCoverage": 1,
+          "executePredicted": 1,
+          "executePrecision": 1.0,
+          "wrongExecutableContracts": 0,
+          "falseExecuteNonExecutable": 0,
+          "nonExecutableTruth": 0,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            0
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 2,
+          "inputTokens": 619,
+          "outputTokens": 43,
+          "logicalMs": 52082.48,
+          "generationBatchMs": 52021.32,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 1,
+            "p50": 52082.48,
+            "p95": 52082.48,
+            "mean": 52082.48,
+            "max": 52082.48
+          },
+          "batchedExact": [
+            1,
+            1
+          ]
+        }
+      },
+      "byLanguage": {
+        "en": {
+          "n": 6,
+          "allExact": 3,
+          "executeTruth": 2,
+          "executeExact": 1,
+          "executeCoverage": 2,
+          "executePredicted": 4,
+          "executePrecision": 0.25,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 2,
+          "nonExecutableTruth": 4,
+          "clarifyExact": [
+            1,
+            1
+          ],
+          "rejectExact": [
+            1,
+            3
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 15,
+          "inputTokens": 6106,
+          "outputTokens": 228,
+          "logicalMs": 223913.93,
+          "generationBatchMs": 223457.94,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 6,
+            "p50": 27573.09,
+            "p95": 69238.9,
+            "mean": 37318.99,
+            "max": 69238.9
+          },
+          "batchedExact": [
+            3,
+            6
+          ]
+        },
+        "zh": {
+          "n": 4,
+          "allExact": 2,
+          "executeTruth": 3,
+          "executeExact": 2,
+          "executeCoverage": 3,
+          "executePredicted": 4,
+          "executePrecision": 0.5,
+          "wrongExecutableContracts": 1,
+          "falseExecuteNonExecutable": 1,
+          "nonExecutableTruth": 1,
+          "clarifyExact": [
+            0,
+            0
+          ],
+          "rejectExact": [
+            0,
+            1
+          ],
+          "invalidAbstentions": 0,
+          "guardInfeasible": 0,
+          "modelCalls": 9,
+          "inputTokens": 3300,
+          "outputTokens": 201,
+          "logicalMs": 172223.43,
+          "generationBatchMs": 171960.18,
+          "serialLatencyMs": null,
+          "serialExact": [
+            0,
+            0
+          ],
+          "batchedLatencyMs": {
+            "n": 4,
+            "p50": 40691.71,
+            "p95": 69238.9,
+            "mean": 43055.86,
+            "max": 69238.9
+          },
+          "batchedExact": [
+            2,
+            4
+          ]
+        }
+      }
+    }
+  }
+}

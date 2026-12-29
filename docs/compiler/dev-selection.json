@@ -1,0 +1,279 @@
+{
+  "developmentSubset": [
+    "D01",
+    "D05",
+    "D08",
+    "D09",
+    "D12",
+    "D13",
+    "D17",
+    "D18",
+    "D19",
+    "D20"
+  ],
+  "rule": "choose v2 for direct only if all exact and execute exact noninferior and false execute not increased; independently same rule for decomposition; review stays with selected direct variant",
+  "directAndReview": "v2",
+  "decomposition": "v1",
+  "v1": {
+    "single": {
+      "n": 10,
+      "allExact": 5,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 5,
+      "executePredicted": 6,
+      "executePrecision": 0.5,
+      "wrongExecutableContracts": 2,
+      "falseExecuteNonExecutable": 1,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        1,
+        4
+      ],
+      "invalidAbstentions": 1,
+      "guardInfeasible": 0,
+      "modelCalls": 10,
+      "inputTokens": 5379,
+      "outputTokens": 264,
+      "logicalMs": 259674.74,
+      "generationBatchMs": 259195.92,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 29724.01,
+        "p95": 34869.38,
+        "mean": 25967.47,
+        "max": 34869.38
+      },
+      "batchedExact": [
+        5,
+        10
+      ]
+    },
+    "review": {
+      "n": 10,
+      "allExact": 5,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 5,
+      "executePredicted": 6,
+      "executePrecision": 0.5,
+      "wrongExecutableContracts": 2,
+      "falseExecuteNonExecutable": 1,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        1,
+        4
+      ],
+      "invalidAbstentions": 1,
+      "guardInfeasible": 0,
+      "modelCalls": 25,
+      "inputTokens": 14835,
+      "outputTokens": 688,
+      "logicalMs": 660296.18,
+      "generationBatchMs": 659150.91,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 67802.61,
+        "p95": 90374.26,
+        "mean": 66029.62,
+        "max": 90374.26
+      },
+      "batchedExact": [
+        5,
+        10
+      ]
+    },
+    "decompose": {
+      "n": 10,
+      "allExact": 3,
+      "executeTruth": 5,
+      "executeExact": 0,
+      "executeCoverage": 3,
+      "executePredicted": 3,
+      "executePrecision": 0.0,
+      "wrongExecutableContracts": 3,
+      "falseExecuteNonExecutable": 0,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        2,
+        4
+      ],
+      "invalidAbstentions": 3,
+      "guardInfeasible": 0,
+      "modelCalls": 25,
+      "inputTokens": 11495,
+      "outputTokens": 406,
+      "logicalMs": 394809.3,
+      "generationBatchMs": 393925.19,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 42718.97,
+        "p95": 56654.57,
+        "mean": 39480.93,
+        "max": 56654.57
+      },
+      "batchedExact": [
+        3,
+        10
+      ]
+    }
+  },
+  "v2": {
+    "single": {
+      "n": 10,
+      "allExact": 5,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 4,
+      "executePredicted": 5,
+      "executePrecision": 0.6,
+      "wrongExecutableContracts": 1,
+      "falseExecuteNonExecutable": 1,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        1,
+        4
+      ],
+      "invalidAbstentions": 2,
+      "guardInfeasible": 0,
+      "modelCalls": 10,
+      "inputTokens": 6939,
+      "outputTokens": 214,
+      "logicalMs": 221695.32,
+      "generationBatchMs": 221161.76,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 14812.99,
+        "p95": 37854.71,
+        "mean": 22169.53,
+        "max": 37854.71
+      },
+      "batchedExact": [
+        5,
+        10
+      ]
+    },
+    "review": {
+      "n": 10,
+      "allExact": 6,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 4,
+      "executePredicted": 5,
+      "executePrecision": 0.6,
+      "wrongExecutableContracts": 1,
+      "falseExecuteNonExecutable": 1,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        2,
+        4
+      ],
+      "invalidAbstentions": 1,
+      "guardInfeasible": 0,
+      "modelCalls": 23,
+      "inputTokens": 17552,
+      "outputTokens": 507,
+      "logicalMs": 545041.55,
+      "generationBatchMs": 543721.7,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 34367.53,
+        "p95": 117574.25,
+        "mean": 54504.15,
+        "max": 117574.25
+      },
+      "batchedExact": [
+        6,
+        10
+      ]
+    },
+    "decompose": {
+      "n": 10,
+      "allExact": 5,
+      "executeTruth": 5,
+      "executeExact": 3,
+      "executeCoverage": 5,
+      "executePredicted": 8,
+      "executePrecision": 0.375,
+      "wrongExecutableContracts": 2,
+      "falseExecuteNonExecutable": 3,
+      "nonExecutableTruth": 5,
+      "clarifyExact": [
+        1,
+        1
+      ],
+      "rejectExact": [
+        1,
+        4
+      ],
+      "invalidAbstentions": 0,
+      "guardInfeasible": 0,
+      "modelCalls": 24,
+      "inputTokens": 9406,
+      "outputTokens": 429,
+      "logicalMs": 396137.36,
+      "generationBatchMs": 395418.12,
+      "serialLatencyMs": null,
+      "serialExact": [
+        0,
+        0
+      ],
+      "batchedLatencyMs": {
+        "n": 10,
+        "p50": 29300.93,
+        "p95": 69238.9,
+        "mean": 39613.74,
+        "max": 69238.9
+      },
+      "batchedExact": [
+        5,
+        10
+      ]
+    }
+  }
+}
