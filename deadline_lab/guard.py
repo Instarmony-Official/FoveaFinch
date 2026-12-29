@@ -84,6 +84,7 @@ class Guard:
         self.inputs = []
         self.events = []
         self.focus_owner = None
+        self.on_fresh = None
 
     def allowed_primitive(self, op, arg, ticket):
         if op == "click":
@@ -130,6 +131,8 @@ class Guard:
         fresh, done = self.task.step("none")
         if done or self.task.finished:
             return hold("terminal at fresh poll")
+        if self.on_fresh:
+            self.on_fresh(fresh)
         if not self.lease.matches(token, fresh):
             return hold("lease, utterance, or pixels changed")
         if op == "click":

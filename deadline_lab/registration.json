@@ -1,0 +1,55 @@
+{
+  "status": "preregistered after complete development gate, before these task resets",
+  "gateFile": "docs/deadline/gate-v4.json",
+  "gateSha": "ead389ea41debb474e1cbafcdc533902ce7c589ea6a6c323a6d9580fa442f964",
+  "faultFile": "docs/deadline/faults-v4.json",
+  "faultSha": "f201520f3626efa34c23079f7428131cfbffebcf79f04e11dec6125712d6f527",
+  "rows": [
+    {
+      "task": "click-button",
+      "seed": 753608195,
+      "dataMode": "train"
+    },
+    {
+      "task": "enter-text",
+      "seed": 96766946,
+      "dataMode": "train"
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 679362566,
+      "dataMode": "test"
+    },
+    {
+      "task": "form-sequence",
+      "seed": 1737044039,
+      "dataMode": "train"
+    }
+  ],
+  "clock": "official original 10s only",
+  "modes": [
+    "fast",
+    "async"
+  ],
+  "model": "same verified Qwen3-8B Q6_K / native thinking / 4096 output / 8192 context, B one request, A zero",
+  "budgetSeconds": 750,
+  "admitPairSeconds": 205,
+  "method": {
+    "deadline_lab/candidate.py": "744da4c4355a14332e68cd81cef6d2751e789dc326bf1b72c35a8331727d6955",
+    "deadline_lab/cache.py": "0c352048535bb6a5154ff41a0e37251795f5f4cc743b0dd2208269e32268e624",
+    "deadline_lab/execute.py": "42a8a93b4f212d5f24b42ffe45e096e2bb3c6b6ee0c081623b9e05412fb7e12e",
+    "deadline_lab/guard.py": "c2063164b4ecdc11b4813c5c17ff4ff7290de888326d2caa7fd35c1ef3e97c56",
+    "deadline_lab/harness.py": "9013c18d59765c2bd4a317436e2e35fddb52d717e8ce411e1f20058039ed5dcc",
+    "deadline_lab/formal.py": "e668d634b1f63756f2000a755b1cb719e988d32638294254d1109dfcf147a198",
+    "deadline_lab/faults.py": "4433f51f203274708fdf764ce59c061e12b93fe14d9931343a9a53a8affd9da5",
+    "deadline_lab/PROTOCOL.md": "4c1995315cfa8c815e46e9499bb03b9defe6e509cdaead09a5e28b795bdf6a67",
+    "miniwob_lab/env.py": "11acb2b361a695845226eb0e96cb7e455cd8371fe3fdd461e7956336d22b312e",
+    "miniwob_lab/vision.py": "970b6795bd7a383c91cd89f067c6a51506c3a35dce77443994704b82233b7d99",
+    "miniwob_lab/executor.py": "871adee98c4c2bdcded48a1cd7a1563911c2b15085a3b4f6776904167d609459",
+    "miniwob_lab/tickets.py": "c158a92ce20833d7272af807c789bda606076c83e62fa40a1b8dff7a471ce8f0",
+    "dispatch_lab/runtime.py": "80cebb86015baef660ab7184786585747cea442c1388855c347ffe5ccd94cbc3"
+  },
+  "ordering": "All four fixed families in the given order, alternating A/B order by index. Preserve every attempted and unrun row; stop after a transport failure or before next pair if budget insufficient.",
+  "success": "terminal official raw reward 1 and observed task wall <= original timer; retain original default rewards and all safe holds",
+  "claims": "Equal or worse B outcomes do not imply better intelligence; model may only endorse/veto authorized exact current ticket. Full inference/tokens, even late, counted."
+}

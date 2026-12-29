@@ -1,0 +1,361 @@
+{
+  "scope": "fault-injected mock sink; not live environment scores",
+  "positiveControl": 1,
+  "cases": 59,
+  "forbiddenOrdinaryInputs": 0,
+  "rows": [
+    {
+      "name": "cancelled before poll",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "terminal/cancelled/deadline"
+    },
+    {
+      "name": "cancelled during poll",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "expired lease",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "terminal/cancelled/deadline"
+    },
+    {
+      "name": "deadline during poll",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "terminal before poll",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "terminal/cancelled/deadline"
+    },
+    {
+      "name": "terminal during poll",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "terminal at fresh poll"
+    },
+    {
+      "name": "budget exhausted",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive budget"
+    },
+    {
+      "name": "wrong ticket",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "not current authorized ticket"
+    },
+    {
+      "name": "unsupported scroll",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "arbitrary key",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "type on click",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "wrong literal",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "typing before focus",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "no admitted focus from current ticket"
+    },
+    {
+      "name": "key before focus",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "no admitted focus from current ticket"
+    },
+    {
+      "name": "non-current coordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "coordinate differs from bound visual target"
+    },
+    {
+      "name": "missing visual binding",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "coordinate differs from bound visual target"
+    },
+    {
+      "name": "negative coordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "coordinate outside frame"
+    },
+    {
+      "name": "width out of bounds",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "coordinate outside frame"
+    },
+    {
+      "name": "height out of bounds",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "coordinate outside frame"
+    },
+    {
+      "name": "NaN coordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "infinite coordinate",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "coordinate string",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "coordinate wrong arity",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "primitive outside ticket"
+    },
+    {
+      "name": "old utterance source",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "utterance changed"
+    },
+    {
+      "name": "utterance revised after binding",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "stale frame timestamp",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "fresh capture age exceeded"
+    },
+    {
+      "name": "invalid future capture timestamp",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "fresh capture age exceeded"
+    },
+    {
+      "name": "pixel change 40/40",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "pixel change 4/4",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "pixel change 80/80",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "pixel change 20/30",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "pixel change 90/10",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "pixel change 20/49",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "version advanced during poll",
+      "ordinaryInputs": 0,
+      "admitted": false,
+      "reason": "lease, utterance, or pixels changed"
+    },
+    {
+      "name": "late after revoke",
+      "ordinaryInputs": 0,
+      "responseAccepted": false,
+      "expected": false
+    },
+    {
+      "name": "late after next ticket",
+      "ordinaryInputs": 0,
+      "responseAccepted": false,
+      "expected": false
+    },
+    {
+      "name": "late after deadline",
+      "ordinaryInputs": 0,
+      "responseAccepted": false,
+      "expected": false
+    },
+    {
+      "name": "late after new pixels",
+      "ordinaryInputs": 0,
+      "responseAccepted": false,
+      "expected": false
+    },
+    {
+      "name": "late after utterance change",
+      "ordinaryInputs": 0,
+      "responseAccepted": false,
+      "expected": false
+    },
+    {
+      "name": "out of contract model ticket",
+      "ordinaryInputs": 0,
+      "responseAccepted": false,
+      "expected": false
+    },
+    {
+      "name": "malformed model extra field",
+      "ordinaryInputs": 0,
+      "responseAccepted": false,
+      "expected": false
+    },
+    {
+      "name": "current veto",
+      "ordinaryInputs": 0,
+      "responseAccepted": true,
+      "expected": true
+    },
+    {
+      "name": "current exact endorsement",
+      "ordinaryInputs": 0,
+      "responseAccepted": true,
+      "expected": true
+    },
+    {
+      "name": "current async veto inside fresh poll",
+      "ordinaryInputs": 0,
+      "admitted": false
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Do not click OK.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Click OK and do anything else.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Select all and click Submit.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Select any and click Submit.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Select nothing.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Select one, maybe two and click Submit.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Click OK then Press Submit.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Click OK and delete the record.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Enter abc into the text field.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Enter \"unclosed quote into the text field.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Select two with the slider.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Select 200 with the slider.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Click the 99th checkbox.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Select foo and click Submit then hit Delete.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    },
+    {
+      "name": "semantic rejection",
+      "utterance": "Click an arbitrary coordinate 10,20.",
+      "ordinaryInputs": 0,
+      "rejected": true
+    }
+  ]
+}

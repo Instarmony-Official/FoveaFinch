@@ -205,6 +205,21 @@ def main():
                 "expected": wanted,
             }
         )
+    # A valid current veto arriving *inside* the fresh-poll guard must
+    # prevent the imminent ordinary input, not merely affect later tickets.
+    t, l, g = fixture()
+    token = l.token(t.screen)
+    g.on_fresh = lambda f: l.observe_async(token, f, {"hold": True})
+    assert (
+        not g.send(CLICK, t.screen, "click", [40, 40], target=[40, 40]) and not t.sink
+    )
+    rows.append(
+        {
+            "name": "current async veto inside fresh poll",
+            "ordinaryInputs": 0,
+            "admitted": False,
+        }
+    )
     rejections = [
         "Do not click OK.",
         "Click OK and do anything else.",

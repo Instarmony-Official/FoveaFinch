@@ -1,6 +1,7 @@
 """Common pixel-bound finite action resolver for both future direct/async modes."""
 
 import time
+import re
 import numpy as np
 from miniwob_lab.executor import checkbox_words, folded, inside, Executor
 from .guard import Guard, Lease
@@ -102,6 +103,9 @@ class FastExecutor:
             task.observe().utterance, proposal, task.start + task.timer_ms / 1000
         )
         self.guard = Guard(task, self.lease)
+        self.guard.on_fresh = (
+            (lambda f: after_snapshot(f, None, self.lease)) if after_snapshot else None
+        )
         self.history = []
         self.views = []
         self.after_snapshot = after_snapshot
@@ -250,13 +254,47 @@ class FastExecutor:
 
     def slider_observation(self):
         f, v = self.see()
-        c = Executor.slider(v)
-        if c is None:
-            # Dirty-region OCR can miss a tiny number. Full fallback is fresh
-            # evidence rather than accepting inferred movement as correctness.
+        # Geometry supplies the unique handle/track, independently of text.
+        candidates = [
+            q for q in v["controls"] if q["kind"] == "slider" and "handle" in q
+        ]
+        if len(candidates) != 1:
             f, v = self.see(force_full=True)
-            c = Executor.slider(v)
-        return f, v, c
+            candidates = [
+                q for q in v["controls"] if q["kind"] == "slider" and "handle" in q
+            ]
+        if len(candidates) != 1:
+            return f, v, None
+        c = candidates[0].copy()
+        x = c["box"][2]
+        y = c["center"][1]
+        # Two independent crops of the *visible adjacent numeric label* agree.
+        # No inferred range, fuzzy sign correction or target-fed recognition.
+        r1 = self.vision.recognize_crop(f, [x + 1, y - 8, x + 26, y + 9])
+        r2 = self.vision.recognize_crop(f, [x + 2, y - 6, x + 20, y + 7])
+        if (
+            r1
+            and r2
+            and r1[0] == r2[0]
+            and min(r1[1], r2[1]) >= 0.85
+            and re.fullmatch(r"-?\d{1,3}", r1[0])
+        ):
+            c["visibleValue"] = int(r1[0])
+            return f, v, c
+        # Otherwise use a full re-read but refuse a missing/low-confidence number.
+        f, v = self.see(force_full=True)
+        s = Executor.slider(v)
+        if s is None:
+            return f, v, None
+        nums = [
+            w
+            for w in v["words"]
+            if str(s["visibleValue"]) == w["text"]
+            and w["confidence"] >= 0.85
+            and s["box"][2] - 2 <= w["center"][0] <= s["box"][2] + 35
+            and abs(w["center"][1] - s["center"][1]) <= 11
+        ]
+        return f, v, s if len(nums) == 1 else None
 
     def slider(self, t):
         f, v, c = self.slider_observation()
@@ -304,6 +342,7 @@ class FastExecutor:
             ):
                 estimated = True
                 px = a["handle"][0] + (want - a["visibleValue"]) * dx / dv
+                px = float(np.clip(px, a["box"][0] + 4, a["box"][2] - 4))
                 point = [float(px), a["handle"][1]]
                 if inside(point, a["box"]) and a["box"][0] + 3 <= px <= a["box"][2] - 3:
                     if self.guard.send(t, fr, "click", point, target=point):
