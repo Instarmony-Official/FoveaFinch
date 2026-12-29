@@ -6,6 +6,12 @@
 
 **只拍这一瞬。** 先告诉摄影师拍谁；红鸟穿过光带才按快门。半途改主意，旧动作票立即作废，新指令接管。相机只在这个页面里按，不会动你的系统鼠标。
 
+[![The real two-stage local GPU run, with four successful exposures and two decisions](docs/field-desk.png)](docs/demo-short.mp4)
+
+**Watch:** [15-second, normal-speed highlights; waits explicitly cut](docs/demo-short.mp4) · [49.8-second, uncut run](docs/demo-full.mp4) · [timed action log](docs/recorded-run.json).
+
+**实录里发生了什么？** Qwen3-4B-Instruct-2507 在本机 RTX 5070 Ti Laptop 上两次接受指令，先拍红鸟，再改拍蓝鸟。4 次曝光全部命中（红 2、蓝 2）。这次测得两条高层指令往返 **15.3 秒 / 21.2 秒**；下方的 **66.7 毫秒**是已拿到动作票后、光带机会出现到快门按下的中位数，**不是模型思考速度**。这也是下一步最值得优化的地方。
+
 ## Try it
 
 - **No install:** open `index.html` in a modern browser. Press **播放双阶段演示**. This is the explicitly labeled **grammar** backend, **not model inference**. Type a new instruction or export the most recent successful exposure as a PNG card. Click the viewfinder to take a manual shot. `python bundle.py` builds a single-file offline preview.
@@ -46,6 +52,12 @@ The synthetic environment (`world.js`) owns its RNG, actor positions and scorer.
 | Fixed 500 ms | 19 / 70 | 0 | 432 | 150 / 216.7 ms |
 
 Adaptive read **74% fewer full frames** than 60 Hz at equal capture count and p50/p95 in this scenario. The 100-ms baseline reads fewer frames still and matched capture count but reacted later. This does **not** establish 74% less energy, wall time, money, model usage or accuracy on a new task. The ablation holds two target selections fixed, so it cannot measure the value of high-level intelligence.
+
+## How well did the planner understand?
+
+On the **16 disclosed development probes**, the final local 4B JSON planner produced the expected target or stop action 16/16. The cases include Chinese/English revisions, cancellation, nearest/farthest swaps, and explicit exclusions. These small synthetic tasks guided development; they are not independent general-language validation. [All prompts, scenes, model identity, token counts and observed answers](docs/semantic-probes.json).
+
+An initial letter-decoding 0.6B prototype passed only 5/16. A stronger 4B with a poorly factored single-token interface still passed just 7/16. Often it treated a desired color as the banned color. Generating the **whole JSON selector**, then rejecting invalid schemas, fixed these observed cases. Better hardware/model size alone did not fix the interface. A GPU query, screenshots and plausible-looking prose are not evidence that a target was actually selected.
 
 ## Reproduce
 
