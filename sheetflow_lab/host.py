@@ -22,8 +22,14 @@ class FlowHost(OriginalHost):
         # The fixture environment owns source events. Only trusted driver calls
         # this narrow function; neither planner nor action executor receives it.
         self.html = self.html.replace(
+            "<script>\nconst rows=",
+            '<div id="flow-status" style="position:absolute;left:30px;top:565px;width:1100px;min-height:66px;padding:12px 16px;background:#e2ebf7;border:1px solid #aabed2;color:#183b55;font-size:18px;font-weight:bold;white-space:pre-wrap">Lab 012 | actual local spreadsheet</div><script>\nconst rows=',
+            1,
+        )
+        self.html = self.html.replace(
             "</script></body></html>",
-            """window.__trustedFixtureUpdate = (updates) => {
+            """window.__trustedFixtureStatus = (message) => { document.getElementById("flow-status").textContent=message; };
+        window.__trustedFixtureUpdate = (updates) => {
             for (const u of updates) fixtureEditor.setValueFromCoords(u.x, u.y, u.value, true);
         };
         </script></body></html>""",
@@ -31,8 +37,9 @@ class FlowHost(OriginalHost):
 
 
 class FlowSheet(OriginalSheet):
-    def __init__(self, rows, where, wall=240):
+    def __init__(self, rows, where, wall=240, record=False):
         super().__init__(rows, where, wall)
+        self.record = record
         self.fixture_trace = []
 
     def __enter__(self):
@@ -54,7 +61,16 @@ class FlowSheet(OriginalSheet):
                     "--no-first-run",
                 ],
             )
+            record_options = (
+                {
+                    "record_video_dir": str(self.where / "realtime"),
+                    "record_video_size": {"width": VIEW[0], "height": VIEW[1]},
+                }
+                if self.record
+                else {}
+            )
             self.ctx = self.browser.new_context(
+                **record_options,
                 viewport={"width": VIEW[0], "height": VIEW[1]},
                 device_scale_factor=1,
                 locale="en-US",
@@ -102,6 +118,12 @@ class FlowSheet(OriginalSheet):
                 "atMs": 1000 * (t - self.started),
                 "durationMs": 1000 * (time.perf_counter() - t),
             }
+        )
+
+    def trusted_status(self, message):
+        # Display-only instrumentation outside the spreadsheet, never used by policy.
+        self.page.evaluate(
+            "(message)=>window.__trustedFixtureStatus(message)", message[:280]
         )
 
     def trusted_fixture_source_event(self, updates):

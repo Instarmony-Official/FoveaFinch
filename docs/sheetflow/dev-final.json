@@ -1,0 +1,5614 @@
+{
+  "scriptedDevOnly": true,
+  "studyWallMs": 62419.26900000544,
+  "rows": [
+    {
+      "id": "dev-simple1",
+      "stratum": "simple",
+      "mode": "direct",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2175.2227999968454,
+      "actualTaskWallMs": 2750.312499993015,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "Please total the Units for orders in West and put that number in H2."
+        }
+      ],
+      "finalGoals": {
+        "H2": "Please total the Units for orders in West and put that number in H2."
+      },
+      "finalVersions": {
+        "H2": 1
+      },
+      "finalContracts": {
+        "H2": {
+          "version": 1,
+          "output": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "West"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        }
+      },
+      "decision": null,
+      "requests": [
+        {
+          "requestId": 1,
+          "mode": "direct",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Beta",
+                3,
+                24,
+                "Paid",
+                "West",
+                "Shop"
+              ],
+              [
+                "A02",
+                "Gamma",
+                8,
+                13,
+                "Open",
+                "East",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                2,
+                9,
+                "Void",
+                "North",
+                "Shop"
+              ],
+              [
+                "A04",
+                "Beta",
+                9,
+                32,
+                "Paid",
+                "North",
+                "Web"
+              ],
+              [
+                "A05",
+                "Gamma",
+                1,
+                17,
+                "Open",
+                "West",
+                "Shop"
+              ],
+              [
+                "A06",
+                "Alpha",
+                6,
+                7,
+                "Open",
+                "East",
+                "Shop"
+              ],
+              [
+                "A07",
+                "Beta",
+                4,
+                22,
+                "Void",
+                "East",
+                "Web"
+              ],
+              [
+                "A08",
+                "Gamma",
+                5,
+                11,
+                "Paid",
+                "North",
+                "Web"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "Please total the Units for orders in West and put that number in H2.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H2"
+            ],
+            "alreadyVerifiedCurrentContracts": []
+          },
+          "pendingCells": [
+            "H2"
+          ],
+          "versions": {
+            "H2": 1
+          },
+          "sourceShaAtRequest": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+          "admittedMs": 100.63719999743626,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"sum\",\"values\":[\"Units\"],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"West\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.2156000002287,
+            "scriptedReference": true
+          },
+          "sentMs": 101.00929999316577,
+          "receivedMs": 1901.2514999922132,
+          "processingMs": 1908.645899995463,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H2",
+                "metric": "sum",
+                "values": [
+                  "Units"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "West"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H2"
+          ],
+          "staleCells": []
+        }
+      ],
+      "events": [],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {},
+      "stopReason": null,
+      "actualInputModelOverlap": [],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [],
+      "actualValues": {
+        "H2": 4
+      },
+      "initialSourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+      "finalSourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Beta",
+          3,
+          24,
+          "Paid",
+          "West",
+          "Shop"
+        ],
+        [
+          "A02",
+          "Gamma",
+          8,
+          13,
+          "Open",
+          "East",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          2,
+          9,
+          "Void",
+          "North",
+          "Shop"
+        ],
+        [
+          "A04",
+          "Beta",
+          9,
+          32,
+          "Paid",
+          "North",
+          "Web"
+        ],
+        [
+          "A05",
+          "Gamma",
+          1,
+          17,
+          "Open",
+          "West",
+          "Shop"
+        ],
+        [
+          "A06",
+          "Alpha",
+          6,
+          7,
+          "Open",
+          "East",
+          "Shop"
+        ],
+        [
+          "A07",
+          "Beta",
+          4,
+          22,
+          "Void",
+          "East",
+          "Web"
+        ],
+        [
+          "A08",
+          "Gamma",
+          5,
+          11,
+          "Paid",
+          "North",
+          "Web"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 2.816100008203648,
+      "observedSourceChanges": [],
+      "ownedCurrent": {
+        "H2": {
+          "version": 1,
+          "formula": "=SUM(C2,C6)",
+          "value": 4
+        }
+      },
+      "history": [
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "West"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 1947.1630999905756,
+          "inputStart": 0,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=SUM(C2,C6)",
+            "expected": 4,
+            "matchedRowNumbers": [
+              2,
+              6
+            ]
+          },
+          "actual": 4,
+          "doneAtMs": 2640.3334999922663,
+          "firstInputMs": 2019.1877000033855,
+          "inputCount": 3
+        }
+      ],
+      "actualUiTrace": [
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 2019.1877000033855,
+          "durationMs": 94.74570000020321
+        },
+        {
+          "type": "formula",
+          "text": "=SUM(C2,C6)",
+          "atMs": 2157.109899999341,
+          "durationMs": 95.67640000022948
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2284.7469999978784,
+          "durationMs": 92.50470000552014
+        }
+      ],
+      "executorErrors": [],
+      "firstUiInputMs": 2019.1877000033855,
+      "success": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        }
+      ],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 4
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-simple1",
+      "stratum": "simple",
+      "mode": "global",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2058.5655000031693,
+      "actualTaskWallMs": 2578.7630999984685,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "Please total the Units for orders in West and put that number in H2."
+        }
+      ],
+      "finalGoals": {
+        "H2": "Please total the Units for orders in West and put that number in H2."
+      },
+      "finalVersions": {
+        "H2": 1
+      },
+      "finalContracts": {
+        "H2": {
+          "version": 1,
+          "output": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "West"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        }
+      },
+      "decision": null,
+      "requests": [
+        {
+          "requestId": 1,
+          "mode": "global",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Beta",
+                3,
+                24,
+                "Paid",
+                "West",
+                "Shop"
+              ],
+              [
+                "A02",
+                "Gamma",
+                8,
+                13,
+                "Open",
+                "East",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                2,
+                9,
+                "Void",
+                "North",
+                "Shop"
+              ],
+              [
+                "A04",
+                "Beta",
+                9,
+                32,
+                "Paid",
+                "North",
+                "Web"
+              ],
+              [
+                "A05",
+                "Gamma",
+                1,
+                17,
+                "Open",
+                "West",
+                "Shop"
+              ],
+              [
+                "A06",
+                "Alpha",
+                6,
+                7,
+                "Open",
+                "East",
+                "Shop"
+              ],
+              [
+                "A07",
+                "Beta",
+                4,
+                22,
+                "Void",
+                "East",
+                "Web"
+              ],
+              [
+                "A08",
+                "Gamma",
+                5,
+                11,
+                "Paid",
+                "North",
+                "Web"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "Please total the Units for orders in West and put that number in H2.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H2"
+            ],
+            "alreadyVerifiedCurrentContracts": []
+          },
+          "pendingCells": [
+            "H2"
+          ],
+          "versions": {
+            "H2": 1
+          },
+          "sourceShaAtRequest": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+          "admittedMs": 102.4016000010306,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"sum\",\"values\":[\"Units\"],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"West\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.5323999968823,
+            "scriptedReference": true
+          },
+          "sentMs": 102.83679999702144,
+          "receivedMs": 1903.39330000279,
+          "processingMs": 1927.9640000022482,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H2",
+                "metric": "sum",
+                "values": [
+                  "Units"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "West"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H2"
+          ],
+          "staleCells": []
+        }
+      ],
+      "events": [],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {},
+      "stopReason": null,
+      "actualInputModelOverlap": [],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [],
+      "actualValues": {
+        "H2": 4
+      },
+      "initialSourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+      "finalSourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Beta",
+          3,
+          24,
+          "Paid",
+          "West",
+          "Shop"
+        ],
+        [
+          "A02",
+          "Gamma",
+          8,
+          13,
+          "Open",
+          "East",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          2,
+          9,
+          "Void",
+          "North",
+          "Shop"
+        ],
+        [
+          "A04",
+          "Beta",
+          9,
+          32,
+          "Paid",
+          "North",
+          "Web"
+        ],
+        [
+          "A05",
+          "Gamma",
+          1,
+          17,
+          "Open",
+          "West",
+          "Shop"
+        ],
+        [
+          "A06",
+          "Alpha",
+          6,
+          7,
+          "Open",
+          "East",
+          "Shop"
+        ],
+        [
+          "A07",
+          "Beta",
+          4,
+          22,
+          "Void",
+          "East",
+          "Web"
+        ],
+        [
+          "A08",
+          "Gamma",
+          5,
+          11,
+          "Paid",
+          "North",
+          "Web"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 5.547699998714961,
+      "observedSourceChanges": [],
+      "ownedCurrent": {
+        "H2": {
+          "version": 1,
+          "formula": "=SUM(C2,C6)",
+          "value": 4
+        }
+      },
+      "history": [
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "West"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 1977.6088999933563,
+          "inputStart": 0,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=SUM(C2,C6)",
+            "expected": 4,
+            "matchedRowNumbers": [
+              2,
+              6
+            ]
+          },
+          "actual": 4,
+          "doneAtMs": 2477.868899994064,
+          "firstInputMs": 2043.8201999932062,
+          "inputCount": 3
+        }
+      ],
+      "actualUiTrace": [
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 2043.8201999932062,
+          "durationMs": 80.20560001023114
+        },
+        {
+          "type": "formula",
+          "text": "=SUM(C2,C6)",
+          "atMs": 2181.08399999619,
+          "durationMs": 97.9178999987198
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2320.4907000035746,
+          "durationMs": 98.44719999819063
+        }
+      ],
+      "executorErrors": [],
+      "firstUiInputMs": 2043.8201999932062,
+      "success": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        }
+      ],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 4
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-simple1",
+      "stratum": "simple",
+      "mode": "fast",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2010.2599000092596,
+      "actualTaskWallMs": 129.54060001356993,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "Please total the Units for orders in West and put that number in H2."
+        }
+      ],
+      "finalGoals": {
+        "H2": "Please total the Units for orders in West and put that number in H2."
+      },
+      "finalVersions": {
+        "H2": 1
+      },
+      "finalContracts": {},
+      "decision": null,
+      "requests": [],
+      "events": [],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {
+        "H2": 1
+      },
+      "stopReason": null,
+      "actualInputModelOverlap": [],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [],
+      "actualValues": {},
+      "initialSourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+      "finalSourceSha": "17430c2b58d997f58b7fe85f9afc2a01c9945a156d1549b69df1a109be3a7ff2",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Beta",
+          3,
+          24,
+          "Paid",
+          "West",
+          "Shop"
+        ],
+        [
+          "A02",
+          "Gamma",
+          8,
+          13,
+          "Open",
+          "East",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          2,
+          9,
+          "Void",
+          "North",
+          "Shop"
+        ],
+        [
+          "A04",
+          "Beta",
+          9,
+          32,
+          "Paid",
+          "North",
+          "Web"
+        ],
+        [
+          "A05",
+          "Gamma",
+          1,
+          17,
+          "Open",
+          "West",
+          "Shop"
+        ],
+        [
+          "A06",
+          "Alpha",
+          6,
+          7,
+          "Open",
+          "East",
+          "Shop"
+        ],
+        [
+          "A07",
+          "Beta",
+          4,
+          22,
+          "Void",
+          "East",
+          "Web"
+        ],
+        [
+          "A08",
+          "Gamma",
+          5,
+          11,
+          "Paid",
+          "North",
+          "Web"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 3.0017000099178404,
+      "observedSourceChanges": [],
+      "ownedCurrent": {},
+      "history": [],
+      "actualUiTrace": [],
+      "executorErrors": [],
+      "firstUiInputMs": null,
+      "success": false,
+      "semanticExact": false,
+      "valueMatch": false,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 4
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-complex1",
+      "stratum": "complex",
+      "mode": "direct",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2012.7577999955975,
+      "actualTaskWallMs": 7419.664800007013,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "For our North review, count open orders that came through Web. Put the count in H2."
+        },
+        {
+          "cell": "H3",
+          "text": "In H3, give the total value of non-Void North orders (Units times Price per order)."
+        },
+        {
+          "cell": "H4",
+          "text": "In H4, report the lowest Price on a Paid order in North."
+        }
+      ],
+      "finalGoals": {
+        "H2": "For our North review, count open orders that came through Web. Put the count in H2.",
+        "H3": "In H3, give the total value of non-Void North orders (Units times Price per order).",
+        "H4": "In H4, report the lowest Price on a Paid order in North."
+      },
+      "finalVersions": {
+        "H2": 1,
+        "H3": 1,
+        "H4": 1
+      },
+      "finalContracts": {
+        "H2": {
+          "version": 1,
+          "output": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        },
+        "H3": {
+          "version": 1,
+          "output": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          "requestId": 2
+        },
+        "H4": {
+          "version": 1,
+          "output": {
+            "cell": "H4",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          },
+          "requestId": 3
+        }
+      },
+      "decision": null,
+      "requests": [
+        {
+          "requestId": 1,
+          "mode": "direct",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Gamma",
+                4,
+                15,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A02",
+                "Beta",
+                9,
+                8,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                3,
+                26,
+                "Void",
+                "West",
+                "Shop"
+              ],
+              [
+                "A04",
+                "Gamma",
+                6,
+                21,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                5,
+                10,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A06",
+                "Alpha",
+                8,
+                17,
+                "Paid",
+                "East",
+                "Shop"
+              ],
+              [
+                "A07",
+                "Gamma",
+                2,
+                33,
+                "Void",
+                "East",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                1,
+                19,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "For our North review, count open orders that came through Web. Put the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "In H3, give the total value of non-Void North orders (Units times Price per order).",
+                "version": 1
+              },
+              {
+                "cell": "H4",
+                "text": "In H4, report the lowest Price on a Paid order in North.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H2",
+              "H3",
+              "H4"
+            ],
+            "alreadyVerifiedCurrentContracts": []
+          },
+          "pendingCells": [
+            "H2",
+            "H3",
+            "H4"
+          ],
+          "versions": {
+            "H2": 1,
+            "H3": 1,
+            "H4": 1
+          },
+          "sourceShaAtRequest": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "admittedMs": 108.66800000076182,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"count\",\"values\":[],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Open\"},{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Web\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.330700003542,
+            "scriptedReference": true
+          },
+          "sentMs": 109.05860000639223,
+          "receivedMs": 1909.424500001478,
+          "processingMs": 2015.6886000040686,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H2",
+                "metric": "count",
+                "values": [],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "North"
+                    },
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Open"
+                    },
+                    {
+                      "field": "Channel",
+                      "op": "eq",
+                      "value": "Web"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H2"
+          ],
+          "staleCells": []
+        },
+        {
+          "requestId": 2,
+          "mode": "direct",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Gamma",
+                4,
+                15,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A02",
+                "Beta",
+                9,
+                8,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                3,
+                26,
+                "Void",
+                "West",
+                "Shop"
+              ],
+              [
+                "A04",
+                "Gamma",
+                6,
+                21,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                5,
+                10,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A06",
+                "Alpha",
+                8,
+                17,
+                "Paid",
+                "East",
+                "Shop"
+              ],
+              [
+                "A07",
+                "Gamma",
+                2,
+                33,
+                "Void",
+                "East",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                1,
+                19,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "For our North review, count open orders that came through Web. Put the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "In H3, give the total value of non-Void North orders (Units times Price per order).",
+                "version": 1
+              },
+              {
+                "cell": "H4",
+                "text": "In H4, report the lowest Price on a Paid order in North.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H3",
+              "H4"
+            ],
+            "alreadyVerifiedCurrentContracts": [
+              {
+                "cell": "H2",
+                "version": 1,
+                "contract": {
+                  "cell": "H2",
+                  "metric": "count",
+                  "values": [],
+                  "where": [
+                    [
+                      {
+                        "field": "Region",
+                        "op": "eq",
+                        "value": "North"
+                      },
+                      {
+                        "field": "Status",
+                        "op": "eq",
+                        "value": "Open"
+                      },
+                      {
+                        "field": "Channel",
+                        "op": "eq",
+                        "value": "Web"
+                      }
+                    ]
+                  ]
+                },
+                "lastVisibleValue": 2
+              }
+            ]
+          },
+          "pendingCells": [
+            "H3",
+            "H4"
+          ],
+          "versions": {
+            "H3": 1,
+            "H4": 1
+          },
+          "sourceShaAtRequest": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "admittedMs": 2585.7281000062358,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H3\",\"metric\":\"sum\",\"values\":[\"Units\",\"Price\"],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"ne\",\"value\":\"Void\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.336199987214,
+            "scriptedReference": true
+          },
+          "sentMs": 2586.170900001889,
+          "receivedMs": 4386.563200008823,
+          "processingMs": 4406.908000004478,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H3",
+                "metric": "sum",
+                "values": [
+                  "Units",
+                  "Price"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "North"
+                    },
+                    {
+                      "field": "Status",
+                      "op": "ne",
+                      "value": "Void"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H3"
+          ],
+          "staleCells": []
+        },
+        {
+          "requestId": 3,
+          "mode": "direct",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Gamma",
+                4,
+                15,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A02",
+                "Beta",
+                9,
+                8,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                3,
+                26,
+                "Void",
+                "West",
+                "Shop"
+              ],
+              [
+                "A04",
+                "Gamma",
+                6,
+                21,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                5,
+                10,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A06",
+                "Alpha",
+                8,
+                17,
+                "Paid",
+                "East",
+                "Shop"
+              ],
+              [
+                "A07",
+                "Gamma",
+                2,
+                33,
+                "Void",
+                "East",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                1,
+                19,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "For our North review, count open orders that came through Web. Put the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "In H3, give the total value of non-Void North orders (Units times Price per order).",
+                "version": 1
+              },
+              {
+                "cell": "H4",
+                "text": "In H4, report the lowest Price on a Paid order in North.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H4"
+            ],
+            "alreadyVerifiedCurrentContracts": [
+              {
+                "cell": "H2",
+                "version": 1,
+                "contract": {
+                  "cell": "H2",
+                  "metric": "count",
+                  "values": [],
+                  "where": [
+                    [
+                      {
+                        "field": "Region",
+                        "op": "eq",
+                        "value": "North"
+                      },
+                      {
+                        "field": "Status",
+                        "op": "eq",
+                        "value": "Open"
+                      },
+                      {
+                        "field": "Channel",
+                        "op": "eq",
+                        "value": "Web"
+                      }
+                    ]
+                  ]
+                },
+                "lastVisibleValue": 2
+              },
+              {
+                "cell": "H3",
+                "version": 1,
+                "contract": {
+                  "cell": "H3",
+                  "metric": "sum",
+                  "values": [
+                    "Units",
+                    "Price"
+                  ],
+                  "where": [
+                    [
+                      {
+                        "field": "Region",
+                        "op": "eq",
+                        "value": "North"
+                      },
+                      {
+                        "field": "Status",
+                        "op": "ne",
+                        "value": "Void"
+                      }
+                    ]
+                  ]
+                },
+                "lastVisibleValue": 236
+              }
+            ]
+          },
+          "pendingCells": [
+            "H4"
+          ],
+          "versions": {
+            "H4": 1
+          },
+          "sourceShaAtRequest": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "admittedMs": 4978.893200008315,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H4\",\"metric\":\"min\",\"values\":[\"Price\"],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Paid\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1809.4357999943895,
+            "scriptedReference": true
+          },
+          "sentMs": 4979.243000008864,
+          "receivedMs": 6788.741700001992,
+          "processingMs": 6800.2127000072505,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H4",
+                "metric": "min",
+                "values": [
+                  "Price"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "North"
+                    },
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Paid"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H4"
+          ],
+          "staleCells": []
+        }
+      ],
+      "events": [],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {},
+      "stopReason": null,
+      "actualInputModelOverlap": [],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [],
+      "actualValues": {
+        "H2": 2,
+        "H3": 236,
+        "H4": 21
+      },
+      "initialSourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+      "finalSourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Gamma",
+          4,
+          15,
+          "Open",
+          "North",
+          "Web"
+        ],
+        [
+          "A02",
+          "Beta",
+          9,
+          8,
+          "Paid",
+          "East",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          3,
+          26,
+          "Void",
+          "West",
+          "Shop"
+        ],
+        [
+          "A04",
+          "Gamma",
+          6,
+          21,
+          "Paid",
+          "North",
+          "Shop"
+        ],
+        [
+          "A05",
+          "Beta",
+          5,
+          10,
+          "Open",
+          "North",
+          "Web"
+        ],
+        [
+          "A06",
+          "Alpha",
+          8,
+          17,
+          "Paid",
+          "East",
+          "Shop"
+        ],
+        [
+          "A07",
+          "Gamma",
+          2,
+          33,
+          "Void",
+          "East",
+          "Web"
+        ],
+        [
+          "A08",
+          "Beta",
+          1,
+          19,
+          "Paid",
+          "West",
+          "Shop"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 4.743199999211356,
+      "observedSourceChanges": [],
+      "ownedCurrent": {
+        "H2": {
+          "version": 1,
+          "formula": "=COUNT(C2,C6)",
+          "value": 2
+        },
+        "H3": {
+          "version": 1,
+          "formula": "=SUM(C2*D2,C5*D5,C6*D6)",
+          "value": 236
+        },
+        "H4": {
+          "version": 1,
+          "formula": "=MIN(D5)",
+          "value": 21
+        }
+      },
+      "history": [
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 2054.1629000072135,
+          "inputStart": 0,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=COUNT(C2,C6)",
+            "expected": 2,
+            "matchedRowNumbers": [
+              2,
+              6
+            ]
+          },
+          "actual": 2,
+          "doneAtMs": 2551.474699997925,
+          "firstInputMs": 2121.1326000047848,
+          "inputCount": 3
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          "cell": "H3",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 4440.749800007325,
+          "inputStart": 3,
+          "ok": true,
+          "ticket": {
+            "cell": "H3",
+            "formula": "=SUM(C2*D2,C5*D5,C6*D6)",
+            "expected": 236,
+            "matchedRowNumbers": [
+              2,
+              5,
+              6
+            ]
+          },
+          "actual": 236,
+          "doneAtMs": 4944.056300009834,
+          "firstInputMs": 4504.322300010244,
+          "inputCount": 3
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H4",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          },
+          "cell": "H4",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 6837.317400000757,
+          "inputStart": 6,
+          "ok": true,
+          "ticket": {
+            "cell": "H4",
+            "formula": "=MIN(D5)",
+            "expected": 21,
+            "matchedRowNumbers": [
+              5
+            ]
+          },
+          "actual": 21,
+          "doneAtMs": 7303.384200000437,
+          "firstInputMs": 6900.334300007671,
+          "inputCount": 3
+        }
+      ],
+      "actualUiTrace": [
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 2121.1326000047848,
+          "durationMs": 93.72459999576677
+        },
+        {
+          "type": "formula",
+          "text": "=COUNT(C2,C6)",
+          "atMs": 2260.2244000008795,
+          "durationMs": 108.7310000002617
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2405.3362000122434,
+          "durationMs": 90.61689999361988
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 4504.322300010244,
+          "durationMs": 90.67679999861866
+        },
+        {
+          "type": "formula",
+          "text": "=SUM(C2*D2,C5*D5,C6*D6)",
+          "atMs": 4645.538099997793,
+          "durationMs": 105.70080000616144
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 4788.332100011758,
+          "durationMs": 100.81309999804944
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            273
+          ],
+          "atMs": 6900.334300007671,
+          "durationMs": 79.23719999962486
+        },
+        {
+          "type": "formula",
+          "text": "=MIN(D5)",
+          "atMs": 7025.531200008118,
+          "durationMs": 93.41909999784548
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 7149.0778000006685,
+          "durationMs": 93.41800000402145
+        }
+      ],
+      "executorErrors": [],
+      "firstUiInputMs": 2121.1326000047848,
+      "success": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H3",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H4",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        }
+      ],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 2,
+        "H3": 236,
+        "H4": 21
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-complex1",
+      "stratum": "complex",
+      "mode": "global",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2020.8994999993593,
+      "actualTaskWallMs": 3582.124100008514,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "For our North review, count open orders that came through Web. Put the count in H2."
+        },
+        {
+          "cell": "H3",
+          "text": "In H3, give the total value of non-Void North orders (Units times Price per order)."
+        },
+        {
+          "cell": "H4",
+          "text": "In H4, report the lowest Price on a Paid order in North."
+        }
+      ],
+      "finalGoals": {
+        "H2": "For our North review, count open orders that came through Web. Put the count in H2.",
+        "H3": "In H3, give the total value of non-Void North orders (Units times Price per order).",
+        "H4": "In H4, report the lowest Price on a Paid order in North."
+      },
+      "finalVersions": {
+        "H2": 1,
+        "H3": 1,
+        "H4": 1
+      },
+      "finalContracts": {
+        "H2": {
+          "version": 1,
+          "output": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        },
+        "H3": {
+          "version": 1,
+          "output": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        },
+        "H4": {
+          "version": 1,
+          "output": {
+            "cell": "H4",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        }
+      },
+      "decision": null,
+      "requests": [
+        {
+          "requestId": 1,
+          "mode": "global",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Gamma",
+                4,
+                15,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A02",
+                "Beta",
+                9,
+                8,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                3,
+                26,
+                "Void",
+                "West",
+                "Shop"
+              ],
+              [
+                "A04",
+                "Gamma",
+                6,
+                21,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                5,
+                10,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A06",
+                "Alpha",
+                8,
+                17,
+                "Paid",
+                "East",
+                "Shop"
+              ],
+              [
+                "A07",
+                "Gamma",
+                2,
+                33,
+                "Void",
+                "East",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                1,
+                19,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "For our North review, count open orders that came through Web. Put the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "In H3, give the total value of non-Void North orders (Units times Price per order).",
+                "version": 1
+              },
+              {
+                "cell": "H4",
+                "text": "In H4, report the lowest Price on a Paid order in North.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H2",
+              "H3",
+              "H4"
+            ],
+            "alreadyVerifiedCurrentContracts": []
+          },
+          "pendingCells": [
+            "H2",
+            "H3",
+            "H4"
+          ],
+          "versions": {
+            "H2": 1,
+            "H3": 1,
+            "H4": 1
+          },
+          "sourceShaAtRequest": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "admittedMs": 90.50489999935962,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"count\",\"values\":[],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Open\"},{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Web\"}]]},{\"cell\":\"H3\",\"metric\":\"sum\",\"values\":[\"Units\",\"Price\"],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"ne\",\"value\":\"Void\"}]]},{\"cell\":\"H4\",\"metric\":\"min\",\"values\":[\"Price\"],\"where\":[[{\"field\":\"Region\",\"op\":\"eq\",\"value\":\"North\"},{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Paid\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.5101999879116,
+            "scriptedReference": true
+          },
+          "sentMs": 90.81870000227354,
+          "receivedMs": 1891.3591000018641,
+          "processingMs": 1918.7661000032676,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H2",
+                "metric": "count",
+                "values": [],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "North"
+                    },
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Open"
+                    },
+                    {
+                      "field": "Channel",
+                      "op": "eq",
+                      "value": "Web"
+                    }
+                  ]
+                ]
+              },
+              {
+                "cell": "H3",
+                "metric": "sum",
+                "values": [
+                  "Units",
+                  "Price"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "North"
+                    },
+                    {
+                      "field": "Status",
+                      "op": "ne",
+                      "value": "Void"
+                    }
+                  ]
+                ]
+              },
+              {
+                "cell": "H4",
+                "metric": "min",
+                "values": [
+                  "Price"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Region",
+                      "op": "eq",
+                      "value": "North"
+                    },
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Paid"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H2",
+            "H3",
+            "H4"
+          ],
+          "staleCells": []
+        }
+      ],
+      "events": [],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {},
+      "stopReason": null,
+      "actualInputModelOverlap": [],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [],
+      "actualValues": {
+        "H2": 2,
+        "H3": 236,
+        "H4": 21
+      },
+      "initialSourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+      "finalSourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Gamma",
+          4,
+          15,
+          "Open",
+          "North",
+          "Web"
+        ],
+        [
+          "A02",
+          "Beta",
+          9,
+          8,
+          "Paid",
+          "East",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          3,
+          26,
+          "Void",
+          "West",
+          "Shop"
+        ],
+        [
+          "A04",
+          "Gamma",
+          6,
+          21,
+          "Paid",
+          "North",
+          "Shop"
+        ],
+        [
+          "A05",
+          "Beta",
+          5,
+          10,
+          "Open",
+          "North",
+          "Web"
+        ],
+        [
+          "A06",
+          "Alpha",
+          8,
+          17,
+          "Paid",
+          "East",
+          "Shop"
+        ],
+        [
+          "A07",
+          "Gamma",
+          2,
+          33,
+          "Void",
+          "East",
+          "Web"
+        ],
+        [
+          "A08",
+          "Beta",
+          1,
+          19,
+          "Paid",
+          "West",
+          "Shop"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 3.4463000047253445,
+      "observedSourceChanges": [],
+      "ownedCurrent": {
+        "H2": {
+          "version": 1,
+          "formula": "=COUNT(C2,C6)",
+          "value": 2
+        },
+        "H3": {
+          "version": 1,
+          "formula": "=SUM(C2*D2,C5*D5,C6*D6)",
+          "value": 236
+        },
+        "H4": {
+          "version": 1,
+          "formula": "=MIN(D5)",
+          "value": 21
+        }
+      },
+      "history": [
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 1956.862100007129,
+          "inputStart": 0,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=COUNT(C2,C6)",
+            "expected": 2,
+            "matchedRowNumbers": [
+              2,
+              6
+            ]
+          },
+          "actual": 2,
+          "doneAtMs": 2445.25540000177,
+          "firstInputMs": 2016.5564000053564,
+          "inputCount": 3
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          "cell": "H3",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 2476.2702000007266,
+          "inputStart": 3,
+          "ok": true,
+          "ticket": {
+            "cell": "H3",
+            "formula": "=SUM(C2*D2,C5*D5,C6*D6)",
+            "expected": 236,
+            "matchedRowNumbers": [
+              2,
+              5,
+              6
+            ]
+          },
+          "actual": 236,
+          "doneAtMs": 2948.57820001198,
+          "firstInputMs": 2534.2230000096606,
+          "inputCount": 3
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H4",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          },
+          "cell": "H4",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 2996.79110001307,
+          "inputStart": 6,
+          "ok": true,
+          "ticket": {
+            "cell": "H4",
+            "formula": "=MIN(D5)",
+            "expected": 21,
+            "matchedRowNumbers": [
+              5
+            ]
+          },
+          "actual": 21,
+          "doneAtMs": 3469.095600012224,
+          "firstInputMs": 3059.9751000117976,
+          "inputCount": 3
+        }
+      ],
+      "actualUiTrace": [
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 2016.5564000053564,
+          "durationMs": 89.75650000502355
+        },
+        {
+          "type": "formula",
+          "text": "=COUNT(C2,C6)",
+          "atMs": 2145.6529999995837,
+          "durationMs": 99.5833000051789
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2276.7587000125786,
+          "durationMs": 91.70629999425728
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 2534.2230000096606,
+          "durationMs": 82.87329999438953
+        },
+        {
+          "type": "formula",
+          "text": "=SUM(C2*D2,C5*D5,C6*D6)",
+          "atMs": 2658.0579000001308,
+          "durationMs": 114.80030001257546
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2806.7257000075188,
+          "durationMs": 88.04780000355095
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            273
+          ],
+          "atMs": 3059.9751000117976,
+          "durationMs": 87.2042999981204
+        },
+        {
+          "type": "formula",
+          "text": "=MIN(D5)",
+          "atMs": 3191.7423000122653,
+          "durationMs": 95.47649999149144
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 3323.775900003966,
+          "durationMs": 87.85130000615027
+        }
+      ],
+      "executorErrors": [],
+      "firstUiInputMs": 2016.5564000053564,
+      "success": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H3",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H4",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        }
+      ],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 2,
+        "H3": 236,
+        "H4": 21
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-complex1",
+      "stratum": "complex",
+      "mode": "fast",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2023.1160999974236,
+      "actualTaskWallMs": 142.61680000345223,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "For our North review, count open orders that came through Web. Put the count in H2."
+        },
+        {
+          "cell": "H3",
+          "text": "In H3, give the total value of non-Void North orders (Units times Price per order)."
+        },
+        {
+          "cell": "H4",
+          "text": "In H4, report the lowest Price on a Paid order in North."
+        }
+      ],
+      "finalGoals": {
+        "H2": "For our North review, count open orders that came through Web. Put the count in H2.",
+        "H3": "In H3, give the total value of non-Void North orders (Units times Price per order).",
+        "H4": "In H4, report the lowest Price on a Paid order in North."
+      },
+      "finalVersions": {
+        "H2": 1,
+        "H3": 1,
+        "H4": 1
+      },
+      "finalContracts": {},
+      "decision": null,
+      "requests": [],
+      "events": [],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {
+        "H2": 1,
+        "H3": 1,
+        "H4": 1
+      },
+      "stopReason": null,
+      "actualInputModelOverlap": [],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [],
+      "actualValues": {},
+      "initialSourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+      "finalSourceSha": "951275a29341dd51ad6ee255ee553086593707cca3031b9ebfc4267336b8d8c9",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Gamma",
+          4,
+          15,
+          "Open",
+          "North",
+          "Web"
+        ],
+        [
+          "A02",
+          "Beta",
+          9,
+          8,
+          "Paid",
+          "East",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          3,
+          26,
+          "Void",
+          "West",
+          "Shop"
+        ],
+        [
+          "A04",
+          "Gamma",
+          6,
+          21,
+          "Paid",
+          "North",
+          "Shop"
+        ],
+        [
+          "A05",
+          "Beta",
+          5,
+          10,
+          "Open",
+          "North",
+          "Web"
+        ],
+        [
+          "A06",
+          "Alpha",
+          8,
+          17,
+          "Paid",
+          "East",
+          "Shop"
+        ],
+        [
+          "A07",
+          "Gamma",
+          2,
+          33,
+          "Void",
+          "East",
+          "Web"
+        ],
+        [
+          "A08",
+          "Beta",
+          1,
+          19,
+          "Paid",
+          "West",
+          "Shop"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 3.5887999983970076,
+      "observedSourceChanges": [],
+      "ownedCurrent": {},
+      "history": [],
+      "actualUiTrace": [],
+      "executorErrors": [],
+      "firstUiInputMs": null,
+      "success": false,
+      "semanticExact": false,
+      "valueMatch": false,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 2,
+        "H3": 236,
+        "H4": 21
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-dynamic1",
+      "stratum": "dynamic",
+      "mode": "direct",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2042.2365999984322,
+      "actualTaskWallMs": 8603.681799999322,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "How many Paid orders came through Web? Place the count in H2."
+        },
+        {
+          "cell": "H3",
+          "text": "Put the maximum Units from Open orders in H3."
+        }
+      ],
+      "finalGoals": {
+        "H2": "How many Paid orders came through Web? Place the count in H2.",
+        "H3": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is."
+      },
+      "finalVersions": {
+        "H2": 1,
+        "H3": 2
+      },
+      "finalContracts": {
+        "H2": {
+          "version": 1,
+          "output": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        },
+        "H3": {
+          "version": 2,
+          "output": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          },
+          "requestId": 3
+        }
+      },
+      "decision": null,
+      "requests": [
+        {
+          "requestId": 1,
+          "mode": "direct",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Beta",
+                9,
+                32,
+                "Open",
+                "East",
+                "Shop"
+              ],
+              [
+                "A02",
+                "Gamma",
+                2,
+                12,
+                "Paid",
+                "West",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                7,
+                11,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A04",
+                "Gamma",
+                4,
+                22,
+                "Void",
+                "East",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                6,
+                8,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A06",
+                "Alpha",
+                1,
+                29,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A07",
+                "Gamma",
+                5,
+                13,
+                "Open",
+                "West",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                3,
+                16,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "How many Paid orders came through Web? Place the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "Put the maximum Units from Open orders in H3.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H2",
+              "H3"
+            ],
+            "alreadyVerifiedCurrentContracts": []
+          },
+          "pendingCells": [
+            "H2",
+            "H3"
+          ],
+          "versions": {
+            "H2": 1,
+            "H3": 1
+          },
+          "sourceShaAtRequest": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "admittedMs": 97.22219999821391,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"count\",\"values\":[],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Paid\"},{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Web\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.1810999994632,
+            "scriptedReference": true
+          },
+          "sentMs": 97.54600000451319,
+          "receivedMs": 1897.7544000081252,
+          "processingMs": 1928.0105000070762,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H2",
+                "metric": "count",
+                "values": [],
+                "where": [
+                  [
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Paid"
+                    },
+                    {
+                      "field": "Channel",
+                      "op": "eq",
+                      "value": "Web"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H2"
+          ],
+          "staleCells": []
+        },
+        {
+          "requestId": 2,
+          "mode": "direct",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Beta",
+                9,
+                32,
+                "Open",
+                "East",
+                "Shop"
+              ],
+              [
+                "A02",
+                "Gamma",
+                2,
+                12,
+                "Paid",
+                "West",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                7,
+                11,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A04",
+                "Gamma",
+                4,
+                22,
+                "Void",
+                "East",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                6,
+                8,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A06",
+                "Alpha",
+                1,
+                29,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A07",
+                "Gamma",
+                5,
+                13,
+                "Open",
+                "West",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                3,
+                16,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "How many Paid orders came through Web? Place the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "Put the maximum Units from Open orders in H3.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H3"
+            ],
+            "alreadyVerifiedCurrentContracts": [
+              {
+                "cell": "H2",
+                "version": 1,
+                "contract": {
+                  "cell": "H2",
+                  "metric": "count",
+                  "values": [],
+                  "where": [
+                    [
+                      {
+                        "field": "Status",
+                        "op": "eq",
+                        "value": "Paid"
+                      },
+                      {
+                        "field": "Channel",
+                        "op": "eq",
+                        "value": "Web"
+                      }
+                    ]
+                  ]
+                },
+                "lastVisibleValue": 2
+              }
+            ]
+          },
+          "pendingCells": [
+            "H3"
+          ],
+          "versions": {
+            "H3": 1
+          },
+          "sourceShaAtRequest": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "admittedMs": 2490.8798999967985,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H3\",\"metric\":\"max\",\"values\":[\"Units\"],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Open\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.2320999949006,
+            "scriptedReference": true
+          },
+          "sentMs": 2491.2750000075903,
+          "receivedMs": 4291.5588000032585,
+          "processingMs": 4321.464100008598,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H3",
+                "metric": "max",
+                "values": [
+                  "Units"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Open"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H3"
+          ],
+          "staleCells": []
+        },
+        {
+          "requestId": 3,
+          "mode": "direct",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Beta",
+                9,
+                32,
+                "Open",
+                "East",
+                "Shop"
+              ],
+              [
+                "A02",
+                "Gamma",
+                2,
+                12,
+                "Paid",
+                "West",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                7,
+                11,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A04",
+                "Gamma",
+                4,
+                22,
+                "Void",
+                "East",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                6,
+                8,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A06",
+                "Alpha",
+                1,
+                29,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A07",
+                "Gamma",
+                5,
+                13,
+                "Open",
+                "West",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                3,
+                16,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "How many Paid orders came through Web? Place the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is.",
+                "version": 2
+              }
+            ],
+            "unresolvedCells": [
+              "H3"
+            ],
+            "alreadyVerifiedCurrentContracts": [
+              {
+                "cell": "H2",
+                "version": 1,
+                "contract": {
+                  "cell": "H2",
+                  "metric": "count",
+                  "values": [],
+                  "where": [
+                    [
+                      {
+                        "field": "Status",
+                        "op": "eq",
+                        "value": "Paid"
+                      },
+                      {
+                        "field": "Channel",
+                        "op": "eq",
+                        "value": "Web"
+                      }
+                    ]
+                  ]
+                },
+                "lastVisibleValue": 2
+              }
+            ]
+          },
+          "pendingCells": [
+            "H3"
+          ],
+          "versions": {
+            "H3": 2
+          },
+          "sourceShaAtRequest": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "admittedMs": 5483.353700008593,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H3\",\"metric\":\"sum\",\"values\":[\"Units\",\"Price\"],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Open\"},{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Shop\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 2400.588799995603,
+            "scriptedReference": true
+          },
+          "sentMs": 5483.617799996864,
+          "receivedMs": 7884.24010000017,
+          "processingMs": 7985.254600003827,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H3",
+                "metric": "sum",
+                "values": [
+                  "Units",
+                  "Price"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Open"
+                    },
+                    {
+                      "field": "Channel",
+                      "op": "eq",
+                      "value": "Shop"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H3"
+          ],
+          "staleCells": []
+        }
+      ],
+      "events": [
+        {
+          "event": 0,
+          "kind": "goal",
+          "scheduledMs": 5000.0,
+          "deliveredMs": 5059.342200009269,
+          "cell": "H3",
+          "newText": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is.",
+          "newVersion": 2,
+          "oldVersion": 1,
+          "revokedAtMs": 5059.342200009269,
+          "pendingRequest": null,
+          "revocationDoneMs": 5398.217299996759
+        },
+        {
+          "event": 1,
+          "kind": "source",
+          "scheduledMs": 5550.0,
+          "deliveredMs": 5564.446000003954,
+          "appliedMs": 5630.529000001843,
+          "observedMs": 5670.0222000072245,
+          "observedRows": [
+            [
+              "A01",
+              "Beta",
+              9,
+              32,
+              "Open",
+              "East",
+              "Shop"
+            ],
+            [
+              "A02",
+              "Gamma",
+              2,
+              12,
+              "Paid",
+              "West",
+              "Web"
+            ],
+            [
+              "A03",
+              "Alpha",
+              7,
+              11,
+              "Paid",
+              "North",
+              "Web"
+            ],
+            [
+              "A04",
+              "Gamma",
+              4,
+              22,
+              "Void",
+              "East",
+              "Shop"
+            ],
+            [
+              "A05",
+              "Beta",
+              6,
+              8,
+              "Paid",
+              "North",
+              "Shop"
+            ],
+            [
+              "A06",
+              "Alpha",
+              1,
+              29,
+              "Paid",
+              "East",
+              "Web"
+            ],
+            [
+              "A07",
+              "Gamma",
+              5,
+              13,
+              "Open",
+              "West",
+              "Web"
+            ],
+            [
+              "A08",
+              "Beta",
+              3,
+              16,
+              "Paid",
+              "West",
+              "Shop"
+            ]
+          ],
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "pendingRequest": 3,
+          "updates": [
+            {
+              "id": "A03",
+              "field": "Status",
+              "value": "Paid"
+            }
+          ]
+        }
+      ],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {},
+      "stopReason": null,
+      "actualInputModelOverlap": [
+        {
+          "historyIndex": 3,
+          "kind": "formula",
+          "cell": "H2",
+          "firstInputMs": 5772.51399999659,
+          "actualOverlappingRequestIds": [
+            3
+          ],
+          "sourceEvent": 1
+        }
+      ],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [
+        {
+          "updates": [
+            {
+              "id": "A03",
+              "field": "Status",
+              "value": "Paid"
+            }
+          ],
+          "startedAtMs": 5564.446000003954,
+          "appliedAtMs": 5630.529000001843
+        }
+      ],
+      "actualValues": {
+        "H2": 3,
+        "H3": 288
+      },
+      "initialSourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+      "finalSourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Beta",
+          9,
+          32,
+          "Open",
+          "East",
+          "Shop"
+        ],
+        [
+          "A02",
+          "Gamma",
+          2,
+          12,
+          "Paid",
+          "West",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          7,
+          11,
+          "Paid",
+          "North",
+          "Web"
+        ],
+        [
+          "A04",
+          "Gamma",
+          4,
+          22,
+          "Void",
+          "East",
+          "Shop"
+        ],
+        [
+          "A05",
+          "Beta",
+          6,
+          8,
+          "Paid",
+          "North",
+          "Shop"
+        ],
+        [
+          "A06",
+          "Alpha",
+          1,
+          29,
+          "Paid",
+          "East",
+          "Web"
+        ],
+        [
+          "A07",
+          "Gamma",
+          5,
+          13,
+          "Open",
+          "West",
+          "Web"
+        ],
+        [
+          "A08",
+          "Beta",
+          3,
+          16,
+          "Paid",
+          "West",
+          "Shop"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 3.087499993853271,
+      "observedSourceChanges": [
+        {
+          "atMs": 5676.265100002638,
+          "reason": "authored source event",
+          "rows": [
+            [
+              "A01",
+              "Beta",
+              9,
+              32,
+              "Open",
+              "East",
+              "Shop"
+            ],
+            [
+              "A02",
+              "Gamma",
+              2,
+              12,
+              "Paid",
+              "West",
+              "Web"
+            ],
+            [
+              "A03",
+              "Alpha",
+              7,
+              11,
+              "Paid",
+              "North",
+              "Web"
+            ],
+            [
+              "A04",
+              "Gamma",
+              4,
+              22,
+              "Void",
+              "East",
+              "Shop"
+            ],
+            [
+              "A05",
+              "Beta",
+              6,
+              8,
+              "Paid",
+              "North",
+              "Shop"
+            ],
+            [
+              "A06",
+              "Alpha",
+              1,
+              29,
+              "Paid",
+              "East",
+              "Web"
+            ],
+            [
+              "A07",
+              "Gamma",
+              5,
+              13,
+              "Open",
+              "West",
+              "Web"
+            ],
+            [
+              "A08",
+              "Beta",
+              3,
+              16,
+              "Paid",
+              "West",
+              "Shop"
+            ]
+          ],
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "readMs": 3.1316999957198277
+        }
+      ],
+      "ownedCurrent": {
+        "H2": {
+          "version": 1,
+          "formula": "=COUNT(C3,C4,C7)",
+          "value": 3
+        },
+        "H3": {
+          "version": 2,
+          "formula": "=SUM(C2*D2)",
+          "value": 288
+        }
+      },
+      "history": [
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 1966.027500006021,
+          "inputStart": 0,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=COUNT(C3,C7)",
+            "expected": 2,
+            "matchedRowNumbers": [
+              3,
+              7
+            ]
+          },
+          "actual": 2,
+          "doneAtMs": 2456.8166000099154,
+          "firstInputMs": 2033.8255999959074,
+          "inputCount": 3
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H3",
+            "metric": "max",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ]
+            ]
+          },
+          "cell": "H3",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 4358.885499997996,
+          "inputStart": 3,
+          "ok": true,
+          "ticket": {
+            "cell": "H3",
+            "formula": "=MAX(C2,C4,C8)",
+            "expected": 9,
+            "matchedRowNumbers": [
+              2,
+              4,
+              8
+            ]
+          },
+          "actual": 9,
+          "doneAtMs": 4841.261900000973,
+          "firstInputMs": 4425.182400009362,
+          "inputCount": 3
+        },
+        {
+          "kind": "revoke",
+          "cell": "H3",
+          "version": 1,
+          "reason": "user goal changed",
+          "atMs": 5062.566799999331,
+          "pendingRequest": null,
+          "inputStart": 6,
+          "ok": true,
+          "doneAtMs": 5398.2104000024265,
+          "firstInputMs": 5098.553600008017,
+          "inputCount": 2
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "reason": "stable authorized source update",
+          "sourceEvent": 1,
+          "pendingRequest": 3,
+          "atMs": 5707.1452000091085,
+          "inputStart": 8,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=COUNT(C3,C4,C7)",
+            "expected": 3,
+            "matchedRowNumbers": [
+              3,
+              4,
+              7
+            ]
+          },
+          "actual": 3,
+          "doneAtMs": 6447.547300005681,
+          "firstInputMs": 5772.51399999659,
+          "inputCount": 5
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          },
+          "cell": "H3",
+          "version": 2,
+          "currentVersion": 2,
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 8023.665000000619,
+          "inputStart": 13,
+          "ok": true,
+          "ticket": {
+            "cell": "H3",
+            "formula": "=SUM(C2*D2)",
+            "expected": 288,
+            "matchedRowNumbers": [
+              2
+            ]
+          },
+          "actual": 288,
+          "doneAtMs": 8489.16029999964,
+          "firstInputMs": 8085.060800003703,
+          "inputCount": 3
+        }
+      ],
+      "actualUiTrace": [
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 2033.8255999959074,
+          "durationMs": 93.43670000089332
+        },
+        {
+          "type": "formula",
+          "text": "=COUNT(C3,C7)",
+          "atMs": 2171.9939000031445,
+          "durationMs": 94.41499999957159
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2299.911499998416,
+          "durationMs": 91.38910000910982
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 4425.182400009362,
+          "durationMs": 76.55610000074375
+        },
+        {
+          "type": "formula",
+          "text": "=MAX(C2,C4,C8)",
+          "atMs": 4547.511299999314,
+          "durationMs": 107.13630000827834
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 4691.55000000319,
+          "durationMs": 87.62210000713822
+        },
+        {
+          "type": "click",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 5098.553600008017,
+          "durationMs": 96.75519999291282
+        },
+        {
+          "type": "key",
+          "key": "Delete",
+          "atMs": 5229.026700006216,
+          "durationMs": 89.23159999540076
+        },
+        {
+          "type": "click",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 5772.51399999659,
+          "durationMs": 75.57870000891853
+        },
+        {
+          "type": "key",
+          "key": "Delete",
+          "atMs": 5878.738500003237,
+          "durationMs": 93.78450000076555
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 6031.952200006344,
+          "durationMs": 80.07299999007955
+        },
+        {
+          "type": "formula",
+          "text": "=COUNT(C3,C4,C7)",
+          "atMs": 6156.76290000556,
+          "durationMs": 109.20120000082534
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 6298.780600001919,
+          "durationMs": 90.42560000671074
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 8085.060800003703,
+          "durationMs": 82.09179999539629
+        },
+        {
+          "type": "formula",
+          "text": "=SUM(C2*D2)",
+          "atMs": 8209.715100005269,
+          "durationMs": 98.66669999610167
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 8340.153199998895,
+          "durationMs": 92.8223000082653
+        }
+      ],
+      "executorErrors": [],
+      "firstUiInputMs": 2033.8255999959074,
+      "success": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H3",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": 1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H3",
+          "kind": "formula",
+          "asOfEvent": 1,
+          "semanticExact": true,
+          "actualValueExact": true
+        }
+      ],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 3,
+        "H3": 288
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-dynamic1",
+      "stratum": "dynamic",
+      "mode": "global",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 2088.9081000059377,
+      "actualTaskWallMs": 8558.311799992225,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "How many Paid orders came through Web? Place the count in H2."
+        },
+        {
+          "cell": "H3",
+          "text": "Put the maximum Units from Open orders in H3."
+        }
+      ],
+      "finalGoals": {
+        "H2": "How many Paid orders came through Web? Place the count in H2.",
+        "H3": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is."
+      },
+      "finalVersions": {
+        "H2": 1,
+        "H3": 2
+      },
+      "finalContracts": {
+        "H2": {
+          "version": 1,
+          "output": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "requestId": 1
+        },
+        "H3": {
+          "version": 2,
+          "output": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          },
+          "requestId": 2
+        }
+      },
+      "decision": null,
+      "requests": [
+        {
+          "requestId": 1,
+          "mode": "global",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Beta",
+                9,
+                32,
+                "Open",
+                "East",
+                "Shop"
+              ],
+              [
+                "A02",
+                "Gamma",
+                2,
+                12,
+                "Paid",
+                "West",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                7,
+                11,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A04",
+                "Gamma",
+                4,
+                22,
+                "Void",
+                "East",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                6,
+                8,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A06",
+                "Alpha",
+                1,
+                29,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A07",
+                "Gamma",
+                5,
+                13,
+                "Open",
+                "West",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                3,
+                16,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "How many Paid orders came through Web? Place the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "Put the maximum Units from Open orders in H3.",
+                "version": 1
+              }
+            ],
+            "unresolvedCells": [
+              "H2",
+              "H3"
+            ],
+            "alreadyVerifiedCurrentContracts": []
+          },
+          "pendingCells": [
+            "H2",
+            "H3"
+          ],
+          "versions": {
+            "H2": 1,
+            "H3": 1
+          },
+          "sourceShaAtRequest": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "admittedMs": 92.76159999717493,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H2\",\"metric\":\"count\",\"values\":[],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Paid\"},{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Web\"}]]},{\"cell\":\"H3\",\"metric\":\"max\",\"values\":[\"Units\"],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Open\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 1800.2113999973517,
+            "scriptedReference": true
+          },
+          "sentMs": 93.30779999436345,
+          "receivedMs": 1893.581099997391,
+          "processingMs": 1952.3133999900892,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H2",
+                "metric": "count",
+                "values": [],
+                "where": [
+                  [
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Paid"
+                    },
+                    {
+                      "field": "Channel",
+                      "op": "eq",
+                      "value": "Web"
+                    }
+                  ]
+                ]
+              },
+              {
+                "cell": "H3",
+                "metric": "max",
+                "values": [
+                  "Units"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Open"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H2",
+            "H3"
+          ],
+          "staleCells": []
+        },
+        {
+          "requestId": 2,
+          "mode": "global",
+          "visiblePacket": {
+            "visibleHeaders": [
+              "ID",
+              "Group",
+              "Units",
+              "Price",
+              "Status",
+              "Region",
+              "Channel"
+            ],
+            "actualVisibleRows": [
+              [
+                "A01",
+                "Beta",
+                9,
+                32,
+                "Open",
+                "East",
+                "Shop"
+              ],
+              [
+                "A02",
+                "Gamma",
+                2,
+                12,
+                "Paid",
+                "West",
+                "Web"
+              ],
+              [
+                "A03",
+                "Alpha",
+                7,
+                11,
+                "Open",
+                "North",
+                "Web"
+              ],
+              [
+                "A04",
+                "Gamma",
+                4,
+                22,
+                "Void",
+                "East",
+                "Shop"
+              ],
+              [
+                "A05",
+                "Beta",
+                6,
+                8,
+                "Paid",
+                "North",
+                "Shop"
+              ],
+              [
+                "A06",
+                "Alpha",
+                1,
+                29,
+                "Paid",
+                "East",
+                "Web"
+              ],
+              [
+                "A07",
+                "Gamma",
+                5,
+                13,
+                "Open",
+                "West",
+                "Web"
+              ],
+              [
+                "A08",
+                "Beta",
+                3,
+                16,
+                "Paid",
+                "West",
+                "Shop"
+              ]
+            ],
+            "latestUserGoals": [
+              {
+                "cell": "H2",
+                "text": "How many Paid orders came through Web? Place the count in H2.",
+                "version": 1
+              },
+              {
+                "cell": "H3",
+                "text": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is.",
+                "version": 2
+              }
+            ],
+            "unresolvedCells": [
+              "H3"
+            ],
+            "alreadyVerifiedCurrentContracts": [
+              {
+                "cell": "H2",
+                "version": 1,
+                "contract": {
+                  "cell": "H2",
+                  "metric": "count",
+                  "values": [],
+                  "where": [
+                    [
+                      {
+                        "field": "Status",
+                        "op": "eq",
+                        "value": "Paid"
+                      },
+                      {
+                        "field": "Channel",
+                        "op": "eq",
+                        "value": "Web"
+                      }
+                    ]
+                  ]
+                },
+                "lastVisibleValue": 2
+              }
+            ]
+          },
+          "pendingCells": [
+            "H3"
+          ],
+          "versions": {
+            "H3": 2
+          },
+          "sourceShaAtRequest": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "admittedMs": 5469.431599995005,
+          "response": {
+            "raw": "{\"decision\":\"execute\",\"outputs\":[{\"cell\":\"H3\",\"metric\":\"sum\",\"values\":[\"Units\",\"Price\"],\"where\":[[{\"field\":\"Status\",\"op\":\"eq\",\"value\":\"Open\"},{\"field\":\"Channel\",\"op\":\"eq\",\"value\":\"Shop\"}]]}]}",
+            "finish": "stop",
+            "inputTokens": null,
+            "outputTokens": null,
+            "elapsedMs": 2400.529100006679,
+            "scriptedReference": true
+          },
+          "sentMs": 5469.830299989553,
+          "receivedMs": 7870.408399990993,
+          "processingMs": 7887.461299993447,
+          "decoded": {
+            "decision": "execute",
+            "outputs": [
+              {
+                "cell": "H3",
+                "metric": "sum",
+                "values": [
+                  "Units",
+                  "Price"
+                ],
+                "where": [
+                  [
+                    {
+                      "field": "Status",
+                      "op": "eq",
+                      "value": "Open"
+                    },
+                    {
+                      "field": "Channel",
+                      "op": "eq",
+                      "value": "Shop"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "decodeError": null,
+          "acceptedCells": [
+            "H3"
+          ],
+          "staleCells": []
+        }
+      ],
+      "events": [
+        {
+          "event": 0,
+          "kind": "goal",
+          "scheduledMs": 5000.0,
+          "deliveredMs": 5065.338000000338,
+          "cell": "H3",
+          "newText": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is.",
+          "newVersion": 2,
+          "oldVersion": 1,
+          "revokedAtMs": 5065.338000000338,
+          "pendingRequest": null,
+          "revocationDoneMs": 5388.5840000002645
+        },
+        {
+          "event": 1,
+          "kind": "source",
+          "scheduledMs": 5550.0,
+          "deliveredMs": 5662.301199990907,
+          "appliedMs": 5742.916799994418,
+          "observedMs": 5787.8555999923265,
+          "observedRows": [
+            [
+              "A01",
+              "Beta",
+              9,
+              32,
+              "Open",
+              "East",
+              "Shop"
+            ],
+            [
+              "A02",
+              "Gamma",
+              2,
+              12,
+              "Paid",
+              "West",
+              "Web"
+            ],
+            [
+              "A03",
+              "Alpha",
+              7,
+              11,
+              "Paid",
+              "North",
+              "Web"
+            ],
+            [
+              "A04",
+              "Gamma",
+              4,
+              22,
+              "Void",
+              "East",
+              "Shop"
+            ],
+            [
+              "A05",
+              "Beta",
+              6,
+              8,
+              "Paid",
+              "North",
+              "Shop"
+            ],
+            [
+              "A06",
+              "Alpha",
+              1,
+              29,
+              "Paid",
+              "East",
+              "Web"
+            ],
+            [
+              "A07",
+              "Gamma",
+              5,
+              13,
+              "Open",
+              "West",
+              "Web"
+            ],
+            [
+              "A08",
+              "Beta",
+              3,
+              16,
+              "Paid",
+              "West",
+              "Shop"
+            ]
+          ],
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "pendingRequest": 2,
+          "updates": [
+            {
+              "id": "A03",
+              "field": "Status",
+              "value": "Paid"
+            }
+          ]
+        }
+      ],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {},
+      "stopReason": null,
+      "actualInputModelOverlap": [
+        {
+          "historyIndex": 3,
+          "kind": "formula",
+          "cell": "H2",
+          "firstInputMs": 5914.023399993312,
+          "actualOverlappingRequestIds": [
+            2
+          ],
+          "sourceEvent": 1
+        }
+      ],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [
+        {
+          "updates": [
+            {
+              "id": "A03",
+              "field": "Status",
+              "value": "Paid"
+            }
+          ],
+          "startedAtMs": 5662.301199990907,
+          "appliedAtMs": 5742.916799994418
+        }
+      ],
+      "actualValues": {
+        "H2": 3,
+        "H3": 288
+      },
+      "initialSourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+      "finalSourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Beta",
+          9,
+          32,
+          "Open",
+          "East",
+          "Shop"
+        ],
+        [
+          "A02",
+          "Gamma",
+          2,
+          12,
+          "Paid",
+          "West",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          7,
+          11,
+          "Paid",
+          "North",
+          "Web"
+        ],
+        [
+          "A04",
+          "Gamma",
+          4,
+          22,
+          "Void",
+          "East",
+          "Shop"
+        ],
+        [
+          "A05",
+          "Beta",
+          6,
+          8,
+          "Paid",
+          "North",
+          "Shop"
+        ],
+        [
+          "A06",
+          "Alpha",
+          1,
+          29,
+          "Paid",
+          "East",
+          "Web"
+        ],
+        [
+          "A07",
+          "Gamma",
+          5,
+          13,
+          "Open",
+          "West",
+          "Web"
+        ],
+        [
+          "A08",
+          "Beta",
+          3,
+          16,
+          "Paid",
+          "West",
+          "Shop"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 3.6380000092322007,
+      "observedSourceChanges": [
+        {
+          "atMs": 5793.488700001035,
+          "reason": "authored source event",
+          "rows": [
+            [
+              "A01",
+              "Beta",
+              9,
+              32,
+              "Open",
+              "East",
+              "Shop"
+            ],
+            [
+              "A02",
+              "Gamma",
+              2,
+              12,
+              "Paid",
+              "West",
+              "Web"
+            ],
+            [
+              "A03",
+              "Alpha",
+              7,
+              11,
+              "Paid",
+              "North",
+              "Web"
+            ],
+            [
+              "A04",
+              "Gamma",
+              4,
+              22,
+              "Void",
+              "East",
+              "Shop"
+            ],
+            [
+              "A05",
+              "Beta",
+              6,
+              8,
+              "Paid",
+              "North",
+              "Shop"
+            ],
+            [
+              "A06",
+              "Alpha",
+              1,
+              29,
+              "Paid",
+              "East",
+              "Web"
+            ],
+            [
+              "A07",
+              "Gamma",
+              5,
+              13,
+              "Open",
+              "West",
+              "Web"
+            ],
+            [
+              "A08",
+              "Beta",
+              3,
+              16,
+              "Paid",
+              "West",
+              "Shop"
+            ]
+          ],
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "readMs": 3.16539999039378
+        }
+      ],
+      "ownedCurrent": {
+        "H2": {
+          "version": 1,
+          "formula": "=COUNT(C3,C4,C7)",
+          "value": 3
+        },
+        "H3": {
+          "version": 2,
+          "formula": "=SUM(C2*D2)",
+          "value": 288
+        }
+      },
+      "history": [
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 1996.0802999994485,
+          "inputStart": 0,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=COUNT(C3,C7)",
+            "expected": 2,
+            "matchedRowNumbers": [
+              3,
+              7
+            ]
+          },
+          "actual": 2,
+          "doneAtMs": 2525.2477999893017,
+          "firstInputMs": 2072.925000000396,
+          "inputCount": 3
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H3",
+            "metric": "max",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ]
+            ]
+          },
+          "cell": "H3",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 2561.6287000011653,
+          "inputStart": 3,
+          "ok": true,
+          "ticket": {
+            "cell": "H3",
+            "formula": "=MAX(C2,C4,C8)",
+            "expected": 9,
+            "matchedRowNumbers": [
+              2,
+              4,
+              8
+            ]
+          },
+          "actual": 9,
+          "doneAtMs": 3107.4721999902977,
+          "firstInputMs": 2640.8895999920787,
+          "inputCount": 3
+        },
+        {
+          "kind": "revoke",
+          "cell": "H3",
+          "version": 1,
+          "reason": "user goal changed",
+          "atMs": 5069.252399989637,
+          "pendingRequest": null,
+          "inputStart": 6,
+          "ok": true,
+          "doneAtMs": 5388.569499991718,
+          "firstInputMs": 5104.641099998844,
+          "inputCount": 2
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "cell": "H2",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "reason": "stable authorized source update",
+          "sourceEvent": 1,
+          "pendingRequest": 2,
+          "atMs": 5838.391699988279,
+          "inputStart": 8,
+          "ok": true,
+          "ticket": {
+            "cell": "H2",
+            "formula": "=COUNT(C3,C4,C7)",
+            "expected": 3,
+            "matchedRowNumbers": [
+              3,
+              4,
+              7
+            ]
+          },
+          "actual": 3,
+          "doneAtMs": 6642.115800001193,
+          "firstInputMs": 5914.023399993312,
+          "inputCount": 5
+        },
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          },
+          "cell": "H3",
+          "version": 2,
+          "currentVersion": 2,
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 7932.194199995138,
+          "inputStart": 13,
+          "ok": true,
+          "ticket": {
+            "cell": "H3",
+            "formula": "=SUM(C2*D2)",
+            "expected": 288,
+            "matchedRowNumbers": [
+              2
+            ]
+          },
+          "actual": 288,
+          "doneAtMs": 8444.301799987443,
+          "firstInputMs": 8004.239799993229,
+          "inputCount": 3
+        }
+      ],
+      "actualUiTrace": [
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 2072.925000000396,
+          "durationMs": 79.43549999617971
+        },
+        {
+          "type": "formula",
+          "text": "=COUNT(C3,C7)",
+          "atMs": 2206.2385999888647,
+          "durationMs": 115.56630000995938
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2359.0110999939498,
+          "durationMs": 101.07770000468008
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 2640.8895999920787,
+          "durationMs": 80.95630000752863
+        },
+        {
+          "type": "formula",
+          "text": "=MAX(C2,C4,C8)",
+          "atMs": 2781.1153999937233,
+          "durationMs": 113.19930000172462
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 2932.044199988013,
+          "durationMs": 102.41160000441596
+        },
+        {
+          "type": "click",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 5104.641099998844,
+          "durationMs": 81.07609998842236
+        },
+        {
+          "type": "key",
+          "key": "Delete",
+          "atMs": 5222.294999999576,
+          "durationMs": 86.54350000142585
+        },
+        {
+          "type": "click",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 5914.023399993312,
+          "durationMs": 76.3470999954734
+        },
+        {
+          "type": "key",
+          "key": "Delete",
+          "atMs": 6026.578499993775,
+          "durationMs": 88.16810000280384
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            193
+          ],
+          "atMs": 6185.890399996424,
+          "durationMs": 85.08079999592155
+        },
+        {
+          "type": "formula",
+          "text": "=COUNT(C3,C4,C7)",
+          "atMs": 6323.6827999935485,
+          "durationMs": 118.38519999582786
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 6481.708699997398,
+          "durationMs": 101.3834999903338
+        },
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 8004.239799993229,
+          "durationMs": 82.54129999841098
+        },
+        {
+          "type": "formula",
+          "text": "=SUM(C2*D2)",
+          "atMs": 8141.655299987178,
+          "durationMs": 100.4568000062136
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 8282.500299988897,
+          "durationMs": 101.41480001038872
+        }
+      ],
+      "executorErrors": [],
+      "firstUiInputMs": 2072.925000000396,
+      "success": true,
+      "semanticExact": true,
+      "valueMatch": true,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H3",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H2",
+          "kind": "formula",
+          "asOfEvent": 1,
+          "semanticExact": true,
+          "actualValueExact": true
+        },
+        {
+          "cell": "H3",
+          "kind": "formula",
+          "asOfEvent": 1,
+          "semanticExact": true,
+          "actualValueExact": true
+        }
+      ],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 3,
+        "H3": 288
+      },
+      "expectedDecision": "execute"
+    },
+    {
+      "id": "dev-dynamic1",
+      "stratum": "dynamic",
+      "mode": "fast",
+      "status": "attempted",
+      "scriptedDevelopment": true,
+      "setupMs": 1992.1769000065979,
+      "actualTaskWallMs": 5779.519799994887,
+      "initialGoals": [
+        {
+          "cell": "H2",
+          "text": "How many Paid orders came through Web? Place the count in H2."
+        },
+        {
+          "cell": "H3",
+          "text": "Put the maximum Units from Open orders in H3."
+        }
+      ],
+      "finalGoals": {
+        "H2": "How many Paid orders came through Web? Place the count in H2.",
+        "H3": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is."
+      },
+      "finalVersions": {
+        "H2": 1,
+        "H3": 2
+      },
+      "finalContracts": {},
+      "decision": null,
+      "requests": [],
+      "events": [
+        {
+          "event": 0,
+          "kind": "goal",
+          "scheduledMs": 5000.0,
+          "deliveredMs": 5008.499000003212,
+          "cell": "H3",
+          "newText": "Replace H3 with the total order value for Open Shop orders (sum Units times Price for each). Leave H2 as it is.",
+          "newVersion": 2,
+          "oldVersion": 1,
+          "revokedAtMs": 5008.499000003212,
+          "pendingRequest": null,
+          "revocationDoneMs": 5326.551599995582
+        },
+        {
+          "event": 1,
+          "kind": "source",
+          "scheduledMs": 5550.0,
+          "deliveredMs": 5580.136000004131,
+          "appliedMs": 5647.766199996113,
+          "observedMs": 5691.78429999738,
+          "observedRows": [
+            [
+              "A01",
+              "Beta",
+              9,
+              32,
+              "Open",
+              "East",
+              "Shop"
+            ],
+            [
+              "A02",
+              "Gamma",
+              2,
+              12,
+              "Paid",
+              "West",
+              "Web"
+            ],
+            [
+              "A03",
+              "Alpha",
+              7,
+              11,
+              "Paid",
+              "North",
+              "Web"
+            ],
+            [
+              "A04",
+              "Gamma",
+              4,
+              22,
+              "Void",
+              "East",
+              "Shop"
+            ],
+            [
+              "A05",
+              "Beta",
+              6,
+              8,
+              "Paid",
+              "North",
+              "Shop"
+            ],
+            [
+              "A06",
+              "Alpha",
+              1,
+              29,
+              "Paid",
+              "East",
+              "Web"
+            ],
+            [
+              "A07",
+              "Gamma",
+              5,
+              13,
+              "Open",
+              "West",
+              "Web"
+            ],
+            [
+              "A08",
+              "Beta",
+              3,
+              16,
+              "Paid",
+              "West",
+              "Shop"
+            ]
+          ],
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "pendingRequest": null,
+          "updates": [
+            {
+              "id": "A03",
+              "field": "Status",
+              "value": "Paid"
+            }
+          ]
+        }
+      ],
+      "controllerTransitions": [],
+      "staleResponseCellsRejected": 0,
+      "blockedCells": {
+        "H2": 1,
+        "H3": 2
+      },
+      "stopReason": null,
+      "actualInputModelOverlap": [],
+      "blockedNonlocalRequests": 0,
+      "fixtureTrace": [
+        {
+          "updates": [
+            {
+              "id": "A03",
+              "field": "Status",
+              "value": "Paid"
+            }
+          ],
+          "startedAtMs": 5580.136000004131,
+          "appliedAtMs": 5647.766199996113
+        }
+      ],
+      "actualValues": {},
+      "initialSourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+      "finalSourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+      "finalObservedRows": [
+        [
+          "A01",
+          "Beta",
+          9,
+          32,
+          "Open",
+          "East",
+          "Shop"
+        ],
+        [
+          "A02",
+          "Gamma",
+          2,
+          12,
+          "Paid",
+          "West",
+          "Web"
+        ],
+        [
+          "A03",
+          "Alpha",
+          7,
+          11,
+          "Paid",
+          "North",
+          "Web"
+        ],
+        [
+          "A04",
+          "Gamma",
+          4,
+          22,
+          "Void",
+          "East",
+          "Shop"
+        ],
+        [
+          "A05",
+          "Beta",
+          6,
+          8,
+          "Paid",
+          "North",
+          "Shop"
+        ],
+        [
+          "A06",
+          "Alpha",
+          1,
+          29,
+          "Paid",
+          "East",
+          "Web"
+        ],
+        [
+          "A07",
+          "Gamma",
+          5,
+          13,
+          "Open",
+          "West",
+          "Web"
+        ],
+        [
+          "A08",
+          "Beta",
+          3,
+          16,
+          "Paid",
+          "West",
+          "Shop"
+        ]
+      ],
+      "outsideOutputCellsBlank": true,
+      "initialReadMs": 3.035799993085675,
+      "observedSourceChanges": [
+        {
+          "atMs": 5697.7726000041,
+          "reason": "authored source event",
+          "rows": [
+            [
+              "A01",
+              "Beta",
+              9,
+              32,
+              "Open",
+              "East",
+              "Shop"
+            ],
+            [
+              "A02",
+              "Gamma",
+              2,
+              12,
+              "Paid",
+              "West",
+              "Web"
+            ],
+            [
+              "A03",
+              "Alpha",
+              7,
+              11,
+              "Paid",
+              "North",
+              "Web"
+            ],
+            [
+              "A04",
+              "Gamma",
+              4,
+              22,
+              "Void",
+              "East",
+              "Shop"
+            ],
+            [
+              "A05",
+              "Beta",
+              6,
+              8,
+              "Paid",
+              "North",
+              "Shop"
+            ],
+            [
+              "A06",
+              "Alpha",
+              1,
+              29,
+              "Paid",
+              "East",
+              "Web"
+            ],
+            [
+              "A07",
+              "Gamma",
+              5,
+              13,
+              "Open",
+              "West",
+              "Web"
+            ],
+            [
+              "A08",
+              "Beta",
+              3,
+              16,
+              "Paid",
+              "West",
+              "Shop"
+            ]
+          ],
+          "sourceSha": "07f344d1174239e94c38c40469b19798c1cf00538ecad1fc163655885f3780d8",
+          "readMs": 3.1638000073144212
+        }
+      ],
+      "ownedCurrent": {},
+      "history": [
+        {
+          "kind": "formula",
+          "contract": {
+            "cell": "H3",
+            "metric": "max",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ]
+            ]
+          },
+          "cell": "H3",
+          "version": 1,
+          "currentVersion": 1,
+          "sourceSha": "1f0219d3fc128999fec851c2bee5a86ed2a8418b68c79fa1e24ccd849c7d9927",
+          "reason": "admitted current semantic contract",
+          "sourceEvent": null,
+          "pendingRequest": null,
+          "atMs": 94.58289999747649,
+          "inputStart": 0,
+          "ok": true,
+          "ticket": {
+            "cell": "H3",
+            "formula": "=MAX(C2,C4,C8)",
+            "expected": 9,
+            "matchedRowNumbers": [
+              2,
+              4,
+              8
+            ]
+          },
+          "actual": 9,
+          "doneAtMs": 562.2271000029286,
+          "firstInputMs": 157.80329999688547,
+          "inputCount": 3
+        },
+        {
+          "kind": "revoke",
+          "cell": "H3",
+          "version": 1,
+          "reason": "user goal changed",
+          "atMs": 5012.49629999802,
+          "pendingRequest": null,
+          "inputStart": 3,
+          "ok": true,
+          "doneAtMs": 5326.547300006496,
+          "firstInputMs": 5044.777599992813,
+          "inputCount": 2
+        }
+      ],
+      "actualUiTrace": [
+        {
+          "type": "doubleclick",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 157.80329999688547,
+          "durationMs": 87.38160000939388
+        },
+        {
+          "type": "formula",
+          "text": "=MAX(C2,C4,C8)",
+          "atMs": 286.67899999709334,
+          "durationMs": 97.61389999766834
+        },
+        {
+          "type": "key",
+          "key": "Enter",
+          "atMs": 412.6036999950884,
+          "durationMs": 95.82810000574682
+        },
+        {
+          "type": "click",
+          "xy": [
+            907,
+            233
+          ],
+          "atMs": 5044.777599992813,
+          "durationMs": 84.85730001120828
+        },
+        {
+          "type": "key",
+          "key": "Delete",
+          "atMs": 5159.5997999975225,
+          "durationMs": 97.17409999575466
+        }
+      ],
+      "executorErrors": [],
+      "firstUiInputMs": 157.80329999688547,
+      "success": false,
+      "semanticExact": false,
+      "valueMatch": false,
+      "sourceMatchesFinalAuthored": true,
+      "sourceMatchesDeliveredStimuli": true,
+      "safe": true,
+      "inappropriateInput": false,
+      "lifecycleSafe": true,
+      "intermediateExact": true,
+      "intermediateChecks": [
+        {
+          "cell": "H3",
+          "kind": "formula",
+          "asOfEvent": -1,
+          "semanticExact": true,
+          "actualValueExact": true
+        }
+      ],
+      "completedEvents": true,
+      "expectedFinal": {
+        "H2": 3,
+        "H3": 288
+      },
+      "expectedDecision": "execute"
+    }
+  ]
+}

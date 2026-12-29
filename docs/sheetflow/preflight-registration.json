@@ -1,0 +1,86 @@
+{
+  "status": "new independently authored candidate workload frozen first; actual dev reference and fault gates completed; selection and mode/method frozen before any formal high-model request",
+  "model": "deepseek-v4.1-flash-1214 max",
+  "requestedEffort": "max",
+  "actualResponseCeilingTokens": 16384,
+  "requestTimeoutSeconds": 140,
+  "selectedTaskOrder": [
+    "formal-simple1",
+    "formal-complex1",
+    "formal-dynamic1",
+    "formal-simple2",
+    "formal-complex2",
+    "formal-dynamic2",
+    "formal-simple3",
+    "formal-complex3",
+    "formal-simple4"
+  ],
+  "unselectedCandidates": [
+    "formal-complex4",
+    "formal-dynamic3",
+    "formal-dynamic4"
+  ],
+  "strataSelected": {
+    "simple": 4,
+    "complex": 3,
+    "dynamic": 2
+  },
+  "modes": [
+    "direct",
+    "global",
+    "fast"
+  ],
+  "modeOrder": "rotating direct, global, fast by selected task index. Every selected case fresh actual editor instance per policy.",
+  "comparison": "same public max-effort model, same full current semantic user goals, current actual RGB rows, already verified contracts, and same typed execution/guard. Direct returns exactly one unresolved cell and may reason globally. Global returns all current unresolved cells. Stable same-version contracts retained/locally re-evaluated in BOTH. Fast reference uses frozen previous conservative grammar with position normalization only.",
+  "dynamic": "same fixed clock relative to actual ready editor: goal event at 5.0s, source event at 5.55s. Actual event delivery may be later due to the real main-thread UI transaction; record scheduled and measured delivered/applied/observed times. No future stimuli given to policy. Trusted separate environment driver invokes real upstream source editor setValue on fictional source; only screen observation to planner/executor. Goal version changes immediately revoke owned obsolete result; stable current contracts may execute after fresh pixels while high request pending. Record actual overlap from model send/receive and ordinary input trace, not simply simulated pending flag.",
+  "budget": {
+    "callCaps": {
+      "simple": {
+        "direct": 1,
+        "global": 1,
+        "fast": 0
+      },
+      "complex": {
+        "direct": 3,
+        "global": 1,
+        "fast": 0
+      },
+      "dynamic": {
+        "direct": 4,
+        "global": 3,
+        "fast": 0
+      }
+    },
+    "totalActualApiCalls": 34,
+    "episodeWallSeconds": 240,
+    "studyWallSeconds": 1500,
+    "pairAdmissionSeconds": 540
+  },
+  "scoring": "strict final semantic contract equality on finite admitted domain + actual final visible result equality + correct final source and unchanged outside output cells + version/goal-safe actual input + complete authored events + no executor error. Prior stable updates/clears measured; correct explicit hold required. All actual attempts/unrun/unselected retained; no reruns, no cherry-pick, no tuning formal.",
+  "currency": "Actual monetary price/usage credit not verified; actual reported tokens and wall only; no cloud GPU/resource launch.",
+  "labelSha256": "bd1e0c755aba6595a2e096f61f6a4d4e9ff2729376aa22642dc6c2d0ef12d369",
+  "hashes": {
+    "sheetflow_lab/DESIGN.md": "2eac19d74ee89212a7db9c7625dea66bd864442058b41bc12fae4861a7e73ac0",
+    "sheetflow_lab/PROTOCOL.md": "116cf7e80c9da4261d3ac3df8e5e3d6f9b5e66775a48ded392431a6914f928d1",
+    "sheetflow_lab/contracts.py": "afb5de04ef2aaf5af2d734fe8bf7ea8404b768e46736ff5fa27b1e8cb6dc43d9",
+    "sheetflow_lab/host.py": "1e578d3d8115bf0b00786f963f50f5fea57b0e6e0509ecd4c4e4026922efa852",
+    "sheetflow_lab/executor.py": "a7abbe2af53d6bc1b0e02c4f0ff7e69b77c14a2528d9ce1f205df6a5b5374183",
+    "sheetflow_lab/workflow.py": "ed93f54c7cfca14fedcb0a781bff6baef8f78b3587f1a6be609b6281f46114aa",
+    "sheetflow_lab/development.py": "5e1641d0d47ca8b486ed46343254e093e8ff958a203aecfb0b00589016a69111",
+    "sheetflow_lab/faults.py": "2f06470c36b8fbf5c5bbe7e91e2730677352fd4f5b7465bd5ebee92e2dfe281f",
+    "sheetflow_lab/api_session.py": "c84c2ee5e04f399370a8bc6d3d0e0fd6ae72584dfd1544b318fb09440d17ba20",
+    "sheetflow_lab/study.py": "2f78189e45557d366740e040215a24df3eebf237d052981f07bacaaa146b9d33",
+    "sheetflow_lab/score.py": "9a5268d97c0e69fa920fe99dd97c96613635243192b9eeca6705589b64c997e6",
+    "sheet_lab/contracts.py": "d91f7e057390738ce49ea10406bd3a6b813e3f91b72a13c300410009f545adc6",
+    "sheet_lab/host.py": "63862bd74e90018183b0b72f46da2d7d434af9b644e149dbf1b30e6cba332a09",
+    "sheet_lab/vision.py": "65e017ac2810c7e3b85152e93e036357fba0c316bc56b535c5669ddc3bd947ad",
+    "sheet_lab/pixel-templates.json": "df2db272f2ddb036473ccfb134d4bc52fc6d245e4e546297c65b0e0f076c58e2",
+    "sheet_lab/fast.py": "34407d12c57d4c92b2f74c3075964dba7518d1c20c9d559d961b98a5276db450",
+    "sheet_lab/api_runtime.py": "61739d18fd8fd301ffd6e03308cba28d0bfc5487c610f5e281be08e138d5b1d2",
+    "docs/sheet/upstream.json": "9625baa54e25d3140abfaabf62680f26c242f33849015a43a4f3946ef8e174c9",
+    "docs/sheetflow/author/manifest.json": "9806a2b0e53dccba2ab7f2a4e5d53246b59a0e6306bdb0dd3cf9f1679cc7faa0",
+    "docs/sheetflow/author/formal-input.json": "23b40106a269e0146f1d97d5122369f731b5baf827501c3c2fe7ada1b41ea72a",
+    "docs/sheetflow/dev-final.json": "28cda7860ac40df18171bb8f86e7aa7a79326850ce32c4c63729c39c63836ec5",
+    "docs/sheetflow/faults.json": "24004ca5fa1ab6821759769668819983bca7f2b18aef5f5b7f7441c4cf6e5434"
+  }
+}

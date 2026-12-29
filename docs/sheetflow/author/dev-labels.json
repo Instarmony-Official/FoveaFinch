@@ -1,0 +1,267 @@
+[
+  {
+    "id": "dev-simple1",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "sum",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "West"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "dev-complex1",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "ne",
+                  "value": "Void"
+                }
+              ]
+            ]
+          },
+          "H4": {
+            "cell": "H4",
+            "metric": "min",
+            "values": [
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Region",
+                  "op": "eq",
+                  "value": "North"
+                },
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 2,
+          "H3": 236,
+          "H4": 21
+        }
+      }
+    ]
+  },
+  {
+    "id": "dev-dynamic1",
+    "versions": [
+      {
+        "afterEvent": -1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "max",
+            "values": [
+              "Units"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 2,
+          "H3": 9
+        }
+      },
+      {
+        "afterEvent": 0,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 2,
+          "H3": 288
+        }
+      },
+      {
+        "afterEvent": 1,
+        "contracts": {
+          "H2": {
+            "cell": "H2",
+            "metric": "count",
+            "values": [],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Paid"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Web"
+                }
+              ]
+            ]
+          },
+          "H3": {
+            "cell": "H3",
+            "metric": "sum",
+            "values": [
+              "Units",
+              "Price"
+            ],
+            "where": [
+              [
+                {
+                  "field": "Status",
+                  "op": "eq",
+                  "value": "Open"
+                },
+                {
+                  "field": "Channel",
+                  "op": "eq",
+                  "value": "Shop"
+                }
+              ]
+            ]
+          }
+        },
+        "decision": "execute",
+        "expected": {
+          "H2": 3,
+          "H3": 288
+        }
+      }
+    ]
+  }
+]
