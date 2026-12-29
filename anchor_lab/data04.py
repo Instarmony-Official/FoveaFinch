@@ -69,6 +69,11 @@ def load_score_only():
     assert [x['id'] for x in lab['clips']]==[x['id'] for x in a['clips']]
     for x,c,y in zip(a['clips'],m['clips'],lab['clips']):
         assert x['valid']==y['valid'] and x['initialBbox']==y['initialBbox']
-        assert [r['index'] for r in y['frames']]==[r['frameIndex'] for r in c['checkpoints']]
+        # The independent freeze represents absent slots in an explicit
+        # separate missingCheckpointIndices array, not fabricated truth rows.
+        present=[r for r in c['checkpoints'] if r['frameIndex'] is not None]
+        missing=[r['checkpointIndex'] for r in c['checkpoints'] if r['frameIndex'] is None]
+        assert y['missingCheckpointIndices']==missing
+        assert [(r['checkpointIndex'],r['index']) for r in y['frames']]==[(r['checkpointIndex'],r['frameIndex']) for r in present]
         if y.get('retiredFromFrameIndex') is not None:assert 0<=y['retiredFromFrameIndex']<len(c['frames'])
     return m,a,pre,lab

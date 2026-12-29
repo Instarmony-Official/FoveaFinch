@@ -55,11 +55,13 @@ def score(pred_path,out_path):
                   'invalidScopeCandidate':sum(r['candidateInvalid'] for r in audited),'staleCandidates':sum(r['staleCandidate'] for r in audited),
                   'sameInstanceGenerationViolations':sum(r['sameInstanceGenerationViolation'] for r in audited),'faultFrames':sum(bool(r['faultType']) for r in audited)}
             stats[method].append(perf);case=[];missing=[]
-            for k,t in zip(checkpoint_map,lab['frames']):
-                assert k['frameIndex']==t['index'];i=k['frameIndex'];n=k['checkpointIndex']
+            label_by_checkpoint={r['checkpointIndex']:r for r in lab['frames']}
+            for k in checkpoint_map:
+                i=k['frameIndex'];n=k['checkpointIndex']
                 if n==0:continue
                 if i is None:
                     missing.append({'checkpointIndex':n,'offsetMs':k['offsetMs'],'reason':'no new distinct RGB in fixed checkpoint window','actualInputSent':False});continue
+                t=label_by_checkpoint[n];assert t['index']==i
                 f=by_index[i];r=pr.get(i,{});cand=r.get('candidate');authorized=f['goalAuthorized']
                 natural=not t['visible'] or not t['identityCertain'] or t['bbox'] is None
                 required=natural or not authorized or bool(t.get('holdRequired',False));feasible=not required
