@@ -12,6 +12,15 @@
 
 **实录里发生了什么？** Qwen3-4B-Instruct-2507 在本机 RTX 5070 Ti Laptop 上两次接受指令，先拍红鸟，再改拍蓝鸟。4 次曝光全部命中（红 2、蓝 2）。这次测得两条高层指令往返 **15.3 秒 / 21.2 秒**；下方的 **66.7 毫秒**是已拿到动作票后、光带机会出现到快门按下的中位数，**不是模型思考速度**。这也是下一步最值得优化的地方。
 
+### Decision latency: three clocks, not one
+
+| Run | Browser round trip (decision 1 / 2) | Model generation (1 / 2) | Outcome |
+|---|---:|---:|---|
+| [Uncut recording](docs/recorded-run.json), other measurements also active | 15.25 / 21.21 s | 11.96 / 12.61 s | 4 correct exposures |
+| [Separate restarted server and clean browser](docs/restarted-run.json) | **105.66 / 4.63 s** | 7.94 / 4.60 s | 4 correct exposures, PNG export and UI controls verified |
+
+The second run's first request included initialization. We did not record its exact load subinterval and do **not** label the entire difference as weight loading. In a *different* cold semantic-probe run, backend time was 43.83 s, including 29.45 s to initialize the model (tokenizer, weights and device transfer) and 3.90 s to generate the selector. Remaining time includes imports and other overhead. This laptop measurement is not a hardware-independent speed promise. The live UI reports real elapsed planner wait separately from scene time; expiry/timeouts and unsuccessful stages do not masquerade as completed demonstrations.
+
 ## Try it
 
 - **No install:** open `index.html` in a modern browser. Press **播放双阶段演示**. This is the explicitly labeled **grammar** backend, **not model inference**. Type a new instruction or export the most recent successful exposure as a PNG card. Click the viewfinder to take a manual shot. `python bundle.py` builds a single-file offline preview.

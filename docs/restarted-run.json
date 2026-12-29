@@ -1,0 +1,113 @@
+{
+  "active": false,
+  "ms": 16735.899999999994,
+  "marks": [
+    {
+      "ms": 0,
+      "version": 1,
+      "goal": "只拍珊瑚红色的鸟",
+      "scene": [
+        {
+          "color": "coral",
+          "x": 0.545,
+          "distance": 0.008
+        },
+        {
+          "color": "teal",
+          "x": 0.728,
+          "distance": 0.174
+        },
+        {
+          "color": "gold",
+          "x": 0.718,
+          "distance": 0.164
+        }
+      ],
+      "color": "coral",
+      "backend": "Qwen3-4B-Instruct-2507",
+      "roundTripMs": 105657,
+      "inferenceMs": 7941.4,
+      "inputTokens": 334,
+      "selector": {
+        "mode": "direct",
+        "requested": "coral",
+        "excluded": null
+      },
+      "device": "cuda:0"
+    },
+    {
+      "ms": 10728.899999999994,
+      "version": 2,
+      "goal": "改主意了，不拍红鸟，换成湖蓝色",
+      "scene": [
+        {
+          "color": "coral",
+          "x": 0.754,
+          "distance": 0.278
+        },
+        {
+          "color": "teal",
+          "x": 0.908,
+          "distance": 0.432
+        },
+        {
+          "color": "gold",
+          "x": 0.555,
+          "distance": 0.079
+        }
+      ],
+      "color": "teal",
+      "backend": "Qwen3-4B-Instruct-2507",
+      "roundTripMs": 4627,
+      "inferenceMs": 4603.5,
+      "inputTokens": 340,
+      "selector": {
+        "mode": "direct",
+        "requested": "teal",
+        "excluded": "coral"
+      },
+      "device": "cuda:0"
+    }
+  ],
+  "shots": [
+    {
+      "color": "coral",
+      "lit": true,
+      "x": 218,
+      "y": 79,
+      "at": 4.099999999991269,
+      "rev": 1,
+      "by": "agent"
+    },
+    {
+      "color": "coral",
+      "lit": true,
+      "x": 166,
+      "y": 75,
+      "at": 3310.399999999994,
+      "rev": 1,
+      "by": "agent"
+    },
+    {
+      "color": "teal",
+      "lit": true,
+      "x": 204,
+      "y": 116,
+      "at": 12586.399999999994,
+      "rev": 2,
+      "by": "agent"
+    },
+    {
+      "color": "teal",
+      "lit": true,
+      "x": 167,
+      "y": 107,
+      "at": 15049.399999999994,
+      "rev": 2,
+      "by": "agent"
+    }
+  ],
+  "calls": 2,
+  "scans": 170,
+  "status": "双阶段演示完成"
+}

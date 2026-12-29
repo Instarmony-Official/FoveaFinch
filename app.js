@@ -25,6 +25,7 @@
     notes = [],
     modelIo = null,
     loading = false,
+    waitingSince = 0,
     seq = 0;
   function line(level, msg) {
     notes.unshift({ level, msg, ms });
@@ -46,7 +47,8 @@
   }
   function drawStats() {
     $("led").className = active ? "on" : "";
-    $("clock").textContent = (ms / 1000).toFixed(1) + " s";
+    $("clock").textContent = "场景 " + (ms / 1000).toFixed(1) + " s";
+    if (loading && active) $("status").textContent = "全局决策中 · 已等 " + ((performance.now() - waitingSince)/1000).toFixed(1) + " s";
     $("ncalls").textContent = calls;
     $("nscan").textContent = scans;
     $("ms").textContent =
@@ -153,6 +155,7 @@
       version = ++rev;
     ticket = null;
     loading = true;
+    waitingSince = performance.now();
     ready = false;
     $("ticket").textContent = "旧票已撤销 · 等待新目标";
     $("status").textContent = "全局决策中";
@@ -170,6 +173,7 @@
           throw Error("模型模式请先启动 serve.py，再打开 localhost 页面。");
         let res = await fetch("/plan", {
           method: "POST",
+          signal: AbortSignal.timeout(150000),
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ goal, previous: prior, scene }),
         });
@@ -196,6 +200,11 @@
         backend: out.backend,
         roundTripMs: dt,
         inferenceMs: out.inferenceMs,
+        backendMs: out.totalMs,
+        // This is historical once loaded; do not add it to every request.
+        processModelLoadMs: out.modelLoadMs,
+        outputTokens: out.outputTokens,
+        schemaValid: out.schemaValid,
         inputTokens: out.inputTokens,
         selector: out.selector ?? null,
         device: out.device || "browser",
@@ -256,8 +265,14 @@
       if (p) pointer(p);
     }
     if (frame % 4 === 0) drawStats();
-    if (scripted && (ms >= 45000 || (marks.length >= 2 && ms >= Math.max(13300, marks[1].ms + 6000)))) {
-      halt("双阶段演示完成");
+    if (scripted && ms >= 45000 && marks.length < 2) {
+      halt("第二次决策超时，演示未完成");
+      return;
+    }
+    if (scripted && marks.length >= 2 && ms >= Math.max(13300, marks[1].ms + 6000)) {
+      // Report only: never feed the evaluator into the next decision or alter the time limit.
+      const demonstrated = marks.every(m => shots.some(s => s.by === "agent" && s.rev === m.version && s.lit && s.color === m.color));
+      halt(demonstrated ? "双阶段演示完成" : "演示结束，未命中全部阶段");
       return;
     }
     anim = requestAnimationFrame(loop);

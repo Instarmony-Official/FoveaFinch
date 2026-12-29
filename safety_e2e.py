@@ -41,6 +41,7 @@ async def main():
         await p.locator("#backend").select_option("model")
         await p.locator("#apply").click()
         await asyncio.wait_for(began.wait(), 3)
+        await p.wait_for_function("document.querySelector('#status').textContent.includes('已等')",timeout=2500)
         await p.keyboard.press("Escape")
         gate.set()
         await p.wait_for_timeout(250)
