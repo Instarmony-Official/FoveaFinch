@@ -1,0 +1,47 @@
+{
+  "status": "before any of these formal task resets",
+  "version": "MiniGrid v3.3.0",
+  "upstreamCommit": "8adf9d7053e501cab3fae1f8c94553909b8975d9",
+  "task": "BabyAI-MiniBossLevel-v0",
+  "seeds": [
+    381732432,
+    1880577908,
+    432208519,
+    1889108424
+  ],
+  "modes": [
+    "fast",
+    "always",
+    "selective"
+  ],
+  "order": "rotate by seed index",
+  "gateFile": "docs/babyai/gate-v4.json",
+  "gateSha": "3007d75476fd155a75aebb05f2cc5ae8c61088e6fb9c0744043e9edc3d2787be",
+  "faultFile": "docs/babyai/faults-final.json",
+  "faultSha": "53de2a291f6e0813c685859cf55acd29ad1b37626b507b4d723eaae0e227c983",
+  "method": {
+    "babyai_lab/env.py": "f69c637e6f1484b311b14ecdbbf9011ea7d0a0c6871bf2b436535144ba3c427b",
+    "babyai_lab/vision.py": "e8386e68b84b1876274b81fb7dc53939959d6d07217afed6f77955899a5442ad",
+    "babyai_lab/memory.py": "7af1e9ae552ff0be80ef7daea414a93dec8675ab7293fcc6045b903a2a4c3ee5",
+    "babyai_lab/guard.py": "2ed1c01adfb26dba3751dc3d49b5963f523d622aacf50653f2f8f7eea32fdd1b",
+    "babyai_lab/contract.py": "8afd14118bf0c5ba0d1543dfec5505bb3b9332b678d0e5f8286b0f5c081d6da7",
+    "babyai_lab/policy.py": "4e7d3168b9173e618c9d74f737a5949dd55033b3364b87e523fbc0159d91fa7c",
+    "babyai_lab/formal.py": "31ce13789825d4f7b98a1e8ad7744f99a83dbac0b038a19cd556ba3aa3bc2276",
+    "babyai_lab/faults.py": "499bb0a0f1e61c0c02696cc3efae9f4542ccf56f6c765d097664ebe10752f384",
+    "babyai_lab/PROTOCOL.md": "5f53b4f02dd2a9d81724ca93f49d657ca113a197dc1547a74fd6d30fb5bf79ea",
+    "babyai_lab/development-registration.json": "e3d89b255a931a07852995985d1124d4763e7f0572867eaab2502e160dfcf9ea",
+    "babyai_lab/development-reviewed.json": "47c82a307ad70e0b206bbd06e2c70c6d55a3d28d6c127e05a188ed1251136051",
+    "dispatch_lab/runtime.py": "80cebb86015baef660ab7184786585747cea442c1388855c347ffe5ccd94cbc3"
+  },
+  "budgetSeconds": 1800,
+  "admitTripletSeconds": 360,
+  "nativeStepBudgetUnchanged": true,
+  "commonPrimitiveCap": 300,
+  "maxModelCallsPerEpisode": 1,
+  "model": "Qwen3-8B-Q6_K official GGUF, llama.cpp b13741 Vulkan, native thinking 4096 output / 8192 context",
+  "trigger": "selective: fast grammar absent OR any putnext/relative-location/ordered-dependency OR multi-goal single-hand interaction (pickup) OR multiple currently observed matches for an authorized reference. Otherwise direct fast; unknown map alone not escalation.",
+  "proposal": "exact semantic equivalence to fast authorized grammar (including transitive closure), model may reorder independent priorities. Same local motion/search and conditional feasible local switching. Malformed/disagreeing model result uses the identical valid fast contract in both model strategies; if no authorized grammar remains, hold. No model output directly owns transport.",
+  "safePrelude": "while actual model pending, at most 12 ordinary moves/turns on visible floor/open doors only, no state-changing object/door action, only if valid fast mission authority. These steps and task success/termination count; no artificially wait or slow a finished goal.",
+  "stop": "record every full triplet, stop before next if cannot admit, or immediately after transport/harness failure; unrun modes retained. No forcing a winner.",
+  "primary": "full official native success; original native reward and step count, true wall and reasoning usage; no modified native timer or score. A finite symbolic baseline may win."
+}

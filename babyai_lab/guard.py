@@ -21,13 +21,13 @@ def ref_match(tile, position, ref):
     loc = ref["loc"]
     # Relative initial coordinates from our own odometry, not upstream pose.
     if loc == "left":
-        return x < 0 and -x >= abs(y)
+        return x < 0
     if loc == "right":
-        return x > 0 and x >= abs(y)
+        return x > 0
     if loc == "front":
-        return y < 0 and -y >= abs(x)
+        return y < 0
     if loc == "behind":
-        return y > 0 and y >= abs(x)
+        return y > 0
     return True
 
 
@@ -35,6 +35,7 @@ def ref_match(tile, position, ref):
 class Carried:
     tile: Tile
     origin: tuple
+    purpose: str = "goal-pick"
 
 
 @dataclass(frozen=True)
@@ -63,7 +64,8 @@ class Lease:
         if (
             self.cancelled
             or i in self.completed
-            or i is None
+            or type(i) is not int
+            or not 0 <= i < len(self.contract.goals)
             or any(b == i and a not in self.completed for a, b in self.contract.before)
         ):
             raise RuntimeError("invalid ready goal")
@@ -83,16 +85,28 @@ class Lease:
     def goal(self):
         return self.contract.goals[self.current] if self.current is not None else None
 
-    def reserved(self, tile, p):
-        # Do not open a door whose explicit open objective is not yet ready
-        # or belongs to another incomplete goal. Preserve ordering semantics.
-        return any(
-            i not in self.completed
-            and i != self.current
-            and g["op"] == "open"
-            and ref_match(tile, p, g["a"])
-            for i, g in enumerate(self.contract.goals)
-        )
+    def reserved(self, tile, p, mem):
+        # Preserve explicit incomplete door targets. For a wholly existential
+        # "open a door" constraint, reserve a distinct observed candidate;
+        # other known doors can be genuine navigation prerequisites.
+        for i, g in enumerate(self.contract.goals):
+            if (
+                i in self.completed
+                or i == self.current
+                or g["op"] != "open"
+                or not ref_match(tile, p, g["a"])
+            ):
+                continue
+            if g["a"]["color"] or g["a"]["loc"]:
+                return True
+            choices = sorted(
+                q
+                for q, t in mem.tiles.items()
+                if t.kind == "door" and t.state != "open" and ref_match(t, q, g["a"])
+            )
+            if not choices or p == choices[0]:
+                return True
+        return False
 
 
 class Guard:
@@ -167,7 +181,7 @@ class Guard:
                 if g["op"] != "open" or not ref_match(current, r.front, g["a"]):
                     return hold("not authorized target door")
             elif r.purpose == "explore-door":
-                if l.reserved(current, r.front):
+                if l.reserved(current, r.front, m):
                     return hold("future ordered door protected")
             else:
                 return hold("unsupported toggle purpose")
@@ -196,6 +210,9 @@ class Guard:
                     or (r.evidence not in blocked and door.state != "locked")
                 ):
                     return hold("no observed matching locked door")
+            elif r.purpose == "unblock":
+                if m.removal_gain(r.front) <= 0:
+                    return hold("no visible path/frontier gain from obstacle removal")
             else:
                 return hold("pickup purpose unsupported")
         elif r.action == "drop":
@@ -218,8 +235,21 @@ class Guard:
                 # Do not gratuitously drop a retained goal item on a door.
                 # The drop must be a known floor, needed for the next pickup
                 # or matching key, and independently observed.
-                if g["op"] not in {"pickup", "putnext", "open", "goto"}:
-                    return hold("unsupported prerequisite relocation")
+                if m.storage_cost(r.front) > 0:
+                    return hold("drop would block known passage/door access")
+                if carried.purpose not in {"unblock", "unlock-key"} and g["op"] not in {
+                    "pickup",
+                    "putnext",
+                }:
+                    obstacle = m.tiles.get(r.evidence)
+                    if not obstacle or not (
+                        (obstacle.kind in MOVABLE and m.removal_gain(r.evidence) > 0)
+                        or (
+                            obstacle.kind == "door"
+                            and (obstacle.state == "locked" or r.evidence in blocked)
+                        )
+                    ):
+                        return hold("no visible need for free hand")
             else:
                 return hold("drop purpose unsupported")
         else:

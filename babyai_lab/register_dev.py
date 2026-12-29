@@ -15,7 +15,7 @@ d = {
     "upstream": "MiniGrid v3.3.0",
     "upstreamCommit": "8adf9d7053e501cab3fae1f8c94553909b8975d9",
     "environment": "BabyAI-MiniBossLevel-v0",
-    "license": "MIT",
+    "license": "Apache-2.0 actual LICENSE; package metadata says MIT",
     "calibrationSeeds": [101, 202, 303, 404],
     "gateSeeds": seeds,
     "nativeStepBudgetUnchanged": True,

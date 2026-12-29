@@ -7,7 +7,8 @@ paths. All discovered objects and the map come from rendered egocentric RGB.
 import time
 from .memory import Memory, D, plus
 from .guard import Guard, Lease, Carried, ref_match
-from .vision import walkable
+from .vision import walkable, MOVABLE
+from .contract import equivalent
 
 
 class Agent:
@@ -26,6 +27,28 @@ class Agent:
         self.limit = limit
         self.goal_started = 0
         self.vision_ms = []
+        self.prefer_contract_order = False
+
+    def install_model_contract(self, proposal, authorized):
+        # A whole-goal plan can reorder independent priorities, but it must
+        # be equivalent to the mission authority and no old semantic action
+        # may have occurred; in-flight prelude is reversible navigation only.
+        if (
+            self.e.ended
+            or self.lease.cancelled
+            or self.lease.current is not None
+            or self.lease.completed
+            or self.lease.mission != self.e.observe().mission
+            or any(q["purpose"] != "safe-pending" for q in self.guard.admitted)
+            or not equivalent(self.contract, authorized)
+            or not equivalent(proposal, authorized)
+        ):
+            return False
+        self.contract = proposal
+        self.lease.contract = proposal
+        self.lease.generation += 1
+        self.prefer_contract_order = True
+        return True
 
     @property
     def active(self):
@@ -71,7 +94,7 @@ class Agent:
         }
         if action == "pickup":
             if post and post.kind == "floor":
-                self.carried = Carried(prev, origin)
+                self.carried = Carried(prev, origin, purpose)
                 self.mem.origins.pop(point, None)
                 h["postcondition"] = "observed object removed from cell"
             elif not ended:
@@ -166,7 +189,7 @@ class Agent:
                     or t.state == "open"
                     or t.state == "locked"
                     or p in self.blocked
-                    or self.lease.reserved(t, p)
+                    or self.lease.reserved(t, p, self.mem)
                 ):
                     continue
                 path = self.mem.face(p, paths)
@@ -196,7 +219,7 @@ class Agent:
                     t.kind != "door"
                     or (t.state != "locked" and p not in self.blocked)
                     or p in self.failed_unlock
-                    or self.lease.reserved(t, p)
+                    or self.lease.reserved(t, p, self.mem)
                 ):
                     continue
                 path = self.mem.face(p, paths)
@@ -205,9 +228,29 @@ class Agent:
             for _, p, _ in sorted(locked):
                 if self.key_route(p):
                     return True
+        if not pending and self.lease.goal:
+            # Only a *visible* movable obstacle with a demonstrated positive
+            # gain in reachable states/targets may be relocated. No hidden map.
+            opts = []
+            for p, t in self.mem.tiles.items():
+                if t.kind not in MOVABLE:
+                    continue
+                path = self.mem.face(p, paths)
+                if path is None:
+                    continue
+                gain = self.mem.removal_gain(p)
+                if gain > 0:
+                    opts.append((-gain, len(path), p, path))
+            if opts:
+                _, _, p, path = min(opts, key=lambda q: (q[0], q[1], q[2]))
+                if self.carried:
+                    return self.free_hand(evidence=p)
+                return (
+                    self.route_step(path) if path else self.act("pickup", "unblock", p)
+                )
         return False
 
-    def free_hand(self):
+    def free_hand(self, evidence=None):
         if not self.carried:
             return True
         # Place the item only on an observed empty floor cell, avoiding
@@ -215,19 +258,25 @@ class Agent:
         paths = self.mem.paths()
         opts = []
         for p, t in self.mem.tiles.items():
-            if t.kind != "floor" or p == self.mem.pos:
+            if (
+                t.kind != "floor"
+                or p == self.mem.pos
+                or (self.carried.purpose == "unblock" and p == self.carried.origin)
+            ):
                 continue
             path = self.mem.face(p, paths)
             if path is None:
                 continue
             neighbors = sum(walkable(self.mem.tiles.get(plus(p, d))) for d in D)
-            opts.append((neighbors < 2, len(path), p, path))
+            cost = self.mem.storage_cost(p)
+            if cost == 0:
+                opts.append((neighbors < 2, len(path), p, path))
         if not opts:
             return False
         _, _, p, path = min(opts, key=lambda q: (q[0], q[1], q[2]))
         if path:
             return self.route_step(path)
-        return self.act("drop", "free-hand")
+        return self.act("drop", "free-hand", evidence)
 
     def key_route(self, door):
         tile = self.mem.tiles[door]
@@ -252,7 +301,7 @@ class Agent:
         target = self.reachable_target(ref)
         if target:
             if self.carried:
-                return self.free_hand()
+                return self.free_hand(evidence=door)
             _, _, path = target
             if path:
                 return self.route_step(path)
@@ -280,6 +329,8 @@ class Agent:
         if path:
             return self.route_step(path)
         if g["op"] == "goto":
+            if not ref_match(self.mem.front, self.mem.origins.get(p, p), g["a"]):
+                return False
             # Already-facing at selection may need an observable approach
             # event after a prior ordered goal; turn and re-face once.
             if len(self.guard.admitted) == self.goal_started:
@@ -349,8 +400,6 @@ class Agent:
         def rank(i):
             g = self.contract.goals[i]
             opt = self.reachable_target(g["a"])
-            # If one remaining task needs what is already in our hand, take
-            # that benefit. Otherwise choose a known feasible nearer goal.
             carry_bonus = int(
                 not (
                     g["op"] == "putnext"
@@ -358,7 +407,13 @@ class Agent:
                     and ref_match(self.carried.tile, self.carried.origin, g["a"])
                 )
             )
-            return (carry_bonus, opt[0] if opt else 999, i)
+            distance = opt[0] if opt else 250 if self.targets(g["a"]) else 999
+            if self.prefer_contract_order:
+                # Full review chooses a global ready-priority order. Local
+                # feasibility and carried-source safety still dominate.
+                feasibility = 0 if opt else 1 if self.targets(g["a"]) else 2
+                return (carry_bonus, feasibility, i, distance)
+            return (carry_bonus, distance, i)
 
         return min(ready, key=rank)
 
@@ -371,6 +426,24 @@ class Agent:
                 self.lease.select(i)
                 self.goal_started = len(self.guard.admitted)
             g = self.lease.goal
+            alternate = self.choose_goal()
+            if (
+                alternate is not None
+                and alternate != self.lease.current
+                and not (
+                    g["op"] == "putnext"
+                    and self.carried
+                    and ref_match(self.carried.tile, self.carried.origin, g["a"])
+                )
+                and self.reachable_target(g["a"]) is None
+            ):
+                other = self.contract.goals[alternate]
+                if self.reachable_target(other["a"]) is not None or (
+                    not self.targets(g["a"]) and self.targets(other["a"])
+                ):
+                    self.lease.select(alternate)
+                    self.goal_started = len(self.guard.admitted)
+                    g = self.lease.goal
             before = len(self.guard.admitted)
             if g["op"] == "pickup":
                 ok = self.get_source(g)

@@ -94,7 +94,7 @@ class Memory:
         elif action == "forward":
             self.pos = plus(self.pos, D[self.heading])
 
-    def paths(self):
+    def paths(self, freed=frozenset(), blocked=frozenset()):
         """Reachable states/path by ordinary moves, on pixel-known floor/open doors."""
         start = self.pose
         queue = deque([start])
@@ -103,7 +103,7 @@ class Memory:
             p, d = queue.popleft()
             transitions = [((p, (d - 1) % 4), "left"), ((p, (d + 1) % 4), "right")]
             nxt = plus(p, D[d])
-            if walkable(self.tiles.get(nxt)):
+            if nxt not in blocked and (nxt in freed or walkable(self.tiles.get(nxt))):
                 transitions.append(((nxt, d), "forward"))
             for k, a in transitions:
                 if k not in paths:
@@ -119,3 +119,34 @@ class Memory:
             if plus(state[0], D[state[1]]) == target
         ]
         return min(opts, key=lambda q: (q[0], q[1]))[2] if opts else None
+
+    def removal_gain(self, p):
+        if self.tiles.get(p) is None:
+            return 0
+        before = self.paths()
+        after = self.paths(freed={p})
+        oldpos = {q[0] for q in before}
+        newpos = {q[0] for q in after}
+        cells = len(newpos - oldpos - {p})
+        access = sum(
+            1
+            for q, t in self.tiles.items()
+            if t.kind != "wall"
+            and self.face(q, before) is None
+            and self.face(q, after) is not None
+        )
+        frontier = int(p in newpos and any(plus(p, d) not in self.tiles for d in D))
+        return cells + access + frontier
+
+    def storage_cost(self, p):
+        before = self.paths()
+        after = self.paths(blocked={p})
+        lost = len({q[0] for q in before} - {q[0] for q in after} - {p})
+        access = sum(
+            1
+            for q, t in self.tiles.items()
+            if t.kind == "door"
+            and self.face(q, before) is not None
+            and self.face(q, after) is None
+        )
+        return lost + access
