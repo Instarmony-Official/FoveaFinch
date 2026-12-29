@@ -12,6 +12,7 @@ from .vision import Perception,describe,COLORS,BOUNDS
 from .control import Ticket,Transport,validate
 from .screen import ScreenStream
 from .cases import VISIBLE_RULES
+from .terminal import result_overlay
 
 SYSTEM="""You are interacting with the original independent local browser game, from only current screenshots and pixel-derived components. You're authorized only the visible game objective in its visible rules. Time is live. The components are generic overlapping HSV masks, not semantic objects; bbox sizes in original viewport pixels, area in pixels, fill ratio, dx/dy estimated screen velocity per second. Use image and components to select meaningful visual features. Coordinates are 1280 x 900. Top header is read-only. No game code, DOM, or hidden state. Do not invent targets. Only output one JSON dictionary typed ticket, no markdown or extra keys. A guarded controller matches the ticket freshly on each screen; if it cannot identify a safe current target, it does nothing.
 
@@ -72,11 +73,14 @@ def play(rt,browser,case,mode,where,cap_calls=2,cap_seconds=None,record=True):
             im,ft,cap_ms,seq=stream.capture(seq)
             elapsed=ft-t0
             rgb=np.asarray(im)
+            if result_overlay(rgb):
+                im.save(where/"native-terminal.png"); termination="visible_native_result_overlay"; final=im; guard.stop(); break
             # Verify the prominent visible left title before any action. Do not inspect DOM.
             h=rgb[20:95,12:170].copy()
             if header is None:header=h
             changed=float(np.mean(np.abs(h.astype(float)-header.astype(float))))>14
             if changed:
+                for ix, image in enumerate(captures[-5:]):image.save(where/f"before-end-{ix}.png")
                 termination="visible_header_changed"
                 final=im;break
             fs=vision.observe(rgb,ft)
