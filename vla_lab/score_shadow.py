@@ -21,8 +21,14 @@ def frozen_data(corpus_key):
     raise ValueError("Unknown frozen corpus")
 
 def packet(full,m,manifest_hash,labels_hash):
-    assert full.get("corpusManifestSha256",manifest_hash)==manifest_hash
-    assert full.get("labelsSha256",labels_hash)==labels_hash
+    # Archived 01 predates explicit corpus identity. Corpus02 IDs deliberately
+    # overlap locally, so never accept missing identity for the new dataset.
+    if manifest_hash!=MANIFEST_HASH:
+        assert full.get("corpusKey")=="02" and full.get("corpusManifestSha256")==manifest_hash and full.get("labelsSha256")==labels_hash
+    else:
+        assert full.get("corpusKey","01")=="01"
+        assert full.get("corpusManifestSha256",manifest_hash)==manifest_hash
+        assert full.get("labelsSha256",labels_hash)==labels_hash
     by={r["id"]:r for r in full["rows"]}; rows=[]
     for c in m["attempts"]:
         r=by.get(c["id"],{})

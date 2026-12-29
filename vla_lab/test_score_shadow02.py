@@ -6,6 +6,11 @@ from pathlib import Path
 from . import corpus02
 from .score_shadow import export,aggregate,sha,write
 class NewCorpusGate(unittest.TestCase):
+    def test_old_corpus_missing_identity_cannot_be_misrated_as_new(self):
+        from .score_shadow import packet
+        m,_=corpus02.load_public()
+        with self.assertRaises(AssertionError):
+            packet({"rows":[]},m,corpus02.MANIFEST_HASH,corpus02.LABELS_HASH)
     def test_incomplete_zero_model_run_retains_18_and_fails(self):
         root=corpus02.ROOT/"proof/vla-shadow";root.mkdir(parents=True,exist_ok=True)
         with tempfile.TemporaryDirectory(dir=root) as d:
