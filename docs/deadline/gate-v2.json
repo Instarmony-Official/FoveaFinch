@@ -1,0 +1,2555 @@
+{
+  "developmentOnly": true,
+  "planned": [
+    [
+      "click-button",
+      701
+    ],
+    [
+      "click-button",
+      702
+    ],
+    [
+      "enter-text",
+      701
+    ],
+    [
+      "enter-text",
+      702
+    ],
+    [
+      "click-checkboxes-transfer",
+      701
+    ],
+    [
+      "click-checkboxes-transfer",
+      702
+    ],
+    [
+      "form-sequence",
+      701
+    ],
+    [
+      "form-sequence",
+      702
+    ]
+  ],
+  "rows": [
+    {
+      "task": "click-button",
+      "seed": 701,
+      "utterance": "Click on the \"No\" button.",
+      "initialHash": "fbe822736c645e30529e8b2d2cbc21bcca23e97db0779765eca1d1488edb5ece",
+      "parseMs": 0.6340999971143901,
+      "proposal": [
+        {
+          "op": "click",
+          "text": "No"
+        }
+      ],
+      "exactSelection": false,
+      "history": [
+        {
+          "ticket": {
+            "op": "click",
+            "text": "No"
+          },
+          "ok": true,
+          "note": "authorized visible click",
+          "ms": 52.633900006185286
+        }
+      ],
+      "reason": "terminal",
+      "result": {
+        "task": "click-button",
+        "seed": 701,
+        "mode": "train",
+        "relaxed": false,
+        "officialTimerMs": 10000,
+        "timerMs": 10000,
+        "terminated": true,
+        "finalReward": 0.9354,
+        "rawFinalReward": 1.0,
+        "rewardTrace": [
+          0.0,
+          0.9354
+        ],
+        "wallMs": 665.45,
+        "inputs": [
+          {
+            "op": "none",
+            "argument": null,
+            "atMs": 616.66,
+            "durationMs": 37.11,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "click",
+            "argument": [
+              18.38,
+              104.25
+            ],
+            "atMs": 654.09,
+            "durationMs": 11.34,
+            "reward": 0.9354,
+            "terminal": true
+          }
+        ]
+      },
+      "guardEvents": [],
+      "actualInputs": [
+        {
+          "ticket": {
+            "op": "click",
+            "text": "No"
+          },
+          "op": "click",
+          "argument": [
+            18.38,
+            104.25
+          ],
+          "ageMs": 0.08089999028015882,
+          "atMs": 653.8435999973444,
+          "captureHash": "fbe822736c645e30529e8b2d2cbc21bcca23e97db0779765eca1d1488edb5ece",
+          "generation": 1,
+          "index": 0
+        }
+      ],
+      "leaseEvents": [],
+      "views": [
+        {
+          "atMs": 612.7807000011671,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "okay",
+                "confidence": 1.0,
+                "box": [
+                  7.5,
+                  53.75,
+                  41.0,
+                  72.5
+                ],
+                "center": [
+                  24.25,
+                  63.12
+                ]
+              },
+              {
+                "text": "No",
+                "confidence": 0.9997,
+                "box": [
+                  7.0,
+                  95.5,
+                  29.75,
+                  113.0
+                ],
+                "center": [
+                  18.38,
+                  104.25
+                ]
+              },
+              {
+                "text": "Submit",
+                "confidence": 0.9999,
+                "box": [
+                  7.5,
+                  117.0,
+                  54.25,
+                  133.0
+                ],
+                "center": [
+                  30.88,
+                  125.0
+                ]
+              },
+              {
+                "text": "augue praesent ultrices:",
+                "confidence": 0.9957,
+                "box": [
+                  0.25,
+                  135.25,
+                  109.5,
+                  148.25
+                ],
+                "center": [
+                  54.88,
+                  141.75
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "button",
+                "box": [
+                  2.67,
+                  52.67,
+                  45.33,
+                  72.33
+                ],
+                "center": [
+                  24.0,
+                  62.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "okay"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  2.67,
+                  73.67,
+                  134.0,
+                  93.0
+                ],
+                "center": [
+                  68.33,
+                  83.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "rectangle",
+                "box": [
+                  1.67,
+                  51.67,
+                  135.33,
+                  136.33
+                ],
+                "center": [
+                  68.5,
+                  94.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "okay",
+                  "No",
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  2.67,
+                  94.67,
+                  34.33,
+                  114.33
+                ],
+                "center": [
+                  18.5,
+                  104.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "No"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  2.67,
+                  115.67,
+                  59.33,
+                  135.33
+                ],
+                "center": [
+                  31.0,
+                  125.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  10.0,
+                  119.67,
+                  52.33,
+                  130.33
+                ],
+                "center": [
+                  31.17,
+                  125.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "track",
+                "box": [
+                  74.67,
+                  137.67,
+                  108.33,
+                  145.33
+                ],
+                "center": [
+                  91.5,
+                  141.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "input",
+                "box": [
+                  2.67,
+                  147.67,
+                  55.0,
+                  167.0
+                ],
+                "center": [
+                  28.83,
+                  157.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "rectangle",
+                "box": [
+                  1.67,
+                  137.67,
+                  81.33,
+                  189.33
+                ],
+                "center": [
+                  41.5,
+                  163.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "augue praesent ultrices:"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  2.67,
+                  168.67,
+                  80.0,
+                  188.0
+                ],
+                "center": [
+                  41.33,
+                  178.33
+                ],
+                "checked": null,
+                "insideText": []
+              }
+            ],
+            "ocrMs": 521.7848000029335,
+            "cache": "full"
+          }
+        },
+        {
+          "atMs": 616.0242999903858,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "okay",
+                "confidence": 1.0,
+                "box": [
+                  7.5,
+                  53.75,
+                  41.0,
+                  72.5
+                ],
+                "center": [
+                  24.25,
+                  63.12
+                ]
+              },
+              {
+                "text": "No",
+                "confidence": 0.9997,
+                "box": [
+                  7.0,
+                  95.5,
+                  29.75,
+                  113.0
+                ],
+                "center": [
+                  18.38,
+                  104.25
+                ]
+              },
+              {
+                "text": "Submit",
+                "confidence": 0.9999,
+                "box": [
+                  7.5,
+                  117.0,
+                  54.25,
+                  133.0
+                ],
+                "center": [
+                  30.88,
+                  125.0
+                ]
+              },
+              {
+                "text": "augue praesent ultrices:",
+                "confidence": 0.9957,
+                "box": [
+                  0.25,
+                  135.25,
+                  109.5,
+                  148.25
+                ],
+                "center": [
+                  54.88,
+                  141.75
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "button",
+                "box": [
+                  2.67,
+                  52.67,
+                  45.33,
+                  72.33
+                ],
+                "center": [
+                  24.0,
+                  62.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "okay"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  2.67,
+                  73.67,
+                  134.0,
+                  93.0
+                ],
+                "center": [
+                  68.33,
+                  83.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "rectangle",
+                "box": [
+                  1.67,
+                  51.67,
+                  135.33,
+                  136.33
+                ],
+                "center": [
+                  68.5,
+                  94.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "okay",
+                  "No",
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  2.67,
+                  94.67,
+                  34.33,
+                  114.33
+                ],
+                "center": [
+                  18.5,
+                  104.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "No"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  2.67,
+                  115.67,
+                  59.33,
+                  135.33
+                ],
+                "center": [
+                  31.0,
+                  125.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  10.0,
+                  119.67,
+                  52.33,
+                  130.33
+                ],
+                "center": [
+                  31.17,
+                  125.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "track",
+                "box": [
+                  74.67,
+                  137.67,
+                  108.33,
+                  145.33
+                ],
+                "center": [
+                  91.5,
+                  141.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "input",
+                "box": [
+                  2.67,
+                  147.67,
+                  55.0,
+                  167.0
+                ],
+                "center": [
+                  28.83,
+                  157.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "rectangle",
+                "box": [
+                  1.67,
+                  137.67,
+                  81.33,
+                  189.33
+                ],
+                "center": [
+                  41.5,
+                  163.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "augue praesent ultrices:"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  2.67,
+                  168.67,
+                  80.0,
+                  188.0
+                ],
+                "center": [
+                  41.33,
+                  178.33
+                ],
+                "checked": null,
+                "insideText": []
+              }
+            ],
+            "ocrMs": 3.1374000100186095,
+            "cache": "identical"
+          }
+        }
+      ],
+      "vision": [
+        {
+          "cache": "full",
+          "reusedWords": 0,
+          "ocrMs": 518.0973999958951,
+          "geometryMs": 3.1501999910688028,
+          "totalMs": 521.7848000029335,
+          "sha256": "fbe822736c645e30529e8b2d2cbc21bcca23e97db0779765eca1d1488edb5ece"
+        },
+        {
+          "cache": "identical",
+          "reusedWords": 4,
+          "ocrMs": 0.0,
+          "geometryMs": 2.6089000020874664,
+          "totalMs": 3.1374000100186095,
+          "sha256": "fbe822736c645e30529e8b2d2cbc21bcca23e97db0779765eca1d1488edb5ece"
+        }
+      ],
+      "browser": [
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 41.58140000072308
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 56.48769999970682
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.17640000442042947
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 21.985900006256998
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 22.88980000594165
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.07280000136233866
+        }
+      ],
+      "success": true
+    },
+    {
+      "task": "click-button",
+      "seed": 702,
+      "utterance": "Click on the \"previous\" button.",
+      "initialHash": "f09486067ed829ac82df68fa970f471a6ba44cc239453438b9fb0b27d34837c5",
+      "parseMs": 0.04680000711232424,
+      "proposal": [
+        {
+          "op": "click",
+          "text": "previous"
+        }
+      ],
+      "exactSelection": false,
+      "history": [
+        {
+          "ticket": {
+            "op": "click",
+            "text": "previous"
+          },
+          "ok": true,
+          "note": "authorized visible click",
+          "ms": 52.72929999046028
+        }
+      ],
+      "reason": "terminal",
+      "result": {
+        "task": "click-button",
+        "seed": 702,
+        "mode": "train",
+        "relaxed": false,
+        "officialTimerMs": 10000,
+        "timerMs": 10000,
+        "terminated": true,
+        "finalReward": 0.9573,
+        "rawFinalReward": 1.0,
+        "rewardTrace": [
+          0.0,
+          0.9573
+        ],
+        "wallMs": 445.17,
+        "inputs": [
+          {
+            "op": "none",
+            "argument": null,
+            "atMs": 398.79,
+            "durationMs": 33.96,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "click",
+            "argument": [
+              35.0,
+              116.88
+            ],
+            "atMs": 433.1,
+            "durationMs": 12.04,
+            "reward": 0.9573,
+            "terminal": true
+          }
+        ]
+      },
+      "guardEvents": [],
+      "actualInputs": [
+        {
+          "ticket": {
+            "op": "click",
+            "text": "previous"
+          },
+          "op": "click",
+          "argument": [
+            35.0,
+            116.88
+          ],
+          "ageMs": 0.08610000077169389,
+          "atMs": 432.82440000621136,
+          "captureHash": "f09486067ed829ac82df68fa970f471a6ba44cc239453438b9fb0b27d34837c5",
+          "generation": 1,
+          "index": 0
+        }
+      ],
+      "leaseEvents": [],
+      "views": [
+        {
+          "atMs": 392.38689999911,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "okay",
+                "confidence": 1.0,
+                "box": [
+                  6.75,
+                  53.5,
+                  41.75,
+                  72.75
+                ],
+                "center": [
+                  24.25,
+                  63.12
+                ]
+              },
+              {
+                "text": "lectus dis velit",
+                "confidence": 0.9957,
+                "box": [
+                  0.5,
+                  73.0,
+                  66.0,
+                  84.0
+                ],
+                "center": [
+                  33.25,
+                  78.5
+                ]
+              },
+              {
+                "text": "eros aliquet venenatis",
+                "confidence": 0.9996,
+                "box": [
+                  0.0,
+                  83.75,
+                  101.0,
+                  95.75
+                ],
+                "center": [
+                  50.5,
+                  89.75
+                ]
+              },
+              {
+                "text": "sodales enim amet",
+                "confidence": 0.9998,
+                "box": [
+                  0.75,
+                  95.5,
+                  87.75,
+                  106.0
+                ],
+                "center": [
+                  44.25,
+                  100.75
+                ]
+              },
+              {
+                "text": "previous",
+                "confidence": 1.0,
+                "box": [
+                  7.0,
+                  108.25,
+                  63.0,
+                  125.5
+                ],
+                "center": [
+                  35.0,
+                  116.88
+                ]
+              },
+              {
+                "text": "convallis arcu libero",
+                "confidence": 0.9998,
+                "box": [
+                  0.5,
+                  126.75,
+                  91.25,
+                  138.0
+                ],
+                "center": [
+                  45.88,
+                  132.38
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "button",
+                "box": [
+                  1.67,
+                  51.67,
+                  46.33,
+                  73.33
+                ],
+                "center": [
+                  24.0,
+                  62.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "okay"
+                ]
+              },
+              {
+                "kind": "track",
+                "box": [
+                  56.0,
+                  85.67,
+                  100.0,
+                  93.33
+                ],
+                "center": [
+                  78.0,
+                  89.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "track",
+                "box": [
+                  1.67,
+                  96.67,
+                  37.33,
+                  104.33
+                ],
+                "center": [
+                  19.5,
+                  100.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  1.67,
+                  105.67,
+                  68.33,
+                  127.33
+                ],
+                "center": [
+                  35.0,
+                  116.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "previous"
+                ]
+              },
+              {
+                "kind": "track",
+                "box": [
+                  1.67,
+                  128.67,
+                  41.0,
+                  136.33
+                ],
+                "center": [
+                  21.33,
+                  132.5
+                ],
+                "checked": null,
+                "insideText": []
+              }
+            ],
+            "ocrMs": 304.734000004828,
+            "cache": "full"
+          }
+        },
+        {
+          "atMs": 398.19060001173057,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "okay",
+                "confidence": 1.0,
+                "box": [
+                  6.75,
+                  53.5,
+                  41.75,
+                  72.75
+                ],
+                "center": [
+                  24.25,
+                  63.12
+                ]
+              },
+              {
+                "text": "lectus dis velit",
+                "confidence": 0.9957,
+                "box": [
+                  0.5,
+                  73.0,
+                  66.0,
+                  84.0
+                ],
+                "center": [
+                  33.25,
+                  78.5
+                ]
+              },
+              {
+                "text": "eros aliquet venenatis",
+                "confidence": 0.9996,
+                "box": [
+                  0.0,
+                  83.75,
+                  101.0,
+                  95.75
+                ],
+                "center": [
+                  50.5,
+                  89.75
+                ]
+              },
+              {
+                "text": "sodales enim amet",
+                "confidence": 0.9998,
+                "box": [
+                  0.75,
+                  95.5,
+                  87.75,
+                  106.0
+                ],
+                "center": [
+                  44.25,
+                  100.75
+                ]
+              },
+              {
+                "text": "previous",
+                "confidence": 1.0,
+                "box": [
+                  7.0,
+                  108.25,
+                  63.0,
+                  125.5
+                ],
+                "center": [
+                  35.0,
+                  116.88
+                ]
+              },
+              {
+                "text": "convallis arcu libero",
+                "confidence": 0.9998,
+                "box": [
+                  0.5,
+                  126.75,
+                  91.25,
+                  138.0
+                ],
+                "center": [
+                  45.88,
+                  132.38
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "button",
+                "box": [
+                  1.67,
+                  51.67,
+                  46.33,
+                  73.33
+                ],
+                "center": [
+                  24.0,
+                  62.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "okay"
+                ]
+              },
+              {
+                "kind": "track",
+                "box": [
+                  56.0,
+                  85.67,
+                  100.0,
+                  93.33
+                ],
+                "center": [
+                  78.0,
+                  89.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "track",
+                "box": [
+                  1.67,
+                  96.67,
+                  37.33,
+                  104.33
+                ],
+                "center": [
+                  19.5,
+                  100.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  1.67,
+                  105.67,
+                  68.33,
+                  127.33
+                ],
+                "center": [
+                  35.0,
+                  116.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "previous"
+                ]
+              },
+              {
+                "kind": "track",
+                "box": [
+                  1.67,
+                  128.67,
+                  41.0,
+                  136.33
+                ],
+                "center": [
+                  21.33,
+                  132.5
+                ],
+                "checked": null,
+                "insideText": []
+              }
+            ],
+            "ocrMs": 5.659799993736669,
+            "cache": "identical"
+          }
+        }
+      ],
+      "vision": [
+        {
+          "cache": "full",
+          "reusedWords": 0,
+          "ocrMs": 299.755300002289,
+          "geometryMs": 4.539200002909638,
+          "totalMs": 304.734000004828,
+          "sha256": "f09486067ed829ac82df68fa970f471a6ba44cc239453438b9fb0b27d34837c5"
+        },
+        {
+          "cache": "identical",
+          "reusedWords": 6,
+          "ocrMs": 0.0,
+          "geometryMs": 4.256499989423901,
+          "totalMs": 5.659799993736669,
+          "sha256": "f09486067ed829ac82df68fa970f471a6ba44cc239453438b9fb0b27d34837c5"
+        }
+      ],
+      "browser": [
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 52.70119999477174
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 54.03429998841602
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.08019999950192869
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 18.965499999467283
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 20.283100006054156
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.11100000119768083
+        }
+      ],
+      "success": true
+    },
+    {
+      "task": "enter-text",
+      "seed": 701,
+      "utterance": "Enter \"Beaulah\" into the text field and press Submit.",
+      "initialHash": "41a750e56194a5565def1e727ec390388d81372fdd4a1aba93b51e09907e8cc9",
+      "parseMs": 0.053499999921768904,
+      "proposal": [
+        {
+          "op": "fill",
+          "label": "",
+          "text": "Beaulah"
+        },
+        {
+          "op": "click",
+          "text": "Submit"
+        }
+      ],
+      "exactSelection": false,
+      "history": [
+        {
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Beaulah"
+          },
+          "ok": false,
+          "note": "typed literal OCR postcondition absent",
+          "ms": 1656.40560000611
+        }
+      ],
+      "reason": "typed literal OCR postcondition absent",
+      "result": {
+        "task": "enter-text",
+        "seed": 701,
+        "mode": "train",
+        "relaxed": false,
+        "officialTimerMs": 10000,
+        "timerMs": 10000,
+        "terminated": false,
+        "finalReward": null,
+        "rawFinalReward": null,
+        "rewardTrace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wallMs": 1909.32,
+        "inputs": [
+          {
+            "op": "none",
+            "argument": null,
+            "atMs": 257.23,
+            "durationMs": 34.04,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "click",
+            "argument": [
+              83.0,
+              65.5
+            ],
+            "atMs": 291.72,
+            "durationMs": 64.73,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "none",
+            "argument": null,
+            "atMs": 781.27,
+            "durationMs": 27.57,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "type",
+            "argument": "Beaulah",
+            "atMs": 809.31,
+            "durationMs": 82.77,
+            "reward": 0.0,
+            "terminal": false
+          }
+        ]
+      },
+      "guardEvents": [],
+      "actualInputs": [
+        {
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Beaulah"
+          },
+          "op": "click",
+          "argument": [
+            83.0,
+            65.5
+          ],
+          "ageMs": 0.09390000195708126,
+          "atMs": 291.35309999401215,
+          "captureHash": "41a750e56194a5565def1e727ec390388d81372fdd4a1aba93b51e09907e8cc9",
+          "generation": 1,
+          "index": 0
+        },
+        {
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Beaulah"
+          },
+          "op": "type",
+          "argument": "Beaulah",
+          "ageMs": 0.09830000635702163,
+          "atMs": 808.9308999915374,
+          "captureHash": "ed7dc7ff113ab8f81e76dee62b8c013721193f3b77ac93bba7a8c3c0267423bd",
+          "generation": 1,
+          "index": 0
+        }
+      ],
+      "leaseEvents": [
+        {
+          "event": "revoked",
+          "reason": "typed literal OCR postcondition absent"
+        }
+      ],
+      "views": [
+        {
+          "atMs": 252.87460000254214,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  42.75,
+                  91.5,
+                  91.0,
+                  109.75
+                ],
+                "center": [
+                  66.88,
+                  100.62
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  18.67,
+                  54.67,
+                  147.33,
+                  76.33
+                ],
+                "center": [
+                  83.0,
+                  65.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  18.67,
+                  85.67,
+                  115.33,
+                  117.33
+                ],
+                "center": [
+                  67.0,
+                  101.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  46.0,
+                  95.67,
+                  88.33,
+                  106.33
+                ],
+                "center": [
+                  67.17,
+                  101.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 170.42930000752676,
+            "cache": "full"
+          }
+        },
+        {
+          "atMs": 256.7228999978397,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  42.75,
+                  91.5,
+                  91.0,
+                  109.75
+                ],
+                "center": [
+                  66.88,
+                  100.62
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  18.67,
+                  54.67,
+                  147.33,
+                  76.33
+                ],
+                "center": [
+                  83.0,
+                  65.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  18.67,
+                  85.67,
+                  115.33,
+                  117.33
+                ],
+                "center": [
+                  67.0,
+                  101.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  46.0,
+                  95.67,
+                  88.33,
+                  106.33
+                ],
+                "center": [
+                  67.17,
+                  101.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 3.7441000022226945,
+            "cache": "identical"
+          }
+        },
+        {
+          "atMs": 780.9104999905685,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  42.75,
+                  92.25,
+                  91.0,
+                  109.5
+                ],
+                "center": [
+                  66.88,
+                  100.88
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  23.67,
+                  56.67,
+                  145.0,
+                  74.0
+                ],
+                "center": [
+                  84.33,
+                  65.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  18.67,
+                  85.67,
+                  115.33,
+                  117.33
+                ],
+                "center": [
+                  67.0,
+                  101.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  46.0,
+                  95.67,
+                  88.33,
+                  106.33
+                ],
+                "center": [
+                  67.17,
+                  101.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 424.37799999606796,
+            "cache": "dirty-row-band"
+          }
+        },
+        {
+          "atMs": 1909.3048999930033,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Beaulah",
+                "confidence": 0.9994,
+                "box": [
+                  18.25,
+                  53.25,
+                  77.5,
+                  76.75
+                ],
+                "center": [
+                  47.88,
+                  65.0
+                ]
+              },
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  42.75,
+                  92.25,
+                  91.0,
+                  109.5
+                ],
+                "center": [
+                  66.88,
+                  100.88
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  20.67,
+                  56.67,
+                  71.33,
+                  74.0
+                ],
+                "center": [
+                  46.0,
+                  65.33
+                ],
+                "checked": null,
+                "insideText": [
+                  "Beaulah"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  18.67,
+                  54.67,
+                  147.33,
+                  76.33
+                ],
+                "center": [
+                  83.0,
+                  65.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Beaulah"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  71.67,
+                  56.67,
+                  145.0,
+                  74.0
+                ],
+                "center": [
+                  108.33,
+                  65.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  18.67,
+                  85.67,
+                  115.33,
+                  117.33
+                ],
+                "center": [
+                  67.0,
+                  101.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  46.0,
+                  95.67,
+                  88.33,
+                  106.33
+                ],
+                "center": [
+                  67.17,
+                  101.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 1017.1387000009418,
+            "cache": "dirty-row-band"
+          }
+        }
+      ],
+      "vision": [
+        {
+          "cache": "full",
+          "reusedWords": 0,
+          "ocrMs": 166.72369999287184,
+          "geometryMs": 3.2465999975102022,
+          "totalMs": 170.42930000752676,
+          "sha256": "41a750e56194a5565def1e727ec390388d81372fdd4a1aba93b51e09907e8cc9"
+        },
+        {
+          "cache": "identical",
+          "reusedWords": 1,
+          "ocrMs": 0.0,
+          "geometryMs": 2.984999999171123,
+          "totalMs": 3.7441000022226945,
+          "sha256": "41a750e56194a5565def1e727ec390388d81372fdd4a1aba93b51e09907e8cc9"
+        },
+        {
+          "cache": "dirty-row-band",
+          "reusedWords": 0,
+          "ocrMs": 420.41340000287164,
+          "geometryMs": 3.2119000097736716,
+          "totalMs": 424.37799999606796,
+          "sha256": "ed7dc7ff113ab8f81e76dee62b8c013721193f3b77ac93bba7a8c3c0267423bd"
+        },
+        {
+          "cache": "dirty-row-band",
+          "reusedWords": 1,
+          "ocrMs": 1012.1688000072027,
+          "geometryMs": 4.055699988384731,
+          "totalMs": 1017.1387000009418,
+          "sha256": "308b2f068822ff89f91e4333af3d0ab08c9c793a9057388a9365d611bd120a25"
+        }
+      ],
+      "browser": [
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 47.236500002327375
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 48.46789999282919
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.07660000119358301
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 21.786099998280406
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 22.853999995277263
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.09590000263415277
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 46.68040000251494
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 47.55180000211112
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.08480000542476773
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 12.591699996846728
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 13.792500001727603
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.10299999848939478
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 58.32229999941774
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 59.416000003693625
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.08370001160074025
+        }
+      ],
+      "success": false
+    },
+    {
+      "task": "enter-text",
+      "seed": 702,
+      "utterance": "Enter \"Ignacio\" into the text field and press Submit.",
+      "initialHash": "e81cc65fd1f4acaf98da2e7140526cc17c2bbd8e6fe267f5831ceb013072a5c5",
+      "parseMs": 0.043799998820759356,
+      "proposal": [
+        {
+          "op": "fill",
+          "label": "",
+          "text": "Ignacio"
+        },
+        {
+          "op": "click",
+          "text": "Submit"
+        }
+      ],
+      "exactSelection": false,
+      "history": [
+        {
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Ignacio"
+          },
+          "ok": false,
+          "note": "typed literal OCR postcondition absent",
+          "ms": 1341.1025999957928
+        }
+      ],
+      "reason": "typed literal OCR postcondition absent",
+      "result": {
+        "task": "enter-text",
+        "seed": 702,
+        "mode": "train",
+        "relaxed": false,
+        "officialTimerMs": 10000,
+        "timerMs": 10000,
+        "terminated": false,
+        "finalReward": null,
+        "rawFinalReward": null,
+        "rewardTrace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wallMs": 1608.54,
+        "inputs": [
+          {
+            "op": "none",
+            "argument": null,
+            "atMs": 271.93,
+            "durationMs": 30.48,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "click",
+            "argument": [
+              80.0,
+              66.5
+            ],
+            "atMs": 302.65,
+            "durationMs": 65.64,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "none",
+            "argument": null,
+            "atMs": 567.05,
+            "durationMs": 35.48,
+            "reward": 0.0,
+            "terminal": false
+          },
+          {
+            "op": "type",
+            "argument": "Ignacio",
+            "atMs": 602.99,
+            "durationMs": 64.5,
+            "reward": 0.0,
+            "terminal": false
+          }
+        ]
+      },
+      "guardEvents": [],
+      "actualInputs": [
+        {
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Ignacio"
+          },
+          "op": "click",
+          "argument": [
+            80.0,
+            66.5
+          ],
+          "ageMs": 0.06370000483002514,
+          "atMs": 302.46929998975247,
+          "captureHash": "e81cc65fd1f4acaf98da2e7140526cc17c2bbd8e6fe267f5831ceb013072a5c5",
+          "generation": 1,
+          "index": 0
+        },
+        {
+          "ticket": {
+            "op": "fill",
+            "label": "",
+            "text": "Ignacio"
+          },
+          "op": "type",
+          "argument": "Ignacio",
+          "ageMs": 0.0931999966269359,
+          "atMs": 602.6106999925105,
+          "captureHash": "35c597bf6fcd7bb6957a949953af818c18a98967ea961637bcf33012d9c3b9ec",
+          "generation": 1,
+          "index": 0
+        }
+      ],
+      "leaseEvents": [
+        {
+          "event": "revoked",
+          "reason": "typed literal OCR postcondition absent"
+        }
+      ],
+      "views": [
+        {
+          "atMs": 267.41040000342764,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  39.5,
+                  100.0,
+                  88.25,
+                  119.25
+                ],
+                "center": [
+                  63.88,
+                  109.62
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  15.67,
+                  55.67,
+                  144.33,
+                  77.33
+                ],
+                "center": [
+                  80.0,
+                  66.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  15.67,
+                  94.67,
+                  112.33,
+                  126.33
+                ],
+                "center": [
+                  64.0,
+                  110.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  43.0,
+                  104.67,
+                  85.33,
+                  115.33
+                ],
+                "center": [
+                  64.17,
+                  110.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 175.65019999165088,
+            "cache": "full"
+          }
+        },
+        {
+          "atMs": 271.2383000034606,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  39.5,
+                  100.0,
+                  88.25,
+                  119.25
+                ],
+                "center": [
+                  63.88,
+                  109.62
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  15.67,
+                  55.67,
+                  144.33,
+                  77.33
+                ],
+                "center": [
+                  80.0,
+                  66.5
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  15.67,
+                  94.67,
+                  112.33,
+                  126.33
+                ],
+                "center": [
+                  64.0,
+                  110.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  43.0,
+                  104.67,
+                  85.33,
+                  115.33
+                ],
+                "center": [
+                  64.17,
+                  110.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 3.73359999503009,
+            "cache": "identical"
+          }
+        },
+        {
+          "atMs": 566.6724999900907,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  39.5,
+                  100.0,
+                  88.25,
+                  119.5
+                ],
+                "center": [
+                  63.88,
+                  109.75
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  20.67,
+                  57.67,
+                  142.0,
+                  75.0
+                ],
+                "center": [
+                  81.33,
+                  66.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  15.67,
+                  94.67,
+                  112.33,
+                  126.33
+                ],
+                "center": [
+                  64.0,
+                  110.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  43.0,
+                  104.67,
+                  85.33,
+                  115.33
+                ],
+                "center": [
+                  64.17,
+                  110.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 198.24939999671187,
+            "cache": "full"
+          }
+        },
+        {
+          "atMs": 1608.528299999307,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "Ignacid",
+                "confidence": 0.9582,
+                "box": [
+                  14.0,
+                  54.0,
+                  69.5,
+                  80.0
+                ],
+                "center": [
+                  41.75,
+                  67.0
+                ]
+              },
+              {
+                "text": "Submit",
+                "confidence": 1.0,
+                "box": [
+                  39.5,
+                  100.0,
+                  88.25,
+                  119.5
+                ],
+                "center": [
+                  63.88,
+                  109.75
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "input",
+                "box": [
+                  17.67,
+                  57.67,
+                  62.33,
+                  75.0
+                ],
+                "center": [
+                  40.0,
+                  66.33
+                ],
+                "checked": null,
+                "insideText": [
+                  "Ignacid"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  15.67,
+                  55.67,
+                  144.33,
+                  77.33
+                ],
+                "center": [
+                  80.0,
+                  66.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Ignacid"
+                ]
+              },
+              {
+                "kind": "input",
+                "box": [
+                  62.67,
+                  57.67,
+                  142.0,
+                  75.0
+                ],
+                "center": [
+                  102.33,
+                  66.33
+                ],
+                "checked": null,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  15.67,
+                  94.67,
+                  112.33,
+                  126.33
+                ],
+                "center": [
+                  64.0,
+                  110.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  43.0,
+                  104.67,
+                  85.33,
+                  115.33
+                ],
+                "center": [
+                  64.17,
+                  110.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 940.9498000022722,
+            "cache": "dirty-row-band"
+          }
+        }
+      ],
+      "vision": [
+        {
+          "cache": "full",
+          "reusedWords": 0,
+          "ocrMs": 171.9944999931613,
+          "geometryMs": 3.2512000034330413,
+          "totalMs": 175.65019999165088,
+          "sha256": "e81cc65fd1f4acaf98da2e7140526cc17c2bbd8e6fe267f5831ceb013072a5c5"
+        },
+        {
+          "cache": "identical",
+          "reusedWords": 1,
+          "ocrMs": 0.0,
+          "geometryMs": 2.9847999976482242,
+          "totalMs": 3.73359999503009,
+          "sha256": "e81cc65fd1f4acaf98da2e7140526cc17c2bbd8e6fe267f5831ceb013072a5c5"
+        },
+        {
+          "cache": "full",
+          "reusedWords": 0,
+          "ocrMs": 193.46589999622665,
+          "geometryMs": 3.7776000099256635,
+          "totalMs": 198.24939999671187,
+          "sha256": "35c597bf6fcd7bb6957a949953af818c18a98967ea961637bcf33012d9c3b9ec"
+        },
+        {
+          "cache": "dirty-row-band",
+          "reusedWords": 1,
+          "ocrMs": 936.1704000039026,
+          "geometryMs": 3.7232000031508505,
+          "totalMs": 940.9498000022722,
+          "sha256": "d4f4130993bd100c2ce4b45eac78efafc53bbd675e36b2d787a955e4826f35f0"
+        }
+      ],
+      "browser": [
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 55.002900000545196
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 55.91249999997672
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.16719999257475138
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 17.385600003763102
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 18.22310000716243
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.048600006266497076
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 47.50639999110717
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 48.55239999596961
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.0577000027988106
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 21.391799993580207
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 22.488099988549948
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.1534999901195988
+        },
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 43.29390000202693
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 44.38989999471232
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.10269999620504677
+        }
+      ],
+      "success": false
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 701,
+      "utterance": "Select xw6ev, pQOV5, nrcd and click Submit.",
+      "initialHash": "2ee0d0f9815b90044d61f4c0993f7707aa3a3249debc94184e7e38d411c0510f",
+      "parseMs": 0.2646000066306442,
+      "proposal": [
+        {
+          "op": "check",
+          "label": "xw6ev"
+        },
+        {
+          "op": "check",
+          "label": "pQOV5"
+        },
+        {
+          "op": "check",
+          "label": "nrcd"
+        },
+        {
+          "op": "click",
+          "text": "Submit"
+        }
+      ],
+      "exactSelection": true,
+      "history": [],
+      "reason": "preflight hold",
+      "result": {
+        "task": "click-checkboxes-transfer",
+        "seed": 701,
+        "mode": "train",
+        "relaxed": false,
+        "officialTimerMs": 10000,
+        "timerMs": 10000,
+        "terminated": false,
+        "finalReward": null,
+        "rawFinalReward": null,
+        "rewardTrace": [],
+        "wallMs": 371.62,
+        "inputs": []
+      },
+      "guardEvents": [],
+      "actualInputs": [],
+      "leaseEvents": [
+        {
+          "event": "revoked",
+          "reason": "unresolved initial control"
+        }
+      ],
+      "views": [
+        {
+          "atMs": 338.4719000023324,
+          "view": {
+            "width": 160,
+            "height": 210,
+            "bannerBottom": 50,
+            "words": [
+              {
+                "text": "pQOV5",
+                "confidence": 0.9932,
+                "box": [
+                  26.25,
+                  58.25,
+                  64.0,
+                  71.0
+                ],
+                "center": [
+                  45.12,
+                  64.62
+                ]
+              },
+              {
+                "text": "xw\u00f5ev",
+                "confidence": 0.9268,
+                "box": [
+                  25.75,
+                  77.25,
+                  59.5,
+                  89.25
+                ],
+                "center": [
+                  42.62,
+                  83.25
+                ]
+              },
+              {
+                "text": "nrcd",
+                "confidence": 0.9778,
+                "box": [
+                  26.5,
+                  96.75,
+                  50.25,
+                  107.75
+                ],
+                "center": [
+                  38.38,
+                  102.25
+                ]
+              },
+              {
+                "text": "Submit",
+                "confidence": 0.9999,
+                "box": [
+                  27.0,
+                  127.0,
+                  73.0,
+                  142.5
+                ],
+                "center": [
+                  50.0,
+                  134.75
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "kind": "square",
+                "box": [
+                  8.67,
+                  54.67,
+                  23.33,
+                  68.33
+                ],
+                "center": [
+                  16.0,
+                  61.5
+                ],
+                "checked": false,
+                "insideText": []
+              },
+              {
+                "kind": "square",
+                "box": [
+                  8.67,
+                  73.67,
+                  23.33,
+                  87.33
+                ],
+                "center": [
+                  16.0,
+                  80.5
+                ],
+                "checked": false,
+                "insideText": []
+              },
+              {
+                "kind": "square",
+                "box": [
+                  8.67,
+                  92.67,
+                  23.33,
+                  106.33
+                ],
+                "center": [
+                  16.0,
+                  99.5
+                ],
+                "checked": false,
+                "insideText": []
+              },
+              {
+                "kind": "button",
+                "box": [
+                  29.0,
+                  129.67,
+                  71.33,
+                  140.33
+                ],
+                "center": [
+                  50.17,
+                  135.0
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              },
+              {
+                "kind": "button",
+                "box": [
+                  1.67,
+                  119.67,
+                  98.33,
+                  151.33
+                ],
+                "center": [
+                  50.0,
+                  135.5
+                ],
+                "checked": null,
+                "insideText": [
+                  "Submit"
+                ]
+              }
+            ],
+            "ocrMs": 245.24609999207314,
+            "cache": "full"
+          }
+        }
+      ],
+      "vision": [
+        {
+          "cache": "full",
+          "reusedWords": 0,
+          "ocrMs": 242.01459999312647,
+          "geometryMs": 2.8817999991588295,
+          "totalMs": 245.24609999207314,
+          "sha256": "2ee0d0f9815b90044d61f4c0993f7707aa3a3249debc94184e7e38d411c0510f"
+        },
+        {
+          "cache": "exact-crop-recognize",
+          "ocrMs": 10.581099995761178,
+          "geometryMs": 0,
+          "totalMs": 10.582000002614222,
+          "sha256": "cc8d7f924efd56e5449c2c1e2483ab2cf1d6ee236195135a55054921ab567b4f"
+        },
+        {
+          "cache": "exact-crop-recognize",
+          "ocrMs": 9.190800003125332,
+          "geometryMs": 0,
+          "totalMs": 9.19179999618791,
+          "sha256": "2be8f296e825f8c71d546c9d234cd8f5b5671d35cf80242ea3a67722acc86304"
+        },
+        {
+          "cache": "exact-crop-recognize",
+          "ocrMs": 13.281699997605756,
+          "geometryMs": 0,
+          "totalMs": 13.283599997521378,
+          "sha256": "a4288c53e6fb6decce84d848f81f777fcfb31df06a710170b40d2a544cdfefd7"
+        }
+      ],
+      "browser": [
+        {
+          "name": "seleniumPngTransfer",
+          "ms": 58.13089999719523
+        },
+        {
+          "name": "screenshotTotal",
+          "ms": 59.348000009777024
+        },
+        {
+          "name": "copyToArray",
+          "ms": 0.10800000745803118
+        }
+      ],
+      "success": false
+    },
+    {
+      "task": "click-checkboxes-transfer",
+      "seed": 702,
+      "success": false,
+      "exception": "AttributeError",
+      "reason": "'TextRecOutput' object has no attribute 'boxes'"
+    },
+    {
+      "task": "form-sequence",
+      "seed": 701,
+      "success": false,
+      "exception": "AttributeError",
+      "reason": "'TextRecOutput' object has no attribute 'boxes'"
+    },
+    {
+      "task": "form-sequence",
+      "seed": 702,
+      "success": false,
+      "exception": "AttributeError",
+      "reason": "'TextRecOutput' object has no attribute 'boxes'"
+    }
+  ],
+  "wallMs": 27783.51740000653,
+  "success": 2
+}

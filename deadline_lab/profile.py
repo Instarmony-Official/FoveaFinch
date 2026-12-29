@@ -1,7 +1,6 @@
 """Original adapter diagnostic only, development observations; no task scoring."""
 
 import json
-import time
 from pathlib import Path
 from PIL import Image
 from miniwob_lab.vision import Vision

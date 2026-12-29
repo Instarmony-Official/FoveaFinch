@@ -2,7 +2,7 @@
 
 import contextlib
 import time
-from miniwob_lab.env import LocalTask, Screen
+from miniwob_lab.env import LocalTask
 
 
 class Task(LocalTask):

@@ -83,6 +83,7 @@ class Guard:
         self.limit = limit
         self.inputs = []
         self.events = []
+        self.focus_owner = None
 
     def allowed_primitive(self, op, arg, ticket):
         if op == "click":
@@ -98,7 +99,7 @@ class Guard:
             return ticket["op"] == "slider" and arg in {"<ArrowLeft>", "<ArrowRight>"}
         return False
 
-    def send(self, ticket, frame, op, arg):
+    def send(self, ticket, frame, op, arg, target=None):
         # Resolver calls this only after binding the named ticket's intended
         # control from the actual frame; a direct model never supplies coordinates.
         token = self.lease.token(frame)
@@ -115,6 +116,13 @@ class Guard:
             return hold("not current authorized ticket")
         if not self.allowed_primitive(op, arg, ticket):
             return hold("primitive outside ticket")
+        if op == "click" and (target is None or list(arg) != list(target)):
+            return hold("coordinate differs from bound visual target")
+        if op in {"type", "key"} and self.focus_owner != (
+            token.generation,
+            token.index,
+        ):
+            return hold("no admitted focus from current ticket")
         if frame.utterance != self.lease.goal:
             return hold("utterance changed")
         # Fresh poll, not a cached screenshot; use the new pixel evidence to
@@ -149,4 +157,10 @@ class Guard:
             }
         )
         self.task.step(op, arg)
+        if op == "click":
+            self.focus_owner = (
+                (token.generation, token.index)
+                if ticket["op"] in {"fill", "slider"}
+                else None
+            )
         return True

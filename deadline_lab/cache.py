@@ -4,6 +4,7 @@ from copy import deepcopy
 import hashlib
 import time
 import numpy as np
+import cv2
 from miniwob_lab.vision import Vision
 
 
@@ -15,17 +16,62 @@ class CachedVision(Vision):
     def clear(self):
         self.prev = None
         self.stats = []
+        self.crops = {}
 
-    def observe(self, screen):
+    def recognize_crop(self, screen, box):
+        start = time.perf_counter()
+        h, w = screen.rgb.shape[:2]
+        x0, y0, x1, y1 = [int(round(q)) for q in box]
+        crop = screen.rgb[max(0, y0) : min(h, y1), max(0, x0) : min(w, x1)]
+        if min(crop.shape[:2]) < 3:
+            return None
+        key = (crop.shape, hashlib.sha256(crop.tobytes()).hexdigest())
+        if key in self.crops:
+            result = self.crops[key]
+            mode = "exact-crop-hit"
+        else:
+            scale = max(2, int(48 / max(1, crop.shape[0])))
+            up = cv2.resize(
+                crop, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC
+            )
+            res = self.ocr(
+                cv2.cvtColor(up, cv2.COLOR_RGB2BGR),
+                use_det=False,
+                use_cls=False,
+                use_rec=True,
+            )
+            result = (
+                None
+                if not res.txts or len(res.txts) != 1
+                else (res.txts[0].strip(), float(res.scores[0]))
+            )
+            if len(self.crops) >= 128:
+                self.crops.clear()
+            self.crops[key] = result
+            mode = "exact-crop-recognize"
+        self.stats.append(
+            {
+                "cache": mode,
+                "ocrMs": (time.perf_counter() - start) * 1000
+                if mode != "exact-crop-hit"
+                else 0,
+                "geometryMs": 0,
+                "totalMs": (time.perf_counter() - start) * 1000,
+                "sha256": key[1],
+            }
+        )
+        return result
+
+    def observe(self, screen, force_full=False):
         t = time.perf_counter()
         rgb = screen.rgb
         h, w = rgb.shape[:2]
         top = self.instruction_bottom(rgb)
-        mode = "full"
+        mode = "full-fallback" if force_full else "full"
         reused = 0
         words = None
         ocr_ms = 0.0
-        if self.prev:
+        if self.prev and not force_full:
             old, old_top, old_utterance, old_words, old_controls = self.prev
             if (
                 old.shape == rgb.shape

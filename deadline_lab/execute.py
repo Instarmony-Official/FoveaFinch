@@ -14,7 +14,7 @@ def match(words, target):
     return conf[0]
 
 
-def check_control(view, t):
+def check_control(view, t, frame=None, vision=None):
     if "index" in t:
         squares = sorted(
             (q for q in view["controls"] if q["kind"] == "square"),
@@ -24,7 +24,19 @@ def check_control(view, t):
     pairs = checkbox_words(view)
     word = match([w for w, _ in pairs], t["label"])
     hits = [c for w, c in pairs if w is word]
-    return hits[0] if len(hits) == 1 else None
+    if len(hits) == 1:
+        return hits[0]
+    if frame is None or vision is None:
+        return None
+    # Re-recognize *all* detected neighboring label crops without hinting the
+    # OCR model with any desired string. Only a unique exact recognition binds.
+    candidates = []
+    for w, c in pairs:
+        x0, y0, x1, y1 = w["box"]
+        r = vision.recognize_crop(frame, [x0 - 2, y0 - 2, x1 + 2, y1 + 2])
+        if r and r[1] >= 0.80 and folded(r[0]) == folded(t["label"]):
+            candidates.append(c)
+    return candidates[0] if len(candidates) == 1 else None
 
 
 def button(view, t):
@@ -54,6 +66,18 @@ def visible_field_text(view, c):
     return [w for w in view["words"] if inside(w["center"], c["box"], 1)]
 
 
+def same_field(a, b):
+    if not a or not b:
+        return False
+    ix = max(0, min(a["box"][2], b["box"][2]) - max(a["box"][0], b["box"][0]))
+    iy = max(0, min(a["box"][3], b["box"][3]) - max(a["box"][1], b["box"][1]))
+    areas = [(q["box"][2] - q["box"][0]) * (q["box"][3] - q["box"][1]) for q in (a, b)]
+    return (
+        max(abs(x - y) for x, y in zip(a["center"], b["center"])) < 4
+        and ix * iy / (sum(areas) - ix * iy) > 0.65
+    )
+
+
 def empty_pixels(f, c):
     x0, y0, x1, y1 = [int(round(x)) for x in c["box"]]
     patch = f.rgb[y0 + 3 : y1 - 3, x0 + 3 : x1 - 3]
@@ -73,9 +97,9 @@ class FastExecutor:
         self.views = []
         self.after_snapshot = after_snapshot
 
-    def see(self):
+    def see(self, force_full=False):
         f = self.task.observe()
-        v = self.vision.observe(f)
+        v = self.vision.observe(f, force_full)
         self.views.append(
             {"atMs": (time.perf_counter() - self.task.start) * 1000, "view": v}
         )
@@ -83,12 +107,12 @@ class FastExecutor:
             self.after_snapshot(f, v, self.lease)
         return f, v
 
-    def selection_ok(self, v, final=False):
+    def selection_ok(self, f, v, final=False):
         targets = []
         for t in self.proposal.tickets:
             if t["op"] != "check":
                 continue
-            c = check_control(v, t)
+            c = check_control(v, t, f, self.vision)
             if c is None:
                 return False
             if c["center"] in targets:
@@ -106,8 +130,8 @@ class FastExecutor:
                 return False
         return True
 
-    def preflight(self, v):
-        if not self.selection_ok(v):
+    def preflight(self, f, v):
+        if not self.selection_ok(f, v):
             return False
         for t in self.proposal.tickets:
             if t["op"] == "click" and button(v, t) is None:
@@ -121,19 +145,19 @@ class FastExecutor:
     def check(self, t):
         for _ in range(2):
             f, v = self.see()
-            c = check_control(v, t)
+            c = check_control(v, t, f, self.vision)
             if c is None:
                 return False, "checkbox target ambiguous/missing"
             if c["checked"]:
                 return True, "already visually checked"
-            if not self.guard.send(t, f, "click", c["center"]):
+            if not self.guard.send(t, f, "click", c["center"], target=c["center"]):
                 if not self.lease.live():
                     break
                 continue
             if self.task.finished:
                 return False, "terminal after reversible check"
-            _, v = self.see()
-            p = check_control(v, t)
+            f, v = self.see()
+            p = check_control(v, t, f, self.vision)
             return (
                 bool(p and p["checked"]),
                 "checked state verified"
@@ -147,15 +171,14 @@ class FastExecutor:
         c = field(v)
         if c is None or visible_field_text(v, c) or not empty_pixels(f, c):
             return False, "field not uniquely visible and empty"
-        if not self.guard.send(t, f, "click", c["center"]) or self.task.finished:
+        if (
+            not self.guard.send(t, f, "click", c["center"], target=c["center"])
+            or self.task.finished
+        ):
             return False, "field focus not admitted"
         focused, w = self.see()
         d = field(w)
-        if (
-            d is None
-            or max(abs(a - b) for a, b in zip(c["box"], d["box"])) > 4
-            or visible_field_text(w, d)
-        ):
+        if not same_field(c, d) or visible_field_text(w, d):
             return False, "field anchor not sustained after click"
         # A visible focus/caret/border mutation and unchanged field identity
         # is required before typing; no keyboard action into arbitrary focus.
@@ -166,7 +189,7 @@ class FastExecutor:
             if self.guard.send(t, focused, "type", t["text"]):
                 if self.task.finished:
                     return False, "unexpected terminal after typing"
-                _, r = self.see()
+                fr, r = self.see()
                 dd = field(r)
                 candidates = visible_field_text(r, dd) if dd else []
                 hit = next(
@@ -177,6 +200,14 @@ class FastExecutor:
                     ),
                     None,
                 )
+                if not hit and same_field(c, dd):
+                    # The visible edit rectangle may contain text missed by
+                    # full-frame detection. Re-recognize the actual interior.
+                    x0, y0, x1, y1 = dd["box"]
+                    rr = self.vision.recognize_crop(
+                        fr, [x0 + 4, y0 + 2, x1 - 4, y1 - 2]
+                    )
+                    hit = rr and rr[0] == t["text"] and rr[1] >= 0.80
                 return (
                     bool(hit),
                     "exact typed literal visible"
@@ -190,28 +221,38 @@ class FastExecutor:
             focused, w = self.see()
             d = field(w)
             if (
-                d is None
-                or max(abs(a - b) for a, b in zip(c["box"], d["box"])) > 4
+                not same_field(c, d)
                 or visible_field_text(w, d)
+                or np.array_equal(focused.rgb[y0:y1, x0:x1], f.rgb[y0:y1, x0:x1])
             ):
                 break
         return False, "field typing held by freshness"
 
-    def slider(self, t):
+    def slider_observation(self):
         f, v = self.see()
         c = Executor.slider(v)
+        if c is None:
+            # Dirty-region OCR can miss a tiny number. Full fallback is fresh
+            # evidence rather than accepting inferred movement as correctness.
+            f, v = self.see(force_full=True)
+            c = Executor.slider(v)
+        return f, v, c
+
+    def slider(self, t):
+        f, v, c = self.slider_observation()
         want = t["value"]
         if c is None:
             return False, "slider unreadable"
         if c["visibleValue"] == want:
             return True, "already at goal"
-        if not self.guard.send(t, f, "click", c["handle"]) or self.task.finished:
+        if (
+            not self.guard.send(t, f, "click", c["handle"], target=c["handle"])
+            or self.task.finished
+        ):
             return False, "slider focus not admitted"
-        # Every key individually has an observed current value and a fresh
-        # full-screen equality/lease check. A model cannot inject a series.
-        for _ in range(20):
-            f, v = self.see()
-            cur = Executor.slider(v)
+        estimated = False
+        for _ in range(17):
+            f, v, cur = self.slider_observation()
             if cur is None:
                 return False, "slider value/handle absent"
             value = cur["visibleValue"]
@@ -224,21 +265,48 @@ class FastExecutor:
                 return False, "slider held"
             if self.task.finished:
                 return False, "unexpected terminal after slider"
-            _, after = self.see()
-            a = Executor.slider(after)
+            fr, after, a = self.slider_observation()
             if a is None or abs(want - a["visibleValue"]) >= abs(want - value):
                 return False, "slider not visibly progressing"
+            if a["visibleValue"] == want:
+                return True, "numerical postcondition verified"
+            # Calibrate one observed movement from current pixels. A bounded,
+            # reversible track click may avoid repeated arrows. No hidden range
+            # or answer; the change must be verified before further movement.
+            dv = a["visibleValue"] - value
+            dx = a["handle"][0] - cur["handle"][0]
+            if (
+                not estimated
+                and dv
+                and abs(want - a["visibleValue"]) >= 3
+                and abs(dx) > 0.5
+                and dx / dv > 0
+            ):
+                estimated = True
+                px = a["handle"][0] + (want - a["visibleValue"]) * dx / dv
+                point = [float(px), a["handle"][1]]
+                if inside(point, a["box"]) and a["box"][0] + 3 <= px <= a["box"][2] - 3:
+                    if self.guard.send(t, fr, "click", point, target=point):
+                        if self.task.finished:
+                            return False, "unexpected terminal on calibrated track"
+                        _, _, b = self.slider_observation()
+                        if b is None or abs(want - b["visibleValue"]) >= abs(
+                            want - a["visibleValue"]
+                        ):
+                            return False, "calibrated adjustment did not progress"
+                        if b["visibleValue"] == want:
+                            return True, "calibrated value visually verified"
         return False, "slider step budget"
 
     def click(self, t):
         for _ in range(2):
             f, v = self.see()
-            if not self.selection_ok(v, final=True):
+            if not self.selection_ok(f, v, final=True):
                 return False, "selection incomplete/extra"
             p = button(v, t)
             if p is None:
                 return False, "button not uniquely visible"
-            if self.guard.send(t, f, "click", p):
+            if self.guard.send(t, f, "click", p, target=p):
                 return True, "authorized visible click"
             if not self.lease.live():
                 break
@@ -246,7 +314,7 @@ class FastExecutor:
 
     def run(self):
         f, v = self.see()
-        if not self.preflight(v):
+        if not self.preflight(f, v):
             self.lease.revoke("unresolved initial control")
             return "preflight hold"
         for t in self.proposal.tickets:
