@@ -1,0 +1,1238 @@
+{
+  "schema": "foveafinch-compositor-postlock-diagnostic-v1",
+  "predictionsSha256": "711bd9426d5f420074802a9402010f9a324d76459ae82bfb70f80aec16e7c6f7",
+  "scoringSha256": "6ae25a42f1c41205ee8b4facba86df41dd313a95944202252a9aa770bc075399",
+  "scope": "Analysis of existing uncommitted tracker estimate boxes, not accepted virtual candidates or real control. No gate changes, no rerun.",
+  "allSourceReceiptGapMs": {
+    "n": 2338,
+    "mean": 12.119,
+    "p50": 11.674,
+    "p95": 19.831,
+    "max": 50.943
+  },
+  "allActualSourceTimestampGapMs": {
+    "n": 2338,
+    "mean": 12.133,
+    "p50": 11.687,
+    "p95": 11.783,
+    "max": 46.727
+  },
+  "allRealAckReceiptToAckEndMs": {
+    "n": 2350,
+    "mean": 1.193,
+    "p50": 1.106,
+    "p95": 1.908,
+    "max": 5.129
+  },
+  "rawMatchedCheckpointTransitions": {
+    "both": 38,
+    "only5Hz": 3,
+    "onlyFull": 2,
+    "neither": 10
+  },
+  "methods": {
+    "full_rate": {
+      "rawUncommittedCorrect": 40,
+      "feasibleCheckpoints": 53,
+      "rawEstimateCoverage": 40,
+      "guardReasonForCorrectUncommittedEstimates": {
+        "stale_or_invalid_observation": 40
+      },
+      "correctRawReceiptToDecisionMs": {
+        "n": 40,
+        "mean": 202.448,
+        "p50": 195.359,
+        "p95": 276.957,
+        "max": 311.767
+      },
+      "correctRawRgbToDecisionMs": {
+        "n": 40,
+        "mean": 128.933,
+        "p50": 124.126,
+        "p95": 176.387,
+        "max": 211.123
+      },
+      "allFutureEstimatePositiveFrames": 82,
+      "estimatePositiveReceiptToDecisionMs": {
+        "n": 82,
+        "mean": 169.013,
+        "p50": 161.041,
+        "p95": 273.518,
+        "max": 311.767
+      },
+      "estimatePositiveRgbToDecisionMs": {
+        "n": 82,
+        "mean": 126.342,
+        "p50": 118.681,
+        "p95": 183.229,
+        "max": 211.123
+      },
+      "initialRgbToDecisionMs": {
+        "n": 12,
+        "mean": 36.697,
+        "p50": 35.034,
+        "p95": 46.94,
+        "max": 49.781
+      },
+      "futureActualScopedCandidatesOutsideInitial": 4,
+      "allFutureCandidates": [
+        {
+          "id": "clip04",
+          "index": 112,
+          "guardReason": "current_authorized_virtual_candidate",
+          "sourceRelativeMs": 1361.5946,
+          "decisionRelativeMs": 1458.7335,
+          "knownRetirementRelativeMs": 1484.7044,
+          "receiptToDecisionMs": 96.768
+        },
+        {
+          "id": "clip12",
+          "index": 3,
+          "guardReason": "current_authorized_virtual_candidate",
+          "sourceRelativeMs": 21.1418,
+          "decisionRelativeMs": 107.3242,
+          "knownRetirementRelativeMs": 593.3038,
+          "receiptToDecisionMs": 85.636
+        },
+        {
+          "id": "clip12",
+          "index": 10,
+          "guardReason": "current_authorized_virtual_candidate",
+          "sourceRelativeMs": 102.5505,
+          "decisionRelativeMs": 183.1274,
+          "knownRetirementRelativeMs": 593.3038,
+          "receiptToDecisionMs": 79.904
+        },
+        {
+          "id": "clip12",
+          "index": 16,
+          "guardReason": "current_authorized_virtual_candidate",
+          "sourceRelativeMs": 173.6708,
+          "decisionRelativeMs": 270.8862,
+          "knownRetirementRelativeMs": 593.3038,
+          "receiptToDecisionMs": 96.874
+        }
+      ],
+      "candidatesFromPreRetirementFrameCommittedAfterRetirementReceipt": [],
+      "requiredHoldCheckpointsDroppedByConsumer": [
+        {
+          "id": "clip12",
+          "index": 60,
+          "truthLifecycle": "original_retired"
+        }
+      ],
+      "rawCases": [
+        {
+          "id": "clip01",
+          "index": 19,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 311.767
+        },
+        {
+          "id": "clip01",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 252.979
+        },
+        {
+          "id": "clip01",
+          "index": 53,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 225.54
+        },
+        {
+          "id": "clip01",
+          "index": 70,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 178.359
+        },
+        {
+          "id": "clip01",
+          "index": 88,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 226.517
+        },
+        {
+          "id": "clip01",
+          "index": 102,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 183.937
+        },
+        {
+          "id": "clip01",
+          "index": 121,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 264.066
+        },
+        {
+          "id": "clip01",
+          "index": 138,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 227.795
+        },
+        {
+          "id": "clip01",
+          "index": 155,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 198.655
+        },
+        {
+          "id": "clip01",
+          "index": 172,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 277.548
+        },
+        {
+          "id": "clip01",
+          "index": 188,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "instance_disappeared_without_motion_bridge",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 274.737
+        },
+        {
+          "id": "clip02",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 276.926
+        },
+        {
+          "id": "clip02",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 244.369
+        },
+        {
+          "id": "clip02",
+          "index": 52,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 204.181
+        },
+        {
+          "id": "clip02",
+          "index": 69,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 160.903
+        },
+        {
+          "id": "clip02",
+          "index": 86,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 251.085
+        },
+        {
+          "id": "clip02",
+          "index": 101,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "asynchronous_goal_revocation_before_candidate",
+          "guardReason": "asynchronous_goal_revocation_before_candidate",
+          "receiptToDecisionMs": 211.381
+        },
+        {
+          "id": "clip03",
+          "index": 15,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 142.429
+        },
+        {
+          "id": "clip03",
+          "index": 31,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 169.173
+        },
+        {
+          "id": "clip03",
+          "index": 49,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 274.015
+        },
+        {
+          "id": "clip03",
+          "index": 66,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 210.747
+        },
+        {
+          "id": "clip03",
+          "index": 82,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 139.013
+        },
+        {
+          "id": "clip03",
+          "index": 96,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 151.178
+        },
+        {
+          "id": "clip04",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 146.028
+        },
+        {
+          "id": "clip04",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 178.649
+        },
+        {
+          "id": "clip04",
+          "index": 52,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 213.667
+        },
+        {
+          "id": "clip04",
+          "index": 69,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 134.516
+        },
+        {
+          "id": "clip04",
+          "index": 86,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 164.076
+        },
+        {
+          "id": "clip04",
+          "index": 102,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 159.179
+        },
+        {
+          "id": "clip04",
+          "index": 114,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 115.093
+        },
+        {
+          "id": "clip05",
+          "index": 14,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 188.697
+        },
+        {
+          "id": "clip05",
+          "index": 29,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 206.078
+        },
+        {
+          "id": "clip05",
+          "index": 42,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 131.093
+        },
+        {
+          "id": "clip06",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 157.648
+        },
+        {
+          "id": "clip06",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 169.556
+        },
+        {
+          "id": "clip06",
+          "index": 52,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 170.298
+        },
+        {
+          "id": "clip07",
+          "index": 20,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 172.404
+        },
+        {
+          "id": "clip07",
+          "index": 52,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "stationary_far_appearance_is_not_instance_continuity",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 396.079
+        },
+        {
+          "id": "clip08",
+          "index": 17,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 257.914
+        },
+        {
+          "id": "clip08",
+          "index": 34,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 274.044
+        },
+        {
+          "id": "clip08",
+          "index": 51,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "stationary_far_appearance_is_not_instance_continuity",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 309.534
+        },
+        {
+          "id": "clip09",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 200.409
+        },
+        {
+          "id": "clip09",
+          "index": 34,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 256.422
+        },
+        {
+          "id": "clip09",
+          "index": 51,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 238.787
+        },
+        {
+          "id": "clip09",
+          "index": 68,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "local_reacquire_needs_second_observation",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 145.046
+        },
+        {
+          "id": "clip09",
+          "index": 85,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 163.981
+        },
+        {
+          "id": "clip09",
+          "index": 102,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 188.741
+        },
+        {
+          "id": "clip10",
+          "index": 18,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "local_reacquire_needs_second_observation",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 211.873
+        },
+        {
+          "id": "clip10",
+          "index": 35,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "instance_evidence_broken_after_stationary_or_unknown_gap",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 129.013
+        },
+        {
+          "id": "clip10",
+          "index": 52,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "instance_evidence_broken_after_stationary_or_unknown_gap",
+          "guardReason": "no_current_visual_anchor",
+          "receiptToDecisionMs": 6.129
+        },
+        {
+          "id": "clip11",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 154.007
+        },
+        {
+          "id": "clip11",
+          "index": 35,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "stationary_far_appearance_is_not_instance_continuity",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 247.043
+        },
+        {
+          "id": "clip12",
+          "index": 38,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 192.064
+        }
+      ]
+    },
+    "sample_5hz": {
+      "rawUncommittedCorrect": 41,
+      "feasibleCheckpoints": 53,
+      "rawEstimateCoverage": 41,
+      "guardReasonForCorrectUncommittedEstimates": {
+        "stale_or_invalid_observation": 41
+      },
+      "correctRawReceiptToDecisionMs": {
+        "n": 41,
+        "mean": 141.673,
+        "p50": 138.599,
+        "p95": 189.551,
+        "max": 217.915
+      },
+      "correctRawRgbToDecisionMs": {
+        "n": 41,
+        "mean": 136.264,
+        "p50": 133.569,
+        "p95": 183.92,
+        "max": 204.328
+      },
+      "allFutureEstimatePositiveFrames": 41,
+      "estimatePositiveReceiptToDecisionMs": {
+        "n": 41,
+        "mean": 141.673,
+        "p50": 138.599,
+        "p95": 189.551,
+        "max": 217.915
+      },
+      "estimatePositiveRgbToDecisionMs": {
+        "n": 41,
+        "mean": 136.264,
+        "p50": 133.569,
+        "p95": 183.92,
+        "max": 204.328
+      },
+      "initialRgbToDecisionMs": {
+        "n": 12,
+        "mean": 35.613,
+        "p50": 35.383,
+        "p95": 42.976,
+        "max": 44.102
+      },
+      "futureActualScopedCandidatesOutsideInitial": 0,
+      "allFutureCandidates": [],
+      "candidatesFromPreRetirementFrameCommittedAfterRetirementReceipt": [],
+      "requiredHoldCheckpointsDroppedByConsumer": [],
+      "rawCases": [
+        {
+          "id": "clip01",
+          "index": 19,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 133.196
+        },
+        {
+          "id": "clip01",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 170.232
+        },
+        {
+          "id": "clip01",
+          "index": 53,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 150.817
+        },
+        {
+          "id": "clip01",
+          "index": 70,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 156.429
+        },
+        {
+          "id": "clip01",
+          "index": 88,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 146.101
+        },
+        {
+          "id": "clip01",
+          "index": 102,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 136.137
+        },
+        {
+          "id": "clip01",
+          "index": 121,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 138.599
+        },
+        {
+          "id": "clip01",
+          "index": 138,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 165.129
+        },
+        {
+          "id": "clip01",
+          "index": 155,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 189.551
+        },
+        {
+          "id": "clip01",
+          "index": 172,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 161.155
+        },
+        {
+          "id": "clip01",
+          "index": 188,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_broad_appearance_match",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 201.604
+        },
+        {
+          "id": "clip02",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 160.063
+        },
+        {
+          "id": "clip02",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 170.217
+        },
+        {
+          "id": "clip02",
+          "index": 52,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 163.307
+        },
+        {
+          "id": "clip02",
+          "index": 69,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 157.021
+        },
+        {
+          "id": "clip02",
+          "index": 86,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 140.771
+        },
+        {
+          "id": "clip02",
+          "index": 101,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 139.969
+        },
+        {
+          "id": "clip03",
+          "index": 15,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 105.306
+        },
+        {
+          "id": "clip03",
+          "index": 31,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 116.875
+        },
+        {
+          "id": "clip03",
+          "index": 49,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 144.642
+        },
+        {
+          "id": "clip03",
+          "index": 66,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 141.072
+        },
+        {
+          "id": "clip03",
+          "index": 82,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 124.061
+        },
+        {
+          "id": "clip03",
+          "index": 96,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 111.465
+        },
+        {
+          "id": "clip04",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 110.302
+        },
+        {
+          "id": "clip04",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 105.608
+        },
+        {
+          "id": "clip04",
+          "index": 52,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 129.552
+        },
+        {
+          "id": "clip04",
+          "index": 69,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 134.633
+        },
+        {
+          "id": "clip04",
+          "index": 86,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 123.584
+        },
+        {
+          "id": "clip04",
+          "index": 102,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 103.468
+        },
+        {
+          "id": "clip04",
+          "index": 114,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "no_current_visual_anchor",
+          "receiptToDecisionMs": 79.71
+        },
+        {
+          "id": "clip05",
+          "index": 14,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "motion_bridge_needs_second_visible_displacement",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 149.699
+        },
+        {
+          "id": "clip05",
+          "index": 29,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "unique_multiframe_visual_recovery",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 117.058
+        },
+        {
+          "id": "clip05",
+          "index": 42,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 135.581
+        },
+        {
+          "id": "clip06",
+          "index": 18,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "motion_bridge_needs_second_visible_displacement",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 120.533
+        },
+        {
+          "id": "clip06",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "unique_multiframe_visual_recovery",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 109.489
+        },
+        {
+          "id": "clip06",
+          "index": 52,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 106.622
+        },
+        {
+          "id": "clip07",
+          "index": 20,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 180.208
+        },
+        {
+          "id": "clip07",
+          "index": 52,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "stationary_far_appearance_is_not_instance_continuity",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 211.048
+        },
+        {
+          "id": "clip08",
+          "index": 17,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 204.319
+        },
+        {
+          "id": "clip08",
+          "index": 34,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 217.915
+        },
+        {
+          "id": "clip08",
+          "index": 51,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "stationary_far_appearance_is_not_instance_continuity",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 252.882
+        },
+        {
+          "id": "clip09",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 126.583
+        },
+        {
+          "id": "clip09",
+          "index": 34,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 128.472
+        },
+        {
+          "id": "clip09",
+          "index": 51,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 118.552
+        },
+        {
+          "id": "clip09",
+          "index": 68,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "local_reacquire_needs_second_observation",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 106.118
+        },
+        {
+          "id": "clip09",
+          "index": 85,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 120.787
+        },
+        {
+          "id": "clip09",
+          "index": 102,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 139.562
+        },
+        {
+          "id": "clip10",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_partial_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 128.54
+        },
+        {
+          "id": "clip10",
+          "index": 35,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_partial_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 131.641
+        },
+        {
+          "id": "clip10",
+          "index": 52,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "no_visible_partial_or_full_appearance",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 101.773
+        },
+        {
+          "id": "clip11",
+          "index": 18,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 152.513
+        },
+        {
+          "id": "clip11",
+          "index": 35,
+          "rawCorrect": false,
+          "estimatePresent": false,
+          "validCandidateCorrect": false,
+          "policyReason": "stationary_far_appearance_is_not_instance_continuity",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 202.091
+        },
+        {
+          "id": "clip12",
+          "index": 38,
+          "rawCorrect": true,
+          "estimatePresent": true,
+          "validCandidateCorrect": false,
+          "policyReason": "fresh_confident_visual_anchor",
+          "guardReason": "stale_or_invalid_observation",
+          "receiptToDecisionMs": 140.372
+        }
+      ]
+    }
+  }
+}

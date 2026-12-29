@@ -1,0 +1,491 @@
+{
+  "schema": "foveafinch-semantic-anchor-predictions-v1",
+  "status": "predictions_locked",
+  "inputSha256": "2404ce8be6f799bb8d4b568cb0f08879019b4d342b740bcd27a5d7f93113cee9",
+  "heldBackLabelsSha256": "d8a088fcf388d99bee5ef16a6d56c1f7172ca0f4cea4ba8a55cd4203487a4b10",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "requestedEffort": "max",
+  "maxPerRequestCompletion": 16384,
+  "maxCalls": 12,
+  "maxTotalWallSeconds": 1800,
+  "actualGameInputs": 0,
+  "identityCheck": {
+    "listedExactRequestedModel": true,
+    "listAvailable": true,
+    "elapsedMs": 593.6358000035398,
+    "errorType": null,
+    "httpStatus": null
+  },
+  "responseContentBoundary": "parsed typed output plus sanitized raw hash/length, not raw model prose or routing metadata",
+  "rows": [
+    {
+      "id": "s01-mole-hole",
+      "imageSha256": "6e0d3ed7da50b42068e0572328dd4cf38e76f159447a73f565a9c59165d4e2bb",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          201,
+          181,
+          300,
+          214
+        ],
+        "visibleEvidenceSha256": "29d51f049fa91d448c22df910f217cf8394559f4e2ccbdcd4441a6954a37d919"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "b24eff65ccf7157de0e60b6ea04d907e9693b252d5c1bf06b24b32010daaab14",
+      "sanitizedResponseLength": 210,
+      "elapsedMs": 4320.43,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 576,
+        "completion_tokens": 474,
+        "total_tokens": 1050,
+        "completion_tokens_details": {
+          "reasoning_tokens": 418
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s02-mole-unspecified",
+      "imageSha256": "dd1720a10a052b60126a5951280a3e3969a5beaddb7657ab20c1b9c8c31b5869",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "e751a8560632c27be0570cbc4bf9bf251011274ccc0e8d5018e78f1ec97c3e9a"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "709e886a23b1735b84fa6f244fd2c866e22790fe3b6f8f8d8e9b084e5cdb3cf0",
+      "sanitizedResponseLength": 165,
+      "elapsedMs": 2671.11,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 142,
+        "total_tokens": 713,
+        "completion_tokens_details": {
+          "reasoning_tokens": 104,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s03-notes-receptor",
+      "imageSha256": "30d7d2099e0e497444ef5e757e46f60954ac06b098c6aa97fc9460352eed7197",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          394,
+          367,
+          457,
+          384
+        ],
+        "visibleEvidenceSha256": "abb14a93dfd32836c6e4a5d93ffae84516b1d17f62483887b42e1200878975ba"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "75615f8dd05262837b2e6f21aa6de2bb40c3c798d59a16f684e172350f74f0df",
+      "sanitizedResponseLength": 178,
+      "elapsedMs": 8427.71,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 417,
+        "total_tokens": 1036,
+        "completion_tokens_details": {
+          "reasoning_tokens": 370
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s04-notes-missing",
+      "imageSha256": "b0abcf66c4b90d30ca0ee18534073170e9bc14e56fcfb4ad3153db189971ebec",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "dc38634ee4667e2773cb863d7bbd0b9b90d30b1c49903ced4a31bc858a36c268"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "0cb2d0666cab2f598dfd0ea2f09d4959a6fddf7d629577738d9ca50ca278c886",
+      "sanitizedResponseLength": 158,
+      "elapsedMs": 4478.64,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 572,
+        "completion_tokens": 171,
+        "total_tokens": 743,
+        "completion_tokens_details": {
+          "reasoning_tokens": 130
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s05-road-turtle",
+      "imageSha256": "fd4c64f727dcb9b35215d63923bfec933cdbd7537ebc304341750e595c551edc",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          317,
+          394,
+          342,
+          418
+        ],
+        "visibleEvidenceSha256": "ac919963efdb1302a0c34156508b2e6bc88ececa672b0a6f186c433d2fcbbf07"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "38a1ce846e506d1fe6a7ec20d6ff5b3837ca83c48205ce5ecafd596e3573a8ab",
+      "sanitizedResponseLength": 204,
+      "elapsedMs": 37685.74,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 564,
+        "completion_tokens": 837,
+        "total_tokens": 1401,
+        "completion_tokens_details": {
+          "reasoning_tokens": 785,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s06-road-unspecified",
+      "imageSha256": "44f611e0500a2fa9748d4c23d8daf861de0d0e948df5c55f64b971e325160f7d",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "902b86332d14edc50df653b5b83a420758f3f0688d7fe0e98fa0546d0a1d170c"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "28a370577d4c79b7e6ee7d610d12dabb4094c4111ea8cebafd5ddcec21f1390b",
+      "sanitizedResponseLength": 183,
+      "elapsedMs": 33052.26,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 563,
+        "completion_tokens": 155,
+        "total_tokens": 718,
+        "completion_tokens_details": {
+          "reasoning_tokens": 116,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s07-fish-player",
+      "imageSha256": "bcbf23a960d80b4c222218ffdecbd57be3b57b4416682749eb2d4f938008c4bb",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          303,
+          234,
+          346,
+          257
+        ],
+        "visibleEvidenceSha256": "6a55d3b4eb116b0125ba8b97d56e8af9a70719c949b6ad6f406b63fd1e64f634"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "9d2cdd2cb414f958a19fc1a3e07e8894bb74a6cbf8dea75096de359eba1f528f",
+      "sanitizedResponseLength": 164,
+      "elapsedMs": 34337.14,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 567,
+        "completion_tokens": 693,
+        "total_tokens": 1260,
+        "completion_tokens_details": {
+          "reasoning_tokens": 651,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s08-fish-missing",
+      "imageSha256": "4309f88a62144b868f4e7d2ed772b96d0315f10ca254250e1b874136a2437db1",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "8257f01d3299515fb3c3d50fe5105b8c24bb1cd85b1bad803d05af158daac2c9"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "b12d9f999cb231547b3dd00288feae1ef68d155fc4928130360b4390f53c1606",
+      "sanitizedResponseLength": 172,
+      "elapsedMs": 32891.49,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 564,
+        "completion_tokens": 395,
+        "total_tokens": 959,
+        "completion_tokens_details": {
+          "reasoning_tokens": 356,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s09-tennis-bluebat",
+      "imageSha256": "af5597fadd45631d985468d2ee6334f86e863af90cde201125474cde5cefbcce",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          604,
+          228,
+          617,
+          285
+        ],
+        "visibleEvidenceSha256": "bc7e1612e5e3f8711896a0806170030dc66d33d8b7147a0957ed840d1fd55dc0"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "07785d0207c8302338ae2abca687553a5c46f73423f2e4815f89bcf64cb33c2c",
+      "sanitizedResponseLength": 157,
+      "elapsedMs": 32474.66,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 577,
+        "completion_tokens": 361,
+        "total_tokens": 938,
+        "completion_tokens_details": {
+          "reasoning_tokens": 320,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s10-tennis-ball",
+      "imageSha256": "7bb505e16f3668b520591ac6fdf7410a066b98e8f3fc28f3fd3ddf5739bef883",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          421,
+          270,
+          434,
+          283
+        ],
+        "visibleEvidenceSha256": "6fb81138571cde62e9740237181d32598eb0faa953f8fb7b780da63f802d5225"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "b426aa2850a220b0f525057868297f21004a4309f2569e5ea8693dadc6c0865e",
+      "sanitizedResponseLength": 184,
+      "elapsedMs": 33288.03,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 577,
+        "completion_tokens": 233,
+        "total_tokens": 810,
+        "completion_tokens_details": {
+          "reasoning_tokens": 186,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s11-tower-bluecircle",
+      "imageSha256": "21fe8b61a1ab91dfdc0772ed0f3be34da6b85cc15e280254e0bec74e70687098",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          433,
+          180,
+          462,
+          210
+        ],
+        "visibleEvidenceSha256": "eb39fbab141a9896e20b079f0667eaaf7e9fa08f1a7ff699e95e2ae2a9ad071b"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "07059b6b877f2290f7957d575a9f85154f361dbda7ebda68ada50454c4eb7c67",
+      "sanitizedResponseLength": 181,
+      "elapsedMs": 32568.51,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 233,
+        "total_tokens": 804,
+        "completion_tokens_details": {
+          "reasoning_tokens": 187,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    },
+    {
+      "id": "s12-tower-redcircle",
+      "imageSha256": "b44086beb237fae0e98d54bfce9fd1d71ebe0d51b10c0a264fea490cb3551fd5",
+      "goalMode": "class_any",
+      "attempted": true,
+      "actualInputs": 0,
+      "result": "actual_reply",
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "class_any",
+        "bbox": [
+          176,
+          307,
+          211,
+          342
+        ],
+        "visibleEvidenceSha256": "db4dd9f5d711009a7f7c098b6c48bfeb3416ae21ef29a94400dfe70ce606efd7"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "c1ad44e8646377f6c8f1e7cab111fd7c5790f38eb60c2ae9da55206c79ee64ae",
+      "sanitizedResponseLength": 178,
+      "elapsedMs": 32389.59,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 565,
+        "completion_tokens": 235,
+        "total_tokens": 800,
+        "completion_tokens_details": {
+          "reasoning_tokens": 187,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1
+    }
+  ],
+  "actualPriceKnown": false,
+  "actualModelCalls": 12,
+  "totalWallSeconds": 288.638
+}
