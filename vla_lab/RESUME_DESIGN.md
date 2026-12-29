@@ -37,3 +37,5 @@ python -m vla_lab.resume_download --source modelscope --seconds 10800 --workers 
 python -m vla_lab.run_shadow 08b --label shadow08b --seconds 900 --public-frames
 ```
 11 synthetic no-network tests cover exact range completion, a simulated packet-loss resume at the last persisted byte, verified checkpoint resume, no-rate-limit retry, wrong range and payload hash, wrong partial checkpoint/untracked partial rejection, explicit stop, finite request count and verified existing part reuse. These are transfer tests, not evidence of actual model accuracy or inference latency.
+
+**Final execution:** 515.719s, all 17 exact parts and full official SHA, 2,080,372,568 additional body bytes, 16 successful 206 range requests, zero retry/429. Actual genuine 0.8B native inference followed and did not pass the frozen admission. [All results](RESULTS_08B.md).

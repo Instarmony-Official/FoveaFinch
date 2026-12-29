@@ -1,0 +1,99 @@
+{
+  "scope": "Separate actual calibration, not frozen 30-clip formal corpus scoring. First-forward CUDA synchronization and token-streamer instrumentation add overhead.",
+  "model": "THUSI-Lab/GameScaling-0.8B-S3",
+  "status": "calibration_complete",
+  "actualModelCalls": 3,
+  "actualGameInputs": 0,
+  "rows": [
+    {
+      "index": 1,
+      "firstCalibrationInThisProcess": true,
+      "images": 4,
+      "actualInputTokens": 1993,
+      "actualGeneratedTokens": 28,
+      "nativeActionFormatValid": true,
+      "processorAndCudaMs": 68.142,
+      "instrumentedGenerationMs": 4629.99,
+      "firstForwardStartMs": 1856.616,
+      "firstForwardPrefillMs": 1557.054,
+      "timeToFirstGeneratedTokenMs": 3634.744,
+      "firstTokenToLastTokenMs": 994.48,
+      "lastTokenToGenerationReturnMs": 0.765,
+      "interTokenGapMs": {
+        "n": 27,
+        "mean": 36.833,
+        "p50": 33.65,
+        "p95": 46.09,
+        "max": 85.903
+      },
+      "peakCudaAllocatedBytes": 2214345216,
+      "peakCudaReservedBytes": 3332374528
+    },
+    {
+      "index": 2,
+      "firstCalibrationInThisProcess": false,
+      "images": 4,
+      "actualInputTokens": 1993,
+      "actualGeneratedTokens": 29,
+      "nativeActionFormatValid": true,
+      "processorAndCudaMs": 29.049,
+      "instrumentedGenerationMs": 2321.661,
+      "firstForwardStartMs": 982.12,
+      "firstForwardPrefillMs": 388.57,
+      "timeToFirstGeneratedTokenMs": 1371.745,
+      "firstTokenToLastTokenMs": 949.196,
+      "lastTokenToGenerationReturnMs": 0.72,
+      "interTokenGapMs": {
+        "n": 28,
+        "mean": 33.9,
+        "p50": 33.38,
+        "p95": 38.272,
+        "max": 38.768
+      },
+      "peakCudaAllocatedBytes": 2214685184,
+      "peakCudaReservedBytes": 3332374528
+    },
+    {
+      "index": 3,
+      "firstCalibrationInThisProcess": false,
+      "images": 4,
+      "actualInputTokens": 1993,
+      "actualGeneratedTokens": 29,
+      "nativeActionFormatValid": true,
+      "processorAndCudaMs": 28.378,
+      "instrumentedGenerationMs": 2365.773,
+      "firstForwardStartMs": 1012.052,
+      "firstForwardPrefillMs": 395.055,
+      "timeToFirstGeneratedTokenMs": 1408.789,
+      "firstTokenToLastTokenMs": 956.339,
+      "lastTokenToGenerationReturnMs": 0.646,
+      "interTokenGapMs": {
+        "n": 28,
+        "mean": 34.155,
+        "p50": 32.906,
+        "p95": 39.72,
+        "max": 49.112
+      },
+      "peakCudaAllocatedBytes": 2214685184,
+      "peakCudaReservedBytes": 3332374528
+    }
+  ],
+  "runtime": {
+    "torch": "2.10.0+cu130",
+    "cuda": "13.0",
+    "optionalModulePresent": {
+      "fla": false,
+      "causal_conv1d": false,
+      "triton": true,
+      "bitsandbytes": false
+    }
+  },
+  "loadingInfo": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "coldLoadSeconds": 2.407,
+  "totalSeconds": 13.608
+}

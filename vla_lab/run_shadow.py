@@ -10,8 +10,20 @@ from .messages import make_messages,make_image,PREFILL
 from .shadow_guard import parse,ParseError,preview_events,MARKER_END
 from .timing import dist
 
+def loading_json(value):
+    """Preserve actual loading diagnostics across Transformers versions."""
+    if isinstance(value,(set,frozenset)):
+        return [loading_json(x) for x in sorted(value,key=repr)]
+    if isinstance(value,(list,tuple)):
+        return [loading_json(x) for x in value]
+    if isinstance(value,dict):
+        return {str(k):loading_json(v) for k,v in value.items()}
+    return value
+
 def write(path,obj):
-    path.write_text(json.dumps(obj,indent=2,ensure_ascii=False),encoding="utf8")
+    tmp=path.with_name(path.name+".writing")
+    tmp.write_text(json.dumps(obj,indent=2,ensure_ascii=False),encoding="utf8")
+    tmp.replace(path)
 
 def ensure_checkpoint(key):
     m=META["models"][key];d=CACHE/key
@@ -101,7 +113,7 @@ def run(key,label,seconds,public_frames=False):
             trust_remote_code=False,local_files_only=True,low_cpu_mem_usage=True,output_loading_info=True)
         if not isinstance(loaded,tuple) or len(loaded)!=2:raise RuntimeError("Loading integrity information unavailable")
         model,info=loaded;del loaded
-        status["loadingInfo"]={k:info.get(k,[]) for k in ("missing_keys","unexpected_keys","mismatched_keys","error_msgs")}
+        status["loadingInfo"]={k:loading_json(info.get(k,[])) for k in ("missing_keys","unexpected_keys","mismatched_keys","error_msgs")}
         if any(status["loadingInfo"].values()):raise RuntimeError("Checkpoint/model loading mismatch")
         model.eval();torch.cuda.synchronize()
         devices={str(p.device) for p in model.parameters()}

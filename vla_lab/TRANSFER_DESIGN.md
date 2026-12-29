@@ -54,3 +54,5 @@ python -m vla_lab.run_shadow 08b --label independentshadow08b --seconds 900 --pu
 ```
 
 No live control or high-model comparison starts until the frozen admission conditions are actually measured and met.
+
+**Subsequent Lab 016**: a separately authorized domestic source succeeded with the exact 0.8B official SHA; the former failed transport was not retried. Genuine local inference subsequently failed the frozen admission. [Lab 016 transfer and model result](RESULTS_08B.md).
