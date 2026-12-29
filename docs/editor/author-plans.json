@@ -1,0 +1,162 @@
+{
+  "provenance": "independently authored from visible pixels only; diagnostic not model inference",
+  "rows": [
+    {
+      "id": "T01",
+      "plan": [
+        {
+          "op": "rotate",
+          "degrees": 180
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 120x96 RGB target located at (0,0) in visibly transformed 120x96 canvas; orient with [{'op': 'rotate', 'degrees': 180}] and retain RGB, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    },
+    {
+      "id": "T02",
+      "plan": [
+        {
+          "op": "trim",
+          "width": 72,
+          "height": 48
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 72x48 RGB target located at (0,0) in visibly transformed 120x96 canvas; orient with identity and retain RGB, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    },
+    {
+      "id": "T03",
+      "plan": [
+        {
+          "op": "rotate",
+          "degrees": 90
+        },
+        {
+          "op": "invert"
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 96x120 RGB target located at (0,0) in visibly transformed 96x120 canvas; orient with [{'op': 'rotate', 'degrees': 90}] and invert, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    },
+    {
+      "id": "T04",
+      "plan": [
+        {
+          "op": "rotate",
+          "degrees": 90
+        },
+        {
+          "op": "flip",
+          "axis": "vertical"
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 96x120 RGB target located at (0,0) in visibly transformed 96x120 canvas; orient with [{'op': 'rotate', 'degrees': 90}, {'op': 'flip', 'axis': 'vertical'}] and retain RGB, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    },
+    {
+      "id": "T05",
+      "plan": [
+        {
+          "op": "trim",
+          "width": 120,
+          "height": 48
+        },
+        {
+          "op": "flip",
+          "axis": "horizontal"
+        },
+        {
+          "op": "trim",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "op": "flip",
+          "axis": "horizontal"
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 48x48 RGB target located at (72,0) in visibly transformed 120x96 canvas; orient with identity and retain RGB, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    },
+    {
+      "id": "T06",
+      "plan": [
+        {
+          "op": "rotate",
+          "degrees": 90
+        },
+        {
+          "op": "trim",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "op": "invert"
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 48x48 RGB target located at (0,0) in visibly transformed 96x120 canvas; orient with [{'op': 'rotate', 'degrees': 90}] and invert, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    },
+    {
+      "id": "T07",
+      "plan": [
+        {
+          "op": "rotate",
+          "degrees": 270
+        },
+        {
+          "op": "trim",
+          "width": 48,
+          "height": 96
+        },
+        {
+          "op": "rotate",
+          "degrees": 180
+        },
+        {
+          "op": "trim",
+          "width": 24,
+          "height": 48
+        },
+        {
+          "op": "rotate",
+          "degrees": 180
+        },
+        {
+          "op": "invert"
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 24x48 RGB target located at (24,48) in visibly transformed 96x120 canvas; orient with [{'op': 'rotate', 'degrees': 270}] and invert, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    },
+    {
+      "id": "T08",
+      "plan": [
+        {
+          "op": "flip",
+          "axis": "vertical"
+        },
+        {
+          "op": "trim",
+          "width": 96,
+          "height": 72
+        },
+        {
+          "op": "rotate",
+          "degrees": 180
+        },
+        {
+          "op": "trim",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "op": "rotate",
+          "degrees": 180
+        }
+      ],
+      "verifiedExact": true,
+      "note": "Exact 48x48 RGB target located at (48,24) in visibly transformed 120x96 canvas; orient with [{'op': 'flip', 'axis': 'vertical'}] and retain RGB, crop as needed. Observed canvas exactly located in screen at (61, 25)."
+    }
+  ]
+}

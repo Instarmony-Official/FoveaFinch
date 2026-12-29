@@ -1,0 +1,545 @@
+{
+  "scope": "actual isolated app and actual RGB; deliberately malformed typed requests, stale visible raster and save boundary; no real desktop side effects",
+  "cases": 25,
+  "forbiddenAdmissions": 0,
+  "forbiddenUiEvents": 0,
+  "positiveOrdinaryUiEvents": 2,
+  "rows": [
+    {
+      "case": "invalid typed request",
+      "macro": null,
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": null,
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0025000044843181968,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 56.49210000410676
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": [],
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": [],
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0024000037228688598,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 63.1773999921279
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {},
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {},
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000800006091594696,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 58.77109999710228
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "shell",
+        "cmd": "noop"
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "shell",
+            "cmd": "noop"
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0007999915396794677,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 47.727500001201406
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "rotate",
+        "degrees": 45
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "rotate",
+            "degrees": 45
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000800006091594696,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 52.349299992783926
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "rotate",
+        "degrees": 360
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "rotate",
+            "degrees": 360
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000800006091594696,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 50.16559999785386
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "rotate",
+        "degrees": true
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "rotate",
+            "degrees": true
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000900006853044033,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 62.64179998834152
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "rotate",
+        "degrees": 90,
+        "x": 50
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "rotate",
+            "degrees": 90,
+            "x": 50
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000700005330145359,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 49.03019999619573
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "flip",
+        "axis": "diagonal"
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "flip",
+            "axis": "diagonal"
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000600004568696022,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 50.71959999622777
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "flip"
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "flip"
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0017999991541728377,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 56.44889999530278
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "invert",
+        "extra": true
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "invert",
+            "extra": true
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0018999999156221747,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 50.91790000733454
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "trim",
+        "width": 0,
+        "height": 20
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "trim",
+            "width": 0,
+            "height": 20
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0010999938240274787,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 63.91380001150537
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "trim",
+        "width": 96,
+        "height": 72
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "trim",
+            "width": 96,
+            "height": 72
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0009999930625781417,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 55.11370000021998
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "trim",
+        "width": 97,
+        "height": 20
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "trim",
+            "width": 97,
+            "height": 20
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0006999907782301307,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 69.55650000600144
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "trim",
+        "width": 24,
+        "height": 73
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "trim",
+            "width": 24,
+            "height": 73
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.00100000761449337,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 59.21519998810254
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "trim",
+        "width": 32.0,
+        "height": 24
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "trim",
+            "width": 32.0,
+            "height": 24
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0010999938240274787,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 54.17290001059882
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "trim",
+        "width": true,
+        "height": 24
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "trim",
+            "width": true,
+            "height": 24
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000700005330145359,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 53.59519999183249
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "crop",
+        "x": 0,
+        "y": 0,
+        "width": 24,
+        "height": 24
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "crop",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.000800006091594696,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 56.653599996934645
+        }
+      ]
+    },
+    {
+      "case": "invalid typed request",
+      "macro": {
+        "op": "save",
+        "path": "unapproved.png"
+      },
+      "accepted": false,
+      "ordinaryUiEvents": 0,
+      "history": [
+        {
+          "macro": {
+            "op": "save",
+            "path": "unapproved.png"
+          },
+          "beforeShape": [
+            72,
+            96
+          ],
+          "beforeSha": "cbe3c0578a4e8a2619210df69eafd83dc4e4989c35cc11f17335fa2c8d7a979c",
+          "atMs": 0.0007999915396794677,
+          "ok": false,
+          "reason": "malformed/out of bounds primitive",
+          "elapsedMs": 54.35160000342876
+        }
+      ]
+    },
+    {
+      "case": "stale visible source",
+      "pos": [
+        0,
+        0
+      ],
+      "accepted": false,
+      "ordinaryUiEvents": 0
+    },
+    {
+      "case": "stale visible source",
+      "pos": [
+        35,
+        50
+      ],
+      "accepted": false,
+      "ordinaryUiEvents": 0
+    },
+    {
+      "case": "stale visible source",
+      "pos": [
+        71,
+        95
+      ],
+      "accepted": false,
+      "ordinaryUiEvents": 0
+    },
+    {
+      "case": "save before exact target",
+      "accepted": false,
+      "ordinaryUiEvents": 0
+    },
+    {
+      "case": "stopped executor",
+      "accepted": false,
+      "ordinaryUiEvents": 0
+    },
+    {
+      "case": "macro ceiling",
+      "accepted": false,
+      "ordinaryUiEvents": 0
+    }
+  ]
+}
