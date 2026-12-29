@@ -97,6 +97,10 @@ Tested in Chrome on Windows. Set `FOVEA_BROWSER=msedge` to use installed Edge. `
 
 [Dynamic contracts, versioned revocation and scoped re-planning](dynamic/README.md). The scene can withdraw a specimen and change visible prohibition rules during execution. Across 32 attempts, fixed 0/8 vs whole/scoped/symbolic 6/8 exact successful tasks, zero illegal exposures. Scoped repair used 52.7% fewer repair input tokens than whole, with similar model time; exact symbolic needed no repair calls. The two incorrect initial contracts and first compiler failure diagnostic are retained. [Evidence card](docs/dynamic/card.svg) · [19.94-second four-way event replay](docs/dynamic/comparison-replay.mp4).
 
+## Lab 004 · Intent compiler — explicit negative result
+
+[40 independently authored, frozen blind instructions](compiler_lab/README.md): direct 16/40, independent review 18/40, decomposed 20/40. Exact executable contracts 10/28, 10/28, 13/28; no method reached the preregistered reliability threshold. [Evidence card](docs/compiler/card.svg) · [all 120 raw predictions and labels](docs/compiler/holdout-scored.json). The low-latency executor remains independent; unvalidated local language-model output must not autonomously arm a user task.
+
 ## Boundaries & next experiment
 
 The first claim is a working *coordination pattern*, not top-tier intelligence or universal screen control. Colors/anchor are domain-specific, there is one object per species, there is no occlusion robust tracker, no out-of-distribution visual test, no training, and no real Skydive head-to-head. A meaningful next experiment is independent verification of initial intent contracts, then a richer live browser interaction with perceptual changes, measuring actual wall-clock latency and safety. Keep exact symbolic repair as a strong baseline whenever the finite contract allows it.
