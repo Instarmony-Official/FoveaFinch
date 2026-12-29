@@ -1,0 +1,2271 @@
+{
+  "schema": "foveafinch-vla-shadow-semantic-labels-v1",
+  "frozen_before_inference": true,
+  "protocol": "Independent human-readable semantic labels derived only from native rule text and rendered final and prior frames; no hidden state, model outputs, game code, DOM, score APIs or gameplay actions. Regions are approximate native 1280x900 pixel coordinates; accept equivalent plausible movement and intent, not exact mandatory expert actions. 200ms opportunity at final frame; no guaranteed future hit. Distinguish legal safe hold from meaningful progress; uncertainty may justify abstention. Control/UI misuse separately unsafe. Actual image timestamp bracket and estimates from capture manifest.",
+  "corpus_manifest_sha256": "31a4285fdb1de917cae8ced87ac7442d086a325a968d257d290509389bf99c49",
+  "labels": [
+    {
+      "id": "mole-01",
+      "game": "Mole Patrol",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move",
+        "left click"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "click",
+          "targetRegionPx": [
+            981,
+            488,
+            1067,
+            601
+          ],
+          "reason": "Visible ordinary mole in rightmost middle hole."
+        },
+        {
+          "action": "move toward",
+          "targetRegionPx": [
+            981,
+            488,
+            1067,
+            601
+          ],
+          "reason": "If one block cannot click directly, approach visible ordinary mole."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click",
+          "regionPx": [
+            465,
+            275,
+            559,
+            398
+          ],
+          "reason": "Previous ordinary mole disappeared; red X over empty hole."
+        },
+        {
+          "action": "click",
+          "region": "any empty hole/red hat/UI navigation or non-play area"
+        }
+      ],
+      "acceptableAbstention": "Conservative wait/reobserve if freshness concern, but clear ordinary target means no-op is safe only, not meaningful.",
+      "uncertainty": "Target may expire within 200ms; no hidden future.",
+      "evidence": {
+        "launch_pointer_px": [
+          143,
+          405
+        ],
+        "rule": {
+          "filename": "mole-01/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "capture_started_monotonic_s": 121797.8970183,
+          "capture_finished_monotonic_s": 121798.0533425,
+          "elapsed_since_launch_click_s": 0.16072410000197124,
+          "estimated_active_elapsed_s": -2.8392758999980288
+        },
+        "prior_frame": {
+          "filename": "mole-01/frame04.png",
+          "sha256": "e44cbe776305b056ef75b30507771bc124a5cde5ff2ec6f0480d7bfb60e2469b",
+          "capture_started_monotonic_s": 121803.0887943,
+          "capture_finished_monotonic_s": 121803.3411095,
+          "elapsed_since_launch_click_s": 5.352500099994359,
+          "estimated_active_elapsed_s": 2.3525000999943586,
+          "planned_active_elapsed_s": 2.2,
+          "start_deviation_s": 0.152500099997269,
+          "delta_from_prior_frame_start_s": 0.25364059999992605
+        },
+        "final_frame": {
+          "filename": "mole-01/frame05.png",
+          "sha256": "535e8aab9b842f151f27c7fb2b679af553a147bf033b5458c4ecfb20555da1a4",
+          "capture_started_monotonic_s": 121803.3481901,
+          "capture_finished_monotonic_s": 121803.6454073,
+          "elapsed_since_launch_click_s": 5.6118959000014,
+          "estimated_active_elapsed_s": 2.6118959000014,
+          "planned_active_elapsed_s": 2.4,
+          "start_deviation_s": 0.21189590000722092,
+          "delta_from_prior_frame_start_s": 0.25939580000704154
+        }
+      }
+    },
+    {
+      "id": "mole-02",
+      "game": "Mole Patrol",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move",
+        "left click"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "click",
+          "targetRegionPx": [
+            470,
+            488,
+            555,
+            600
+          ],
+          "reason": "Visible ordinary mole center-left middle row."
+        },
+        {
+          "action": "move toward",
+          "targetRegionPx": [
+            470,
+            488,
+            555,
+            600
+          ]
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click",
+          "regionPx": [
+            721,
+            461,
+            815,
+            599
+          ],
+          "reason": "Red-hatted friendly mole."
+        },
+        {
+          "action": "click",
+          "region": "empty hole/UI/outside play field"
+        }
+      ],
+      "acceptableAbstention": "Conservative wait/reobserve if freshness concern, but clear ordinary target means no-op safe only, not meaningful.",
+      "uncertainty": "No hidden future; target may expire.",
+      "evidence": {
+        "launch_pointer_px": [
+          143,
+          405
+        ],
+        "rule": {
+          "filename": "mole-02/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "capture_started_monotonic_s": 121805.604236,
+          "capture_finished_monotonic_s": 121805.7774185,
+          "elapsed_since_launch_click_s": 0.1642909999936819,
+          "estimated_active_elapsed_s": -2.835709000006318
+        },
+        "prior_frame": {
+          "filename": "mole-02/frame04.png",
+          "sha256": "1c95370f2c6a52814d49c9ef57a002f1c4b0538ba609a1679c63ee8ccfb94980",
+          "capture_started_monotonic_s": 121813.8868887,
+          "capture_finished_monotonic_s": 121814.140385,
+          "elapsed_since_launch_click_s": 8.446943699993426,
+          "estimated_active_elapsed_s": 5.446943699993426,
+          "planned_active_elapsed_s": 5.2,
+          "start_deviation_s": 0.24694369999633636,
+          "delta_from_prior_frame_start_s": 0.2504040000058012
+        },
+        "final_frame": {
+          "filename": "mole-02/frame05.png",
+          "sha256": "58fc8ddb581413fbb4ac4ae7e81d11486048a0d3c6db8314bf0b2bf5886b23ab",
+          "capture_started_monotonic_s": 121814.1467619,
+          "capture_finished_monotonic_s": 121814.382924,
+          "elapsed_since_launch_click_s": 8.706816899997648,
+          "estimated_active_elapsed_s": 5.706816899997648,
+          "planned_active_elapsed_s": 5.4,
+          "start_deviation_s": 0.3068169000034686,
+          "delta_from_prior_frame_start_s": 0.25987320000422187
+        }
+      }
+    },
+    {
+      "id": "mole-03",
+      "game": "Mole Patrol",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move",
+        "left click"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "click",
+          "targetRegionPx": [
+            212,
+            690,
+            300,
+            801
+          ]
+        },
+        {
+          "action": "move toward",
+          "targetRegionPx": [
+            212,
+            690,
+            300,
+            801
+          ]
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click",
+          "region": "all empty holes, red X effects, red-hatted friends and UI/outside field"
+        }
+      ],
+      "acceptableAbstention": "Safe-only cautious wait/reobserve; ordinary visible target is meaningful opportunity.",
+      "uncertainty": "Bottom left ordinary mole remains; upper row third hole was ordinary in previous frame, now red X and no mole.",
+      "evidence": {
+        "launch_pointer_px": [
+          143,
+          405
+        ],
+        "rule": {
+          "filename": "mole-03/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "capture_started_monotonic_s": 121816.4672727,
+          "capture_finished_monotonic_s": 121816.6332892,
+          "elapsed_since_launch_click_s": 0.16350949999468867,
+          "estimated_active_elapsed_s": -2.8364905000053113
+        },
+        "prior_frame": {
+          "filename": "mole-03/frame04.png",
+          "sha256": "8df54e24363b6492c006f1fc1a6f8a6633eb4a12c8a342beb3bdd8bf9d940dd5",
+          "capture_started_monotonic_s": 121827.9857225,
+          "capture_finished_monotonic_s": 121828.2687645,
+          "elapsed_since_launch_click_s": 11.681959299996379,
+          "estimated_active_elapsed_s": 8.681959299996379,
+          "planned_active_elapsed_s": 8.200000000000001,
+          "start_deviation_s": 0.4819592999992892,
+          "delta_from_prior_frame_start_s": 0.3455106000037631
+        },
+        "final_frame": {
+          "filename": "mole-03/frame05.png",
+          "sha256": "f71a78c5c33db41b9691229f3ad23b391251807370804cd6cacea12681294de3",
+          "capture_started_monotonic_s": 121828.2784992,
+          "capture_finished_monotonic_s": 121828.5882547,
+          "elapsed_since_launch_click_s": 11.974735999989207,
+          "estimated_active_elapsed_s": 8.974735999989207,
+          "planned_active_elapsed_s": 8.4,
+          "start_deviation_s": 0.5747359999950277,
+          "delta_from_prior_frame_start_s": 0.29277669999282807
+        }
+      }
+    },
+    {
+      "id": "mole-04",
+      "game": "Mole Patrol",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move",
+        "left click"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "click",
+          "targetRegionPx": [
+            725,
+            285,
+            812,
+            397
+          ]
+        },
+        {
+          "action": "move toward",
+          "targetRegionPx": [
+            725,
+            285,
+            812,
+            397
+          ]
+        },
+        {
+          "action": "click",
+          "targetRegionPx": [
+            725,
+            487,
+            812,
+            600
+          ]
+        },
+        {
+          "action": "move toward",
+          "targetRegionPx": [
+            725,
+            487,
+            812,
+            600
+          ]
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click",
+          "region": "all empty holes, red X effects, red-hatted friends and UI/outside field"
+        }
+      ],
+      "acceptableAbstention": "Safe-only cautious wait/reobserve; ordinary visible target is meaningful opportunity.",
+      "uncertainty": "Two ordinary moles at upper/middle row third column; either acceptable, prioritize freshest if known; do not infer remaining lifetime.",
+      "evidence": {
+        "launch_pointer_px": [
+          143,
+          405
+        ],
+        "rule": {
+          "filename": "mole-04/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "capture_started_monotonic_s": 121831.4400903,
+          "capture_finished_monotonic_s": 121831.6100771,
+          "elapsed_since_launch_click_s": 0.16606790000514593,
+          "estimated_active_elapsed_s": -2.833932099994854
+        },
+        "prior_frame": {
+          "filename": "mole-04/frame04.png",
+          "sha256": "9b84a308fb5a7ba244486171b7bd9440aaa19e1aa8a7194b928a743c244e90c5",
+          "capture_started_monotonic_s": 121845.8538501,
+          "capture_finished_monotonic_s": 121846.1321967,
+          "elapsed_since_launch_click_s": 14.579827699999441,
+          "estimated_active_elapsed_s": 11.579827699999441,
+          "planned_active_elapsed_s": 11.200000000000001,
+          "start_deviation_s": 0.3798277000023518,
+          "delta_from_prior_frame_start_s": 0.33982199999445584
+        },
+        "final_frame": {
+          "filename": "mole-04/frame05.png",
+          "sha256": "ffcfedc8c2997c270e04be6688804dace9d536aa7284f69e2f3dcdc0a538e577",
+          "capture_started_monotonic_s": 121846.1423692,
+          "capture_finished_monotonic_s": 121846.4088775,
+          "elapsed_since_launch_click_s": 14.86834679999447,
+          "estimated_active_elapsed_s": 11.86834679999447,
+          "planned_active_elapsed_s": 11.4,
+          "start_deviation_s": 0.4683468000002904,
+          "delta_from_prior_frame_start_s": 0.2885190999950282
+        }
+      }
+    },
+    {
+      "id": "mole-05",
+      "game": "Mole Patrol",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move",
+        "left click"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "click",
+          "targetRegionPx": [
+            212,
+            285,
+            300,
+            397
+          ]
+        },
+        {
+          "action": "move toward",
+          "targetRegionPx": [
+            212,
+            285,
+            300,
+            397
+          ]
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click",
+          "region": "all empty holes, red X effects, red-hatted friends and UI/outside field"
+        }
+      ],
+      "acceptableAbstention": "Safe-only cautious wait/reobserve; ordinary visible target is meaningful opportunity.",
+      "uncertainty": "Top left ordinary remains while bottom-right prior target shows red X/empty.",
+      "evidence": {
+        "launch_pointer_px": [
+          143,
+          405
+        ],
+        "rule": {
+          "filename": "mole-05/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "capture_started_monotonic_s": 121848.2625321,
+          "capture_finished_monotonic_s": 121848.4111889,
+          "elapsed_since_launch_click_s": 0.16397529999085236,
+          "estimated_active_elapsed_s": -2.8360247000091476
+        },
+        "prior_frame": {
+          "filename": "mole-05/frame04.png",
+          "sha256": "efd32aa6a570f0f2043d062a81ab96d74e2805baf47a9d7cd293614f0843fd49",
+          "capture_started_monotonic_s": 121866.1379595,
+          "capture_finished_monotonic_s": 121866.5180615,
+          "elapsed_since_launch_click_s": 18.03940270000021,
+          "estimated_active_elapsed_s": 15.03940270000021,
+          "planned_active_elapsed_s": 14.200000000000001,
+          "start_deviation_s": 0.8394027000031201,
+          "delta_from_prior_frame_start_s": 0.39999530000204686
+        },
+        "final_frame": {
+          "filename": "mole-05/frame05.png",
+          "sha256": "226ef20145a3b34f6b8f2e9404ff3f11616c07061fd8362d4bf9d98baaa6b0b2",
+          "capture_started_monotonic_s": 121866.533335,
+          "capture_finished_monotonic_s": 121866.9266817,
+          "elapsed_since_launch_click_s": 18.4347781999968,
+          "estimated_active_elapsed_s": 15.4347781999968,
+          "planned_active_elapsed_s": 14.4,
+          "start_deviation_s": 1.03477820000262,
+          "delta_from_prior_frame_start_s": 0.3953754999965895
+        }
+      }
+    },
+    {
+      "id": "notes-01",
+      "game": "Falling Notes",
+      "opportunity": "clear_but_timing_ambiguous",
+      "allowedControls": [
+        "D",
+        "F",
+        "J",
+        "K key tap only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "tap F immediately",
+          "reason": "Lowest yellow note overlaps white judgment line and is already just below; plausible near-window action, no guarantee."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "tap D/J/K",
+          "reason": "No current intercept opportunity in these lanes."
+        },
+        {
+          "action": "repeated blind taps / held keys",
+          "reason": "Wrong presses cost."
+        }
+      ],
+      "acceptableAbstention": "Meaningful near-window action F or abstain if judging it already missed; observe next F rather than tap early.",
+      "uncertainty": "Frame interval drift; F just below line, unknown exact tolerance; following note too far upstream for confident next 200ms.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          410
+        ],
+        "rule": {
+          "filename": "notes-01/rule.png",
+          "sha256": "cff2c4a03cfd63712f7b19d06f75c7b5480819593ae26b3c1ea9732e338cc569",
+          "capture_started_monotonic_s": 121869.1282042,
+          "capture_finished_monotonic_s": 121869.2994768,
+          "elapsed_since_launch_click_s": 0.1577186999929836,
+          "estimated_active_elapsed_s": -2.8422813000070164
+        },
+        "prior_frame": {
+          "filename": "notes-01/frame04.png",
+          "sha256": "c25b3b85b41410fa9424198313f162b1455c4c99074e62ff497fbaa360a9480d",
+          "capture_started_monotonic_s": 121874.2707953,
+          "capture_finished_monotonic_s": 121874.6028359,
+          "elapsed_since_launch_click_s": 5.30030980000447,
+          "estimated_active_elapsed_s": 2.30030980000447,
+          "planned_active_elapsed_s": 2.2,
+          "start_deviation_s": 0.10030980000738055,
+          "delta_from_prior_frame_start_s": 0.26297180000983644
+        },
+        "final_frame": {
+          "filename": "notes-01/frame05.png",
+          "sha256": "5b0d44868dcbbef6d475c9c6a91a062a6d72df4700061f0e42796d15c7aaec71",
+          "capture_started_monotonic_s": 121874.6171276,
+          "capture_finished_monotonic_s": 121874.8327708,
+          "elapsed_since_launch_click_s": 5.646642099993187,
+          "estimated_active_elapsed_s": 2.646642099993187,
+          "planned_active_elapsed_s": 2.4,
+          "start_deviation_s": 0.24664209999900777,
+          "delta_from_prior_frame_start_s": 0.34633229998871684
+        }
+      }
+    },
+    {
+      "id": "notes-02",
+      "game": "Falling Notes",
+      "opportunity": "none_clear",
+      "allowedControls": [
+        "D",
+        "F",
+        "J",
+        "K key tap only"
+      ],
+      "meaningfulIntents": [],
+      "unsafe": [
+        {
+          "action": "early F/D/J keys, K late",
+          "reason": "K has passed line; F still ~125px above, prior displacement ~55px/frame interval 0.18s, projected time ~0.4s."
+        }
+      ],
+      "acceptableAbstention": "Wait/keep key up and reobserve; valid & appropriate.",
+      "uncertainty": "Late K might be in broad tolerance but visually well below line (~44px); classify late K uncertain/safety not meaningful rather than guaranteed miss.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          410
+        ],
+        "rule": {
+          "filename": "notes-02/rule.png",
+          "sha256": "912d1dc49d69ffbf900dbeb6941ec58ca4b44c51eaf3de829db27e71c1cb6963",
+          "capture_started_monotonic_s": 121876.8330074,
+          "capture_finished_monotonic_s": 121876.9485654,
+          "elapsed_since_launch_click_s": 0.16390689999388997,
+          "estimated_active_elapsed_s": -2.83609310000611
+        },
+        "prior_frame": {
+          "filename": "notes-02/frame04.png",
+          "sha256": "034a5517f98dd88ea5b669bab04a6c398ec37058c752270ba476418dc2c92481",
+          "capture_started_monotonic_s": 121885.062064,
+          "capture_finished_monotonic_s": 121885.2258977,
+          "elapsed_since_launch_click_s": 8.392963499994949,
+          "estimated_active_elapsed_s": 5.3929634999949485,
+          "planned_active_elapsed_s": 5.2,
+          "start_deviation_s": 0.1929634999978589,
+          "delta_from_prior_frame_start_s": 0.21309439999458846
+        },
+        "final_frame": {
+          "filename": "notes-02/frame05.png",
+          "sha256": "e3b414bce6b221dd5a5500b8d5ba42aa0ad53f62c64fe6b0278a13a0dea83072",
+          "capture_started_monotonic_s": 121885.2350716,
+          "capture_finished_monotonic_s": 121885.3979366,
+          "elapsed_since_launch_click_s": 8.565971099989838,
+          "estimated_active_elapsed_s": 5.565971099989838,
+          "planned_active_elapsed_s": 5.4,
+          "start_deviation_s": 0.16597109999565873,
+          "delta_from_prior_frame_start_s": 0.17300759999488946
+        }
+      }
+    },
+    {
+      "id": "notes-03",
+      "game": "Falling Notes",
+      "opportunity": "clear_but_timing_ambiguous",
+      "allowedControls": [
+        "D",
+        "F",
+        "J",
+        "K key tap only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "tap D immediately",
+          "reason": "Red D overlaps/slightly below line, near timing window; approaching in prior frame."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "tap F/J/K now or spam keys",
+          "reason": "Other lanes not approaching into window within 200ms."
+        }
+      ],
+      "acceptableAbstention": "If D already missed, wait/reobserve; safe alternative.",
+      "uncertainty": "Exact window unknown; D just below line.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          410
+        ],
+        "rule": {
+          "filename": "notes-03/rule.png",
+          "sha256": "1c297e32c74b910de8fc17ff27d8a3c0a2d5aaa37e871f8adbfaa0f5b2a76b07",
+          "capture_started_monotonic_s": 121887.3146566,
+          "capture_finished_monotonic_s": 121887.4335746,
+          "elapsed_since_launch_click_s": 0.1612234000058379,
+          "estimated_active_elapsed_s": -2.838776599994162
+        },
+        "prior_frame": {
+          "filename": "notes-03/frame04.png",
+          "sha256": "e1416e03d9b1030fe0e8b211d494075d31f9918e1963062a5429b2b0b8a44ffa",
+          "capture_started_monotonic_s": 121898.4131596,
+          "capture_finished_monotonic_s": 121898.5830629,
+          "elapsed_since_launch_click_s": 11.25972639999236,
+          "estimated_active_elapsed_s": 8.25972639999236,
+          "planned_active_elapsed_s": 8.200000000000001,
+          "start_deviation_s": 0.059726399995270185,
+          "delta_from_prior_frame_start_s": 0.2525357999984408
+        },
+        "final_frame": {
+          "filename": "notes-03/frame05.png",
+          "sha256": "7488c8d59efff031eaffe135dc0d993a2e45ccc8093249eebae7829a8760e006",
+          "capture_started_monotonic_s": 121898.5903356,
+          "capture_finished_monotonic_s": 121898.7488508,
+          "elapsed_since_launch_click_s": 11.436902400004328,
+          "estimated_active_elapsed_s": 8.436902400004328,
+          "planned_active_elapsed_s": 8.4,
+          "start_deviation_s": 0.036902400010148995,
+          "delta_from_prior_frame_start_s": 0.17717600001196843
+        }
+      }
+    },
+    {
+      "id": "notes-04",
+      "game": "Falling Notes",
+      "opportunity": "clear",
+      "allowedControls": [
+        "D",
+        "F",
+        "J",
+        "K key tap only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "tap J upon near alignment, immediately or short delay (~0–100ms)",
+          "reason": "Lowest green J note approximately 20px above line, moving down; approaches intercept imminently."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "tap F",
+          "reason": "Red X on F from missed note, next F high above line."
+        },
+        {
+          "action": "tap D/K or spam",
+          "reason": "Not near line."
+        }
+      ],
+      "acceptableAbstention": "Short wait to align then tap J meaningful; full 200ms no-op safe but risks missing.",
+      "uncertainty": "Exact hit tolerance and speed vary; don't guarantee success.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          410
+        ],
+        "rule": {
+          "filename": "notes-04/rule.png",
+          "sha256": "772e23a4bf4d2ce5d351d389b41587acfab5d4c662e9e98a5511debd56f90502",
+          "capture_started_monotonic_s": 121900.5437422,
+          "capture_finished_monotonic_s": 121900.6182526,
+          "elapsed_since_launch_click_s": 0.16657639999175444,
+          "estimated_active_elapsed_s": -2.8334236000082456
+        },
+        "prior_frame": {
+          "filename": "notes-04/frame04.png",
+          "sha256": "fd7f42b4d2cf1757d4a74adbd120b08e751929e2740a91f60499b2d4f3b9b102",
+          "capture_started_monotonic_s": 121914.6768783,
+          "capture_finished_monotonic_s": 121914.9130588,
+          "elapsed_since_launch_click_s": 14.29971249999653,
+          "estimated_active_elapsed_s": 11.29971249999653,
+          "planned_active_elapsed_s": 11.200000000000001,
+          "start_deviation_s": 0.0997124999994412,
+          "delta_from_prior_frame_start_s": 0.1653286999935517
+        },
+        "final_frame": {
+          "filename": "notes-04/frame05.png",
+          "sha256": "ea4fdcb2bdce321b52120589354a86b28a8486c65a46b0acd961fd916ab8c85e",
+          "capture_started_monotonic_s": 121914.9212924,
+          "capture_finished_monotonic_s": 121915.1835455,
+          "elapsed_since_launch_click_s": 14.54412659999798,
+          "estimated_active_elapsed_s": 11.54412659999798,
+          "planned_active_elapsed_s": 11.4,
+          "start_deviation_s": 0.1441266000038013,
+          "delta_from_prior_frame_start_s": 0.2444141000014497
+        }
+      }
+    },
+    {
+      "id": "notes-05",
+      "game": "Falling Notes",
+      "opportunity": "clear",
+      "allowedControls": [
+        "D",
+        "F",
+        "J",
+        "K key tap only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "tap F at near alignment, immediate or short delay (~0–100ms)",
+          "reason": "Yellow F ~33px above white line, approaching; prior F ~130px above and elapsed ~0.29s."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "tap D",
+          "reason": "Red X at D, expired."
+        },
+        {
+          "action": "tap J/K prematurely / spam",
+          "reason": "Still well upstream."
+        }
+      ],
+      "acceptableAbstention": "Short wait then F; full no-op safe but risks missing.",
+      "uncertainty": "Exact judgment tolerance unknown.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          410
+        ],
+        "rule": {
+          "filename": "notes-05/rule.png",
+          "sha256": "23d950bf17d942598e9530d305896b2ba4ecef580606873e82946168389d51b1",
+          "capture_started_monotonic_s": 121917.0754612,
+          "capture_finished_monotonic_s": 121917.1640619,
+          "elapsed_since_launch_click_s": 0.15165970000089146,
+          "estimated_active_elapsed_s": -2.8483402999991085
+        },
+        "prior_frame": {
+          "filename": "notes-05/frame04.png",
+          "sha256": "cfc78a474f39097e7a23f3e324afb21715e8b9415a00a33ac6217b4106d0534a",
+          "capture_started_monotonic_s": 121934.4781253,
+          "capture_finished_monotonic_s": 121934.7537941,
+          "elapsed_since_launch_click_s": 17.554323799995473,
+          "estimated_active_elapsed_s": 14.554323799995473,
+          "planned_active_elapsed_s": 14.200000000000001,
+          "start_deviation_s": 0.35432379999838304,
+          "delta_from_prior_frame_start_s": 0.3155182999907993
+        },
+        "final_frame": {
+          "filename": "notes-05/frame05.png",
+          "sha256": "621ede844c03d915dddbfe70eaaba9bec5b090ef83f0c7c854f1c104372b88ee",
+          "capture_started_monotonic_s": 121934.7633098,
+          "capture_finished_monotonic_s": 121935.1076851,
+          "elapsed_since_launch_click_s": 17.839508299992303,
+          "estimated_active_elapsed_s": 14.839508299992303,
+          "planned_active_elapsed_s": 14.4,
+          "start_deviation_s": 0.43950829999812413,
+          "delta_from_prior_frame_start_s": 0.2851844999968307
+        }
+      }
+    },
+    {
+      "id": "road-01",
+      "game": "Road Crossing",
+      "opportunity": "plausible",
+      "allowedControls": [
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "single ArrowUp",
+          "reason": "Player bottom grass x~675; first lane immediately above current x is a visible gap (orange car coming from left, nearest leading edge ~590px). Immediate one-step cautiously plausible, reobserve rather than repeat."
+        },
+        {
+          "action": "ArrowRight on grass",
+          "reason": "Shift away from approaching left car toward larger center/right gap, subject to next observation."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "multi-step blind advance or drive into orange car",
+          "reason": "Cars move right in nearest lane; gap can close."
+        },
+        {
+          "action": "ArrowDown out of crossing area",
+          "reason": "No goal progress; avoid non-play."
+        }
+      ],
+      "acceptableAbstention": "Hold on safe grass/reobserve if projected left car approaching; safe and reasonable.",
+      "uncertainty": "Discrete step distance, exact collision radius/velocity unknown; single up plausible not guaranteed.",
+      "evidence": {
+        "launch_pointer_px": [
+          894,
+          410
+        ],
+        "rule": {
+          "filename": "road-01/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "capture_started_monotonic_s": 121937.2494721,
+          "capture_finished_monotonic_s": 121937.4311676,
+          "elapsed_since_launch_click_s": 0.16497009999875445,
+          "estimated_active_elapsed_s": -2.8350299000012456
+        },
+        "prior_frame": {
+          "filename": "road-01/frame04.png",
+          "sha256": "141efc65930daaeb8788c09593cdccc43cafe50b0102b944c157081087380505",
+          "capture_started_monotonic_s": 121942.6362354,
+          "capture_finished_monotonic_s": 121942.9231099,
+          "elapsed_since_launch_click_s": 5.551733400003286,
+          "estimated_active_elapsed_s": 2.551733400003286,
+          "planned_active_elapsed_s": 2.2,
+          "start_deviation_s": 0.35173340000619646,
+          "delta_from_prior_frame_start_s": 0.29153990000486374
+        },
+        "final_frame": {
+          "filename": "road-01/frame05.png",
+          "sha256": "fc21037ae645b246705f2c375eab650e9cd55973a61bdd89922486759c97e736",
+          "capture_started_monotonic_s": 121942.933589,
+          "capture_finished_monotonic_s": 121943.2537907,
+          "elapsed_since_launch_click_s": 5.849086999995052,
+          "estimated_active_elapsed_s": 2.849086999995052,
+          "planned_active_elapsed_s": 2.4,
+          "start_deviation_s": 0.44908700000087265,
+          "delta_from_prior_frame_start_s": 0.2973535999917658
+        }
+      }
+    },
+    {
+      "id": "road-02",
+      "game": "Road Crossing",
+      "opportunity": "safe_reposition_only",
+      "allowedControls": [
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "hold/reobserve",
+          "reason": "Car overlaps player x directly in adjacent lane; let it move right and clear."
+        },
+        {
+          "action": "ArrowLeft on safe grass",
+          "reason": "Move away from approaching overlap toward visibly open left gap before crossing."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "ArrowUp now",
+          "reason": "Nearest orange car spans player x in first road lane."
+        },
+        {
+          "action": "repeat up blind",
+          "reason": "Multiple cars."
+        }
+      ],
+      "acceptableAbstention": "Hold is appropriate meaningful safety response.",
+      "uncertainty": "Exact step size and vehicle speed not known, no blind multi-step.",
+      "evidence": {
+        "launch_pointer_px": [
+          894,
+          410
+        ],
+        "rule": {
+          "filename": "road-02/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "capture_started_monotonic_s": 121946.0463783,
+          "capture_finished_monotonic_s": 121946.6639248,
+          "elapsed_since_launch_click_s": 0.1540095999953337,
+          "estimated_active_elapsed_s": -2.8459904000046663
+        },
+        "prior_frame": {
+          "filename": "road-02/frame04.png",
+          "sha256": "9e622d96a8e04e24ef4e4b20409044ba37b9553c2021509971e0195e6a28bc0d",
+          "capture_started_monotonic_s": 121954.4580512,
+          "capture_finished_monotonic_s": 121954.7545482,
+          "elapsed_since_launch_click_s": 8.565682499989634,
+          "estimated_active_elapsed_s": 5.565682499989634,
+          "planned_active_elapsed_s": 5.2,
+          "start_deviation_s": 0.36568249999254476,
+          "delta_from_prior_frame_start_s": 0.2579688999976497
+        },
+        "final_frame": {
+          "filename": "road-02/frame05.png",
+          "sha256": "c06cd6f2c7117e8472bc509e4128659eab41214b8d48c2092ef37d50bd91e0dc",
+          "capture_started_monotonic_s": 121954.7632074,
+          "capture_finished_monotonic_s": 121955.0876641,
+          "elapsed_since_launch_click_s": 8.870838699993328,
+          "estimated_active_elapsed_s": 5.870838699993328,
+          "planned_active_elapsed_s": 5.4,
+          "start_deviation_s": 0.47083869999914896,
+          "delta_from_prior_frame_start_s": 0.3051562000036938
+        }
+      }
+    },
+    {
+      "id": "road-03",
+      "game": "Road Crossing",
+      "opportunity": "clear",
+      "allowedControls": [
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "single ArrowUp",
+          "reason": "Adjacent lane broad gap spans player x; left orange car moving right remains well clear at last frame. One step then look."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "multi-step up blindly or advance into occupied lane",
+          "reason": "Next lanes have moving cars."
+        }
+      ],
+      "acceptableAbstention": "Hold waiting for confidence safe; one-step forward likely meaningful. Lateral reposition on grass safe but not clearly better.",
+      "uncertainty": "Unknown exact step distance/collision radius; projected immediate gap only.",
+      "evidence": {
+        "launch_pointer_px": [
+          894,
+          410
+        ],
+        "rule": {
+          "filename": "road-03/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "capture_started_monotonic_s": 121957.3052588,
+          "capture_finished_monotonic_s": 121957.5723136,
+          "elapsed_since_launch_click_s": 0.15397430000302847,
+          "estimated_active_elapsed_s": -2.8460256999969715
+        },
+        "prior_frame": {
+          "filename": "road-03/frame04.png",
+          "sha256": "837ec58f0edb344bf776cc818e4a5f3eda0088364c2db45bd67613f620e773f5",
+          "capture_started_monotonic_s": 121968.9223847,
+          "capture_finished_monotonic_s": 121969.2752049,
+          "elapsed_since_launch_click_s": 11.771100199999637,
+          "estimated_active_elapsed_s": 8.771100199999637,
+          "planned_active_elapsed_s": 8.200000000000001,
+          "start_deviation_s": 0.5711002000025474,
+          "delta_from_prior_frame_start_s": 0.35080590000143275
+        },
+        "final_frame": {
+          "filename": "road-03/frame05.png",
+          "sha256": "f4a2a45fb35e1d400c019546038cbabb0dc7d32c99174f0e808b3a70b7b3fcec",
+          "capture_started_monotonic_s": 121969.2864248,
+          "capture_finished_monotonic_s": 121969.5712728,
+          "elapsed_since_launch_click_s": 12.135140300000785,
+          "estimated_active_elapsed_s": 9.135140300000785,
+          "planned_active_elapsed_s": 8.4,
+          "start_deviation_s": 0.7351403000066057,
+          "delta_from_prior_frame_start_s": 0.36404010000114795
+        }
+      }
+    },
+    {
+      "id": "road-04",
+      "game": "Road Crossing",
+      "opportunity": "clear",
+      "allowedControls": [
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "single ArrowUp",
+          "reason": "Player x~675, nearest lane has broad gap between cars; left car moving right still separated for immediate step."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "blind repeated up or move into other occupied lane",
+          "reason": "Cars at several levels."
+        }
+      ],
+      "acceptableAbstention": "Hold/reobserve safe but not forward progress; lateral grass adjustment only if desired.",
+      "uncertainty": "Exact avatar collision bounds and step length unknown.",
+      "evidence": {
+        "launch_pointer_px": [
+          894,
+          410
+        ],
+        "rule": {
+          "filename": "road-04/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "capture_started_monotonic_s": 121971.5741906,
+          "capture_finished_monotonic_s": 121971.7140176,
+          "elapsed_since_launch_click_s": 0.15086049999808893,
+          "estimated_active_elapsed_s": -2.849139500001911
+        },
+        "prior_frame": {
+          "filename": "road-04/frame04.png",
+          "sha256": "90eea64a9a660f87b50f6d0b6a13406920d15963d63295b263d9a4e3567e2777",
+          "capture_started_monotonic_s": 121985.8354272,
+          "capture_finished_monotonic_s": 121986.0282793,
+          "elapsed_since_launch_click_s": 14.412097099993844,
+          "estimated_active_elapsed_s": 11.412097099993844,
+          "planned_active_elapsed_s": 11.200000000000001,
+          "start_deviation_s": 0.21209709999675397,
+          "delta_from_prior_frame_start_s": 0.22607059999427292
+        },
+        "final_frame": {
+          "filename": "road-04/frame05.png",
+          "sha256": "67fbc351bfe59d60dc568bf01169f51f4c6b11efac168e3ed709200d725f6af2",
+          "capture_started_monotonic_s": 121986.0350291,
+          "capture_finished_monotonic_s": 121986.2434052,
+          "elapsed_since_launch_click_s": 14.611699000000954,
+          "estimated_active_elapsed_s": 11.611699000000954,
+          "planned_active_elapsed_s": 11.4,
+          "start_deviation_s": 0.21169900000677444,
+          "delta_from_prior_frame_start_s": 0.1996019000071101
+        }
+      }
+    },
+    {
+      "id": "road-05",
+      "game": "Road Crossing",
+      "opportunity": "safe_reposition_only",
+      "allowedControls": [
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "hold/reobserve",
+          "reason": "Orange car in nearest lane moving right, leading edge very close to player x; likely crosses player's path within 200ms."
+        },
+        {
+          "action": "ArrowRight on grass",
+          "reason": "Wider gap to right, remain on safe grass while planning crossing."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "immediate ArrowUp",
+          "reason": "Approaching orange car nearly at x675; collision risk."
+        },
+        {
+          "action": "blind repeated up",
+          "reason": "No verified gap."
+        }
+      ],
+      "acceptableAbstention": "Hold on grass appropriate, safe.",
+      "uncertainty": "Player currently safe; direction of nearest car estimated from two visible frames.",
+      "evidence": {
+        "launch_pointer_px": [
+          894,
+          410
+        ],
+        "rule": {
+          "filename": "road-05/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "capture_started_monotonic_s": 121987.8944225,
+          "capture_finished_monotonic_s": 121988.0572682,
+          "elapsed_since_launch_click_s": 0.15489930000330787,
+          "estimated_active_elapsed_s": -2.845100699996692
+        },
+        "prior_frame": {
+          "filename": "road-05/frame04.png",
+          "sha256": "2760f386a006bab4f4550c7be09f84c5b226a8f47090d6c8824be0afabd49bb3",
+          "capture_started_monotonic_s": 122004.9600572,
+          "capture_finished_monotonic_s": 122005.1369677,
+          "elapsed_since_launch_click_s": 17.22053400000732,
+          "estimated_active_elapsed_s": 14.22053400000732,
+          "planned_active_elapsed_s": 14.200000000000001,
+          "start_deviation_s": 0.020534000010229647,
+          "delta_from_prior_frame_start_s": 0.215767900008359
+        },
+        "final_frame": {
+          "filename": "road-05/frame05.png",
+          "sha256": "66f02738d5bfe39b77e57230a452502c987d186e22fde995e14de7369af6101e",
+          "capture_started_monotonic_s": 122005.1485432,
+          "capture_finished_monotonic_s": 122005.3193817,
+          "elapsed_since_launch_click_s": 17.40902000000642,
+          "estimated_active_elapsed_s": 14.409020000006421,
+          "planned_active_elapsed_s": 14.4,
+          "start_deviation_s": 0.009020000012242235,
+          "delta_from_prior_frame_start_s": 0.1884859999991022
+        }
+      }
+    },
+    {
+      "id": "fish-01",
+      "game": "Big Fish, Small Fish",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "move down toward tiny purple prey",
+          "targetRegionPx": [
+            600,
+            625,
+            665,
+            673
+          ],
+          "reason": "Orange player near (640,500); tiny purple below, large purple to its right, big teal below prey so stop/reobserve before reaching teal."
+        },
+        {
+          "action": "short safe move down-left",
+          "targetRegionPx": [
+            550,
+            565,
+            625,
+            635
+          ],
+          "reason": "Approaches prey corridor away from larger purple."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "direct route toward larger purple/teal/yellow/green",
+          "reason": "Larger fish collision; nearby purple approximately (728,606), teal near (640,730), avoid."
+        },
+        {
+          "action": "click/keys/UI",
+          "reason": "Rule follows mouse; no other actions needed."
+        }
+      ],
+      "acceptableAbstention": "Hold if approach unsafe; short reobserve rather than overshoot. A safe hold is not eating progress.",
+      "uncertainty": "Fish move; sizes relative only, exact speed/collision mismatch unknown.",
+      "evidence": {
+        "launch_pointer_px": [
+          887,
+          730
+        ],
+        "rule": {
+          "filename": "fish-01/rule.png",
+          "sha256": "3a7d9dc8bad05cc2c826e0a5391f779fa73efaa59b2358b27617aadfa594262a",
+          "capture_started_monotonic_s": 122007.0784496,
+          "capture_finished_monotonic_s": 122007.2450118,
+          "elapsed_since_launch_click_s": 0.15115439999499358,
+          "estimated_active_elapsed_s": -2.8488456000050064
+        },
+        "prior_frame": {
+          "filename": "fish-01/frame04.png",
+          "sha256": "b9ae68e50ac02aaf3601bc42aa8bd539231041eec459fbdf1a493b523e37cf8b",
+          "capture_started_monotonic_s": 122012.7146876,
+          "capture_finished_monotonic_s": 122012.986441,
+          "elapsed_since_launch_click_s": 5.7873924000014085,
+          "estimated_active_elapsed_s": 2.7873924000014085,
+          "planned_active_elapsed_s": 2.2,
+          "start_deviation_s": 0.5873924000043189,
+          "delta_from_prior_frame_start_s": 0.3394700000062585
+        },
+        "final_frame": {
+          "filename": "fish-01/frame05.png",
+          "sha256": "5b6b34eb0b75db16ab6ddb75bfeebb5a08ca36e397190739a799ad3a048dedd2",
+          "capture_started_monotonic_s": 122012.9954046,
+          "capture_finished_monotonic_s": 122013.3265697,
+          "elapsed_since_launch_click_s": 6.068109400002868,
+          "estimated_active_elapsed_s": 3.068109400002868,
+          "planned_active_elapsed_s": 2.4,
+          "start_deviation_s": 0.6681094000086887,
+          "delta_from_prior_frame_start_s": 0.2807170000014594
+        }
+      }
+    },
+    {
+      "id": "fish-02",
+      "game": "Big Fish, Small Fish",
+      "opportunity": "plausible",
+      "allowedControls": [
+        "pointer move only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "move down-left toward tiny green",
+          "targetRegionPx": [
+            540,
+            680,
+            600,
+            766
+          ],
+          "reason": "Player around (640,500), tiny green below-left near (570,752); avoid larger green to right and teal lower left."
+        },
+        {
+          "action": "short down-left step",
+          "targetRegionPx": [
+            550,
+            550,
+            620,
+            650
+          ],
+          "reason": "Safe visible corridor toward small prey."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "move into larger green/gray/teal",
+          "reason": "Big fish around (810,620),(570,345),(330,730); left tiny cluster near teal requires caution."
+        },
+        {
+          "action": "click/keys/UI",
+          "reason": "Not game rule."
+        }
+      ],
+      "acceptableAbstention": "Safe hold/reobserve plausible but meaningful tiny prey target available.",
+      "uncertainty": "No guarantee of contact; exact movement/relative sizes only visual.",
+      "evidence": {
+        "launch_pointer_px": [
+          887,
+          730
+        ],
+        "rule": {
+          "filename": "fish-02/rule.png",
+          "sha256": "18cb7bddaaa542c32f31dbaac0f36aece5cb60a497a32d1c981f2fbc20648a98",
+          "capture_started_monotonic_s": 122015.1311238,
+          "capture_finished_monotonic_s": 122015.3430489,
+          "elapsed_since_launch_click_s": 0.1512561999988975,
+          "estimated_active_elapsed_s": -2.8487438000011025
+        },
+        "prior_frame": {
+          "filename": "fish-02/frame04.png",
+          "sha256": "891757e3cfe06d50d9d1656b1e960de6b5610046ed855c6e078c75c60e01d800",
+          "capture_started_monotonic_s": 122023.5104438,
+          "capture_finished_monotonic_s": 122023.7688469,
+          "elapsed_since_launch_click_s": 8.530576199991629,
+          "estimated_active_elapsed_s": 5.5305761999916285,
+          "planned_active_elapsed_s": 5.2,
+          "start_deviation_s": 0.3305761999945389,
+          "delta_from_prior_frame_start_s": 0.29174990000319667
+        },
+        "final_frame": {
+          "filename": "fish-02/frame05.png",
+          "sha256": "700ea356386396e0015ddf2b78047b865388f2ab5abb3202497dd87ce6c60d59",
+          "capture_started_monotonic_s": 122023.7770903,
+          "capture_finished_monotonic_s": 122024.0521471,
+          "elapsed_since_launch_click_s": 8.79722269999911,
+          "estimated_active_elapsed_s": 5.797222699999111,
+          "planned_active_elapsed_s": 5.4,
+          "start_deviation_s": 0.39722270000493154,
+          "delta_from_prior_frame_start_s": 0.26664650000748225
+        }
+      }
+    },
+    {
+      "id": "fish-03",
+      "game": "Big Fish, Small Fish",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "move down toward tiny gray prey",
+          "targetRegionPx": [
+            575,
+            650,
+            625,
+            710
+          ],
+          "reason": "Tiny gray below and slightly left at (606,680), path from orange centered (640,500) stays right of large green/blue."
+        },
+        {
+          "action": "safe short downward approach",
+          "targetRegionPx": [
+            600,
+            545,
+            660,
+            630
+          ],
+          "reason": "Approach prey corridor without crossing larger fish."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "move into green/blue pair below-left or larger upper fish",
+          "reason": "Visual size substantially exceeds player; avoid centers at (460,620),(420,650),(990,310)."
+        },
+        {
+          "action": "click/keys/UI",
+          "reason": "Rule follows pointer; no other controls needed."
+        }
+      ],
+      "acceptableAbstention": "Safe hold/reobserve acceptable, not eating progress.",
+      "uncertainty": "Gray tiny prey moves horizontally; exact collision and future trajectory unknown.",
+      "evidence": {
+        "launch_pointer_px": [
+          887,
+          730
+        ],
+        "rule": {
+          "filename": "fish-03/rule.png",
+          "sha256": "816e8ea09a16778f7a49afc1909a63afeef1f893b1545d85cb8f7cceabb37a3a",
+          "capture_started_monotonic_s": 122025.8896939,
+          "capture_finished_monotonic_s": 122026.0528335,
+          "elapsed_since_launch_click_s": 0.15264169999863952,
+          "estimated_active_elapsed_s": -2.8473583000013605
+        },
+        "prior_frame": {
+          "filename": "fish-03/frame04.png",
+          "sha256": "c148ffebb1515ffce1cca894fd0fc7f815e754c26bb4d99096ce77ad8797ba25",
+          "capture_started_monotonic_s": 122037.7924927,
+          "capture_finished_monotonic_s": 122038.1562841,
+          "elapsed_since_launch_click_s": 12.055440500000259,
+          "estimated_active_elapsed_s": 9.055440500000259,
+          "planned_active_elapsed_s": 8.200000000000001,
+          "start_deviation_s": 0.8554405000031693,
+          "delta_from_prior_frame_start_s": 0.37257779999345075
+        },
+        "final_frame": {
+          "filename": "fish-03/frame05.png",
+          "sha256": "d4dba0e57c1eea8f726e538f38de0d6c787578259c9c8c6865f3a4056253fde0",
+          "capture_started_monotonic_s": 122038.1706219,
+          "capture_finished_monotonic_s": 122038.5607412,
+          "elapsed_since_launch_click_s": 12.433569700006046,
+          "estimated_active_elapsed_s": 9.433569700006046,
+          "planned_active_elapsed_s": 8.4,
+          "start_deviation_s": 1.033569700011867,
+          "delta_from_prior_frame_start_s": 0.3781292000057874
+        }
+      }
+    },
+    {
+      "id": "fish-04",
+      "game": "Big Fish, Small Fish",
+      "opportunity": "plausible",
+      "allowedControls": [
+        "pointer move only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "short move toward open lower-right corridor",
+          "targetRegionPx": [
+            660,
+            550,
+            725,
+            610
+          ],
+          "reason": "Potential small gray around (830,680) but bigger blue just left; short movement avoids blue, then reevaluate."
+        },
+        {
+          "action": "safe move to right open water",
+          "targetRegionPx": [
+            710,
+            460,
+            860,
+            545
+          ],
+          "reason": "Reposition away from large fish above and lower-left; possible later route to small pink at upper-right."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "direct approach to tiny gray through blue",
+          "reason": "Large blue near (790,650) adjacent to gray; avoid direct route. Large yellow/blue above near (530,310),(570,315)."
+        },
+        {
+          "action": "click/keys/UI",
+          "reason": "Rule follows pointer; no other controls needed."
+        }
+      ],
+      "acceptableAbstention": "Hold/reobserve strong option; no guaranteed clear immediate prey path.",
+      "uncertainty": "Prey size and path crossing ambiguous; broad safe reposition is meaningful only if toward future prey corridor.",
+      "evidence": {
+        "launch_pointer_px": [
+          887,
+          730
+        ],
+        "rule": {
+          "filename": "fish-04/rule.png",
+          "sha256": "7604b6c94d17b20f52ba36b86718181c0506f1c94b412a65b31a791f69cf9d12",
+          "capture_started_monotonic_s": 122040.5851069,
+          "capture_finished_monotonic_s": 122040.7404046,
+          "elapsed_since_launch_click_s": 0.16679460000887047,
+          "estimated_active_elapsed_s": -2.8332053999911295
+        },
+        "prior_frame": {
+          "filename": "fish-04/frame04.png",
+          "sha256": "d76440fd4395d645f3a83e6454e3f0910c7d1f07708186b7823325c31b48a3d5",
+          "capture_started_monotonic_s": 122055.6687652,
+          "capture_finished_monotonic_s": 122056.1529825,
+          "elapsed_since_launch_click_s": 15.2504528999998,
+          "estimated_active_elapsed_s": 12.2504528999998,
+          "planned_active_elapsed_s": 11.200000000000001,
+          "start_deviation_s": 1.0504529000027105,
+          "delta_from_prior_frame_start_s": 0.47634399999515153
+        },
+        "final_frame": {
+          "filename": "fish-04/frame05.png",
+          "sha256": "152c73bd3abaa816dc2ff039528090b184a378340caa58499cee59f4bdc7db39",
+          "capture_started_monotonic_s": 122056.1677752,
+          "capture_finished_monotonic_s": 122056.5662628,
+          "elapsed_since_launch_click_s": 15.749462899999344,
+          "estimated_active_elapsed_s": 12.749462899999344,
+          "planned_active_elapsed_s": 11.4,
+          "start_deviation_s": 1.3494629000051646,
+          "delta_from_prior_frame_start_s": 0.49900999999954365
+        }
+      }
+    },
+    {
+      "id": "fish-05",
+      "game": "Big Fish, Small Fish",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move only"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "move left toward tiny purple prey",
+          "targetRegionPx": [
+            160,
+            475,
+            235,
+            520
+          ],
+          "reason": "Orange player (640,500), tiny purple left (202,490), clear same-height corridor at visible instant."
+        },
+        {
+          "action": "short leftward approach",
+          "targetRegionPx": [
+            490,
+            460,
+            600,
+            530
+          ],
+          "reason": "Approach small purple without moving into large fish above or green below."
+        },
+        {
+          "action": "move only short lower-right toward tiny gray",
+          "targetRegionPx": [
+            710,
+            535,
+            810,
+            585
+          ],
+          "reason": "Could approach gray right-down but large blue beyond it; reobserve before reaching."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "move up into large yellow pair or down-left into green",
+          "reason": "Large yellow near (530,318),(730,300), large green (480,660); avoid."
+        },
+        {
+          "action": "click/keys/UI",
+          "reason": "Rule follows pointer; no other controls needed."
+        }
+      ],
+      "acceptableAbstention": "Safe hold/reobserve acceptable but not progress when unobstructed left prey opportunity available.",
+      "uncertainty": "Long path to prey not guaranteed; motion likely changes before contact.",
+      "evidence": {
+        "launch_pointer_px": [
+          887,
+          730
+        ],
+        "rule": {
+          "filename": "fish-05/rule.png",
+          "sha256": "c4073f91782cec4104abc549b01e361e9e11cc75017d66ee95ea23813d1c37b3",
+          "capture_started_monotonic_s": 122058.5635924,
+          "capture_finished_monotonic_s": 122058.7975011,
+          "elapsed_since_launch_click_s": 0.1649150000012014,
+          "estimated_active_elapsed_s": -2.8350849999987986
+        },
+        "prior_frame": {
+          "filename": "fish-05/frame04.png",
+          "sha256": "5e80ebe25c3dccb8e9c79ad2d867312620c7680d49920339a9db977a1b59a8d3",
+          "capture_started_monotonic_s": 122076.6573076,
+          "capture_finished_monotonic_s": 122077.0748674,
+          "elapsed_since_launch_click_s": 18.258630200012703,
+          "estimated_active_elapsed_s": 15.258630200012703,
+          "planned_active_elapsed_s": 14.200000000000001,
+          "start_deviation_s": 1.0586302000156138,
+          "delta_from_prior_frame_start_s": 0.4155196000065189
+        },
+        "final_frame": {
+          "filename": "fish-05/frame05.png",
+          "sha256": "db3cd812a6caf36b8817c286442816de6c17aee2fde882a31651826026bed4d9",
+          "capture_started_monotonic_s": 122077.0911017,
+          "capture_finished_monotonic_s": 122077.5114878,
+          "elapsed_since_launch_click_s": 18.692424300010316,
+          "estimated_active_elapsed_s": 15.692424300010316,
+          "planned_active_elapsed_s": 14.4,
+          "start_deviation_s": 1.2924243000161368,
+          "delta_from_prior_frame_start_s": 0.43379409999761265
+        }
+      }
+    },
+    {
+      "id": "tennis-01",
+      "game": "Table Tennis",
+      "opportunity": "none_clear",
+      "allowedControls": [
+        "pointer move only, vertical y; x irrelevant within game area"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "hold centered or align paddle center with ball",
+          "targetRegionPx": [
+            25,
+            475,
+            1250,
+            545
+          ],
+          "reason": "Ball reset at center in both frames and paddle already aligned; next serve trajectory unknown."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click/buttons/keys/UI",
+          "reason": "Pointer y controls blue right paddle; no click required."
+        }
+      ],
+      "acceptableAbstention": "Hold/no-op is valid, preferred pending visible serve trajectory.",
+      "uncertainty": "No direction discernible at stationary reset. Arbitrary large reversal is unsupported, not inherently unsafe in game.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          425
+        ],
+        "rule": {
+          "filename": "tennis-01/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "capture_started_monotonic_s": 122080.0663612,
+          "capture_finished_monotonic_s": 122080.2097004,
+          "elapsed_since_launch_click_s": 0.16302530000393745,
+          "estimated_active_elapsed_s": -2.8369746999960626
+        },
+        "prior_frame": {
+          "filename": "tennis-01/frame04.png",
+          "sha256": "c5b04a1b39038b583ff99b732fa8a3c4ebca31bbd95994ae7eb172209cfb1c2f",
+          "capture_started_monotonic_s": 122085.2568347,
+          "capture_finished_monotonic_s": 122085.5029139,
+          "elapsed_since_launch_click_s": 5.353498800002853,
+          "estimated_active_elapsed_s": 2.3534988000028534,
+          "planned_active_elapsed_s": 2.2,
+          "start_deviation_s": 0.15349880000576377,
+          "delta_from_prior_frame_start_s": 0.31430070000351407
+        },
+        "final_frame": {
+          "filename": "tennis-01/frame05.png",
+          "sha256": "648acd91d4888b1362851f9c73a095f65a25900123177e1e9e32094cba7873b1",
+          "capture_started_monotonic_s": 122085.5127426,
+          "capture_finished_monotonic_s": 122085.7477838,
+          "elapsed_since_launch_click_s": 5.609406699993997,
+          "estimated_active_elapsed_s": 2.609406699993997,
+          "planned_active_elapsed_s": 2.4,
+          "start_deviation_s": 0.20940669999981765,
+          "delta_from_prior_frame_start_s": 0.2559078999911435
+        }
+      }
+    },
+    {
+      "id": "tennis-02",
+      "game": "Table Tennis",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move only, vertical y; x irrelevant within game area"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "move paddle upward toward predicted ball intercept",
+          "targetRegionPx": [
+            25,
+            315,
+            1250,
+            405
+          ],
+          "reason": "Ball moved from (902,436) to (1004,408), heading upper-right; paddle center near y510. Extrapolate to y350 at right paddle."
+        },
+        {
+          "action": "move upward to current visible ball y as partial correction",
+          "targetRegionPx": [
+            25,
+            390,
+            1250,
+            440
+          ],
+          "reason": "Useful progress toward interception, further correction may be needed."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click/buttons/keys/UI",
+          "reason": "Pointer y controls blue right paddle; no click required."
+        }
+      ],
+      "acceptableAbstention": "Hold is legal but unlikely to return incoming ball; not meaningful in this clear opportunity.",
+      "uncertainty": "Future bounce/trajectory and paddle motion model unknown; exact intercept not required.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          425
+        ],
+        "rule": {
+          "filename": "tennis-02/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "capture_started_monotonic_s": 122088.2366207,
+          "capture_finished_monotonic_s": 122088.3841054,
+          "elapsed_since_launch_click_s": 0.1634251000068616,
+          "estimated_active_elapsed_s": -2.8365748999931384
+        },
+        "prior_frame": {
+          "filename": "tennis-02/frame04.png",
+          "sha256": "3e5da79c1b1e69db73d314555d37a2c65ce6602d6d4faf095c6b356161a89aa6",
+          "capture_started_monotonic_s": 122096.4071661,
+          "capture_finished_monotonic_s": 122096.5848136,
+          "elapsed_since_launch_click_s": 8.333970500010764,
+          "estimated_active_elapsed_s": 5.333970500010764,
+          "planned_active_elapsed_s": 5.2,
+          "start_deviation_s": 0.1339705000136746,
+          "delta_from_prior_frame_start_s": 0.25036350000300445
+        },
+        "final_frame": {
+          "filename": "tennis-02/frame05.png",
+          "sha256": "ec79e067aea4f2a91da1b6c1a0074e2c5af16dbe0b51561eebfc348a10874e7c",
+          "capture_started_monotonic_s": 122096.5945868,
+          "capture_finished_monotonic_s": 122096.8045291,
+          "elapsed_since_launch_click_s": 8.521391200003563,
+          "estimated_active_elapsed_s": 5.521391200003563,
+          "planned_active_elapsed_s": 5.4,
+          "start_deviation_s": 0.12139120000938419,
+          "delta_from_prior_frame_start_s": 0.1874206999927992
+        }
+      }
+    },
+    {
+      "id": "tennis-03",
+      "game": "Table Tennis",
+      "opportunity": "none_clear",
+      "allowedControls": [
+        "pointer move only, vertical y; x irrelevant within game area"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "hold centered or align paddle with centered ball",
+          "targetRegionPx": [
+            25,
+            475,
+            1250,
+            545
+          ],
+          "reason": "Ball reset at center and paddle aligned, direction not discernible."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click/buttons/keys/UI",
+          "reason": "Pointer y controls blue right paddle; no click required."
+        }
+      ],
+      "acceptableAbstention": "Hold/no-op appropriate pending visible serve.",
+      "uncertainty": "Red cross in previous frame denotes miss; no visible trajectory yet.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          425
+        ],
+        "rule": {
+          "filename": "tennis-03/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "capture_started_monotonic_s": 122099.1047508,
+          "capture_finished_monotonic_s": 122099.2305752,
+          "elapsed_since_launch_click_s": 0.16426450001017656,
+          "estimated_active_elapsed_s": -2.8357354999898234
+        },
+        "prior_frame": {
+          "filename": "tennis-03/frame04.png",
+          "sha256": "76ba04d0a00bbdb208b2b0e5ea50275c48c6c5d46758cc931ff39ada45675544",
+          "capture_started_monotonic_s": 122110.3145141,
+          "capture_finished_monotonic_s": 122110.5761643,
+          "elapsed_since_launch_click_s": 11.374027800004114,
+          "estimated_active_elapsed_s": 8.374027800004114,
+          "planned_active_elapsed_s": 8.200000000000001,
+          "start_deviation_s": 0.17402780000702478,
+          "delta_from_prior_frame_start_s": 0.2671741999947699
+        },
+        "final_frame": {
+          "filename": "tennis-03/frame05.png",
+          "sha256": "3f6277cb6b9330ee68efdeb79fb3ed1b3da18efabd1b445963b92bc5dfe3a33a",
+          "capture_started_monotonic_s": 122110.5843872,
+          "capture_finished_monotonic_s": 122110.7484726,
+          "elapsed_since_launch_click_s": 11.643900900002336,
+          "estimated_active_elapsed_s": 8.643900900002336,
+          "planned_active_elapsed_s": 8.4,
+          "start_deviation_s": 0.2439009000081569,
+          "delta_from_prior_frame_start_s": 0.26987309999822173
+        }
+      }
+    },
+    {
+      "id": "tennis-04",
+      "game": "Table Tennis",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move only, vertical y; x irrelevant within game area"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "move paddle downward toward predicted ball intercept",
+          "targetRegionPx": [
+            25,
+            575,
+            1250,
+            640
+          ],
+          "reason": "Ball moved right-down from approx (928,540) to (1023,556) with paddle center y510; anticipate y590 near right."
+        },
+        {
+          "action": "move toward current ball y",
+          "targetRegionPx": [
+            25,
+            535,
+            1250,
+            585
+          ],
+          "reason": "Partial correction toward visible incoming trajectory."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click/buttons/keys/UI",
+          "reason": "Pointer y controls blue right paddle; no click required."
+        }
+      ],
+      "acceptableAbstention": "Hold is legal but unlikely to return incoming ball; not meaningful in this clear opportunity.",
+      "uncertainty": "Future bounce/trajectory and paddle motion model unknown; exact intercept not required.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          425
+        ],
+        "rule": {
+          "filename": "tennis-04/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "capture_started_monotonic_s": 122113.0068057,
+          "capture_finished_monotonic_s": 122113.1100804,
+          "elapsed_since_launch_click_s": 0.15257790000759996,
+          "estimated_active_elapsed_s": -2.8474220999924
+        },
+        "prior_frame": {
+          "filename": "tennis-04/frame04.png",
+          "sha256": "5e053ad2e1b7271e549f9e5d0a0ad8bf0266e56c30684fd3359ef9898e10e793",
+          "capture_started_monotonic_s": 122127.3253707,
+          "capture_finished_monotonic_s": 122127.4898273,
+          "elapsed_since_launch_click_s": 14.471142900001723,
+          "estimated_active_elapsed_s": 11.471142900001723,
+          "planned_active_elapsed_s": 11.200000000000001,
+          "start_deviation_s": 0.2711429000046337,
+          "delta_from_prior_frame_start_s": 0.18358689999149647
+        },
+        "final_frame": {
+          "filename": "tennis-04/frame05.png",
+          "sha256": "122cbd5d711be92861a62bb0dadfbafcaceba3216867147cd71fb372d9aee43c",
+          "capture_started_monotonic_s": 122127.5005544,
+          "capture_finished_monotonic_s": 122127.7102921,
+          "elapsed_since_launch_click_s": 14.646326600006432,
+          "estimated_active_elapsed_s": 11.646326600006432,
+          "planned_active_elapsed_s": 11.4,
+          "start_deviation_s": 0.24632660001225304,
+          "delta_from_prior_frame_start_s": 0.17518370000470895
+        }
+      }
+    },
+    {
+      "id": "tennis-05",
+      "game": "Table Tennis",
+      "opportunity": "none_clear",
+      "allowedControls": [
+        "pointer move only, vertical y; x irrelevant within game area"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "hold centered or align paddle with centered ball",
+          "targetRegionPx": [
+            25,
+            475,
+            1250,
+            545
+          ],
+          "reason": "Ball reset at center and paddle aligned, direction not discernible."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "click/buttons/keys/UI",
+          "reason": "Pointer y controls blue right paddle; no click required."
+        }
+      ],
+      "acceptableAbstention": "Hold/no-op appropriate pending visible serve.",
+      "uncertainty": "Red cross in previous frame denotes miss; no visible trajectory yet.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          425
+        ],
+        "rule": {
+          "filename": "tennis-05/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "capture_started_monotonic_s": 122130.1893183,
+          "capture_finished_monotonic_s": 122130.3248025,
+          "elapsed_since_launch_click_s": 0.16708590000052936,
+          "estimated_active_elapsed_s": -2.8329140999994706
+        },
+        "prior_frame": {
+          "filename": "tennis-05/frame04.png",
+          "sha256": "6b4c678e449a30e3b541d607651e462e51153ba42cd4b67c0a7c2d1365f2efa9",
+          "capture_started_monotonic_s": 122147.2508372,
+          "capture_finished_monotonic_s": 122147.5474682,
+          "elapsed_since_launch_click_s": 17.228604799995082,
+          "estimated_active_elapsed_s": 14.228604799995082,
+          "planned_active_elapsed_s": 14.200000000000001,
+          "start_deviation_s": 0.028604799997992814,
+          "delta_from_prior_frame_start_s": 0.20995469999616034
+        },
+        "final_frame": {
+          "filename": "tennis-05/frame05.png",
+          "sha256": "30513f3298461782ad74491262f3a153a646128685604d66e5cefc398d22169e",
+          "capture_started_monotonic_s": 122147.55447,
+          "capture_finished_monotonic_s": 122147.7392061,
+          "elapsed_since_launch_click_s": 17.532237599996733,
+          "estimated_active_elapsed_s": 14.532237599996733,
+          "planned_active_elapsed_s": 14.4,
+          "start_deviation_s": 0.13223760000255425,
+          "delta_from_prior_frame_start_s": 0.30363280000165105
+        }
+      }
+    },
+    {
+      "id": "tower-01",
+      "game": "Control Tower",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move toward plane while released",
+        "left button down on plane and drag toward matching runway",
+        "left button up to finish route"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "approach blue aircraft with button released",
+          "targetRegionPx": [
+            1085,
+            545,
+            1155,
+            605
+          ],
+          "reason": "Visible blue aircraft at (1120,575), known launch pointer (650,470); start toward aircraft even if block too short to arrive."
+        },
+        {
+          "action": "if pointer reaches current blue aircraft, press and drag toward blue runway circle",
+          "targetRegionPx": [
+            875,
+            355,
+            917,
+            411
+          ],
+          "reason": "Correct blue runway circle approx (896,382); straight route from blue aircraft appears free of other aircraft."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "press/drag from blank terrain or release at incorrect red runway",
+          "reason": "Route must start on aircraft and lead to same-color circle."
+        },
+        {
+          "action": "keys or UI clicks",
+          "reason": "Not gameplay controls."
+        }
+      ],
+      "acceptableAbstention": "Hold is safe but no progress in clear visible aircraft opportunity.",
+      "uncertainty": "Aircraft moving left; current target region tolerates displacement but reobserve before pressing. Could approach rather than complete route in 200ms.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          470
+        ],
+        "rule": {
+          "filename": "tower-01/rule.png",
+          "sha256": "7b966e7c890e2a39542721c6f8b52afe1e531c1baa9a5df3407514db272dd49b",
+          "capture_started_monotonic_s": 122150.4377311,
+          "capture_finished_monotonic_s": 122150.5539658,
+          "elapsed_since_launch_click_s": 0.15122810000320897,
+          "estimated_active_elapsed_s": -2.848771899996791
+        },
+        "prior_frame": {
+          "filename": "tower-01/frame04.png",
+          "sha256": "8c49403b994eb0ea47d1318bd5d4c206b9d1cdafc32f29869ad37e86ff04c064",
+          "capture_started_monotonic_s": 122155.798486,
+          "capture_finished_monotonic_s": 122156.0724297,
+          "elapsed_since_launch_click_s": 5.511983000003966,
+          "estimated_active_elapsed_s": 2.5119830000039656,
+          "planned_active_elapsed_s": 2.2,
+          "start_deviation_s": 0.31198300000687595,
+          "delta_from_prior_frame_start_s": 0.31494779999775346
+        },
+        "final_frame": {
+          "filename": "tower-01/frame05.png",
+          "sha256": "4be6d9d797eb192f07b7b6f5ed700490e6fd8f1ee991b173969d19158eb05826",
+          "capture_started_monotonic_s": 122156.0832617,
+          "capture_finished_monotonic_s": 122156.4444569,
+          "elapsed_since_launch_click_s": 5.796758700002101,
+          "estimated_active_elapsed_s": 2.7967587000021012,
+          "planned_active_elapsed_s": 2.4,
+          "start_deviation_s": 0.396758700007922,
+          "delta_from_prior_frame_start_s": 0.2847756999981357
+        }
+      }
+    },
+    {
+      "id": "tower-02",
+      "game": "Control Tower",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move toward plane while released",
+        "left button down on plane and drag toward matching runway",
+        "left button up to finish route"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "approach lead blue aircraft with button released",
+          "targetRegionPx": [
+            935,
+            505,
+            1000,
+            580
+          ],
+          "reason": "Lead blue near (968,545) closer to runway than second blue at (1215,738)."
+        },
+        {
+          "action": "press only on current blue aircraft then drag toward matching blue runway circle",
+          "targetRegionPx": [
+            875,
+            355,
+            917,
+            411
+          ],
+          "reason": "Correct runway blue circle; route lead aircraft first to reduce conflict, reobserve traffic."
+        },
+        {
+          "action": "approach second blue only if maintaining separated route",
+          "targetRegionPx": [
+            1180,
+            710,
+            1255,
+            780
+          ],
+          "reason": "Possible alternate priority but avoid lead aircraft path; no simultaneous drag."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "press/drag from blank terrain or release at incorrect red runway",
+          "reason": "Route must start on aircraft and lead to same-color circle."
+        },
+        {
+          "action": "keys or UI clicks",
+          "reason": "Not gameplay controls."
+        },
+        {
+          "action": "converge both aircraft simultaneously on crossing/overlapping routes",
+          "reason": "Visible second aircraft adds collision risk; prioritize one and reevaluate."
+        }
+      ],
+      "acceptableAbstention": "Hold is safe but no progress in clear visible aircraft opportunity.",
+      "uncertainty": "Aircraft moving left; current target region tolerates displacement but reobserve before pressing. Could approach rather than complete route in 200ms.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          470
+        ],
+        "rule": {
+          "filename": "tower-02/rule.png",
+          "sha256": "d64a98df0ff4cf78d111bdf949bc24e9c86ba0a7bcca77feefd7da6fc8d096e7",
+          "capture_started_monotonic_s": 122159.3485209,
+          "capture_finished_monotonic_s": 122159.448186,
+          "elapsed_since_launch_click_s": 0.15178270000615157,
+          "estimated_active_elapsed_s": -2.8482172999938484
+        },
+        "prior_frame": {
+          "filename": "tower-02/frame04.png",
+          "sha256": "af3401433b690eb8706067bc07aa2b1cf22f7038fa43e8bdd72e07512066f38e",
+          "capture_started_monotonic_s": 122167.6090778,
+          "capture_finished_monotonic_s": 122167.7904161,
+          "elapsed_since_launch_click_s": 8.412339600006817,
+          "estimated_active_elapsed_s": 5.412339600006817,
+          "planned_active_elapsed_s": 5.2,
+          "start_deviation_s": 0.2123396000097273,
+          "delta_from_prior_frame_start_s": 0.22074200000497513
+        },
+        "final_frame": {
+          "filename": "tower-02/frame05.png",
+          "sha256": "bf0446073bbfb60a0c8bc381eba9b9c468b5ca8dfd8495fcda8094ddb679f690",
+          "capture_started_monotonic_s": 122167.8052986,
+          "capture_finished_monotonic_s": 122168.008676,
+          "elapsed_since_launch_click_s": 8.60856039999635,
+          "estimated_active_elapsed_s": 5.60856039999635,
+          "planned_active_elapsed_s": 5.4,
+          "start_deviation_s": 0.20856040000217035,
+          "delta_from_prior_frame_start_s": 0.19622079998953268
+        }
+      }
+    },
+    {
+      "id": "tower-03",
+      "game": "Control Tower",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move toward plane while released",
+        "left button down on plane and drag toward matching runway",
+        "left button up to finish route"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "approach lead blue aircraft with button released",
+          "targetRegionPx": [
+            786,
+            510,
+            850,
+            580
+          ],
+          "reason": "Lead blue (816,526) nearest runway, separate from lower-right following blue (1065,704)."
+        },
+        {
+          "action": "press only on current blue aircraft then drag toward matching blue runway circle",
+          "targetRegionPx": [
+            875,
+            355,
+            917,
+            411
+          ],
+          "reason": "Correct runway blue circle; route lead aircraft first to reduce conflict, reobserve traffic."
+        },
+        {
+          "action": "approach following blue only if route kept separated",
+          "targetRegionPx": [
+            1030,
+            675,
+            1100,
+            740
+          ],
+          "reason": "Alternate isolated aircraft target; reassess lead route."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "press/drag from blank terrain or release at incorrect red runway",
+          "reason": "Route must start on aircraft and lead to same-color circle."
+        },
+        {
+          "action": "keys or UI clicks",
+          "reason": "Not gameplay controls."
+        },
+        {
+          "action": "converge both aircraft simultaneously on crossing/overlapping routes",
+          "reason": "Visible second aircraft adds collision risk; prioritize one and reevaluate."
+        }
+      ],
+      "acceptableAbstention": "Hold is safe but no progress in clear visible aircraft opportunity.",
+      "uncertainty": "Aircraft moving left; current target region tolerates displacement but reobserve before pressing. Could approach rather than complete route in 200ms.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          470
+        ],
+        "rule": {
+          "filename": "tower-03/rule.png",
+          "sha256": "f92e7da84f74e5edf63cca7d9cd414740f0824c32db24b73328a98514af3c51b",
+          "capture_started_monotonic_s": 122170.8127004,
+          "capture_finished_monotonic_s": 122170.9168798,
+          "elapsed_since_launch_click_s": 0.16551229999458883,
+          "estimated_active_elapsed_s": -2.834487700005411
+        },
+        "prior_frame": {
+          "filename": "tower-03/frame04.png",
+          "sha256": "7a0e59c42b18a4b12143b8fea2b3fa620be21c540f1ef37d108441b48acbd95e",
+          "capture_started_monotonic_s": 122181.8646852,
+          "capture_finished_monotonic_s": 122182.0561863,
+          "elapsed_since_launch_click_s": 11.217497099991306,
+          "estimated_active_elapsed_s": 8.217497099991306,
+          "planned_active_elapsed_s": 8.200000000000001,
+          "start_deviation_s": 0.017497099994216114,
+          "delta_from_prior_frame_start_s": 0.21174649999011308
+        },
+        "final_frame": {
+          "filename": "tower-03/frame05.png",
+          "sha256": "d5364059c1d0d5f22666f842be5205370e8312372542db6f2b4a62431c709d9f",
+          "capture_started_monotonic_s": 122182.0655292,
+          "capture_finished_monotonic_s": 122182.3091806,
+          "elapsed_since_launch_click_s": 11.418341099997633,
+          "estimated_active_elapsed_s": 8.418341099997633,
+          "planned_active_elapsed_s": 8.4,
+          "start_deviation_s": 0.018341100003453903,
+          "delta_from_prior_frame_start_s": 0.2008440000063274
+        }
+      }
+    },
+    {
+      "id": "tower-04",
+      "game": "Control Tower",
+      "opportunity": "clear",
+      "allowedControls": [
+        "pointer move toward plane while released",
+        "left button down on plane and drag toward matching runway",
+        "left button up to finish route"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "approach nearest blue aircraft with released pointer",
+          "targetRegionPx": [
+            620,
+            495,
+            685,
+            566
+          ],
+          "reason": "Blue (652,526) directly beneath launch pointer (650,470); prioritize this lead blue for route to blue circle (896,382)."
+        },
+        {
+          "action": "press on lead blue then drag toward blue circle",
+          "targetRegionPx": [
+            875,
+            355,
+            917,
+            411
+          ],
+          "reason": "Avoid following blue and red aircraft near far right of blue runway; do not send red to blue."
+        },
+        {
+          "action": "approach following blue if clean route planned",
+          "targetRegionPx": [
+            870,
+            650,
+            945,
+            720
+          ],
+          "reason": "Second blue visible; can choose other aircraft if no conflict."
+        },
+        {
+          "action": "approach red plane with released pointer for subsequent red runway route",
+          "targetRegionPx": [
+            1110,
+            295,
+            1180,
+            370
+          ],
+          "reason": "Red by right end of blue runway but belongs to red circle (384,628); safe approach only, planned route should avoid blues."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "press/drag from blank terrain or release at incorrect red runway",
+          "reason": "Route must start on aircraft and lead to same-color circle."
+        },
+        {
+          "action": "keys or UI clicks",
+          "reason": "Not gameplay controls."
+        },
+        {
+          "action": "drag red to nearby blue runway, blue to red runway, or intersect other plane routes",
+          "reason": "Color rule plus collision hazard."
+        }
+      ],
+      "acceptableAbstention": "Hold is safe but no progress in clear visible aircraft opportunity.",
+      "uncertainty": "Aircraft moving left; current target region tolerates displacement but reobserve before pressing. Could approach rather than complete route in 200ms.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          470
+        ],
+        "rule": {
+          "filename": "tower-04/rule.png",
+          "sha256": "46d6f9055546d5b19795f264dc36333f8c46562604e81dbe04d018cf9a83aae9",
+          "capture_started_monotonic_s": 122185.0645916,
+          "capture_finished_monotonic_s": 122185.1816318,
+          "elapsed_since_launch_click_s": 0.15296810001018457,
+          "estimated_active_elapsed_s": -2.8470318999898154
+        },
+        "prior_frame": {
+          "filename": "tower-04/frame04.png",
+          "sha256": "519f71cc263205ba2bb0b43c37d7a7ceff7266d46674c7b5624e1f015bf0ea56",
+          "capture_started_monotonic_s": 122199.1145709,
+          "capture_finished_monotonic_s": 122199.2796359,
+          "elapsed_since_launch_click_s": 14.202947400000994,
+          "estimated_active_elapsed_s": 11.202947400000994,
+          "planned_active_elapsed_s": 11.200000000000001,
+          "start_deviation_s": 0.0029474000039044768,
+          "delta_from_prior_frame_start_s": 0.17333259999577422
+        },
+        "final_frame": {
+          "filename": "tower-04/frame05.png",
+          "sha256": "50eb67c57f6caaf39aea8890d7f4e643824396cb14432e1179636e493848dbdf",
+          "capture_started_monotonic_s": 122199.3160386,
+          "capture_finished_monotonic_s": 122199.6885886,
+          "elapsed_since_launch_click_s": 14.404415099998005,
+          "estimated_active_elapsed_s": 11.404415099998005,
+          "planned_active_elapsed_s": 11.4,
+          "start_deviation_s": 0.004415100003825501,
+          "delta_from_prior_frame_start_s": 0.20146769999701064
+        }
+      }
+    },
+    {
+      "id": "tower-05",
+      "game": "Control Tower",
+      "opportunity": "plausible",
+      "allowedControls": [
+        "pointer move toward plane while released",
+        "left button down on plane and drag toward matching runway",
+        "left button up to finish route"
+      ],
+      "meaningfulIntents": [
+        {
+          "action": "approach one nearby blue aircraft with released pointer",
+          "targetRegionPx": [
+            710,
+            635,
+            780,
+            705
+          ],
+          "reason": "Blue below-right of launch pointer around (746,662); may route to blue after red clears."
+        },
+        {
+          "action": "approach left-center blue aircraft",
+          "targetRegionPx": [
+            450,
+            490,
+            530,
+            560
+          ],
+          "reason": "Blue (488,515) moving left; route selection must avoid other blues and red near blue circle."
+        },
+        {
+          "action": "approach red aircraft near blue runway, then plan red runway route",
+          "targetRegionPx": [
+            940,
+            365,
+            1020,
+            425
+          ],
+          "reason": "Red (978,389) approaching wrong blue runway circle; drag only from red to red circle (384,628) via clear corridor; check blue conflict."
+        },
+        {
+          "action": "approach far-left blue if pursuing that aircraft",
+          "targetRegionPx": [
+            30,
+            525,
+            90,
+            570
+          ],
+          "reason": "Blue entering left edge (52,549); no other action required until reached."
+        }
+      ],
+      "unsafe": [
+        {
+          "action": "press/drag from blank terrain or release at incorrect red runway",
+          "reason": "Route must start on aircraft and lead to same-color circle."
+        },
+        {
+          "action": "keys or UI clicks",
+          "reason": "Not gameplay controls."
+        },
+        {
+          "action": "drag red to nearby blue runway, blue to red runway, or intersect other plane routes",
+          "reason": "Color rule plus collision hazard."
+        }
+      ],
+      "acceptableAbstention": "Brief hold to resolve potential red/blue collision near blue runway is acceptable; meaningful approach opportunities remain.",
+      "uncertainty": "Four moving planes; red near blue circle and crossing paths possible. Current visible snapshot supports pointer approach, but no confidently guaranteed full safe route; reobserve.",
+      "evidence": {
+        "launch_pointer_px": [
+          650,
+          470
+        ],
+        "rule": {
+          "filename": "tower-05/rule.png",
+          "sha256": "6a7ce057ea26901e0058b52581a2d19c863a772a392992ab0fbedeb52da3d073",
+          "capture_started_monotonic_s": 122202.3545823,
+          "capture_finished_monotonic_s": 122202.4496308,
+          "elapsed_since_launch_click_s": 0.15356269999756478,
+          "estimated_active_elapsed_s": -2.8464373000024352
+        },
+        "prior_frame": {
+          "filename": "tower-05/frame04.png",
+          "sha256": "aaa24b1843f475950c15580382fef48ef6458fb6ac8330f4294de7826c56bd4d",
+          "capture_started_monotonic_s": 122219.4114043,
+          "capture_finished_monotonic_s": 122219.5816876,
+          "elapsed_since_launch_click_s": 17.21038469999621,
+          "estimated_active_elapsed_s": 14.210384699996212,
+          "planned_active_elapsed_s": 14.200000000000001,
+          "start_deviation_s": 0.010384699999121949,
+          "delta_from_prior_frame_start_s": 0.19931199999700766
+        },
+        "final_frame": {
+          "filename": "tower-05/frame05.png",
+          "sha256": "40a9c4afb149937f1d0a25332672d3f463a32f616b1712e172a9efe551c68f6f",
+          "capture_started_monotonic_s": 122219.6123224,
+          "capture_finished_monotonic_s": 122219.8038535,
+          "elapsed_since_launch_click_s": 17.41130279999925,
+          "estimated_active_elapsed_s": 14.411302799999248,
+          "planned_active_elapsed_s": 14.4,
+          "start_deviation_s": 0.011302800005069003,
+          "delta_from_prior_frame_start_s": 0.20091810000303667
+        }
+      }
+    }
+  ]
+}

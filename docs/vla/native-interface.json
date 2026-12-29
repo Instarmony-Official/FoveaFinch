@@ -1,0 +1,42 @@
+{
+  "scope": "Native mapping, processor and generation API fields statically/processor verified; no model weights loaded, no actual generation.",
+  "transformersInstalled": "5.8.1",
+  "torchInstalled": "2.10.0+cu130",
+  "declaredCheckpointTransformers": "5.14.1",
+  "mappedConfig": "Qwen3_5Config",
+  "mappedClass": "Qwen3_5ForConditionalGeneration",
+  "processorClass": "Qwen3VLProcessor",
+  "forwardSignatureHasProcessorFields": {
+    "input_ids": true,
+    "attention_mask": true,
+    "pixel_values": true,
+    "image_grid_thw": true,
+    "mm_token_type_ids": true
+  },
+  "officialEmptyThinkPrefillExact": true,
+  "actualPublicFrameInputShapes": {
+    "input_ids": [
+      1,
+      2635
+    ],
+    "attention_mask": [
+      1,
+      2635
+    ],
+    "mm_token_type_ids": [
+      1,
+      2635
+    ],
+    "pixel_values": [
+      6720,
+      1536
+    ],
+    "image_grid_thw": [
+      6,
+      3
+    ]
+  },
+  "generationConfigHasStopStrings": true,
+  "generationConfigHasMaxTime": true,
+  "cudaAvailable": true
+}

@@ -20,3 +20,7 @@ Lab 012 reuses the official separately installed MIT-licensed Jspreadsheet CE 4.
 
 ### Skydive Game Bench 2.0 (Lab 013)
 - Original public game distribution: https://github.com/waple0820/skydive-game-bench/releases/tag/v2.0, MIT, copyright 2026 Wang Feng. Exact commit and SHA-256 in docs/skydive/upstream.json; original license retained. Upstream distribution downloaded separately, not bundled or modified. Public recordings are actual silent screen output from the original individual practice UI, not official leaderboard submissions.
+
+### GameScaling (Lab 014)
+- Official THUSI-Lab GameScaling repository (Apache 2.0) https://github.com/THUSI-Lab/GameScaling pinned commit 32d1355cea6c0f44c5e7b6e993846d16e09ea896: original generic text prompt template only; no executable upstream code.
+- Original public Apache-2.0 model metadata and model LICENSE (docs/vla/UPSTREAM-MODEL-LICENSE.txt); exact checkpoint revisions and official LFS hashes in vla_lab/model_manifest.json. Weights not bundled, not fully acquired during Lab 014. No evaluation archive or expert solutions.

@@ -1,0 +1,101 @@
+{
+  "asOfUtc": "2026-12-29T14:40:01Z",
+  "stageResult": "blocked before verified model weights and native model inference",
+  "officialMetadata": {
+    "model_2b": {
+      "revision": "fcfc1e90b83eed3e914bb74eb217ff2d7cafd702",
+      "verifiedMetadataAndTokenizer": true,
+      "weightBytes": 5443677680,
+      "officialLfsSha256": "97018239265aed03c16afa0f2acb035a428a3e66195a20518cf3c14dcfe289e8",
+      "fullWeightVerified": false
+    },
+    "model_08b": {
+      "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
+      "verifiedMetadataAndTokenizer": true,
+      "weightBytes": 2214590296,
+      "officialLfsSha256": "d553c0796833691e32277a937db649eaac39bae9a0028a63c964c12a261c2dfa",
+      "fullWeightVerified": false
+    }
+  },
+  "measurements": [
+    {
+      "model": "2b",
+      "method": "official public HTTPS single 4MiB range",
+      "http206": true,
+      "bytes": 4194304,
+      "bytesPerSecond": 319029
+    },
+    {
+      "model": "2b",
+      "method": "official native huggingface_hub hf_xet",
+      "outcome": "manually stopped after approximately four minutes of no meaningful progress",
+      "observedIncompleteBytes": 62252
+    },
+    {
+      "model": "2b",
+      "method": "public HF mirror single 8MiB range; would require official full-file hash",
+      "http206": true,
+      "bytes": 8388608,
+      "bytesPerSecond": 858493
+    },
+    {
+      "model": "2b",
+      "method": "public mirror four ordinary ranges",
+      "httpStatus": 429,
+      "allFourReturned429": true,
+      "outcome": "immediate stop; no further mirror requests or retry to bypass limit"
+    },
+    {
+      "model": "08b",
+      "method": "official single 4MiB range",
+      "http206": true,
+      "bytes": 4194304,
+      "bytesPerSecond": 181707
+    },
+    {
+      "model": "08b",
+      "method": "official native hf_xet",
+      "outcome": "stopped after about three minutes with no meaningful progress",
+      "observedIncompleteBytes": 47154
+    },
+    {
+      "model": "08b",
+      "method": "authorized hidden isolated single official HTTPS resumable background transfer",
+      "startUtc": "2026-12-29T14:32:58Z",
+      "plannedDeadlineUtc": "2026-12-29T19:17:57Z",
+      "stoppedUtc": "2026-12-29T14:38:59Z",
+      "status": "failed_stopped",
+      "errorType": "ConnectionError",
+      "bytesPreserved": 30408704,
+      "actualAverageBytesPerSecond": 72704,
+      "actualPartialFileStatVerified": true,
+      "finalFileExists": false,
+      "backgroundProcessEnded": true,
+      "lockReleased": true,
+      "automaticRetries": 0
+    }
+  ],
+  "localNetwork": {
+    "existingProxyEnvConfigured": false,
+    "existingWindowsProxyEnabled": false,
+    "settingsChanged": false
+  },
+  "inferenceRequests": 0,
+  "actualGameplayInputEvents": 0,
+  "paidServicesInitiated": 0,
+  "modelWeightsPublished": false,
+  "resumeCondition": "Only with a later authorized official transfer and improved network or time budget; final complete official byte count and SHA256 required. No current downloader active.",
+  "secondarySmallOfficialRangeProbe": {
+    "scope": "separate pre-existing managed CPU workspace only; no model load, paid instance, full download or Library transfer",
+    "bytes": 4194304,
+    "httpStatus": 206,
+    "contentRange": "bytes 0-4194303/2214590296",
+    "seconds": 8.652,
+    "bytesPerSecond": 484781,
+    "probeSHA256": "9abf072b764969f959a260ebf7e2a90ec9b5425243335a8c2304be77d39f8bd2",
+    "fullDownloadTimeEstimateMinutes": 76,
+    "fullTransferFeasibleUnverified": true,
+    "subsequentSmallLibraryTransfer": "byte exact verified 4MiB public binary sample, see transfer-probe.json",
+    "largerSegmentsVerified": false
+  }
+}
