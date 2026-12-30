@@ -1,0 +1,105 @@
+{
+  "httpBoundary": {
+    "noToken": 403,
+    "wrongToken": 403,
+    "wrongHost": 403,
+    "wrongOrigin": 403,
+    "wrongApiPath": 404
+  },
+  "downloadedNativeSha256": "feb591a5a158bb4ea458029becaa4f21a67909321fe3534db469d914fdfc04f7",
+  "uiErrors": [],
+  "actualUncutPanelRecording": {
+    "file": "actual-offline-studio.webm",
+    "bytes": 1683687,
+    "sha256": "d1b8e08421ec84f6e9e8a634876efddfbf0b21a2085bebcf366b7d0898a69490",
+    "zeroInference": true
+  },
+  "actualPhysicalAdmissions": 4,
+  "verifiedOperations": 4,
+  "actualModelCalls": 0,
+  "actualVersionInvalidation": {
+    "kind": "user_revision",
+    "actualNs": 193901933430800,
+    "version": 2,
+    "previousVersion": 1,
+    "receivedNs": 193901933397100,
+    "invalidatedNs": 193901933428200,
+    "invalidatedOldTicketIds": [
+      "T002",
+      "T003"
+    ],
+    "reticketedIds": [
+      "T004"
+    ],
+    "retainedFrom": [
+      "T002"
+    ],
+    "alreadyAdmittedTicketMayComplete": null,
+    "goal": "Correction: these assets are restricted and cannot enter Public Library. Keep the Rights Check rename already made. The previously authorized action, add an arrow from Asset Intake to Rights Check, remains authorized unchanged. Replace the public destination with an attached arrow from Rights Check to Private Vault only. Mark Private Vault with a light red fill (#F8CECC) to indicate restricted handling, without changing its border or text. Preserve the two existing Usage Log arrows and all card positions. Stop after that."
+  },
+  "actualSessionClosed": true,
+  "independentNativeScore": {
+    "scenario": "revised",
+    "nativePass": true,
+    "failureReasons": [],
+    "actualNativeSha256": "feb591a5a158bb4ea458029becaa4f21a67909321fe3534db469d914fdfc04f7",
+    "actualVertexCount": 5,
+    "actualEdgeCount": 4,
+    "matchedSubset": {
+      "labels": {
+        "matched": 5,
+        "expected": 5
+      },
+      "geometry": {
+        "matched": 5,
+        "expected": 5
+      },
+      "fill": {
+        "matched": 5,
+        "expected": 5
+      },
+      "style": {
+        "matched": 5,
+        "expected": 5
+      },
+      "bold": {
+        "matched": 5,
+        "expected": 5
+      },
+      "directedAttachedEdges": {
+        "matched": 4,
+        "expected": 4
+      }
+    },
+    "actualAttachedEdges": [
+      {
+        "sourceLabel": "Asset Intake",
+        "targetLabel": "Rights Check",
+        "count": 1
+      },
+      {
+        "sourceLabel": "Private Vault",
+        "targetLabel": "Usage Log",
+        "count": 1
+      },
+      {
+        "sourceLabel": "Public Library",
+        "targetLabel": "Usage Log",
+        "count": 1
+      },
+      {
+        "sourceLabel": "Rights Check",
+        "targetLabel": "Private Vault",
+        "count": 1
+      }
+    ],
+    "expectedVerifiedOperationIds": [
+      "rights-rename",
+      "intake-to-rights",
+      "rights-to-private",
+      "private-restricted-red"
+    ],
+    "chronologyAudited": false,
+    "chronologyNote": "An exact native result establishes final state only; actual SDK event/input trace is required to prove revision/cancellation chronology and no intermediate edits."
+  }
+}

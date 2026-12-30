@@ -1,0 +1,32 @@
+{
+  "schema": "diagram32-opt-in-real-model-operation-smoke",
+  "notBenchmark": true,
+  "maximumActualRequests": 2,
+  "sourceModelName": "deepseek-v4.1-flash-1214 max",
+  "noModelTransportRetry": true,
+  "actualDollarCostKnown": false,
+  "firstActualProposalState": "transport_failure_no_retry",
+  "operationalUiCompleted": false,
+  "failureType": "RuntimeError",
+  "failureReason": "Initial real model did not provide a reviewable typed plan; no retry",
+  "actualModelCalls": 1,
+  "actualModelHistory": [
+    {
+      "version": 1,
+      "actualStartedNs": 193484080933200,
+      "actualCompletedNs": 193514441319000,
+      "elapsedMs": 30360.09,
+      "finish": "transport_error",
+      "usage": {},
+      "requestedEffort": "max",
+      "requestedMaxCompletion": 16384,
+      "reasoningReturned": false,
+      "disposition": "transport_failure_no_retry",
+      "verifiedActionRequestOverlap": []
+    }
+  ],
+  "actualPhysicalAdmissions": 0,
+  "verifiedOperations": 0,
+  "actualNativeSharedDesktopInput": 0,
+  "closed": true
+}

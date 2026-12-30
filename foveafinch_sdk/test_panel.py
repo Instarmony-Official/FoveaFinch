@@ -41,8 +41,8 @@ def code(url,headers=None,data=None):
         with urllib.request.urlopen(urllib.request.Request(url,headers=headers or {},data=data),timeout=6) as r:return r.status
     except urllib.error.HTTPError as e:return e.code
 
-def smoke(browser,out,scenario):
-    p,url=launch(out);origin=url.split('/#',1)[0];token=url.split('/#',1)[1];c=browser.new_context(viewport={'width':1440,'height':1050},service_workers='block',accept_downloads=True);c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin+'/') or r.request.url.startswith('blob:') else r.abort());page=c.new_page();errs=[];page.on('pageerror',lambda e:errs.append(str(e)));page.goto(url,wait_until='domcontentloaded');results={}
+def smoke(browser,out,scenario,record=False):
+    p,url=launch(out);origin=url.split('/#',1)[0];token=url.split('/#',1)[1];video_config={"record_video_dir":str(out/"panel-recording"),"record_video_size":{"width":1152,"height":1400}} if record else {};c=browser.new_context(viewport={'width':1440,'height':1750 if record else 1050},service_workers='block',accept_downloads=True,**video_config);c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin+'/') or r.request.url.startswith('blob:') else r.abort());page=c.new_page();video=page.video if record else None;errs=[];page.on('pageerror',lambda e:errs.append(str(e)));page.goto(url,wait_until='domcontentloaded');results={}
     try:
         wait_text(page,'#connection','connected',35000);page.locator("#frame[data-loaded=yes]").wait_for(state="visible",timeout=12000)
         assert page.locator('#mode').inner_text().startswith('OFFLINE');assert page.locator('#calls').inner_text()=='0';assert page.locator('#verified').inner_text()=='0 / 0'
@@ -77,6 +77,8 @@ def smoke(browser,out,scenario):
     finally:
         try:stop(p,page)
         finally:c.close()
+    if video:
+        target=out/'actual-offline-studio.webm';video.save_as(str(target));results['actualUncutPanelRecording']={'file':target.name,'bytes':target.stat().st_size,'sha256':sha(target),'zeroInference':True}
     log=json.loads((out/'session-log.json').read_bytes());assert log['actualModelCalls']==0 and log['actualNativeSharedDesktopInput']==0 and log['actualCloseCompleted'] is True
     # Trace invariant: no old-version admission after revision/cancel.
     events=log['events'];rev=next(e for e in events if e['kind']==('user_revision' if scenario=='revised' else 'user_cancel'))
@@ -89,11 +91,28 @@ def smoke(browser,out,scenario):
     assert native.get('nativePass',native.get('pass',native.get('passed',False))) is True,native
     (out/'ui-test.json').write_text(json.dumps(results,indent=2,ensure_ascii=False)+'\n','utf8')
     print(scenario,'actual CLI/panel, native independent pass',results['verifiedOperations'],'model calls 0',results['downloadedNativeSha256'],flush=True)
+def disconnect_smoke(browser,out):
+    p,url=launch(out);origin=url.split('/#',1)[0];c=browser.new_context(service_workers='block');c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin+'/') or r.request.url.startswith('blob:') else r.abort());page=c.new_page()
+    try:
+        page.goto(url,wait_until='domcontentloaded');wait_text(page,'#connection','connected',35000)
+        page.locator('#authorize').click();wait_text(page,'#pending','3')
+        c.close();time.sleep(10)
+        # Reopening the user panel must not re-arm the revoked scope.
+        c=browser.new_context(service_workers='block');c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin+'/') or r.request.url.startswith('blob:') else r.abort());page=c.new_page();page.goto(url,wait_until='domcontentloaded')
+        wait_text(page,'#run-status','Cancelled',15000);wait_text(page,'#pending','0');assert page.locator('#verified').inner_text()=='0 / 0' and page.locator('#run').is_disabled()
+        page.screenshot(path=str(out/'actual-panel-reconnect-revoked.png'),full_page=True)
+    finally:
+        try:stop(p,page)
+        finally:c.close()
+    log=json.loads((out/'session-log.json').read_bytes());assert log['actualModelCalls']==0 and not log['edits'] and log['actualCloseCompleted'];assert any(e['kind']=='panel_heartbeat_revoked' for e in log['modelEvents'])
+    (out/'disconnect-test.json').write_text(json.dumps({'actualBrowserPanelClosed':True,'actualDefaultHeartbeatSeconds':8,'actualReconnectedPanelStillCancelled':True,'actualPhysicalAdmissions':0,'actualModelCalls':0,'sessionClosed':True},indent=2)+'\n','utf8')
+    print('Actual browser disconnect/reconnect revoked authorized queue, no input',flush=True)
+
 if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('--output',required=True);ns=a.parse_args();out=Path(ns.output).resolve();out.mkdir(exist_ok=False,parents=True)
     with sync_playwright() as p:
         b=p.chromium.launch(channel='msedge',headless=True,args=['--disable-gpu','--disable-background-networking','--mute-audio'])
         try:
-            smoke(b,out/'revised','revised');smoke(b,out/'cancelled','cancelled')
+            smoke(b,out/'revised','revised');smoke(b,out/'cancelled','cancelled');disconnect_smoke(b,out/'disconnected')
         finally:b.close()
     print('Actual offline native user-entrypoint tests completed',flush=True)

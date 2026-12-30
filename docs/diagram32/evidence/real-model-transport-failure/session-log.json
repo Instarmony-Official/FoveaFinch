@@ -1,0 +1,88 @@
+{
+  "schema": "foveafinch-sdk-local-session-v1",
+  "starterSha256": "021b6d2a63399615f7ae669b471358d5ddc5a003ad9bb2421400114df9d3458e",
+  "demoProvenance": {
+    "kind": "fixture_supplied",
+    "suppliedBy": "independent synthetic fixture author",
+    "modelUsed": false,
+    "description": "All task wording and every operation dict were supplied directly by the human/fixture demonstration. No model was called and no model-generated plan is claimed."
+  },
+  "modelMode": "configured_opt_in",
+  "modelCostsKnown": false,
+  "actualNativeSharedDesktopInput": 0,
+  "status": "closed",
+  "actualModelCalls": 1,
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 193479415338500,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "fixture_supplied",
+      "count": 3
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 193514677567500,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 193514677559800,
+      "invalidatedNs": 193514677564800,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "First rename Rights Review to Rights Check, before any other change. Every incoming asset must pass the rights check before entering storage. Add an attached directional arrow from Asset Intake to Rights Check, then another from Rights Check to Public Library for approved public use. Preserve the two existing Usage Log arrows, all card positions, and all card appearance. Use only the existing cards."
+    }
+  ],
+  "tickets": [],
+  "edits": [],
+  "modelCalls": [
+    {
+      "version": 1,
+      "proposalIdAtRequest": "P001",
+      "actualRequestMade": true,
+      "actualStartedNs": 193484080933200,
+      "actualCompletedNs": 193514441319000,
+      "elapsedMs": 30360.09,
+      "publicModel": "deepseek-v4.1-flash-1214 max",
+      "finish": "transport_error",
+      "usage": {},
+      "reasoningReturned": false,
+      "requestedEffort": "max",
+      "requestedMaxCompletion": 16384,
+      "response": {
+        "raw": "",
+        "finish": "transport_error",
+        "elapsedMs": 30360.09,
+        "inputTokens": null,
+        "outputTokens": null,
+        "usage": {},
+        "errorType": "HTTPError",
+        "httpStatus": 409,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "actualVisibleObservationSha256": "afc5bcf98f33012d4169fc020999e0a18205bfbdd0c1bca67dedfe3fb8136175",
+      "disposition": "transport_failure_no_retry",
+      "verifiedActionRequestOverlap": []
+    }
+  ],
+  "modelEvents": [
+    {
+      "kind": "user_requested_model_proposal",
+      "version": 1,
+      "actualNs": 193483840352300
+    },
+    {
+      "kind": "actual_request_ended",
+      "version": 1,
+      "disposition": "transport_failure_no_retry",
+      "actualNs": 193514516620400
+    }
+  ],
+  "latestNativeExport": null,
+  "externalBrowserRequestsBlocked": 0,
+  "actualCloseCompleted": true
+}

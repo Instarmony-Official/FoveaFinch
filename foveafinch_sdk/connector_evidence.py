@@ -238,6 +238,3 @@ def verify_selected_add(
         return {"ok": True, "reason": "unique post-drop attached handles and additive selected-path ink", **ev}
     except (KeyError, ValueError, TypeError, IndexError, OverflowError, cv2.error) as ex:
         return _fail("invalid or unsupported visual evidence: "+str(ex)[:140], ev)
-
-
-

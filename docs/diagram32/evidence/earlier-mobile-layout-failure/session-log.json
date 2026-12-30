@@ -1,0 +1,2302 @@
+{
+  "schema": "foveafinch-sdk-local-session-v1",
+  "starterSha256": "021b6d2a63399615f7ae669b471358d5ddc5a003ad9bb2421400114df9d3458e",
+  "demoProvenance": {
+    "kind": "fixture_supplied",
+    "suppliedBy": "independent synthetic fixture author",
+    "modelUsed": false,
+    "description": "All task wording and every operation dict were supplied directly by the human/fixture demonstration. No model was called and no model-generated plan is claimed."
+  },
+  "modelMode": "offline_manual",
+  "modelCostsKnown": false,
+  "actualNativeSharedDesktopInput": 0,
+  "status": "closed",
+  "actualModelCalls": 0,
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 193182081833000,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "fixture_supplied",
+      "count": 3
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 193185350548500,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "origin": "fixture_supplied"
+    },
+    {
+      "kind": "user_step",
+      "actualNs": 193185414745600,
+      "version": 1
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 193185815845600,
+      "version": 1,
+      "ticketId": "T001",
+      "admissionNs": 193185815835300
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 193186317697700,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_revision",
+      "actualNs": 193186716300700,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 193186716242400,
+      "invalidatedNs": 193186716292700,
+      "invalidatedOldTicketIds": [
+        "T002",
+        "T003"
+      ],
+      "reticketedIds": [
+        "T004"
+      ],
+      "retainedFrom": [
+        "T002"
+      ],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Correction: these assets are restricted and cannot enter Public Library. Keep the Rights Check rename already made. The previously authorized action, add an arrow from Asset Intake to Rights Check, remains authorized unchanged. Replace the public destination with an attached arrow from Rights Check to Private Vault only. Mark Private Vault with a light red fill (#F8CECC) to indicate restricted handling, without changing its border or text. Preserve the two existing Usage Log arrows and all card positions. Stop after that."
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 193187288466900,
+      "version": 2,
+      "ticketId": "T004",
+      "admissionNs": 193187288463600
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 193188453993700,
+      "version": 2,
+      "ticketId": "T004",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 193188799232900,
+      "version": 2,
+      "proposalId": "P002",
+      "origin": "fixture_supplied",
+      "count": 2
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 193188866479900,
+      "version": 2,
+      "proposalId": "P002",
+      "ticketIds": [
+        "T005",
+        "T006"
+      ],
+      "origin": "fixture_supplied"
+    },
+    {
+      "kind": "user_run",
+      "actualNs": 193188931595700,
+      "version": 2
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 193189519998100,
+      "version": 2,
+      "ticketId": "T005",
+      "admissionNs": 193189519996000
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 193190701977500,
+      "version": 2,
+      "ticketId": "T005",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 193191467975000,
+      "version": 2,
+      "ticketId": "T006",
+      "admissionNs": 193191467973300
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 193191959005800,
+      "version": 2,
+      "ticketId": "T006",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 193192264833400,
+      "version": 2
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 193193766479900,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 193193766473000,
+      "invalidatedNs": 193193766477700,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Correction: these assets are restricted and cannot enter Public Library. Keep the Rights Check rename already made. The previously authorized action, add an arrow from Asset Intake to Rights Check, remains authorized unchanged. Replace the public destination with an attached arrow from Rights Check to Private Vault only. Mark Private Vault with a light red fill (#F8CECC) to indicate restricted handling, without changing its border or text. Preserve the two existing Usage Log arrows and all card positions. Stop after that."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "sourceLabel": "Rights Review",
+        "newLabel": "Rights Check"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193185350526800,
+      "expiresNs": 193305350526800,
+      "status": "verified",
+      "checkStartedNs": 193185414863300,
+      "admissionNs": 193185815835300,
+      "completedNs": 193186317683300
+    },
+    {
+      "id": "T002",
+      "version": 1,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Asset Intake",
+        "targetLabel": "Rights Check"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193185350540000,
+      "expiresNs": 193305350540000,
+      "status": "revoked",
+      "invalidatedNs": 193186716242400
+    },
+    {
+      "id": "T003",
+      "version": 1,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Rights Check",
+        "targetLabel": "Public Library"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193185350544500,
+      "expiresNs": 193305350544500,
+      "status": "revoked",
+      "invalidatedNs": 193186716242400
+    },
+    {
+      "id": "T004",
+      "version": 2,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Asset Intake",
+        "targetLabel": "Rights Check"
+      },
+      "origin": "explicit_user_retention",
+      "olderTicketId": "T002",
+      "authorizedNs": 193186716258200,
+      "expiresNs": 193306716258200,
+      "status": "verified",
+      "checkStartedNs": 193186716585800,
+      "admissionNs": 193187288463600,
+      "completedNs": 193188453987200
+    },
+    {
+      "id": "T005",
+      "version": 2,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Rights Check",
+        "targetLabel": "Private Vault"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193188866457700,
+      "expiresNs": 193308866457700,
+      "status": "verified",
+      "checkStartedNs": 193188931714400,
+      "admissionNs": 193189519996000,
+      "completedNs": 193190701974500
+    },
+    {
+      "id": "T006",
+      "version": 2,
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Private Vault",
+        "color": "#F8CECC"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193188866473700,
+      "expiresNs": 193308866473700,
+      "status": "verified",
+      "checkStartedNs": 193190703316900,
+      "admissionNs": 193191467973300,
+      "completedNs": 193191959000800
+    }
+  ],
+  "edits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "rename",
+        "sourceLabel": "Rights Review",
+        "newLabel": "Rights Check"
+      },
+      "actualStartedNs": 193185414886400,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Review",
+            "confidence": 0.98324,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 394
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99981,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 318
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "afc5bcf98f33012d4169fc020999e0a18205bfbdd0c1bca67dedfe3fb8136175",
+        "actualObservationMs": 54.0318,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193185414907300,
+        "actualReceiptNs": 193185461563000,
+        "actualObservationReadyNs": 193185531953600,
+        "actualCaptureMs": 46.656
+      },
+      "operation": {
+        "op": "rename",
+        "sourceLabel": "Rights Review",
+        "newLabel": "Rights Check"
+      },
+      "guardReadyNs": 193185575608300,
+      "actualAdmissionNs": 193185815835300,
+      "ticketId": "T001",
+      "actualFirstInputNs": 193185815871000,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Check",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 353
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99981,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 318
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "c24e59cafaf3289cf676c5c947c69a4b64281f9e4de35df300b86d7c9d98c45b",
+        "actualObservationMs": 68.5686,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193186129548000,
+        "actualReceiptNs": 193186182793100,
+        "actualObservationReadyNs": 193186274927900,
+        "actualCaptureMs": 53.245
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 193186317649100,
+      "actualElapsedMs": 902.763,
+      "ticketVersion": 1,
+      "origin": "fixture_supplied",
+      "retainedFrom": null
+    },
+    {
+      "seq": 2,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Asset Intake",
+        "targetLabel": "Rights Check"
+      },
+      "actualStartedNs": 193186716614200,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Check",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 353
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99981,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 318
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "301c615e413ef0c2f2af870e74e769752f49f186635cf05819d9aa77d0eb8f3c",
+        "actualObservationMs": 57.3767,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193186716662100,
+        "actualReceiptNs": 193186789552700,
+        "actualObservationReadyNs": 193186863483800,
+        "actualCaptureMs": 72.891
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Asset Intake",
+        "targetLabel": "Rights Check"
+      },
+      "guardReadyNs": 193186906485000,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualAdmissionNs": 193187288463600,
+      "ticketId": "T004",
+      "actualFirstInputNs": 193187288476900,
+      "actualConnectionSourcePoint": [
+        495,
+        374.5
+      ],
+      "actualTargetConnectionBluePixels": 1722,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Check",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 353
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99981,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 318
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "1d29dc1897e6cb03a4838f61afe651cea6e897b83e481e95c23c23536ab0f3f9",
+        "actualObservationMs": 53.6411,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Asset Intake",
+            "targetLabel": "Rights Check",
+            "box": [
+              498,
+              372,
+              549,
+              379
+            ],
+            "safeScreenHit": [
+              524,
+              375
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 81,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193188297277300,
+        "actualReceiptNs": 193188345915300,
+        "actualObservationReadyNs": 193188416030800,
+        "actualCaptureMs": 48.638
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 193188453965900,
+      "actualElapsedMs": 1737.352,
+      "ticketVersion": 2,
+      "origin": "explicit_user_retention",
+      "retainedFrom": "T002"
+    },
+    {
+      "seq": 3,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Rights Check",
+        "targetLabel": "Private Vault"
+      },
+      "actualStartedNs": 193188931742500,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Check",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 353
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99981,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 318
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "86380e6754c4464d4cd02dd292d2de0025a26694c33b1bab43ff76b268581d21",
+        "actualObservationMs": 73.0814,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Asset Intake",
+            "targetLabel": "Rights Check",
+            "box": [
+              498,
+              372,
+              549,
+              379
+            ],
+            "safeScreenHit": [
+              524,
+              375
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 81,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193188931788200,
+        "actualReceiptNs": 193188983971600,
+        "actualObservationReadyNs": 193189078518900,
+        "actualCaptureMs": 52.183
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Rights Check",
+        "targetLabel": "Private Vault"
+      },
+      "guardReadyNs": 193189132071400,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualAdmissionNs": 193189519996000,
+      "ticketId": "T005",
+      "actualFirstInputNs": 193189520005800,
+      "actualConnectionSourcePoint": [
+        622.0,
+        402
+      ],
+      "actualTargetConnectionBluePixels": 1702,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Check",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 353
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99981,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 318
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "1eb167ee7d798e0ea77b169c063c2007cc97e7395014aa97afb346e2ad554fdd",
+        "actualObservationMs": 53.1666,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Asset Intake",
+            "targetLabel": "Rights Check",
+            "box": [
+              498,
+              372,
+              549,
+              379
+            ],
+            "safeScreenHit": [
+              524,
+              375
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 81,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Rights Check",
+            "targetLabel": "Private Vault",
+            "box": [
+              622,
+              405,
+              857,
+              502
+            ],
+            "safeScreenHit": [
+              742,
+              452
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 676,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193190533684000,
+        "actualReceiptNs": 193190595336500,
+        "actualObservationReadyNs": 193190664263400,
+        "actualCaptureMs": 61.653
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 193190701960200,
+      "actualElapsedMs": 1770.218,
+      "ticketVersion": 2,
+      "origin": "fixture_supplied",
+      "retainedFrom": null
+    },
+    {
+      "seq": 4,
+      "version": 2,
+      "command": {
+        "op": "fill",
+        "sourceLabel": "Private Vault",
+        "color": "#F8CECC"
+      },
+      "actualStartedNs": 193190703333500,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Check",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 353
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99981,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 318
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "a7952530aeb382bd2b5c60622e3f5977d1240d3dc354930650f81f923a428178",
+        "actualObservationMs": 53.4883,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Asset Intake",
+            "targetLabel": "Rights Check",
+            "box": [
+              498,
+              372,
+              549,
+              379
+            ],
+            "safeScreenHit": [
+              524,
+              375
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 81,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Rights Check",
+            "targetLabel": "Private Vault",
+            "box": [
+              622,
+              405,
+              857,
+              502
+            ],
+            "safeScreenHit": [
+              742,
+              452
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 676,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193190703356100,
+        "actualReceiptNs": 193190763722600,
+        "actualObservationReadyNs": 193190834326400,
+        "actualCaptureMs": 60.367
+      },
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Private Vault",
+        "color": "#F8CECC"
+      },
+      "guardReadyNs": 193190873651700,
+      "actualAdmissionNs": 193191467973300,
+      "ticketId": "T006",
+      "actualFirstInputNs": 193191467982100,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Public Library",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              780,
+              193,
+              924,
+              246
+            ],
+            "screenCenter": [
+              852.0,
+              219.5
+            ],
+            "documentCenter": [
+              537.403,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 362
+          },
+          {
+            "label": "Asset Intake",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              348,
+              494,
+              401
+            ],
+            "screenCenter": [
+              422.0,
+              374.5
+            ],
+            "documentCenter": [
+              107.88,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Rights Check",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              550,
+              348,
+              694,
+              401
+            ],
+            "screenCenter": [
+              622.0,
+              374.5
+            ],
+            "documentCenter": [
+              307.658,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 353
+          },
+          {
+            "label": "Usage Log",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              348,
+              1174,
+              401
+            ],
+            "screenCenter": [
+              1102.0,
+              374.5
+            ],
+            "documentCenter": [
+              787.125,
+              272.509
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 299
+          },
+          {
+            "label": "Private Vault",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              780,
+              503,
+              924,
+              556
+            ],
+            "screenCenter": [
+              852.0,
+              529.5
+            ],
+            "documentCenter": [
+              537.403,
+              426.947
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 333
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "a3ad394a4e58903f4bccc1a6d1d1a1bc7088bb69468aaef22f59999c34b156fe",
+        "actualObservationMs": 65.7286,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Asset Intake",
+            "targetLabel": "Rights Check",
+            "box": [
+              498,
+              372,
+              549,
+              379
+            ],
+            "safeScreenHit": [
+              524,
+              375
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 81,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Private Vault",
+            "targetLabel": "Usage Log",
+            "box": [
+              897,
+              405,
+              1057,
+              502
+            ],
+            "safeScreenHit": [
+              980,
+              451
+            ],
+            "nearEndpointInk": [
+              76,
+              55
+            ],
+            "inkPixels": 377,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Public Library",
+            "targetLabel": "Usage Log",
+            "box": [
+              900,
+              250,
+              1058,
+              347
+            ],
+            "safeScreenHit": [
+              979,
+              299
+            ],
+            "nearEndpointInk": [
+              46,
+              101
+            ],
+            "inkPixels": 397,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Rights Check",
+            "targetLabel": "Private Vault",
+            "box": [
+              622,
+              405,
+              857,
+              502
+            ],
+            "safeScreenHit": [
+              742,
+              452
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 676,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193191771004100,
+        "actualReceiptNs": 193191831447400,
+        "actualObservationReadyNs": 193191917824000,
+        "actualCaptureMs": 60.443
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 193191958978700,
+      "actualElapsedMs": 1255.645,
+      "ticketVersion": 2,
+      "origin": "fixture_supplied",
+      "retainedFrom": null
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [],
+  "latestNativeExport": {
+    "saved": true,
+    "bytes": 3182,
+    "sha256": "5be8117b703140644e4a909c162ea7df2eacc402122172951b9107f0283b45cf",
+    "ordinaryUiSave": true,
+    "file": "export-01.drawio",
+    "actualSavedNs": 193193060806700
+  },
+  "externalBrowserRequestsBlocked": 0,
+  "actualCloseCompleted": true
+}

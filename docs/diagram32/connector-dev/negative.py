@@ -47,4 +47,3 @@ def main():
     print('posthoc detached edges',geom(P/'detached-posthoc.drawio')[1],flush=True)
     print('real detached live source green, intended card blue:',g,blue,flush=True)
 if __name__=='__main__':main()
-

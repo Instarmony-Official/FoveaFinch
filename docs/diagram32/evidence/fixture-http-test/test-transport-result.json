@@ -1,0 +1,65 @@
+{
+  "schema": "diagram32-test-transport-no-ai",
+  "deterministicFixtureHttpOnly": true,
+  "realInferenceCalls": 0,
+  "fixtureHttpRequests": 3,
+  "fixtureUsageNotClaimed": true,
+  "notModelPerformanceBenchmark": true,
+  "actualNativeVerifiedOperations": 4,
+  "actualNativeAttachedEdges": [
+    [
+      "Asset Intake",
+      "Rights Check"
+    ],
+    [
+      "Rights Check",
+      "Private Vault"
+    ],
+    [
+      "Public Library",
+      "Usage Log"
+    ],
+    [
+      "Private Vault",
+      "Usage Log"
+    ]
+  ],
+  "nativeSha256": "9efd3e31a7b46dfe7ccd8d0936ecf13a6563b90465be60d9dc15becd6da2c28f",
+  "actualTestTransportStableOverlap": [
+    {
+      "ticketId": "T004",
+      "actualOverlapMs": 1230.4958
+    }
+  ],
+  "actualLateReplyDiscarded": "stale_discarded",
+  "actualNoNewAdmissionAfterCancel": true,
+  "requests": [
+    {
+      "testRequestNumber": 1,
+      "currentGoalVersion": 1,
+      "pendingStableOperations": [],
+      "actualRequestedEffort": "max",
+      "actualCompletionBudget": 16384
+    },
+    {
+      "testRequestNumber": 2,
+      "currentGoalVersion": 2,
+      "pendingStableOperations": [
+        {
+          "op": "addEdge",
+          "sourceLabel": "Asset Intake",
+          "targetLabel": "Rights Check"
+        }
+      ],
+      "actualRequestedEffort": "max",
+      "actualCompletionBudget": 16384
+    },
+    {
+      "testRequestNumber": 3,
+      "currentGoalVersion": 3,
+      "pendingStableOperations": [],
+      "actualRequestedEffort": "max",
+      "actualCompletionBudget": 16384
+    }
+  ]
+}

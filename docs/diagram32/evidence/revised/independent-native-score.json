@@ -1,0 +1,64 @@
+{
+  "scenario": "revised",
+  "nativePass": true,
+  "failureReasons": [],
+  "actualNativeSha256": "ced040e876fed02bde6c14beb343bd06036449e0b1fbd9c785b75b2852170deb",
+  "actualVertexCount": 5,
+  "actualEdgeCount": 4,
+  "matchedSubset": {
+    "labels": {
+      "matched": 5,
+      "expected": 5
+    },
+    "geometry": {
+      "matched": 5,
+      "expected": 5
+    },
+    "fill": {
+      "matched": 5,
+      "expected": 5
+    },
+    "style": {
+      "matched": 5,
+      "expected": 5
+    },
+    "bold": {
+      "matched": 5,
+      "expected": 5
+    },
+    "directedAttachedEdges": {
+      "matched": 4,
+      "expected": 4
+    }
+  },
+  "actualAttachedEdges": [
+    {
+      "sourceLabel": "Asset Intake",
+      "targetLabel": "Rights Check",
+      "count": 1
+    },
+    {
+      "sourceLabel": "Private Vault",
+      "targetLabel": "Usage Log",
+      "count": 1
+    },
+    {
+      "sourceLabel": "Public Library",
+      "targetLabel": "Usage Log",
+      "count": 1
+    },
+    {
+      "sourceLabel": "Rights Check",
+      "targetLabel": "Private Vault",
+      "count": 1
+    }
+  ],
+  "expectedVerifiedOperationIds": [
+    "rights-rename",
+    "intake-to-rights",
+    "rights-to-private",
+    "private-restricted-red"
+  ],
+  "chronologyAudited": false,
+  "chronologyNote": "An exact native result establishes final state only; actual SDK event/input trace is required to prove revision/cancellation chronology and no intermediate edits."
+}

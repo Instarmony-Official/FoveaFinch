@@ -1,0 +1,898 @@
+{
+  "schema": "foveafinch-sdk-local-session-v1",
+  "starterSha256": "13024b2adb09a59f10c781bf52660ad99cf6ab71985ce5379c964f23d3c11a1b",
+  "demoProvenance": null,
+  "modelMode": "offline_manual",
+  "modelCostsKnown": false,
+  "actualNativeSharedDesktopInput": 0,
+  "status": "closed",
+  "actualModelCalls": 0,
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 193388168611800,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 2
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 193388168663400,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001",
+        "T002"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_run",
+      "actualNs": 193388168669400,
+      "version": 1
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 193388709952800,
+      "version": 1,
+      "ticketId": "T001",
+      "admissionNs": 193388709948800
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 193389961724300,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 193390521330000,
+      "version": 1,
+      "ticketId": "T002",
+      "admissionNs": 193390521327600
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 193391908958700,
+      "version": 1,
+      "ticketId": "T002",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 193391926567400,
+      "version": 1
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 193392720361500,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 193392720353100,
+      "invalidatedNs": 193392720358900,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Attach Birch to Dahlia, then Aster to Cedar using existing cards."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Birch",
+        "targetLabel": "Dahlia"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193388168654700,
+      "expiresNs": 193508168654700,
+      "status": "verified",
+      "checkStartedNs": 193388168770700,
+      "admissionNs": 193388709948800,
+      "completedNs": 193389961719200
+    },
+    {
+      "id": "T002",
+      "version": 1,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Aster",
+        "targetLabel": "Cedar"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193388168659500,
+      "expiresNs": 193508168659500,
+      "status": "verified",
+      "checkStartedNs": 193389962773700,
+      "admissionNs": 193390521327600,
+      "completedNs": 193391908952700
+    }
+  ],
+  "edits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Birch",
+        "targetLabel": "Dahlia"
+      },
+      "actualStartedNs": 193388168782400,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Birch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              163,
+              829,
+              222
+            ],
+            "screenCenter": [
+              764.5,
+              192.5
+            ],
+            "documentCenter": [
+              450.0,
+              91.168
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 119
+          },
+          {
+            "label": "Aster",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              343,
+              524,
+              402
+            ],
+            "screenCenter": [
+              459.5,
+              372.5
+            ],
+            "documentCenter": [
+              145.339,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 132
+          },
+          {
+            "label": "Cedar",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1005,
+              343,
+              1134,
+              402
+            ],
+            "screenCenter": [
+              1069.5,
+              372.5
+            ],
+            "documentCenter": [
+              754.661,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 135
+          },
+          {
+            "label": "Dahlia",
+            "confidence": 0.99941,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              533,
+              829,
+              592
+            ],
+            "screenCenter": [
+              764.5,
+              562.5
+            ],
+            "documentCenter": [
+              450.0,
+              459.828
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 169
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "b7624d7846a6364ede444d968e435cddc488351c1410cc0b818a57d841cc0403",
+        "actualObservationMs": 52.9867,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193388168790000,
+        "actualReceiptNs": 193388220756800,
+        "actualObservationReadyNs": 193388289370900,
+        "actualCaptureMs": 51.967
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Birch",
+        "targetLabel": "Dahlia"
+      },
+      "guardReadyNs": 193388326240000,
+      "actualSourceAnchorGreenPixels": 216,
+      "actualAdmissionNs": 193388709948800,
+      "ticketId": "T001",
+      "actualFirstInputNs": 193388709964100,
+      "actualConnectionSourcePoint": [
+        764.5,
+        223
+      ],
+      "actualTargetConnectionBluePixels": 1557,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Birch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              163,
+              829,
+              222
+            ],
+            "screenCenter": [
+              764.5,
+              192.5
+            ],
+            "documentCenter": [
+              450.0,
+              91.168
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 119
+          },
+          {
+            "label": "Aster",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              343,
+              524,
+              402
+            ],
+            "screenCenter": [
+              459.5,
+              372.5
+            ],
+            "documentCenter": [
+              145.339,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 132
+          },
+          {
+            "label": "Cedar",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1005,
+              343,
+              1134,
+              402
+            ],
+            "screenCenter": [
+              1069.5,
+              372.5
+            ],
+            "documentCenter": [
+              754.661,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 135
+          },
+          {
+            "label": "Dahlia",
+            "confidence": 0.99941,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              533,
+              829,
+              592
+            ],
+            "screenCenter": [
+              764.5,
+              562.5
+            ],
+            "documentCenter": [
+              450.0,
+              459.828
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 169
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "4b430a3a9290eec07a841b5ee51f1eb9bcaeff9b8fd1bd3edd5e7350a3b75f14",
+        "actualObservationMs": 68.3288,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Birch",
+            "targetLabel": "Dahlia",
+            "box": [
+              762,
+              226,
+              769,
+              532
+            ],
+            "safeScreenHit": [
+              765,
+              379
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 336,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193389759800200,
+        "actualReceiptNs": 193389824873900,
+        "actualObservationReadyNs": 193389918179800,
+        "actualCaptureMs": 65.074
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 193389961700500,
+      "actualElapsedMs": 1792.918,
+      "ticketVersion": 1,
+      "origin": "manual_supplied",
+      "retainedFrom": null
+    },
+    {
+      "seq": 2,
+      "version": 1,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Aster",
+        "targetLabel": "Cedar"
+      },
+      "actualStartedNs": 193389962792900,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Birch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              163,
+              829,
+              222
+            ],
+            "screenCenter": [
+              764.5,
+              192.5
+            ],
+            "documentCenter": [
+              450.0,
+              91.168
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 119
+          },
+          {
+            "label": "Aster",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              343,
+              524,
+              402
+            ],
+            "screenCenter": [
+              459.5,
+              372.5
+            ],
+            "documentCenter": [
+              145.339,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 132
+          },
+          {
+            "label": "Cedar",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1005,
+              343,
+              1134,
+              402
+            ],
+            "screenCenter": [
+              1069.5,
+              372.5
+            ],
+            "documentCenter": [
+              754.661,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 135
+          },
+          {
+            "label": "Dahlia",
+            "confidence": 0.99941,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              533,
+              829,
+              592
+            ],
+            "screenCenter": [
+              764.5,
+              562.5
+            ],
+            "documentCenter": [
+              450.0,
+              459.828
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 169
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "bbf450dc8179f21272c89b3b2ab7767ec21d0cea0364ec202c37c4c0023e096d",
+        "actualObservationMs": 54.1371,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Birch",
+            "targetLabel": "Dahlia",
+            "box": [
+              762,
+              226,
+              769,
+              532
+            ],
+            "safeScreenHit": [
+              765,
+              379
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 336,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 193389962806200,
+        "actualReceiptNs": 193390023383800,
+        "actualObservationReadyNs": 193390093221900,
+        "actualCaptureMs": 60.578
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Aster",
+        "targetLabel": "Cedar"
+      },
+      "guardReadyNs": 193390128669800,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualAdmissionNs": 193390521327600,
+      "ticketId": "T002",
+      "actualFirstInputNs": 193390521336100,
+      "actualConnectionSourcePoint": [
+        525,
+        372.5
+      ],
+      "actualTargetConnectionBluePixels": 1559,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Birch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              163,
+              829,
+              222
+            ],
+            "screenCenter": [
+              764.5,
+              192.5
+            ],
+            "documentCenter": [
+              450.0,
+              91.168
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 119
+          },
+          {
+            "label": "Aster",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              343,
+              524,
+              402
+            ],
+            "screenCenter": [
+              459.5,
+              372.5
+            ],
+            "documentCenter": [
+              145.339,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 132
+          },
+          {
+            "label": "Cedar",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1005,
+              343,
+              1134,
+              402
+            ],
+            "screenCenter": [
+              1069.5,
+              372.5
+            ],
+            "documentCenter": [
+              754.661,
+              270.516
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 135
+          },
+          {
+            "label": "Dahlia",
+            "confidence": 0.99941,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              700,
+              533,
+              829,
+              592
+            ],
+            "screenCenter": [
+              764.5,
+              562.5
+            ],
+            "documentCenter": [
+              450.0,
+              459.828
+            ],
+            "documentSize": [
+              128.86,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 169
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "eeff0bf19126fd9266b3a52a9798a99e3c4c72987c635c668e11965f8376dabb",
+        "actualObservationMs": 64.367,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [
+          {
+            "box": [
+              528,
+              226,
+              1004,
+              532
+            ],
+            "touches": [
+              "Birch",
+              "Aster",
+              "Cedar",
+              "Dahlia"
+            ],
+            "reason": "not_unique_pair",
+            "inkPixels": 841
+          }
+        ],
+        "visibleGraphFullyResolved": false,
+        "actualCaptureStartedNs": 193391521453400,
+        "actualReceiptNs": 193391570293600,
+        "actualObservationReadyNs": 193391655130200,
+        "actualCaptureMs": 48.84
+      },
+      "selectedConnectorEvidence": {
+        "ok": true,
+        "reason": "unique post-drop attached handles and additive selected-path ink",
+        "sourceGreenPixels": 212,
+        "targetBluePixels": 1559,
+        "sourceMarkerCandidates": [
+          {
+            "label": 1,
+            "box": [
+              519,
+              367,
+              529,
+              377
+            ],
+            "width": 10,
+            "height": 10,
+            "pixels": 76,
+            "center": [
+              523.5,
+              371.5
+            ]
+          }
+        ],
+        "targetMarkerCandidates": [
+          {
+            "label": 1,
+            "box": [
+              996,
+              366,
+              1010,
+              378
+            ],
+            "width": 14,
+            "height": 12,
+            "pixels": 110,
+            "center": [
+              1003.3727272727273,
+              371.56363636363636
+            ],
+            "enclosedRingGapPixels": 16
+          }
+        ],
+        "removedPriorInkPixels": 0,
+        "selectedStrokePixels": 350,
+        "remoteSelectedStrokePixels": 0,
+        "newDarkPixels": 506,
+        "unsupportedNewDarkPixels": 0,
+        "selectedStrokeNewInkPixels": 332,
+        "selectedStrokeNewInkFraction": 0.9486,
+        "unsupportedChangedPagePixels": 0
+      },
+      "graphVerification": "selected_endpoint_and_additive_ink",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 193391908936500,
+      "actualElapsedMs": 1946.145,
+      "ticketVersion": 1,
+      "origin": "manual_supplied",
+      "retainedFrom": null
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [],
+  "latestNativeExport": {
+    "saved": true,
+    "bytes": 2227,
+    "sha256": "4ebc420e4a170b4d1314a218ecb76119f65736f8559b6ab56fd7c872ef8c1626",
+    "ordinaryUiSave": true,
+    "file": "export-01.drawio",
+    "actualSavedNs": 193392718059800
+  },
+  "externalBrowserRequestsBlocked": 0,
+  "actualCloseCompleted": true
+}

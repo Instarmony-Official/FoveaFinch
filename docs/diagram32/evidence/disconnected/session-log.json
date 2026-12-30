@@ -1,0 +1,125 @@
+{
+  "schema": "foveafinch-sdk-local-session-v1",
+  "starterSha256": "021b6d2a63399615f7ae669b471358d5ddc5a003ad9bb2421400114df9d3458e",
+  "demoProvenance": {
+    "kind": "fixture_supplied",
+    "suppliedBy": "independent synthetic fixture author",
+    "modelUsed": false,
+    "description": "All task wording and every operation dict were supplied directly by the human/fixture demonstration. No model was called and no model-generated plan is claimed."
+  },
+  "modelMode": "offline_manual",
+  "modelCostsKnown": false,
+  "actualNativeSharedDesktopInput": 0,
+  "status": "closed",
+  "actualModelCalls": 0,
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 193680175188000,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "fixture_supplied",
+      "count": 3
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 193683281434800,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "origin": "fixture_supplied"
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 193691437174200,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 193691437163500,
+      "invalidatedNs": 193691437171600,
+      "invalidatedOldTicketIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "First rename Rights Review to Rights Check, before any other change. Every incoming asset must pass the rights check before entering storage. Add an attached directional arrow from Asset Intake to Rights Check, then another from Rights Check to Public Library for approved public use. Preserve the two existing Usage Log arrows, all card positions, and all card appearance. Use only the existing cards."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 193693903716100,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 193693903706400,
+      "invalidatedNs": 193693903713300,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "First rename Rights Review to Rights Check, before any other change. Every incoming asset must pass the rights check before entering storage. Add an attached directional arrow from Asset Intake to Rights Check, then another from Rights Check to Public Library for approved public use. Preserve the two existing Usage Log arrows, all card positions, and all card appearance. Use only the existing cards."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "sourceLabel": "Rights Review",
+        "newLabel": "Rights Check"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193683281407400,
+      "expiresNs": 193803281407400,
+      "status": "revoked",
+      "invalidatedNs": 193691437163500
+    },
+    {
+      "id": "T002",
+      "version": 1,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Asset Intake",
+        "targetLabel": "Rights Check"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193683281424900,
+      "expiresNs": 193803281424900,
+      "status": "revoked",
+      "invalidatedNs": 193691437163500
+    },
+    {
+      "id": "T003",
+      "version": 1,
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Rights Check",
+        "targetLabel": "Public Library"
+      },
+      "origin": "fixture_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 193683281429600,
+      "expiresNs": 193803281429600,
+      "status": "revoked",
+      "invalidatedNs": 193691437163500
+    }
+  ],
+  "edits": [],
+  "modelCalls": [],
+  "modelEvents": [
+    {
+      "kind": "panel_heartbeat_revoked",
+      "actualNs": 193691437179800
+    }
+  ],
+  "latestNativeExport": null,
+  "externalBrowserRequestsBlocked": 0,
+  "actualCloseCompleted": true
+}

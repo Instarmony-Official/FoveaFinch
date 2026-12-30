@@ -4,6 +4,14 @@
 
 **Pick the moment, not just the next frame.** A local-first experiment in combining a revisable high-level decision with a fast, bounded, screen-only action loop. A roughly 13-second paper-bird photography scene is the first test, not a claim of general-purpose desktop intelligence.
 
+## Try Live Diagram Studio — new local SDK preview
+
+**[Quickstart and Python API](foveafinch_sdk/README.md)** · [Actual SDK evidence](docs/diagram32/RESULTS.md) · [One-click Windows launcher](Open-FoveaFinch-SDK.cmd)
+
+A real isolated native draw.io editing panel: see actual pixels, review and authorize typed global edits, run a bounded visual executor, revise the goal while keeping only explicit unchanged tickets, cancel, and download the editable diagram. **Offline fixture/manual demo by default: zero AI calls**, no fake model. Optional explicitly configured Max model only proposes; user authorizes. Newly validated visual selected-endpoint evidence handles an actual crossing where the previous graph parser failed. The SDK is an intentionally narrow research preview, not arbitrary desktop automation.
+
+[![Actual user-entrypoint revised workflow: v2, four real verified operations, zero model requests, editable native export](docs/diagram32/evidence/revised/panel-final.png)](foveafinch_sdk/README.md)
+
 **Lab 013 — original independent real-time game practice, not a Skydive win.** First actual original native game development pass: Mole Patrol 15/15 in 55.0s, one full max-model request (41.75s), independently audited 280ms median visible appearance→hit. On a held-out original Control Tower formal task, guarded continuing visual feedback routed real moving aircraft while a second max-model request was pending: 149 real drag dispatches and eight visible native Landed increases, peak9/10, final5/10 (Time up) vs direct peak2/10, final0. All four frozen formal pairs had **0/4 vs 0/4 native full passes**; persistent failed repeated Mole and Marble. Direct has a capped single-input-per-ticket budget, so no unrestricted quality/cost or full-65-game leaderboard claim. [Full results and failures](skydive_lab/RESULTS.md) · [22s real concurrent excerpt](docs/skydive/video/control-tower-pending-excerpt.mp4) · [63.76s uncut development recording](docs/skydive/video/mole-development-uncut.mp4) · [One-click offline evidence preview](Open-Skydive-Preview.cmd).
 
 [![Actual held-out Control Tower native peak nine of ten, final five of ten](docs/skydive/control-tower-peak.png)](docs/skydive/video/control-tower-pending-excerpt.mp4)
