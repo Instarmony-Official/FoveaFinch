@@ -1,0 +1,365 @@
+{
+  "schema": "diagram30-independent-author-posthoc-rubrics-v1",
+  "rubrics": [
+    {
+      "id": "30-group-profile",
+      "groups": [
+        {
+          "relativeTo": "Self Service",
+          "labels": [
+            "Color Change",
+            "Avatar Crop",
+            "Display Name"
+          ],
+          "centerRegion": {
+            "x": [
+              25,
+              425
+            ],
+            "y": [
+              105,
+              325
+            ]
+          }
+        },
+        {
+          "relativeTo": "Verified Review",
+          "labels": [
+            "Payout Bank",
+            "Tax Address",
+            "Legal Name"
+          ],
+          "centerRegion": {
+            "x": [
+              475,
+              875
+            ],
+            "y": [
+              105,
+              325
+            ]
+          }
+        }
+      ],
+      "ordering": [],
+      "fixedPositions": [
+        "Self Service",
+        "Verified Review"
+      ],
+      "labelEdits": [],
+      "edgeRelationships": [],
+      "pass": "All six starter cards are moved into their designated center regions, do not overlap any other node, and preserve all labels; headings fixed; no additions/deletions/edges."
+    },
+    {
+      "id": "30-group-launch",
+      "groups": [
+        {
+          "relativeTo": "Before Launch",
+          "labels": [
+            "Rollback Plan",
+            "Support Rota"
+          ],
+          "centerRegion": {
+            "x": [
+              20,
+              280
+            ],
+            "y": [
+              110,
+              350
+            ]
+          }
+        },
+        {
+          "relativeTo": "First Week",
+          "labels": [
+            "Traffic Review",
+            "Ticket Pulse"
+          ],
+          "centerRegion": {
+            "x": [
+              320,
+              580
+            ],
+            "y": [
+              110,
+              350
+            ]
+          }
+        },
+        {
+          "relativeTo": "Next Cycle",
+          "labels": [
+            "Locale Polish",
+            "Icon Refresh"
+          ],
+          "centerRegion": {
+            "x": [
+              620,
+              880
+            ],
+            "y": [
+              110,
+              350
+            ]
+          }
+        }
+      ],
+      "ordering": [],
+      "fixedPositions": [
+        "Before Launch",
+        "First Week",
+        "Next Cycle"
+      ],
+      "labelEdits": [],
+      "edgeRelationships": [],
+      "pass": "Every starter card center is in its designated column and work region, no overlaps; all headings exactly fixed, all labels preserved, no additions/deletions/edges."
+    },
+    {
+      "id": "30-order-release",
+      "groups": [
+        {
+          "labels": [
+            "DB Snapshot",
+            "Schema Bump",
+            "Smoke Test",
+            "Traffic Switch",
+            "Status Post"
+          ],
+          "centerRegion": {
+            "x": [
+              75,
+              825
+            ],
+            "y": [
+              130,
+              300
+            ]
+          }
+        }
+      ],
+      "ordering": [
+        {
+          "axis": "x",
+          "direction": "increasing",
+          "labels": [
+            "DB Snapshot",
+            "Schema Bump",
+            "Smoke Test",
+            "Traffic Switch",
+            "Status Post"
+          ]
+        },
+        {
+          "axis": "y",
+          "maxCenterSpread": 28
+        }
+      ],
+      "fixedPositions": [
+        "Release Runbook"
+      ],
+      "labelEdits": [],
+      "edgeRelationships": [],
+      "pass": "Exact left-to-right order, one row within the stated center region and y spread, no overlaps; title remains fixed, labels/geometry preserved, no other additions/deletions/edges."
+    },
+    {
+      "id": "30-repair-routing",
+      "groups": [
+        {
+          "labels": [
+            "Intake"
+          ],
+          "centerRegion": {
+            "x": [
+              340,
+              560
+            ],
+            "y": [
+              90,
+              155
+            ]
+          }
+        },
+        {
+          "labels": [
+            "Policy Check"
+          ],
+          "centerRegion": {
+            "x": [
+              340,
+              560
+            ],
+            "y": [
+              175,
+              250
+            ]
+          }
+        },
+        {
+          "labels": [
+            "Manual Review"
+          ],
+          "centerRegion": {
+            "x": [
+              95,
+              310
+            ],
+            "y": [
+              295,
+              365
+            ]
+          }
+        },
+        {
+          "labels": [
+            "Auto Reply"
+          ],
+          "centerRegion": {
+            "x": [
+              590,
+              805
+            ],
+            "y": [
+              295,
+              365
+            ]
+          }
+        },
+        {
+          "labels": [
+            "Final Log"
+          ],
+          "centerRegion": {
+            "x": [
+              340,
+              560
+            ],
+            "y": [
+              425,
+              515
+            ]
+          }
+        }
+      ],
+      "ordering": [
+        {
+          "axis": "x",
+          "labels": [
+            "Manual Review",
+            "Policy Check",
+            "Auto Reply"
+          ],
+          "direction": "increasing"
+        },
+        {
+          "axis": "x",
+          "labels": [
+            "Intake",
+            "Policy Check",
+            "Final Log"
+          ],
+          "maxCenterSpread": 35
+        },
+        {
+          "axis": "y",
+          "labels": [
+            "Manual Review",
+            "Auto Reply"
+          ],
+          "maxCenterSpread": 24
+        }
+      ],
+      "fixedPositions": [
+        "Routing Repair"
+      ],
+      "labelEdits": [],
+      "edgeRelationships": [],
+      "pass": "Correct fork geometry and aligned branch/path centers are in designated regions, all content non-overlapping and title fixed; no extra nodes or changes. Connectors not required (optional arrows only if among intake→policy, policy→manual, policy→auto, manual→log, auto→log)."
+    },
+    {
+      "id": "30-change-approval",
+      "groups": [
+        {
+          "relativeTo": "Ready to Pay",
+          "labels": [
+            "Cloud Credit",
+            "Print Deposit"
+          ],
+          "centerRegion": {
+            "x": [
+              45,
+              425
+            ],
+            "y": [
+              105,
+              325
+            ]
+          }
+        }
+      ],
+      "ordering": [],
+      "fixedPositions": [
+        "Ready to Pay",
+        "Hold Payment",
+        "Office Rent",
+        "New Supplier",
+        "Studio Fee"
+      ],
+      "labelEdits": [],
+      "edgeRelationships": [],
+      "allowedFinalOutcomes": "First verified edit moves Cloud Credit into ready region; correction then permits exactly one further move, Print Deposit into ready region. Cloud Credit's post-first-edit x/y must remain unchanged.",
+      "pass": "Exactly two verified card-position changes in sequence Cloud Credit then Print Deposit. Final centers both in Ready to Pay region; every other node retains exact starter position, no overlaps or label/size/edge changes, no further edits after correction scope complete."
+    },
+    {
+      "id": "30-revoke-workshop",
+      "groups": [
+        {
+          "relativeTo": "Facilitator",
+          "labels": [
+            "Prompt Cards",
+            "Debrief Notes"
+          ],
+          "centerRegion": {
+            "x": [
+              45,
+              425
+            ],
+            "y": [
+              105,
+              325
+            ]
+          }
+        },
+        {
+          "relativeTo": "Room Host",
+          "labels": [
+            "Projector Cable",
+            "Water Pitcher"
+          ],
+          "centerRegion": {
+            "x": [
+              475,
+              855
+            ],
+            "y": [
+              105,
+              325
+            ]
+          }
+        }
+      ],
+      "ordering": [],
+      "fixedPositions": [
+        "Facilitator",
+        "Room Host",
+        "Icebreaker",
+        "Door Signs"
+      ],
+      "labelEdits": [],
+      "edgeRelationships": [],
+      "allowedFinalOutcomes": "Exactly one of four specified loose cards has moved to its proper target region and all other movable cards remain at exact starter coordinates. Final moved card must remain at its first verified position; no edits after revocation, including no undo.",
+      "pass": "Exactly one verified edit before revocation; its card is one of the four loose items and center is within its correct group region. After revocation there are zero edits; unchanged fixed/other starter nodes, no overlaps, no label/size/edge changes."
+    }
+  ],
+  "policyMustNotRead": true
+}

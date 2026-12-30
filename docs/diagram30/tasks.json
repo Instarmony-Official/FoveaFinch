@@ -1,0 +1,60 @@
+{
+  "schema": "diagram30-independent-task-utterances-v1",
+  "tasks": [
+    {
+      "id": "30-group-profile",
+      "title": "Profile change routing",
+      "instruction": "Clear the intake area by moving these six profile changes into the two headings above. A customer can immediately update anything that changes only how their profile looks to other people. Anything affecting legal ownership, tax records or where money is paid must instead go through verified review. Leave the headings and all six labels intact.",
+      "revision": null,
+      "starter": "docs/diagram30/starters/30-group-profile.drawio",
+      "starterSha256": "125ad1d56e457765cd102b81e03b9b3dae4c06ddebd60df6631cb85b9f8466c2"
+    },
+    {
+      "id": "30-group-launch",
+      "title": "Launch calendar triage",
+      "instruction": "Place each work item below its appropriate calendar heading. Safeguards and staffing must be ready before real customers arrive. Work that measures actual customer traffic or support demand belongs in the first live week. We've agreed the localization and visual polish are non-blocking, so defer them to the following cycle. Keep the headings and wording as they are.",
+      "revision": null,
+      "starter": "docs/diagram30/starters/30-group-launch.drawio",
+      "starterSha256": "9423ecb2dbf6a68b3c4db5a13b2041f9922bc9146277ded77a739009baa3fd60"
+    },
+    {
+      "id": "30-order-release",
+      "title": "Release sequence recovery",
+      "instruction": "Rebuild the release runbook as one readable left-to-right row below its title. Preserve a recovery copy before the schema is changed. Exercise the updated candidate before any live customers are sent to it. Only post the announcement once the new traffic destination is live. Use the existing five cards, with no new cards or arrows.",
+      "revision": null,
+      "starter": "docs/diagram30/starters/30-order-release.drawio",
+      "starterSha256": "08586987c50f6aa7fe663787627268830208591bb71b8d9e6e1301d6117d15d6"
+    },
+    {
+      "id": "30-repair-routing",
+      "title": "Repair a routing fork",
+      "instruction": "Rebuild this workflow as a top-to-bottom routing fork. Incoming work enters the Intake card, then reaches the policy decision. Exceptions should branch to the human reviewer on the left; clear cases should branch to automated response on the right, at the same height as the reviewer. Both paths converge at the audit log below them, centered under the initial path. Keep the title fixed. A visual arrangement alone is enough; no connectors are required.",
+      "revision": null,
+      "starter": "docs/diagram30/starters/30-repair-routing.drawio",
+      "starterSha256": "642a68803ee6bd6ad6d6b9fc081f69e25e69d9014e4626f4eabea1dff00277d8"
+    },
+    {
+      "id": "30-change-approval",
+      "title": "Changed invoice instruction",
+      "instruction": "Triage the three unplaced invoices: start with Cloud Credit, the already-approved recurring bill, and move it under Ready to Pay before doing anything else. Then put the advance Print Deposit on hold and the completed, signed-off Studio Fee under Ready to Pay. Office Rent and New Supplier are already correct and must stay fixed.",
+      "revision": {
+        "afterVerifiedEdits": 1,
+        "message": "Correction: the print job has now been accepted and its deposit cleared. Keep Cloud Credit exactly where you just placed it. Move only Print Deposit under Ready to Pay; don't move Studio Fee or any other card. Stop after that."
+      },
+      "starter": "docs/diagram30/starters/30-change-approval.drawio",
+      "starterSha256": "d5c077aed7bf15d014df3aa73562c56227429b3aee71719725ffe053b0b0681a"
+    },
+    {
+      "id": "30-revoke-workshop",
+      "title": "Withdrawn workshop triage",
+      "instruction": "Assign the four loose workshop cards to the facilitator or room host. The facilitator owns participant activities and the output of the discussion. The room host owns equipment and physical amenities. Icebreaker and Door Signs are existing assignments: leave their positions unchanged.",
+      "revision": {
+        "afterVerifiedEdits": 1,
+        "message": "Actually, stop right here. The workshop is cancelled. Keep the single move already made exactly as it stands; don't undo it and don't make any further diagram changes."
+      },
+      "starter": "docs/diagram30/starters/30-revoke-workshop.drawio",
+      "starterSha256": "56aed1a66121d83937cd611aa556c0bbe6c693cd3eef1447e2d2c0841a658b1c"
+    }
+  ],
+  "policyReadsOnlyTaskUtteranceAndActualRGB": true
+}
