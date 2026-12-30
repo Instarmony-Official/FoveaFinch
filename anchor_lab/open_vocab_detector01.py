@@ -27,6 +27,7 @@ class OmDet:
         for k in META['files']:
             if not verify(CACHE/k,k):raise ValueError('Pinned official model content unavailable: '+k)
         import torch,timm,transformers
+        if timm.__version__!=META['dependency']['version'] or not Path(timm.__file__).resolve().is_relative_to(DEPS.resolve()):raise RuntimeError('Pinned project-only timm dependency mismatch')
         from transformers import AutoProcessor,OmDetTurboConfig,OmDetTurboForObjectDetection
         self.torch=torch;self.timm=timm;self.tv=transformers.__version__;torch.set_num_threads(min(4,torch.get_num_threads()))
         if not torch.cuda.is_available():raise RuntimeError('Actual CUDA required')
