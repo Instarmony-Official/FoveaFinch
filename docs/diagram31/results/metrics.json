@@ -1,0 +1,964 @@
+{
+  "schema": "diagram31-descriptive-actual-postlock-metrics",
+  "scoreSha256": "45d4d5a3fcf784334a0995197461edcab2ab58e53f7de3f2d7578733ea4a504b",
+  "runLockSha256": "961590d6fe83a9f21c8739863fedb799399256d82aa9fd09a66193f9d335144e",
+  "actualDollarCostsKnown": false,
+  "noInternalModelInferenceTrace": true,
+  "allPlannedTrialMetrics": [
+    {
+      "taskId": "31-access-replan",
+      "mode": "layered_contract",
+      "status": "incomplete_trial",
+      "strictPass": false,
+      "nativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=incomplete_trial)"
+      ],
+      "actualModelCalls": 0,
+      "knownUsageCalls": 0,
+      "reportedTotalTokens": 0,
+      "verifiedOperations": 0,
+      "actualPhysicalOperationsStarted": 0,
+      "actualWorkWallMs": 3479.463,
+      "actualTotalWallMs": 3664.325,
+      "actualModelWallMs": 0,
+      "actualFirstInputFromTrialMs": null,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [],
+      "observationToGuardMs": [],
+      "actualRevisionToMutationMs": [],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 0,
+      "actualReason": "visible document page not uniquely bounded",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 103501,
+        "sha256": "55a59b3c17f6dd01a5a18094b22687c3f9befd6e6d09335bacfeca7501a39d48",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191456506492300,
+        "contextClosedNs": 191460027157100,
+        "actualContextWallMs": 3520.665
+      }
+    },
+    {
+      "taskId": "31-access-replan",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "strictPass": true,
+      "nativeArtifact": true,
+      "failureReasons": [],
+      "actualModelCalls": 2,
+      "knownUsageCalls": 2,
+      "reportedTotalTokens": 5909,
+      "verifiedOperations": 5,
+      "actualPhysicalOperationsStarted": 5,
+      "actualWorkWallMs": 24446.382,
+      "actualTotalWallMs": 25448.949,
+      "actualModelWallMs": 11684.32,
+      "actualFirstInputFromTrialMs": 11048.553,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [
+        1404.582,
+        1367.845,
+        2065.831,
+        2056.254,
+        1967.22
+      ],
+      "observationToGuardMs": [
+        184.136,
+        292.3712,
+        187.9258,
+        179.6194,
+        196.1065
+      ],
+      "actualRevisionToMutationMs": [
+        {
+          "actualFirstLegalMutationMs": 5692.8122,
+          "runtimeInvalidationMs": 0.079,
+          "revoked": false,
+          "actualVerifiedMutationsAfterEvent": 4,
+          "stablePriorActualModelActionsReticketed": 0
+        }
+      ],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 0,
+      "actualReason": "actual_model_block_completed",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 1109093,
+        "sha256": "8416a3d8ea1e450ab8b0478ec0de615ef9b3fb03640f45c7c9245376e6fb47fa",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191460277622600,
+        "contextClosedNs": 191485609711900,
+        "actualContextWallMs": 25332.089
+      }
+    },
+    {
+      "taskId": "31-support-routing",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "strictPass": false,
+      "nativeArtifact": true,
+      "failureReasons": [
+        "Native edge count 3, expected 5",
+        "Missing expected labels: ['Refund Desk']",
+        "Unexpected labels: ['Billing Desk']",
+        "Missing attached directional edge Identity Check -> Account Desk x1",
+        "Missing attached directional edge Identity Check -> Refund Desk x1",
+        "Missing attached directional edge Refund Desk -> Case Closed x1",
+        "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1",
+        "Verified successful mutation count 2, expected 5",
+        "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+        "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+        "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+      ],
+      "actualModelCalls": 2,
+      "knownUsageCalls": 2,
+      "reportedTotalTokens": 6323,
+      "verifiedOperations": 2,
+      "actualPhysicalOperationsStarted": 4,
+      "actualWorkWallMs": 44863.491,
+      "actualTotalWallMs": 45667.201,
+      "actualModelWallMs": 35203.65,
+      "actualFirstInputFromTrialMs": 10954.272,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [
+        1123.707,
+        1003.917
+      ],
+      "observationToGuardMs": [
+        236.5608,
+        180.6403,
+        128.8492,
+        117.8227
+      ],
+      "actualRevisionToMutationMs": [],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 2,
+      "actualReason": "guard_denied_or_unverified_actual_edit",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 1595956,
+        "sha256": "82f98f01afc8dcee7da314646387dce7a6e14b85987bcb8611836ab400ce9db1",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191485768070500,
+        "contextClosedNs": 191531436590000,
+        "actualContextWallMs": 45668.52
+      }
+    },
+    {
+      "taskId": "31-support-routing",
+      "mode": "layered_contract",
+      "status": "completed_trial",
+      "strictPass": false,
+      "nativeArtifact": true,
+      "failureReasons": [
+        "Native edge count 3, expected 5",
+        "Missing expected labels: ['Refund Desk']",
+        "Unexpected labels: ['Billing Desk']",
+        "Missing attached directional edge Identity Check -> Account Desk x1",
+        "Missing attached directional edge Identity Check -> Refund Desk x1",
+        "Missing attached directional edge Refund Desk -> Case Closed x1",
+        "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1",
+        "Verified successful mutation count 2, expected 5",
+        "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+        "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+        "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+      ],
+      "actualModelCalls": 2,
+      "knownUsageCalls": 2,
+      "reportedTotalTokens": 5350,
+      "verifiedOperations": 2,
+      "actualPhysicalOperationsStarted": 4,
+      "actualWorkWallMs": 19898.692,
+      "actualTotalWallMs": 20602.321,
+      "actualModelWallMs": 10602.619999999999,
+      "actualFirstInputFromTrialMs": 9702.299,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [
+        1262.892,
+        1042.382
+      ],
+      "observationToGuardMs": [
+        276.4658,
+        215.3463,
+        180.7066,
+        118.8016
+      ],
+      "actualRevisionToMutationMs": [],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 2,
+      "actualReason": "guard_denied_or_unverified_actual_edit",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 922994,
+        "sha256": "37f7acd7883a50c983d8e564e5a1a78fb43ba7c703575307df82245cbab01f03",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191531591883400,
+        "contextClosedNs": 191552180445500,
+        "actualContextWallMs": 20588.562
+      }
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "mode": "layered_contract",
+      "status": "completed_trial",
+      "strictPass": true,
+      "nativeArtifact": true,
+      "failureReasons": [],
+      "actualModelCalls": 1,
+      "knownUsageCalls": 1,
+      "reportedTotalTokens": 2071,
+      "verifiedOperations": 1,
+      "actualPhysicalOperationsStarted": 1,
+      "actualWorkWallMs": 5653.085,
+      "actualTotalWallMs": 6503.514,
+      "actualModelWallMs": 2712.03,
+      "actualFirstInputFromTrialMs": 4962.551,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [
+        953.118
+      ],
+      "observationToGuardMs": [
+        113.6428
+      ],
+      "actualRevisionToMutationMs": [
+        {
+          "actualFirstLegalMutationMs": null,
+          "runtimeInvalidationMs": 0.004,
+          "revoked": true,
+          "actualVerifiedMutationsAfterEvent": 0,
+          "stablePriorActualModelActionsReticketed": 0
+        }
+      ],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 0,
+      "actualReason": "user_scope_cancel",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 358670,
+        "sha256": "5fc2ef6c6902c21e5ed60f5b5d3767d595c448094c303a601bebe759f30363a8",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191552304111300,
+        "contextClosedNs": 191558863389700,
+        "actualContextWallMs": 6559.278
+      }
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "strictPass": true,
+      "nativeArtifact": true,
+      "failureReasons": [],
+      "actualModelCalls": 1,
+      "knownUsageCalls": 1,
+      "reportedTotalTokens": 2878,
+      "verifiedOperations": 1,
+      "actualPhysicalOperationsStarted": 1,
+      "actualWorkWallMs": 14189.478,
+      "actualTotalWallMs": 14898.503,
+      "actualModelWallMs": 11037.44,
+      "actualFirstInputFromTrialMs": 13497.323,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [
+        938.785
+      ],
+      "observationToGuardMs": [
+        106.8408
+      ],
+      "actualRevisionToMutationMs": [
+        {
+          "actualFirstLegalMutationMs": null,
+          "runtimeInvalidationMs": 0.004,
+          "revoked": true,
+          "actualVerifiedMutationsAfterEvent": 0,
+          "stablePriorActualModelActionsReticketed": 0
+        }
+      ],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 0,
+      "actualReason": "user_scope_cancel",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 615160,
+        "sha256": "c69e37f2e36a224d437c29859eaea91f6f6b93f13f7d5d7f9aaf301d6a2da774",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191559029470700,
+        "contextClosedNs": 191573881059100,
+        "actualContextWallMs": 14851.588
+      }
+    },
+    {
+      "taskId": "31-import-qa",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "strictPass": true,
+      "nativeArtifact": true,
+      "failureReasons": [],
+      "actualModelCalls": 1,
+      "knownUsageCalls": 1,
+      "reportedTotalTokens": 6152,
+      "verifiedOperations": 7,
+      "actualPhysicalOperationsStarted": 7,
+      "actualWorkWallMs": 35488.754,
+      "actualTotalWallMs": 36238.51,
+      "actualModelWallMs": 23752.38,
+      "actualFirstInputFromTrialMs": 26105.432,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [
+        984.341,
+        1037.789,
+        1508.892,
+        1660.161,
+        1595.4,
+        1553.171,
+        1328.48
+      ],
+      "observationToGuardMs": [
+        162.6982,
+        198.1499,
+        129.6893,
+        127.2552,
+        150.39,
+        114.0308,
+        120.4502
+      ],
+      "actualRevisionToMutationMs": [],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 0,
+      "actualReason": "actual_model_block_completed",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 1483686,
+        "sha256": "b8c94ec9c703367dde659404ded128faa5d652790af01f2b6574222929cc60d1",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191574006185000,
+        "contextClosedNs": 191610295609200,
+        "actualContextWallMs": 36289.424
+      }
+    },
+    {
+      "taskId": "31-import-qa",
+      "mode": "layered_contract",
+      "status": "completed_trial",
+      "strictPass": true,
+      "nativeArtifact": true,
+      "failureReasons": [],
+      "actualModelCalls": 2,
+      "knownUsageCalls": 2,
+      "reportedTotalTokens": 5790,
+      "verifiedOperations": 7,
+      "actualPhysicalOperationsStarted": 8,
+      "actualWorkWallMs": 48120.639,
+      "actualTotalWallMs": 48869.729,
+      "actualModelWallMs": 33634.590000000004,
+      "actualFirstInputFromTrialMs": 7416.058,
+      "successfulOverlapOperations": 0,
+      "overlapMs": 0,
+      "actualVerifiedEditMs": [
+        981.867,
+        995.409,
+        1553.503,
+        1515.336,
+        1569.922,
+        1919.521,
+        1350.512
+      ],
+      "observationToGuardMs": [
+        163.5418,
+        175.2417,
+        113.7257,
+        105.7666,
+        99.9617,
+        131.5146,
+        179.0531,
+        133.333
+      ],
+      "actualRevisionToMutationMs": [],
+      "actualTransportFailures": [],
+      "actualUndoKeys": 1,
+      "actualReason": "actual_model_block_completed",
+      "actualUncutVideo": {
+        "file": "actual-browser.webm",
+        "bytes": 1865703,
+        "sha256": "b3b9be90f2d79ed51d4c48efd8f51257e68bc8c18533959b5fd4774da8922e82",
+        "actualUncutBrowserRecording": true,
+        "recordedViewport": [
+          1152,
+          750
+        ],
+        "browserPageLoadStartNs": 191610439364400,
+        "contextClosedNs": 191659367251500,
+        "actualContextWallMs": 48927.887
+      }
+    }
+  ],
+  "modes": {
+    "direct_coordinates": {
+      "planned": 4,
+      "actualTrials": 4,
+      "nativeArtifacts": 4,
+      "strictPasses": 3,
+      "actualModelCalls": 6,
+      "knownUsageCalls": 6,
+      "reportedTotalTokens": 21262,
+      "actualVerifiedOperations": 15,
+      "actualStartedOperations": 17,
+      "actualUndoKeys": 2,
+      "trueOverlapVerifiedOperations": 0,
+      "trueVerifiedOverlapMs": 0,
+      "actualWorkWallMs": 118988.10500000001,
+      "actualTotalWallMs": 122253.163,
+      "observedVerifiedEditWallMs": {
+        "n": 15,
+        "mean": 1439.758,
+        "p50": 1404.582,
+        "p95": 2059.127,
+        "max": 2065.831
+      },
+      "observedPixelReceiptToGuardMs": {
+        "n": 17,
+        "mean": 165.502,
+        "p50": 162.698,
+        "p95": 247.723,
+        "max": 292.371
+      }
+    },
+    "layered_contract": {
+      "planned": 4,
+      "actualTrials": 4,
+      "nativeArtifacts": 3,
+      "strictPasses": 2,
+      "actualModelCalls": 5,
+      "knownUsageCalls": 5,
+      "reportedTotalTokens": 13211,
+      "actualVerifiedOperations": 10,
+      "actualStartedOperations": 13,
+      "actualUndoKeys": 3,
+      "trueOverlapVerifiedOperations": 0,
+      "trueVerifiedOverlapMs": 0,
+      "actualWorkWallMs": 77151.879,
+      "actualTotalWallMs": 79639.889,
+      "observedVerifiedEditWallMs": {
+        "n": 10,
+        "mean": 1314.446,
+        "p50": 1306.702,
+        "p95": 1762.201,
+        "max": 1919.521
+      },
+      "observedPixelReceiptToGuardMs": {
+        "n": 13,
+        "mean": 154.392,
+        "p50": 133.333,
+        "p95": 239.794,
+        "max": 276.466
+      }
+    }
+  },
+  "pairs": [
+    {
+      "taskId": "31-access-replan",
+      "bothStrictPass": false,
+      "bothCompleted": false,
+      "direct": {
+        "taskId": "31-access-replan",
+        "mode": "direct_coordinates",
+        "status": "completed_trial",
+        "strictPass": true,
+        "nativeArtifact": true,
+        "failureReasons": [],
+        "actualModelCalls": 2,
+        "knownUsageCalls": 2,
+        "reportedTotalTokens": 5909,
+        "verifiedOperations": 5,
+        "actualPhysicalOperationsStarted": 5,
+        "actualWorkWallMs": 24446.382,
+        "actualTotalWallMs": 25448.949,
+        "actualModelWallMs": 11684.32,
+        "actualFirstInputFromTrialMs": 11048.553,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [
+          1404.582,
+          1367.845,
+          2065.831,
+          2056.254,
+          1967.22
+        ],
+        "observationToGuardMs": [
+          184.136,
+          292.3712,
+          187.9258,
+          179.6194,
+          196.1065
+        ],
+        "actualRevisionToMutationMs": [
+          {
+            "actualFirstLegalMutationMs": 5692.8122,
+            "runtimeInvalidationMs": 0.079,
+            "revoked": false,
+            "actualVerifiedMutationsAfterEvent": 4,
+            "stablePriorActualModelActionsReticketed": 0
+          }
+        ],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 0,
+        "actualReason": "actual_model_block_completed",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 1109093,
+          "sha256": "8416a3d8ea1e450ab8b0478ec0de615ef9b3fb03640f45c7c9245376e6fb47fa",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191460277622600,
+          "contextClosedNs": 191485609711900,
+          "actualContextWallMs": 25332.089
+        }
+      },
+      "layered": {
+        "taskId": "31-access-replan",
+        "mode": "layered_contract",
+        "status": "incomplete_trial",
+        "strictPass": false,
+        "nativeArtifact": false,
+        "failureReasons": [
+          "Trial not available as completed_trial (status=incomplete_trial)"
+        ],
+        "actualModelCalls": 0,
+        "knownUsageCalls": 0,
+        "reportedTotalTokens": 0,
+        "verifiedOperations": 0,
+        "actualPhysicalOperationsStarted": 0,
+        "actualWorkWallMs": 3479.463,
+        "actualTotalWallMs": 3664.325,
+        "actualModelWallMs": 0,
+        "actualFirstInputFromTrialMs": null,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [],
+        "observationToGuardMs": [],
+        "actualRevisionToMutationMs": [],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 0,
+        "actualReason": "visible document page not uniquely bounded",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 103501,
+          "sha256": "55a59b3c17f6dd01a5a18094b22687c3f9befd6e6d09335bacfeca7501a39d48",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191456506492300,
+          "contextClosedNs": 191460027157100,
+          "actualContextWallMs": 3520.665
+        }
+      }
+    },
+    {
+      "taskId": "31-support-routing",
+      "bothStrictPass": false,
+      "bothCompleted": true,
+      "direct": {
+        "taskId": "31-support-routing",
+        "mode": "direct_coordinates",
+        "status": "completed_trial",
+        "strictPass": false,
+        "nativeArtifact": true,
+        "failureReasons": [
+          "Native edge count 3, expected 5",
+          "Missing expected labels: ['Refund Desk']",
+          "Unexpected labels: ['Billing Desk']",
+          "Missing attached directional edge Identity Check -> Account Desk x1",
+          "Missing attached directional edge Identity Check -> Refund Desk x1",
+          "Missing attached directional edge Refund Desk -> Case Closed x1",
+          "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1",
+          "Verified successful mutation count 2, expected 5",
+          "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+          "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+          "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+        ],
+        "actualModelCalls": 2,
+        "knownUsageCalls": 2,
+        "reportedTotalTokens": 6323,
+        "verifiedOperations": 2,
+        "actualPhysicalOperationsStarted": 4,
+        "actualWorkWallMs": 44863.491,
+        "actualTotalWallMs": 45667.201,
+        "actualModelWallMs": 35203.65,
+        "actualFirstInputFromTrialMs": 10954.272,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [
+          1123.707,
+          1003.917
+        ],
+        "observationToGuardMs": [
+          236.5608,
+          180.6403,
+          128.8492,
+          117.8227
+        ],
+        "actualRevisionToMutationMs": [],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 2,
+        "actualReason": "guard_denied_or_unverified_actual_edit",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 1595956,
+          "sha256": "82f98f01afc8dcee7da314646387dce7a6e14b85987bcb8611836ab400ce9db1",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191485768070500,
+          "contextClosedNs": 191531436590000,
+          "actualContextWallMs": 45668.52
+        }
+      },
+      "layered": {
+        "taskId": "31-support-routing",
+        "mode": "layered_contract",
+        "status": "completed_trial",
+        "strictPass": false,
+        "nativeArtifact": true,
+        "failureReasons": [
+          "Native edge count 3, expected 5",
+          "Missing expected labels: ['Refund Desk']",
+          "Unexpected labels: ['Billing Desk']",
+          "Missing attached directional edge Identity Check -> Account Desk x1",
+          "Missing attached directional edge Identity Check -> Refund Desk x1",
+          "Missing attached directional edge Refund Desk -> Case Closed x1",
+          "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1",
+          "Verified successful mutation count 2, expected 5",
+          "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+          "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+          "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+        ],
+        "actualModelCalls": 2,
+        "knownUsageCalls": 2,
+        "reportedTotalTokens": 5350,
+        "verifiedOperations": 2,
+        "actualPhysicalOperationsStarted": 4,
+        "actualWorkWallMs": 19898.692,
+        "actualTotalWallMs": 20602.321,
+        "actualModelWallMs": 10602.619999999999,
+        "actualFirstInputFromTrialMs": 9702.299,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [
+          1262.892,
+          1042.382
+        ],
+        "observationToGuardMs": [
+          276.4658,
+          215.3463,
+          180.7066,
+          118.8016
+        ],
+        "actualRevisionToMutationMs": [],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 2,
+        "actualReason": "guard_denied_or_unverified_actual_edit",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 922994,
+          "sha256": "37f7acd7883a50c983d8e564e5a1a78fb43ba7c703575307df82245cbab01f03",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191531591883400,
+          "contextClosedNs": 191552180445500,
+          "actualContextWallMs": 20588.562
+        }
+      }
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "bothStrictPass": true,
+      "bothCompleted": true,
+      "direct": {
+        "taskId": "31-refund-cancel",
+        "mode": "direct_coordinates",
+        "status": "completed_trial",
+        "strictPass": true,
+        "nativeArtifact": true,
+        "failureReasons": [],
+        "actualModelCalls": 1,
+        "knownUsageCalls": 1,
+        "reportedTotalTokens": 2878,
+        "verifiedOperations": 1,
+        "actualPhysicalOperationsStarted": 1,
+        "actualWorkWallMs": 14189.478,
+        "actualTotalWallMs": 14898.503,
+        "actualModelWallMs": 11037.44,
+        "actualFirstInputFromTrialMs": 13497.323,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [
+          938.785
+        ],
+        "observationToGuardMs": [
+          106.8408
+        ],
+        "actualRevisionToMutationMs": [
+          {
+            "actualFirstLegalMutationMs": null,
+            "runtimeInvalidationMs": 0.004,
+            "revoked": true,
+            "actualVerifiedMutationsAfterEvent": 0,
+            "stablePriorActualModelActionsReticketed": 0
+          }
+        ],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 0,
+        "actualReason": "user_scope_cancel",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 615160,
+          "sha256": "c69e37f2e36a224d437c29859eaea91f6f6b93f13f7d5d7f9aaf301d6a2da774",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191559029470700,
+          "contextClosedNs": 191573881059100,
+          "actualContextWallMs": 14851.588
+        }
+      },
+      "layered": {
+        "taskId": "31-refund-cancel",
+        "mode": "layered_contract",
+        "status": "completed_trial",
+        "strictPass": true,
+        "nativeArtifact": true,
+        "failureReasons": [],
+        "actualModelCalls": 1,
+        "knownUsageCalls": 1,
+        "reportedTotalTokens": 2071,
+        "verifiedOperations": 1,
+        "actualPhysicalOperationsStarted": 1,
+        "actualWorkWallMs": 5653.085,
+        "actualTotalWallMs": 6503.514,
+        "actualModelWallMs": 2712.03,
+        "actualFirstInputFromTrialMs": 4962.551,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [
+          953.118
+        ],
+        "observationToGuardMs": [
+          113.6428
+        ],
+        "actualRevisionToMutationMs": [
+          {
+            "actualFirstLegalMutationMs": null,
+            "runtimeInvalidationMs": 0.004,
+            "revoked": true,
+            "actualVerifiedMutationsAfterEvent": 0,
+            "stablePriorActualModelActionsReticketed": 0
+          }
+        ],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 0,
+        "actualReason": "user_scope_cancel",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 358670,
+          "sha256": "5fc2ef6c6902c21e5ed60f5b5d3767d595c448094c303a601bebe759f30363a8",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191552304111300,
+          "contextClosedNs": 191558863389700,
+          "actualContextWallMs": 6559.278
+        }
+      }
+    },
+    {
+      "taskId": "31-import-qa",
+      "bothStrictPass": true,
+      "bothCompleted": true,
+      "direct": {
+        "taskId": "31-import-qa",
+        "mode": "direct_coordinates",
+        "status": "completed_trial",
+        "strictPass": true,
+        "nativeArtifact": true,
+        "failureReasons": [],
+        "actualModelCalls": 1,
+        "knownUsageCalls": 1,
+        "reportedTotalTokens": 6152,
+        "verifiedOperations": 7,
+        "actualPhysicalOperationsStarted": 7,
+        "actualWorkWallMs": 35488.754,
+        "actualTotalWallMs": 36238.51,
+        "actualModelWallMs": 23752.38,
+        "actualFirstInputFromTrialMs": 26105.432,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [
+          984.341,
+          1037.789,
+          1508.892,
+          1660.161,
+          1595.4,
+          1553.171,
+          1328.48
+        ],
+        "observationToGuardMs": [
+          162.6982,
+          198.1499,
+          129.6893,
+          127.2552,
+          150.39,
+          114.0308,
+          120.4502
+        ],
+        "actualRevisionToMutationMs": [],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 0,
+        "actualReason": "actual_model_block_completed",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 1483686,
+          "sha256": "b8c94ec9c703367dde659404ded128faa5d652790af01f2b6574222929cc60d1",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191574006185000,
+          "contextClosedNs": 191610295609200,
+          "actualContextWallMs": 36289.424
+        }
+      },
+      "layered": {
+        "taskId": "31-import-qa",
+        "mode": "layered_contract",
+        "status": "completed_trial",
+        "strictPass": true,
+        "nativeArtifact": true,
+        "failureReasons": [],
+        "actualModelCalls": 2,
+        "knownUsageCalls": 2,
+        "reportedTotalTokens": 5790,
+        "verifiedOperations": 7,
+        "actualPhysicalOperationsStarted": 8,
+        "actualWorkWallMs": 48120.639,
+        "actualTotalWallMs": 48869.729,
+        "actualModelWallMs": 33634.590000000004,
+        "actualFirstInputFromTrialMs": 7416.058,
+        "successfulOverlapOperations": 0,
+        "overlapMs": 0,
+        "actualVerifiedEditMs": [
+          981.867,
+          995.409,
+          1553.503,
+          1515.336,
+          1569.922,
+          1919.521,
+          1350.512
+        ],
+        "observationToGuardMs": [
+          163.5418,
+          175.2417,
+          113.7257,
+          105.7666,
+          99.9617,
+          131.5146,
+          179.0531,
+          133.333
+        ],
+        "actualRevisionToMutationMs": [],
+        "actualTransportFailures": [],
+        "actualUndoKeys": 1,
+        "actualReason": "actual_model_block_completed",
+        "actualUncutVideo": {
+          "file": "actual-browser.webm",
+          "bytes": 1865703,
+          "sha256": "b3b9be90f2d79ed51d4c48efd8f51257e68bc8c18533959b5fd4774da8922e82",
+          "actualUncutBrowserRecording": true,
+          "recordedViewport": [
+            1152,
+            750
+          ],
+          "browserPageLoadStartNs": 191610439364400,
+          "contextClosedNs": 191659367251500,
+          "actualContextWallMs": 48927.887
+        }
+      }
+    }
+  ],
+  "bothStrictPassSubset": {
+    "n": 2,
+    "taskIds": [
+      "31-refund-cancel",
+      "31-import-qa"
+    ],
+    "totals": {
+      "direct": {
+        "reportedTotalTokens": 9030,
+        "knownUsageCalls": 2,
+        "actualModelCalls": 2,
+        "actualWorkWallMs": 49678.232,
+        "actualTotalWallMs": 51137.013000000006,
+        "verifiedOperations": 8
+      },
+      "layered": {
+        "reportedTotalTokens": 7861,
+        "knownUsageCalls": 3,
+        "actualModelCalls": 3,
+        "actualWorkWallMs": 53773.724,
+        "actualTotalWallMs": 55373.243,
+        "verifiedOperations": 8
+      }
+    }
+  }
+}

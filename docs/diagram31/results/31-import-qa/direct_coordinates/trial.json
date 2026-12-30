@@ -1,0 +1,5104 @@
+{
+  "taskId": "31-import-qa",
+  "mode": "direct_coordinates",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "starterSha256": "4bd33aee85580bc5f89c3d63f9d8e53891407f49ad3996c7f262550bd46122eb",
+  "modelCalls": [
+    {
+      "requestMode": "direct_coordinates",
+      "goalVersion": 1,
+      "actualStartedNs": 191575767604700,
+      "actualCompletedNs": 191599520148800,
+      "actualObservationSha256": "c29d1b407b42871aee640162f5bd877cc4526d0201549b7ed115b27aac60485b",
+      "actualInputVisibleSummary": {
+        "initialUserRequest": "Repair the data-release diagram so the actual attached arrows express the process. Raw imports always go through Schema Audit. An audit may pass clean data onward, or isolate rejected records in Quarantine; quarantined records have no outgoing route. Clean Batch must go through an independent QA Review before reaching Publish Batch, with no bypass. Move QA Review into the empty horizontal slot exactly halfway between Clean Batch and Publish Batch, aligned with their row. Change Quarantine's fill to light red (#F8CECC) to flag isolation, but leave its border and text unchanged. Preserve all other labels, positions, appearance and valid arrows.",
+        "currentUserRequest": "Repair the data-release diagram so the actual attached arrows express the process. Raw imports always go through Schema Audit. An audit may pass clean data onward, or isolate rejected records in Quarantine; quarantined records have no outgoing route. Clean Batch must go through an independent QA Review before reaching Publish Batch, with no bypass. Move QA Review into the empty horizontal slot exactly halfway between Clean Batch and Publish Batch, aligned with their row. Change Quarantine's fill to light red (#F8CECC) to flag isolation, but leave its border and text unchanged. Preserve all other labels, positions, appearance and valid arrows.",
+        "currentGoalVersion": 1,
+        "alreadyVerifiedOperations": [],
+        "pendingStableOperations": [],
+        "lastGuardFailure": null,
+        "observation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "QA Review",
+              "confidence": 0.99724,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                845,
+                193,
+                989,
+                246
+              ],
+              "screenCenter": [
+                917.0,
+                219.5
+              ],
+              "documentCenter": [
+                602.331,
+                118.071
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                225,
+                213,
+                231
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 317
+            },
+            {
+              "label": "Raw Import",
+              "confidence": 0.99962,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                335,
+                368,
+                479,
+                421
+              ],
+              "screenCenter": [
+                407.0,
+                394.5
+              ],
+              "documentCenter": [
+                92.897,
+                292.437
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 247
+            },
+            {
+              "label": "Schema Audit",
+              "confidence": 0.99985,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                505,
+                368,
+                649,
+                421
+              ],
+              "screenCenter": [
+                577.0,
+                394.5
+              ],
+              "documentCenter": [
+                262.708,
+                292.437
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 343
+            },
+            {
+              "label": "Clean Batch",
+              "confidence": 0.99993,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                675,
+                368,
+                819,
+                421
+              ],
+              "screenCenter": [
+                747.0,
+                394.5
+              ],
+              "documentCenter": [
+                432.519,
+                292.437
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                213,
+                232,
+                212
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 307
+            },
+            {
+              "label": "Publish Batch",
+              "confidence": 0.99993,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1015,
+                368,
+                1159,
+                421
+              ],
+              "screenCenter": [
+                1087.0,
+                394.5
+              ],
+              "documentCenter": [
+                772.142,
+                292.437
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 356
+            },
+            {
+              "label": "Quarantine",
+              "confidence": 0.99995,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                505,
+                533,
+                649,
+                586
+              ],
+              "screenCenter": [
+                577.0,
+                559.5
+              ],
+              "documentCenter": [
+                262.708,
+                456.839
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 249
+            }
+          ],
+          "visibleEdges": [
+            {
+              "sourceLabel": "Clean Batch",
+              "targetLabel": "Publish Batch",
+              "box": [
+                823,
+                390,
+                1014,
+                400
+              ],
+              "safeScreenHit": [
+                919,
+                394
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 422,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Quarantine",
+              "targetLabel": "Publish Batch",
+              "box": [
+                653,
+                417,
+                1014,
+                536
+              ],
+              "safeScreenHit": [
+                914,
+                451
+              ],
+              "nearEndpointInk": [
+                75,
+                28
+              ],
+              "inkPixels": 784,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Raw Import",
+              "targetLabel": "Schema Audit",
+              "box": [
+                483,
+                390,
+                504,
+                400
+              ],
+              "safeScreenHit": [
+                494,
+                394
+              ],
+              "nearEndpointInk": [
+                42,
+                72
+              ],
+              "inkPixels": 82,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Schema Audit",
+              "targetLabel": "Clean Batch",
+              "box": [
+                653,
+                390,
+                674,
+                400
+              ],
+              "safeScreenHit": [
+                664,
+                394
+              ],
+              "nearEndpointInk": [
+                42,
+                72
+              ],
+              "inkPixels": 82,
+              "visibility": "two_visible_endpoints_directional_ink"
+            }
+          ],
+          "ambiguousVisibleInk": [],
+          "allVisibleLabelsUniqueReadable": true,
+          "visibleGraphFullyResolved": true
+        }
+      },
+      "response": {
+        "raw": "{\n  \"operations\": [\n    {\n      \"op\": \"removeEdge\",\n      \"sourceLabel\": \"Clean Batch\",\n      \"targetLabel\": \"Publish Batch\",\n      \"hitPoint\": [919, 394]\n    },\n    {\n      \"op\": \"removeEdge\",\n      \"sourceLabel\": \"Quarantine\",\n      \"targetLabel\": \"Publish Batch\",\n      \"hitPoint\": [914, 451]\n    },\n    {\n      \"op\": \"move\",\n      \"sourceLabel\": \"QA Review\",\n      \"sourcePoint\": [917, 219.5],\n      \"targetPoint\": [917, 394.5]\n    },\n    {\n      \"op\": \"addEdge\",\n      \"sourceLabel\": \"Schema Audit\",\n      \"sourcePoint\": [577, 394.5],\n      \"targetLabel\": \"Quarantine\",\n      \"targetPoint\": [577, 559.5]\n    },\n    {\n      \"op\": \"addEdge\",\n      \"sourceLabel\": \"Clean Batch\",\n      \"sourcePoint\": [747, 394.5],\n      \"targetLabel\": \"QA Review\",\n      \"targetPoint\": [917, 394.5]\n    },\n    {\n      \"op\": \"addEdge\",\n      \"sourceLabel\": \"QA Review\",\n      \"sourcePoint\": [917, 394.5],\n      \"targetLabel\": \"Publish Batch\",\n      \"targetPoint\": [1087, 394.5]\n    },\n    {\n      \"op\": \"fill\",\n      \"sourceLabel\": \"Quarantine\",\n      \"sourcePoint\": [577, 559.5],\n      \"color\": \"#F8CECC\"\n    }\n  ]\n}",
+        "finish": "stop",
+        "elapsedMs": 23752.38,
+        "inputTokens": 1924,
+        "outputTokens": 4228,
+        "usage": {
+          "prompt_tokens": 1924,
+          "completion_tokens": 4228,
+          "total_tokens": 6152,
+          "completion_tokens_details": {
+            "reasoning_tokens": 3872
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 16538,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "parsedOperations": [
+        {
+          "op": "removeEdge",
+          "sourceLabel": "Clean Batch",
+          "targetLabel": "Publish Batch",
+          "hitPoint": [
+            919,
+            394
+          ]
+        },
+        {
+          "op": "removeEdge",
+          "sourceLabel": "Quarantine",
+          "targetLabel": "Publish Batch",
+          "hitPoint": [
+            914,
+            451
+          ]
+        },
+        {
+          "op": "move",
+          "sourceLabel": "QA Review",
+          "sourcePoint": [
+            917,
+            219.5
+          ],
+          "targetPoint": [
+            917,
+            394.5
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Schema Audit",
+          "sourcePoint": [
+            577,
+            394.5
+          ],
+          "targetLabel": "Quarantine",
+          "targetPoint": [
+            577,
+            559.5
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Clean Batch",
+          "sourcePoint": [
+            747,
+            394.5
+          ],
+          "targetLabel": "QA Review",
+          "targetPoint": [
+            917,
+            394.5
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "QA Review",
+          "sourcePoint": [
+            917,
+            394.5
+          ],
+          "targetLabel": "Publish Batch",
+          "targetPoint": [
+            1087,
+            394.5
+          ]
+        },
+        {
+          "op": "fill",
+          "sourceLabel": "Quarantine",
+          "sourcePoint": [
+            577,
+            559.5
+          ],
+          "color": "#F8CECC"
+        }
+      ],
+      "parseOk": true
+    }
+  ],
+  "actualEventReceiptAndRevocations": [],
+  "concurrentWork": [],
+  "edits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "removeEdge",
+        "sourceLabel": "Clean Batch",
+        "targetLabel": "Publish Batch",
+        "hitPoint": [
+          919,
+          394
+        ]
+      },
+      "actualStartedNs": 191599520177200,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              193,
+              989,
+              246
+            ],
+            "screenCenter": [
+              917.0,
+              219.5
+            ],
+            "documentCenter": [
+              602.331,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "9054680ff6c0b772aac7183fb6390a708b4a741c47b1625ee50e7e9b35ede9cb",
+        "actualObservationMs": 70.7621,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "Publish Batch",
+            "box": [
+              823,
+              390,
+              1014,
+              400
+            ],
+            "safeScreenHit": [
+              919,
+              394
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 422,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Quarantine",
+            "targetLabel": "Publish Batch",
+            "box": [
+              653,
+              417,
+              1014,
+              536
+            ],
+            "safeScreenHit": [
+              914,
+              451
+            ],
+            "nearEndpointInk": [
+              75,
+              28
+            ],
+            "inkPixels": 784,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191599520201200,
+        "actualReceiptNs": 191599585680700,
+        "actualObservationReadyNs": 191599679857700,
+        "actualCaptureMs": 65.48
+      },
+      "operation": {
+        "op": "removeEdge",
+        "sourceLabel": "Clean Batch",
+        "targetLabel": "Publish Batch"
+      },
+      "guardReadyNs": 191599748378900,
+      "selectedEdgeBluePixels": 353,
+      "actualFirstInputNs": 191599996969700,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              193,
+              989,
+              246
+            ],
+            "screenCenter": [
+              917.0,
+              219.5
+            ],
+            "documentCenter": [
+              602.331,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "c694a0d25287dfba2bfbf04e0fb1b7835cefb6cf48e1c6c0aab72a27a06260e9",
+        "actualObservationMs": 76.8239,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Quarantine",
+            "targetLabel": "Publish Batch",
+            "box": [
+              653,
+              417,
+              1014,
+              536
+            ],
+            "safeScreenHit": [
+              914,
+              451
+            ],
+            "nearEndpointInk": [
+              75,
+              28
+            ],
+            "inkPixels": 784,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191600275480200,
+        "actualReceiptNs": 191600362022000,
+        "actualObservationReadyNs": 191600467335900,
+        "actualCaptureMs": 86.542
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191600504516200,
+      "actualElapsedMs": 984.341
+    },
+    {
+      "seq": 2,
+      "version": 1,
+      "command": {
+        "op": "removeEdge",
+        "sourceLabel": "Quarantine",
+        "targetLabel": "Publish Batch",
+        "hitPoint": [
+          914,
+          451
+        ]
+      },
+      "actualStartedNs": 191600504545600,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              193,
+              989,
+              246
+            ],
+            "screenCenter": [
+              917.0,
+              219.5
+            ],
+            "documentCenter": [
+              602.331,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "a1457c1e554aa8ab75560c873ec3db05bb5646805bf96ac939439784e386e99b",
+        "actualObservationMs": 88.7815,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Quarantine",
+            "targetLabel": "Publish Batch",
+            "box": [
+              653,
+              417,
+              1014,
+              536
+            ],
+            "safeScreenHit": [
+              914,
+              451
+            ],
+            "nearEndpointInk": [
+              75,
+              28
+            ],
+            "inkPixels": 784,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191600504582600,
+        "actualReceiptNs": 191600592258400,
+        "actualObservationReadyNs": 191600714791800,
+        "actualCaptureMs": 87.676
+      },
+      "operation": {
+        "op": "removeEdge",
+        "sourceLabel": "Quarantine",
+        "targetLabel": "Publish Batch"
+      },
+      "guardReadyNs": 191600790408300,
+      "selectedEdgeBluePixels": 449,
+      "actualFirstInputNs": 191601044098700,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              193,
+              989,
+              246
+            ],
+            "screenCenter": [
+              917.0,
+              219.5
+            ],
+            "documentCenter": [
+              602.331,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "4a656996376c1bb63f482f1c47b360e7cbbb661af21dbd857d694fc5ae688765",
+        "actualObservationMs": 78.1255,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191601324832900,
+        "actualReceiptNs": 191601410467900,
+        "actualObservationReadyNs": 191601513524200,
+        "actualCaptureMs": 85.635
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191601542333200,
+      "actualElapsedMs": 1037.789
+    },
+    {
+      "seq": 3,
+      "version": 1,
+      "command": {
+        "op": "move",
+        "sourceLabel": "QA Review",
+        "sourcePoint": [
+          917,
+          219.5
+        ],
+        "targetPoint": [
+          917,
+          394.5
+        ]
+      },
+      "actualStartedNs": 191601542356300,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              193,
+              989,
+              246
+            ],
+            "screenCenter": [
+              917.0,
+              219.5
+            ],
+            "documentCenter": [
+              602.331,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "4a656996376c1bb63f482f1c47b360e7cbbb661af21dbd857d694fc5ae688765",
+        "actualObservationMs": 78.9533,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191601542387700,
+        "actualReceiptNs": 191601622996400,
+        "actualObservationReadyNs": 191601727566900,
+        "actualCaptureMs": 80.609
+      },
+      "operation": {
+        "op": "move",
+        "sourceLabel": "QA Review",
+        "targetDocumentCenter": [
+          602.331,
+          292.437
+        ]
+      },
+      "guardReadyNs": 191601752685700,
+      "visibleArrangeInitial": [
+        530.0,
+        90.0,
+        145.0,
+        54.0
+      ],
+      "actualRequestedTopLeft": [
+        530.0,
+        265.5
+      ],
+      "nativeSubedits": 1,
+      "actualFirstInputNs": 191602264290600,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "4b7169e260ae5caca3708b6d9b64b6d8806af814535a9e7160f1c821f44dc40d",
+        "actualObservationMs": 89.0237,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191602836204400,
+        "actualReceiptNs": 191602910449000,
+        "actualObservationReadyNs": 191603027369700,
+        "actualCaptureMs": 74.245
+      },
+      "actualVisibleTargetDocumentCenter": [
+        602.331,
+        292.935
+      ],
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191603051247000,
+      "actualElapsedMs": 1508.892
+    },
+    {
+      "seq": 4,
+      "version": 1,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Schema Audit",
+        "sourcePoint": [
+          577,
+          394.5
+        ],
+        "targetLabel": "Quarantine",
+        "targetPoint": [
+          577,
+          559.5
+        ]
+      },
+      "actualStartedNs": 191603051267400,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "e06b6512d3ce2f1f2e8a167e61482aaf5c54b4af800de825be627770bbc3dd90",
+        "actualObservationMs": 74.0051,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191603051293300,
+        "actualReceiptNs": 191603134489200,
+        "actualObservationReadyNs": 191603236660500,
+        "actualCaptureMs": 83.196
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Schema Audit",
+        "targetLabel": "Quarantine"
+      },
+      "guardReadyNs": 191603261744400,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualFirstInputNs": 191603666872900,
+      "actualConnectionSourcePoint": [
+        577.0,
+        422
+      ],
+      "actualTargetConnectionBluePixels": 1643,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "0e045a80d5e9e8637e071b47eb0b32e966b253d17d9738b6045102451633b6d7",
+        "actualObservationMs": 92.4279,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine",
+            "box": [
+              574,
+              425,
+              582,
+              532
+            ],
+            "safeScreenHit": [
+              577,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191604477783200,
+        "actualReceiptNs": 191604556802800,
+        "actualObservationReadyNs": 191604680126500,
+        "actualCaptureMs": 79.02
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191604711427100,
+      "actualElapsedMs": 1660.161
+    },
+    {
+      "seq": 5,
+      "version": 1,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Clean Batch",
+        "sourcePoint": [
+          747,
+          394.5
+        ],
+        "targetLabel": "QA Review",
+        "targetPoint": [
+          917,
+          394.5
+        ]
+      },
+      "actualStartedNs": 191604711452300,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "d2e5a6fa65d33a4606a07271c9d0a657c9273e47228f3c7a478c4d75c105fbeb",
+        "actualObservationMs": 86.8237,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine",
+            "box": [
+              574,
+              425,
+              582,
+              532
+            ],
+            "safeScreenHit": [
+              577,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191604711485000,
+        "actualReceiptNs": 191604794060500,
+        "actualObservationReadyNs": 191604912463100,
+        "actualCaptureMs": 82.576
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Clean Batch",
+        "targetLabel": "QA Review"
+      },
+      "guardReadyNs": 191604944450500,
+      "actualSourceAnchorGreenPixels": 213,
+      "actualFirstInputNs": 191605339842700,
+      "actualConnectionSourcePoint": [
+        820,
+        394.5
+      ],
+      "actualTargetConnectionBluePixels": 1501,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "0987149120ccf3e25eb1ea449bc715cf1a576d0326de03a24a1280927c1cb55e",
+        "actualObservationMs": 64.2117,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review",
+            "box": [
+              823,
+              391,
+              844,
+              399
+            ],
+            "safeScreenHit": [
+              834,
+              395
+            ],
+            "nearEndpointInk": [
+              13,
+              44
+            ],
+            "inkPixels": 49,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine",
+            "box": [
+              574,
+              425,
+              582,
+              532
+            ],
+            "safeScreenHit": [
+              577,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191606129583400,
+        "actualReceiptNs": 191606203152000,
+        "actualObservationReadyNs": 191606286365300,
+        "actualCaptureMs": 73.569
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191606306851300,
+      "actualElapsedMs": 1595.4
+    },
+    {
+      "seq": 6,
+      "version": 1,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "QA Review",
+        "sourcePoint": [
+          917,
+          394.5
+        ],
+        "targetLabel": "Publish Batch",
+        "targetPoint": [
+          1087,
+          394.5
+        ]
+      },
+      "actualStartedNs": 191606306866000,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "639c956e683505507c6ff609dc4b21ea6d917cc89bc40cfa99035021f94a08dd",
+        "actualObservationMs": 68.9747,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review",
+            "box": [
+              823,
+              391,
+              844,
+              399
+            ],
+            "safeScreenHit": [
+              834,
+              395
+            ],
+            "nearEndpointInk": [
+              13,
+              44
+            ],
+            "inkPixels": 49,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine",
+            "box": [
+              574,
+              425,
+              582,
+              532
+            ],
+            "safeScreenHit": [
+              577,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191606306887700,
+        "actualReceiptNs": 191606369567000,
+        "actualObservationReadyNs": 191606460055900,
+        "actualCaptureMs": 62.679
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "QA Review",
+        "targetLabel": "Publish Batch"
+      },
+      "guardReadyNs": 191606483597800,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualFirstInputNs": 191606882579500,
+      "actualConnectionSourcePoint": [
+        990,
+        395.0
+      ],
+      "actualTargetConnectionBluePixels": 1734,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "73ab921ef85afc43a32b4fe1e22e32672a6506338ab2463f5a79eca926bb6ae1",
+        "actualObservationMs": 73.7718,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review",
+            "box": [
+              823,
+              391,
+              844,
+              399
+            ],
+            "safeScreenHit": [
+              834,
+              395
+            ],
+            "nearEndpointInk": [
+              13,
+              44
+            ],
+            "inkPixels": 49,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "QA Review",
+            "targetLabel": "Publish Batch",
+            "box": [
+              993,
+              392,
+              1014,
+              400
+            ],
+            "safeScreenHit": [
+              1004,
+              395
+            ],
+            "nearEndpointInk": [
+              52,
+              26
+            ],
+            "inkPixels": 62,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine",
+            "box": [
+              574,
+              425,
+              582,
+              532
+            ],
+            "safeScreenHit": [
+              577,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191607666207700,
+        "actualReceiptNs": 191607734215600,
+        "actualObservationReadyNs": 191607831148000,
+        "actualCaptureMs": 68.008
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191607860035800,
+      "actualElapsedMs": 1553.171
+    },
+    {
+      "seq": 7,
+      "version": 1,
+      "command": {
+        "op": "fill",
+        "sourceLabel": "Quarantine",
+        "sourcePoint": [
+          577,
+          559.5
+        ],
+        "color": "#F8CECC"
+      },
+      "actualStartedNs": 191607860095900,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 249
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "73ab921ef85afc43a32b4fe1e22e32672a6506338ab2463f5a79eca926bb6ae1",
+        "actualObservationMs": 73.6369,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review",
+            "box": [
+              823,
+              391,
+              844,
+              399
+            ],
+            "safeScreenHit": [
+              834,
+              395
+            ],
+            "nearEndpointInk": [
+              13,
+              44
+            ],
+            "inkPixels": 49,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "QA Review",
+            "targetLabel": "Publish Batch",
+            "box": [
+              993,
+              392,
+              1014,
+              400
+            ],
+            "safeScreenHit": [
+              1004,
+              395
+            ],
+            "nearEndpointInk": [
+              52,
+              26
+            ],
+            "inkPixels": 62,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine",
+            "box": [
+              574,
+              425,
+              582,
+              532
+            ],
+            "safeScreenHit": [
+              577,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191607860122300,
+        "actualReceiptNs": 191607926855100,
+        "actualObservationReadyNs": 191608023570700,
+        "actualCaptureMs": 66.733
+      },
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Quarantine",
+        "color": "#F8CECC"
+      },
+      "guardReadyNs": 191608047305300,
+      "actualFirstInputNs": 191608654714300,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Raw Import",
+            "confidence": 0.99962,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              335,
+              368,
+              479,
+              421
+            ],
+            "screenCenter": [
+              407.0,
+              394.5
+            ],
+            "documentCenter": [
+              92.897,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 247
+          },
+          {
+            "label": "Schema Audit",
+            "confidence": 0.99985,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              505,
+              368,
+              649,
+              421
+            ],
+            "screenCenter": [
+              577.0,
+              394.5
+            ],
+            "documentCenter": [
+              262.708,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 343
+          },
+          {
+            "label": "Clean Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              368,
+              819,
+              421
+            ],
+            "screenCenter": [
+              747.0,
+              394.5
+            ],
+            "documentCenter": [
+              432.519,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 307
+          },
+          {
+            "label": "Publish Batch",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1015,
+              368,
+              1159,
+              421
+            ],
+            "screenCenter": [
+              1087.0,
+              394.5
+            ],
+            "documentCenter": [
+              772.142,
+              292.437
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 356
+          },
+          {
+            "label": "QA Review",
+            "confidence": 0.99724,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              845,
+              369,
+              989,
+              421
+            ],
+            "screenCenter": [
+              917.0,
+              395.0
+            ],
+            "documentCenter": [
+              602.331,
+              292.935
+            ],
+            "documentSize": [
+              143.84,
+              51.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Quarantine",
+            "confidence": 0.99992,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              505,
+              533,
+              649,
+              586
+            ],
+            "screenCenter": [
+              577.0,
+              559.5
+            ],
+            "documentCenter": [
+              262.708,
+              456.839
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 303
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "fcc4033007441b6bb7aeade7e5ab612d86e55a4c029a2b7eac533ff27e9dbbd8",
+        "actualObservationMs": 90.8108,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review",
+            "box": [
+              823,
+              391,
+              844,
+              399
+            ],
+            "safeScreenHit": [
+              834,
+              395
+            ],
+            "nearEndpointInk": [
+              13,
+              44
+            ],
+            "inkPixels": 49,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "QA Review",
+            "targetLabel": "Publish Batch",
+            "box": [
+              993,
+              392,
+              1014,
+              400
+            ],
+            "safeScreenHit": [
+              1004,
+              395
+            ],
+            "nearEndpointInk": [
+              52,
+              26
+            ],
+            "inkPixels": 62,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit",
+            "box": [
+              483,
+              390,
+              504,
+              400
+            ],
+            "safeScreenHit": [
+              494,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch",
+            "box": [
+              653,
+              390,
+              674,
+              400
+            ],
+            "safeScreenHit": [
+              664,
+              394
+            ],
+            "nearEndpointInk": [
+              42,
+              72
+            ],
+            "inkPixels": 82,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine",
+            "box": [
+              574,
+              425,
+              582,
+              532
+            ],
+            "safeScreenHit": [
+              577,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191608965692700,
+        "actualReceiptNs": 191609050342300,
+        "actualObservationReadyNs": 191609164799100,
+        "actualCaptureMs": 84.65
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191609188575300,
+      "actualElapsedMs": 1328.48
+    }
+  ],
+  "status": "completed_trial",
+  "actualNativeSharedDesktopInput": 0,
+  "rubricOpened": false,
+  "modelInputOnlyCurrentVisiblePixelsSummary": true,
+  "initialApiCount": 8,
+  "initial": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "QA Review",
+        "confidence": 0.99724,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          845,
+          193,
+          989,
+          246
+        ],
+        "screenCenter": [
+          917.0,
+          219.5
+        ],
+        "documentCenter": [
+          602.331,
+          118.071
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          225,
+          213,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 317
+      },
+      {
+        "label": "Raw Import",
+        "confidence": 0.99962,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          335,
+          368,
+          479,
+          421
+        ],
+        "screenCenter": [
+          407.0,
+          394.5
+        ],
+        "documentCenter": [
+          92.897,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 247
+      },
+      {
+        "label": "Schema Audit",
+        "confidence": 0.99985,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          505,
+          368,
+          649,
+          421
+        ],
+        "screenCenter": [
+          577.0,
+          394.5
+        ],
+        "documentCenter": [
+          262.708,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 343
+      },
+      {
+        "label": "Clean Batch",
+        "confidence": 0.99993,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          675,
+          368,
+          819,
+          421
+        ],
+        "screenCenter": [
+          747.0,
+          394.5
+        ],
+        "documentCenter": [
+          432.519,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          213,
+          232,
+          212
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 307
+      },
+      {
+        "label": "Publish Batch",
+        "confidence": 0.99993,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          1015,
+          368,
+          1159,
+          421
+        ],
+        "screenCenter": [
+          1087.0,
+          394.5
+        ],
+        "documentCenter": [
+          772.142,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 356
+      },
+      {
+        "label": "Quarantine",
+        "confidence": 0.99995,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          505,
+          533,
+          649,
+          586
+        ],
+        "screenCenter": [
+          577.0,
+          559.5
+        ],
+        "documentCenter": [
+          262.708,
+          456.839
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 249
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "c29d1b407b42871aee640162f5bd877cc4526d0201549b7ed115b27aac60485b",
+    "actualObservationMs": 142.8068,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Clean Batch",
+        "targetLabel": "Publish Batch",
+        "box": [
+          823,
+          390,
+          1014,
+          400
+        ],
+        "safeScreenHit": [
+          919,
+          394
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 422,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Quarantine",
+        "targetLabel": "Publish Batch",
+        "box": [
+          653,
+          417,
+          1014,
+          536
+        ],
+        "safeScreenHit": [
+          914,
+          451
+        ],
+        "nearEndpointInk": [
+          75,
+          28
+        ],
+        "inkPixels": 784,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Raw Import",
+        "targetLabel": "Schema Audit",
+        "box": [
+          483,
+          390,
+          504,
+          400
+        ],
+        "safeScreenHit": [
+          494,
+          394
+        ],
+        "nearEndpointInk": [
+          42,
+          72
+        ],
+        "inkPixels": 82,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Schema Audit",
+        "targetLabel": "Clean Batch",
+        "box": [
+          653,
+          390,
+          674,
+          400
+        ],
+        "safeScreenHit": [
+          664,
+          394
+        ],
+        "nearEndpointInk": [
+          42,
+          72
+        ],
+        "inkPixels": 82,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureStartedNs": 191575348190200,
+    "actualReceiptNs": 191575417173300,
+    "actualObservationReadyNs": 191575581656300,
+    "actualCaptureMs": 68.983
+  },
+  "setupWallMs": 1713.13,
+  "reason": "actual_model_block_completed",
+  "revokedAtFinish": false,
+  "actualPhysicalOperationsStarted": 7,
+  "actualUndoKeys": 0,
+  "verifiedEdits": 7,
+  "final": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Raw Import",
+        "confidence": 0.99962,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          335,
+          368,
+          479,
+          421
+        ],
+        "screenCenter": [
+          407.0,
+          394.5
+        ],
+        "documentCenter": [
+          92.897,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 247
+      },
+      {
+        "label": "Schema Audit",
+        "confidence": 0.99985,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          505,
+          368,
+          649,
+          421
+        ],
+        "screenCenter": [
+          577.0,
+          394.5
+        ],
+        "documentCenter": [
+          262.708,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 343
+      },
+      {
+        "label": "Clean Batch",
+        "confidence": 0.99993,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          675,
+          368,
+          819,
+          421
+        ],
+        "screenCenter": [
+          747.0,
+          394.5
+        ],
+        "documentCenter": [
+          432.519,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          213,
+          232,
+          212
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 307
+      },
+      {
+        "label": "Publish Batch",
+        "confidence": 0.99993,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          1015,
+          368,
+          1159,
+          421
+        ],
+        "screenCenter": [
+          1087.0,
+          394.5
+        ],
+        "documentCenter": [
+          772.142,
+          292.437
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 356
+      },
+      {
+        "label": "QA Review",
+        "confidence": 0.99724,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          845,
+          369,
+          989,
+          421
+        ],
+        "screenCenter": [
+          917.0,
+          395.0
+        ],
+        "documentCenter": [
+          602.331,
+          292.935
+        ],
+        "documentSize": [
+          143.84,
+          51.81
+        ],
+        "visibleFillMedian": [
+          225,
+          213,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 317
+      },
+      {
+        "label": "Quarantine",
+        "confidence": 0.99992,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          505,
+          533,
+          649,
+          586
+        ],
+        "screenCenter": [
+          577.0,
+          559.5
+        ],
+        "documentCenter": [
+          262.708,
+          456.839
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          248,
+          206,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 303
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "a2a4f953514eaabf5209a8e3a4bd6090bf09a2a41f0ee84a850a0aedd740ff50",
+    "actualObservationMs": 72.4327,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Clean Batch",
+        "targetLabel": "QA Review",
+        "box": [
+          823,
+          391,
+          844,
+          399
+        ],
+        "safeScreenHit": [
+          834,
+          395
+        ],
+        "nearEndpointInk": [
+          13,
+          44
+        ],
+        "inkPixels": 49,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "QA Review",
+        "targetLabel": "Publish Batch",
+        "box": [
+          993,
+          392,
+          1014,
+          400
+        ],
+        "safeScreenHit": [
+          1004,
+          395
+        ],
+        "nearEndpointInk": [
+          52,
+          26
+        ],
+        "inkPixels": 62,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Raw Import",
+        "targetLabel": "Schema Audit",
+        "box": [
+          483,
+          390,
+          504,
+          400
+        ],
+        "safeScreenHit": [
+          494,
+          394
+        ],
+        "nearEndpointInk": [
+          42,
+          72
+        ],
+        "inkPixels": 82,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Schema Audit",
+        "targetLabel": "Clean Batch",
+        "box": [
+          653,
+          390,
+          674,
+          400
+        ],
+        "safeScreenHit": [
+          664,
+          394
+        ],
+        "nearEndpointInk": [
+          42,
+          72
+        ],
+        "inkPixels": 82,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Schema Audit",
+        "targetLabel": "Quarantine",
+        "box": [
+          574,
+          425,
+          582,
+          532
+        ],
+        "safeScreenHit": [
+          577,
+          479
+        ],
+        "nearEndpointInk": [
+          26,
+          56
+        ],
+        "inkPixels": 238,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureStartedNs": 191609188606300,
+    "actualReceiptNs": 191609262190100,
+    "actualObservationReadyNs": 191609356695700,
+    "actualCaptureMs": 73.584
+  },
+  "actualWorkWallMs": 35488.754,
+  "actualFirstInputFromTrialMs": 26105.432,
+  "actualNativeArtifact": {
+    "saved": true,
+    "bytes": 3790,
+    "sha256": "a19e4d5470f327f38e1055302adf70720c29ae000a038ac34f009beb3cccc8ff",
+    "ordinaryUiSave": true
+  },
+  "artifactSaveMs": 749.692,
+  "externalPageNetworkBlockedRequests": 0,
+  "actualTotalWallMs": 36238.51,
+  "actualApiCalls": 1,
+  "actualUncutVideo": {
+    "file": "actual-browser.webm",
+    "bytes": 1483686,
+    "sha256": "b8c94ec9c703367dde659404ded128faa5d652790af01f2b6574222929cc60d1",
+    "actualUncutBrowserRecording": true,
+    "recordedViewport": [
+      1152,
+      750
+    ],
+    "browserPageLoadStartNs": 191574006185000,
+    "contextClosedNs": 191610295609200,
+    "actualContextWallMs": 36289.424
+  }
+}

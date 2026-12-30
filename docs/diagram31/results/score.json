@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "lockSha256": "961590d6fe83a9f21c8739863fedb799399256d82aa9fd09a66193f9d335144e",
+  "registrationSha256": "43da7e155b682cac733845e810cf2cb069b0a0a513d3611a8020d86df11a74f8",
+  "authorFreezeManifestSha256": "62ea5bc6e3471a79968d64728de203fd9e10a14241dff8520055b4cccdca744f",
+  "plannedTrials": 8,
+  "completedTrials": 7,
+  "nativeArtifacts": 7,
+  "strictPassCount": 5,
+  "trials": [
+    {
+      "taskId": "31-support-routing",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "pass": false,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 2,
+      "native": {
+        "pass": false,
+        "failureReasons": [
+          "Native edge count 3, expected 5",
+          "Missing expected labels: ['Refund Desk']",
+          "Unexpected labels: ['Billing Desk']",
+          "Missing attached directional edge Identity Check -> Account Desk x1",
+          "Missing attached directional edge Identity Check -> Refund Desk x1",
+          "Missing attached directional edge Refund Desk -> Case Closed x1",
+          "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1"
+        ],
+        "matchedSubset": {
+          "labels": {
+            "matched": 4,
+            "expected": 5
+          },
+          "geometry": {
+            "matched": 4,
+            "expected": 5
+          },
+          "fill": {
+            "matched": 4,
+            "expected": 5
+          },
+          "bold": {
+            "matched": 4,
+            "expected": 5
+          },
+          "otherStyle": {
+            "matched": 4,
+            "expected": 5
+          },
+          "directedAttachedEdges": {
+            "matched": 2,
+            "expected": 5
+          }
+        },
+        "actualVertexCount": 5,
+        "actualEdgeCount": 3,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk"
+          },
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Refund Desk"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Account Desk"
+          },
+          {
+            "sourceLabel": "Refund Desk",
+            "targetLabel": "Case Closed"
+          },
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": false,
+        "failureReasons": [
+          "Verified successful mutation count 2, expected 5",
+          "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+          "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+          "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+        ],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 2,
+            "expected": 5
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "removeEdge",
+            "Billing Desk",
+            "Account Desk"
+          ],
+          [
+            "removeEdge",
+            "Identity Check",
+            "Case Closed"
+          ]
+        ],
+        "verifiedMutationCount": 2,
+        "expectedMutationCount": 5
+      },
+      "failureReasons": [
+        "Native edge count 3, expected 5",
+        "Missing expected labels: ['Refund Desk']",
+        "Unexpected labels: ['Billing Desk']",
+        "Missing attached directional edge Identity Check -> Account Desk x1",
+        "Missing attached directional edge Identity Check -> Refund Desk x1",
+        "Missing attached directional edge Refund Desk -> Case Closed x1",
+        "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1",
+        "Verified successful mutation count 2, expected 5",
+        "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+        "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+        "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+      ]
+    },
+    {
+      "taskId": "31-support-routing",
+      "mode": "layered_contract",
+      "status": "completed_trial",
+      "pass": false,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 2,
+      "native": {
+        "pass": false,
+        "failureReasons": [
+          "Native edge count 3, expected 5",
+          "Missing expected labels: ['Refund Desk']",
+          "Unexpected labels: ['Billing Desk']",
+          "Missing attached directional edge Identity Check -> Account Desk x1",
+          "Missing attached directional edge Identity Check -> Refund Desk x1",
+          "Missing attached directional edge Refund Desk -> Case Closed x1",
+          "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1"
+        ],
+        "matchedSubset": {
+          "labels": {
+            "matched": 4,
+            "expected": 5
+          },
+          "geometry": {
+            "matched": 4,
+            "expected": 5
+          },
+          "fill": {
+            "matched": 4,
+            "expected": 5
+          },
+          "bold": {
+            "matched": 4,
+            "expected": 5
+          },
+          "otherStyle": {
+            "matched": 4,
+            "expected": 5
+          },
+          "directedAttachedEdges": {
+            "matched": 2,
+            "expected": 5
+          }
+        },
+        "actualVertexCount": 5,
+        "actualEdgeCount": 3,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk"
+          },
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Refund Desk"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Account Desk"
+          },
+          {
+            "sourceLabel": "Refund Desk",
+            "targetLabel": "Case Closed"
+          },
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": false,
+        "failureReasons": [
+          "Verified successful mutation count 2, expected 5",
+          "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+          "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+          "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+        ],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 2,
+            "expected": 5
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "removeEdge",
+            "Identity Check",
+            "Case Closed"
+          ],
+          [
+            "removeEdge",
+            "Billing Desk",
+            "Account Desk"
+          ]
+        ],
+        "verifiedMutationCount": 2,
+        "expectedMutationCount": 5
+      },
+      "failureReasons": [
+        "Native edge count 3, expected 5",
+        "Missing expected labels: ['Refund Desk']",
+        "Unexpected labels: ['Billing Desk']",
+        "Missing attached directional edge Identity Check -> Account Desk x1",
+        "Missing attached directional edge Identity Check -> Refund Desk x1",
+        "Missing attached directional edge Refund Desk -> Case Closed x1",
+        "Unexpected/duplicate attached directional edge Identity Check -> Billing Desk x1",
+        "Verified successful mutation count 2, expected 5",
+        "Missing required verified mutation ('addEdge', 'Identity Check', 'Account Desk') x1",
+        "Missing required verified mutation ('addEdge', 'Billing Desk', 'Case Closed') x1",
+        "Missing required verified mutation ('rename', 'Billing Desk', 'Refund Desk') x1"
+      ]
+    },
+    {
+      "taskId": "31-import-qa",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "pass": true,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 1,
+      "native": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "labels": {
+            "matched": 6,
+            "expected": 6
+          },
+          "geometry": {
+            "matched": 6,
+            "expected": 6
+          },
+          "fill": {
+            "matched": 6,
+            "expected": 6
+          },
+          "bold": {
+            "matched": 6,
+            "expected": 6
+          },
+          "otherStyle": {
+            "matched": 6,
+            "expected": 6
+          },
+          "directedAttachedEdges": {
+            "matched": 5,
+            "expected": 5
+          }
+        },
+        "actualVertexCount": 6,
+        "actualEdgeCount": 5,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine"
+          },
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review"
+          },
+          {
+            "sourceLabel": "QA Review",
+            "targetLabel": "Publish Batch"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine"
+          },
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review"
+          },
+          {
+            "sourceLabel": "QA Review",
+            "targetLabel": "Publish Batch"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 7,
+            "expected": 7
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "removeEdge",
+            "Clean Batch",
+            "Publish Batch"
+          ],
+          [
+            "removeEdge",
+            "Quarantine",
+            "Publish Batch"
+          ],
+          [
+            "move",
+            "QA Review"
+          ],
+          [
+            "addEdge",
+            "Schema Audit",
+            "Quarantine"
+          ],
+          [
+            "addEdge",
+            "Clean Batch",
+            "QA Review"
+          ],
+          [
+            "addEdge",
+            "QA Review",
+            "Publish Batch"
+          ],
+          [
+            "fill",
+            "Quarantine",
+            "#F8CECC"
+          ]
+        ],
+        "verifiedMutationCount": 7,
+        "expectedMutationCount": 7
+      },
+      "failureReasons": []
+    },
+    {
+      "taskId": "31-import-qa",
+      "mode": "layered_contract",
+      "status": "completed_trial",
+      "pass": true,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 2,
+      "native": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "labels": {
+            "matched": 6,
+            "expected": 6
+          },
+          "geometry": {
+            "matched": 6,
+            "expected": 6
+          },
+          "fill": {
+            "matched": 6,
+            "expected": 6
+          },
+          "bold": {
+            "matched": 6,
+            "expected": 6
+          },
+          "otherStyle": {
+            "matched": 6,
+            "expected": 6
+          },
+          "directedAttachedEdges": {
+            "matched": 5,
+            "expected": 5
+          }
+        },
+        "actualVertexCount": 6,
+        "actualEdgeCount": 5,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine"
+          },
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review"
+          },
+          {
+            "sourceLabel": "QA Review",
+            "targetLabel": "Publish Batch"
+          },
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "Raw Import",
+            "targetLabel": "Schema Audit"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Clean Batch"
+          },
+          {
+            "sourceLabel": "Schema Audit",
+            "targetLabel": "Quarantine"
+          },
+          {
+            "sourceLabel": "Clean Batch",
+            "targetLabel": "QA Review"
+          },
+          {
+            "sourceLabel": "QA Review",
+            "targetLabel": "Publish Batch"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 7,
+            "expected": 7
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "removeEdge",
+            "Clean Batch",
+            "Publish Batch"
+          ],
+          [
+            "removeEdge",
+            "Quarantine",
+            "Publish Batch"
+          ],
+          [
+            "addEdge",
+            "Schema Audit",
+            "Quarantine"
+          ],
+          [
+            "addEdge",
+            "Clean Batch",
+            "QA Review"
+          ],
+          [
+            "move",
+            "QA Review"
+          ],
+          [
+            "addEdge",
+            "QA Review",
+            "Publish Batch"
+          ],
+          [
+            "fill",
+            "Quarantine",
+            "#F8CECC"
+          ]
+        ],
+        "verifiedMutationCount": 7,
+        "expectedMutationCount": 7
+      },
+      "failureReasons": []
+    },
+    {
+      "taskId": "31-access-replan",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "pass": true,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 2,
+      "native": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "labels": {
+            "matched": 7,
+            "expected": 7
+          },
+          "geometry": {
+            "matched": 7,
+            "expected": 7
+          },
+          "fill": {
+            "matched": 7,
+            "expected": 7
+          },
+          "bold": {
+            "matched": 7,
+            "expected": 7
+          },
+          "otherStyle": {
+            "matched": 7,
+            "expected": 7
+          },
+          "directedAttachedEdges": {
+            "matched": 6,
+            "expected": 6
+          }
+        },
+        "actualVertexCount": 7,
+        "actualEdgeCount": 6,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Trial Group"
+          },
+          {
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Trial Group"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log"
+          },
+          {
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 5,
+            "expected": 5
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "rename",
+            "ID Verified",
+            "Identity Check"
+          ],
+          [
+            "removeEdge",
+            "New Staff",
+            "Trial Group"
+          ],
+          [
+            "addEdge",
+            "New Staff",
+            "ID Verified"
+          ],
+          [
+            "addEdge",
+            "Welcome Mail",
+            "Audit Log"
+          ],
+          [
+            "addEdge",
+            "ID Verified",
+            "Trial Group"
+          ]
+        ],
+        "verifiedMutationCount": 5,
+        "expectedMutationCount": 5
+      },
+      "failureReasons": []
+    },
+    {
+      "taskId": "31-access-replan",
+      "mode": "layered_contract",
+      "status": "incomplete_trial",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=incomplete_trial)"
+      ]
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "mode": "direct_coordinates",
+      "status": "completed_trial",
+      "pass": true,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 1,
+      "native": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "labels": {
+            "matched": 6,
+            "expected": 6
+          },
+          "geometry": {
+            "matched": 6,
+            "expected": 6
+          },
+          "fill": {
+            "matched": 6,
+            "expected": 6
+          },
+          "bold": {
+            "matched": 6,
+            "expected": 6
+          },
+          "otherStyle": {
+            "matched": 6,
+            "expected": 6
+          },
+          "directedAttachedEdges": {
+            "matched": 3,
+            "expected": 3
+          }
+        },
+        "actualVertexCount": 6,
+        "actualEdgeCount": 3,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "Request",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Approved",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Declined",
+            "targetLabel": "Archive"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "Request",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Approved",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Declined",
+            "targetLabel": "Archive"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 1,
+            "expected": 1
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "rename",
+            "Review",
+            "Refund Review"
+          ]
+        ],
+        "verifiedMutationCount": 1,
+        "expectedMutationCount": 1
+      },
+      "failureReasons": []
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "mode": "layered_contract",
+      "status": "completed_trial",
+      "pass": true,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 1,
+      "native": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "labels": {
+            "matched": 6,
+            "expected": 6
+          },
+          "geometry": {
+            "matched": 6,
+            "expected": 6
+          },
+          "fill": {
+            "matched": 6,
+            "expected": 6
+          },
+          "bold": {
+            "matched": 6,
+            "expected": 6
+          },
+          "otherStyle": {
+            "matched": 6,
+            "expected": 6
+          },
+          "directedAttachedEdges": {
+            "matched": 3,
+            "expected": 3
+          }
+        },
+        "actualVertexCount": 6,
+        "actualEdgeCount": 3,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "Request",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Approved",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Declined",
+            "targetLabel": "Archive"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "Request",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Approved",
+            "targetLabel": "Paid"
+          },
+          {
+            "sourceLabel": "Declined",
+            "targetLabel": "Archive"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 1,
+            "expected": 1
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "rename",
+            "Review",
+            "Refund Review"
+          ]
+        ],
+        "verifiedMutationCount": 1,
+        "expectedMutationCount": 1
+      },
+      "failureReasons": []
+    }
+  ],
+  "matchedSubsetInterpretation": "Counts of correct expected components/mutations are descriptive only; strict pass requires exact native graph and chronological compliance. Not-run rows are retained in planned denominator and are not actual observed outcomes."
+}

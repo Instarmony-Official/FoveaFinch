@@ -1,0 +1,49 @@
+<mxfile host="127.0.0.1" agent="draw.io">
+  <diagram id="31-access-replan" name="Page-1">
+    <mxGraphModel dx="1030" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_YHUevUHZKq0DatZ5E5U-1" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="identity">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#64748B;fontColor=#192536;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=2;" value="New Staff" vertex="1">
+          <mxGeometry height="54" width="145" x="35" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_YHUevUHZKq0DatZ5E5U-3" edge="1" parent="1" source="identity" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="trial">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="identity" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#64748B;fontColor=#192536;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=2;" value="Identity Check" vertex="1">
+          <mxGeometry height="54" width="145" x="225" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="trial" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#64748B;fontColor=#192536;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=2;" value="Trial Group" vertex="1">
+          <mxGeometry height="54" width="145" x="445" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="secure" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#64748B;fontColor=#192536;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=2;" value="Secure Group" vertex="1">
+          <mxGeometry height="54" width="145" x="445" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="guest" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#64748B;fontColor=#192536;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=2;" value="Guest Group" vertex="1">
+          <mxGeometry height="54" width="145" x="445" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="_YHUevUHZKq0DatZ5E5U-2" edge="1" parent="1" source="welcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="welcome" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#64748B;fontColor=#192536;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=2;" value="Welcome Mail" vertex="1">
+          <mxGeometry height="54" width="145" x="685" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#64748B;fontColor=#192536;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=2;" value="Audit Log" vertex="1">
+          <mxGeometry height="54" width="145" x="685" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="trial" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#475569;strokeWidth=2;" target="welcome" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="secure" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#475569;strokeWidth=2;" target="welcome" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="guest" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#475569;strokeWidth=2;" target="audit" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

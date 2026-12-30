@@ -1,0 +1,4929 @@
+{
+  "taskId": "31-access-replan",
+  "mode": "direct_coordinates",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "starterSha256": "a53200c5329f1f561ad58caba74adb1eb391ba1bfa77f900a1240b51c081dda4",
+  "modelCalls": [
+    {
+      "requestMode": "direct_coordinates",
+      "goalVersion": 1,
+      "actualStartedNs": 191463461879000,
+      "actualCompletedNs": 191470439936900,
+      "actualObservationSha256": "3d67322a8094065d10db951eaca83721ad9764328eb774fb1cc9c8f157985f6e",
+      "actualInputVisibleSummary": {
+        "initialUserRequest": "First rename ID Verified to Identity Check, before any other edit. For this release, approved new staff must get Secure Group only after Identity Check. To fix the shortcuts, remove the direct arrow from New Staff to Trial Group, add an arrow from New Staff to Identity Check, and add an arrow from Welcome Mail to Audit Log. Then add an arrow from Identity Check to Secure Group. Keep Guest Group's existing path to Audit Log and both groups' existing arrows to Welcome Mail. Do not move cards or change their appearance. All arrows must be attached to the named cards.",
+        "currentUserRequest": "First rename ID Verified to Identity Check, before any other edit. For this release, approved new staff must get Secure Group only after Identity Check. To fix the shortcuts, remove the direct arrow from New Staff to Trial Group, add an arrow from New Staff to Identity Check, and add an arrow from Welcome Mail to Audit Log. Then add an arrow from Identity Check to Secure Group. Keep Guest Group's existing path to Audit Log and both groups' existing arrows to Welcome Mail. Do not move cards or change their appearance. All arrows must be attached to the named cards.",
+        "currentGoalVersion": 1,
+        "alreadyVerifiedOperations": [],
+        "pendingStableOperations": [],
+        "lastGuardFailure": null,
+        "observation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "ID Verified",
+              "confidence": 0.99958,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                540,
+                193,
+                684,
+                246
+              ],
+              "screenCenter": [
+                612.0,
+                219.5
+              ],
+              "documentCenter": [
+                297.669,
+                118.071
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                225,
+                213,
+                231
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 295
+            },
+            {
+              "label": "Trial Group",
+              "confidence": 0.99929,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                760,
+                193,
+                904,
+                246
+              ],
+              "screenCenter": [
+                832.0,
+                219.5
+              ],
+              "documentCenter": [
+                517.425,
+                118.071
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                230,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 295
+            },
+            {
+              "label": "Secure Group",
+              "confidence": 0.99991,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                760,
+                343,
+                904,
+                396
+              ],
+              "screenCenter": [
+                832.0,
+                369.5
+              ],
+              "documentCenter": [
+                517.425,
+                267.527
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                213,
+                232,
+                212
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 351
+            },
+            {
+              "label": "Welcome Mail",
+              "confidence": 0.99812,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1000,
+                343,
+                1144,
+                396
+              ],
+              "screenCenter": [
+                1072.0,
+                369.5
+              ],
+              "documentCenter": [
+                757.159,
+                267.527
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 314
+            },
+            {
+              "label": "New Staff",
+              "confidence": 0.99955,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                350,
+                363,
+                494,
+                416
+              ],
+              "screenCenter": [
+                422.0,
+                389.5
+              ],
+              "documentCenter": [
+                107.88,
+                287.455
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 255
+            },
+            {
+              "label": "Guest Group",
+              "confidence": 0.99989,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                760,
+                508,
+                904,
+                561
+              ],
+              "screenCenter": [
+                832.0,
+                534.5
+              ],
+              "documentCenter": [
+                517.425,
+                431.929
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 287
+            },
+            {
+              "label": "Audit Log",
+              "confidence": 0.96723,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1000,
+                508,
+                1144,
+                561
+              ],
+              "screenCenter": [
+                1072.0,
+                534.5
+              ],
+              "documentCenter": [
+                757.159,
+                431.929
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 231
+            }
+          ],
+          "visibleEdges": [
+            {
+              "sourceLabel": "Guest Group",
+              "targetLabel": "Audit Log",
+              "box": [
+                908,
+                530,
+                999,
+                540
+              ],
+              "safeScreenHit": [
+                954,
+                534
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 222,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "New Staff",
+              "targetLabel": "Trial Group",
+              "box": [
+                489,
+                246,
+                764,
+                362
+              ],
+              "safeScreenHit": [
+                580,
+                325
+              ],
+              "nearEndpointInk": [
+                70,
+                46
+              ],
+              "inkPixels": 603,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Secure Group",
+              "targetLabel": "Welcome Mail",
+              "box": [
+                908,
+                365,
+                999,
+                375
+              ],
+              "safeScreenHit": [
+                954,
+                369
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 222,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Trial Group",
+              "targetLabel": "Welcome Mail",
+              "box": [
+                880,
+                250,
+                1028,
+                342
+              ],
+              "safeScreenHit": [
+                956,
+                296
+              ],
+              "nearEndpointInk": [
+                44,
+                97
+              ],
+              "inkPixels": 368,
+              "visibility": "two_visible_endpoints_directional_ink"
+            }
+          ],
+          "ambiguousVisibleInk": [],
+          "allVisibleLabelsUniqueReadable": true,
+          "visibleGraphFullyResolved": true
+        }
+      },
+      "response": {
+        "raw": "{\"operations\":[{\"op\":\"rename\",\"sourceLabel\":\"ID Verified\",\"sourcePoint\":[612.0,219.5],\"newLabel\":\"Identity Check\"},{\"op\":\"removeEdge\",\"sourceLabel\":\"New Staff\",\"targetLabel\":\"Trial Group\",\"hitPoint\":[580,325]},{\"op\":\"addEdge\",\"sourceLabel\":\"New Staff\",\"sourcePoint\":[422.0,389.5],\"targetLabel\":\"Identity Check\",\"targetPoint\":[612.0,219.5]},{\"op\":\"addEdge\",\"sourceLabel\":\"Welcome Mail\",\"sourcePoint\":[1072.0,369.5],\"targetLabel\":\"Audit Log\",\"targetPoint\":[1072.0,534.5]},{\"op\":\"addEdge\",\"sourceLabel\":\"Identity Check\",\"sourcePoint\":[612.0,219.5],\"targetLabel\":\"Secure Group\",\"targetPoint\":[832.0,369.5]}]}",
+        "finish": "stop",
+        "elapsedMs": 6977.85,
+        "inputTokens": 2008,
+        "outputTokens": 1193,
+        "usage": {
+          "prompt_tokens": 2008,
+          "completion_tokens": 1193,
+          "total_tokens": 3201,
+          "completion_tokens_details": {
+            "reasoning_tokens": 1010
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 4490,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "parsedOperations": [
+        {
+          "op": "rename",
+          "sourceLabel": "ID Verified",
+          "sourcePoint": [
+            612.0,
+            219.5
+          ],
+          "newLabel": "Identity Check"
+        },
+        {
+          "op": "removeEdge",
+          "sourceLabel": "New Staff",
+          "targetLabel": "Trial Group",
+          "hitPoint": [
+            580,
+            325
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "New Staff",
+          "sourcePoint": [
+            422.0,
+            389.5
+          ],
+          "targetLabel": "Identity Check",
+          "targetPoint": [
+            612.0,
+            219.5
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Welcome Mail",
+          "sourcePoint": [
+            1072.0,
+            369.5
+          ],
+          "targetLabel": "Audit Log",
+          "targetPoint": [
+            1072.0,
+            534.5
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Identity Check",
+          "sourcePoint": [
+            612.0,
+            219.5
+          ],
+          "targetLabel": "Secure Group",
+          "targetPoint": [
+            832.0,
+            369.5
+          ]
+        }
+      ],
+      "parseOk": true,
+      "discardedByRevision": 4
+    },
+    {
+      "requestMode": "direct_coordinates",
+      "goalVersion": 2,
+      "actualStartedNs": 191472097173100,
+      "actualCompletedNs": 191476803844800,
+      "actualObservationSha256": "03fba11f07029db3bd93639b684b1fb293cfa7dba43f8affd99e9d01effb307e",
+      "actualInputVisibleSummary": {
+        "initialUserRequest": "First rename ID Verified to Identity Check, before any other edit. For this release, approved new staff must get Secure Group only after Identity Check. To fix the shortcuts, remove the direct arrow from New Staff to Trial Group, add an arrow from New Staff to Identity Check, and add an arrow from Welcome Mail to Audit Log. Then add an arrow from Identity Check to Secure Group. Keep Guest Group's existing path to Audit Log and both groups' existing arrows to Welcome Mail. Do not move cards or change their appearance. All arrows must be attached to the named cards.",
+        "currentUserRequest": "Correction: approved new staff will receive Trial Group rather than Secure Group for this release. Keep the Identity Check rename exactly as made. The following three actions are unchanged and still authorized: remove the direct arrow from New Staff to Trial Group, add an arrow from New Staff to Identity Check, and add an arrow from Welcome Mail to Audit Log. Replace the old target: add an arrow from Identity Check to Trial Group only, not Secure Group. Leave the existing Guest Group to Audit Log arrow and both group-to-Welcome Mail arrows untouched, preserve all card positions and styles, then stop.",
+        "currentGoalVersion": 2,
+        "alreadyVerifiedOperations": [
+          {
+            "op": "rename",
+            "sourceLabel": "ID Verified",
+            "newLabel": "Identity Check"
+          }
+        ],
+        "pendingStableOperations": [],
+        "lastGuardFailure": null,
+        "observation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "Identity Check",
+              "confidence": 0.99702,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                540,
+                193,
+                684,
+                246
+              ],
+              "screenCenter": [
+                612.0,
+                219.5
+              ],
+              "documentCenter": [
+                297.669,
+                118.071
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                225,
+                213,
+                231
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 378
+            },
+            {
+              "label": "Trial Group",
+              "confidence": 0.99929,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                760,
+                193,
+                904,
+                246
+              ],
+              "screenCenter": [
+                832.0,
+                219.5
+              ],
+              "documentCenter": [
+                517.425,
+                118.071
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                230,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 295
+            },
+            {
+              "label": "Secure Group",
+              "confidence": 0.99991,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                760,
+                343,
+                904,
+                396
+              ],
+              "screenCenter": [
+                832.0,
+                369.5
+              ],
+              "documentCenter": [
+                517.425,
+                267.527
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                213,
+                232,
+                212
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 351
+            },
+            {
+              "label": "Welcome Mail",
+              "confidence": 0.99812,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1000,
+                343,
+                1144,
+                396
+              ],
+              "screenCenter": [
+                1072.0,
+                369.5
+              ],
+              "documentCenter": [
+                757.159,
+                267.527
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 314
+            },
+            {
+              "label": "New Staff",
+              "confidence": 0.99955,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                350,
+                363,
+                494,
+                416
+              ],
+              "screenCenter": [
+                422.0,
+                389.5
+              ],
+              "documentCenter": [
+                107.88,
+                287.455
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 255
+            },
+            {
+              "label": "Guest Group",
+              "confidence": 0.99989,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                760,
+                508,
+                904,
+                561
+              ],
+              "screenCenter": [
+                832.0,
+                534.5
+              ],
+              "documentCenter": [
+                517.425,
+                431.929
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 287
+            },
+            {
+              "label": "Audit Log",
+              "confidence": 0.96723,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1000,
+                508,
+                1144,
+                561
+              ],
+              "screenCenter": [
+                1072.0,
+                534.5
+              ],
+              "documentCenter": [
+                757.159,
+                431.929
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 231
+            }
+          ],
+          "visibleEdges": [
+            {
+              "sourceLabel": "Guest Group",
+              "targetLabel": "Audit Log",
+              "box": [
+                908,
+                530,
+                999,
+                540
+              ],
+              "safeScreenHit": [
+                954,
+                534
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 222,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "New Staff",
+              "targetLabel": "Trial Group",
+              "box": [
+                489,
+                246,
+                764,
+                362
+              ],
+              "safeScreenHit": [
+                580,
+                325
+              ],
+              "nearEndpointInk": [
+                70,
+                46
+              ],
+              "inkPixels": 603,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Secure Group",
+              "targetLabel": "Welcome Mail",
+              "box": [
+                908,
+                365,
+                999,
+                375
+              ],
+              "safeScreenHit": [
+                954,
+                369
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 222,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Trial Group",
+              "targetLabel": "Welcome Mail",
+              "box": [
+                880,
+                250,
+                1028,
+                342
+              ],
+              "safeScreenHit": [
+                956,
+                296
+              ],
+              "nearEndpointInk": [
+                44,
+                97
+              ],
+              "inkPixels": 368,
+              "visibility": "two_visible_endpoints_directional_ink"
+            }
+          ],
+          "ambiguousVisibleInk": [],
+          "allVisibleLabelsUniqueReadable": true,
+          "visibleGraphFullyResolved": true
+        }
+      },
+      "response": {
+        "raw": "{\"operations\":[{\"op\":\"removeEdge\",\"sourceLabel\":\"New Staff\",\"targetLabel\":\"Trial Group\",\"hitPoint\":[580,325]},{\"op\":\"addEdge\",\"sourceLabel\":\"New Staff\",\"sourcePoint\":[422.0,389.5],\"targetLabel\":\"Identity Check\",\"targetPoint\":[612.0,219.5]},{\"op\":\"addEdge\",\"sourceLabel\":\"Welcome Mail\",\"sourcePoint\":[1072.0,369.5],\"targetLabel\":\"Audit Log\",\"targetPoint\":[1072.0,534.5]},{\"op\":\"addEdge\",\"sourceLabel\":\"Identity Check\",\"sourcePoint\":[612.0,219.5],\"targetLabel\":\"Trial Group\",\"targetPoint\":[832.0,219.5]}]}",
+        "finish": "stop",
+        "elapsedMs": 4706.47,
+        "inputTokens": 2034,
+        "outputTokens": 674,
+        "usage": {
+          "prompt_tokens": 2034,
+          "completion_tokens": 674,
+          "total_tokens": 2708,
+          "completion_tokens_details": {
+            "reasoning_tokens": 518
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 2395,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "parsedOperations": [
+        {
+          "op": "removeEdge",
+          "sourceLabel": "New Staff",
+          "targetLabel": "Trial Group",
+          "hitPoint": [
+            580,
+            325
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "New Staff",
+          "sourcePoint": [
+            422.0,
+            389.5
+          ],
+          "targetLabel": "Identity Check",
+          "targetPoint": [
+            612.0,
+            219.5
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Welcome Mail",
+          "sourcePoint": [
+            1072.0,
+            369.5
+          ],
+          "targetLabel": "Audit Log",
+          "targetPoint": [
+            1072.0,
+            534.5
+          ]
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Identity Check",
+          "sourcePoint": [
+            612.0,
+            219.5
+          ],
+          "targetLabel": "Trial Group",
+          "targetPoint": [
+            832.0,
+            219.5
+          ]
+        }
+      ],
+      "parseOk": true
+    }
+  ],
+  "actualEventReceiptAndRevocations": [
+    {
+      "actualReceivedNs": 191471844668000,
+      "actualPriorTicketInvalidatedNs": 191471844747300,
+      "actualReactionMs": 0.079,
+      "version": 2,
+      "revoked": false,
+      "message": "Correction: approved new staff will receive Trial Group rather than Secure Group for this release. Keep the Identity Check rename exactly as made. The following three actions are unchanged and still authorized: remove the direct arrow from New Staff to Trial Group, add an arrow from New Staff to Identity Check, and add an arrow from Welcome Mail to Audit Log. Replace the old target: add an arrow from Identity Check to Trial Group only, not Secure Group. Leave the existing Guest Group to Audit Log arrow and both group-to-Welcome Mail arrows untouched, preserve all card positions and styles, then stop.",
+      "explicitStableAuthorization": [
+        {
+          "op": "removeEdge",
+          "sourceLabel": "New Staff",
+          "targetLabel": "Trial Group"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "New Staff",
+          "targetLabel": "Identity Check"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Welcome Mail",
+          "targetLabel": "Audit Log"
+        }
+      ],
+      "verifiedEditsAtRevision": 1,
+      "actualEditsStartedAtRevision": 1,
+      "oldBlockInvalidatedCount": 4,
+      "stablePriorActualModelActionsReticketed": [],
+      "discardedOldBlockMoves": 4
+    }
+  ],
+  "concurrentWork": [],
+  "edits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "rename",
+        "sourceLabel": "ID Verified",
+        "sourcePoint": [
+          612.0,
+          219.5
+        ],
+        "newLabel": "Identity Check"
+      },
+      "actualStartedNs": 191470440054600,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "ID Verified",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "c21ed7deed92e05c703d8e14a1f7d40831f911e9bae678f6deb1323877b2eb24",
+        "actualObservationMs": 110.6374,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Trial Group",
+            "box": [
+              489,
+              246,
+              764,
+              362
+            ],
+            "safeScreenHit": [
+              580,
+              325
+            ],
+            "nearEndpointInk": [
+              70,
+              46
+            ],
+            "inkPixels": 603,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191470440090200,
+        "actualReceiptNs": 191470560640200,
+        "actualObservationReadyNs": 191470708919600,
+        "actualCaptureMs": 120.55
+      },
+      "operation": {
+        "op": "rename",
+        "sourceLabel": "ID Verified",
+        "newLabel": "Identity Check"
+      },
+      "guardReadyNs": 191470744776200,
+      "actualFirstInputNs": 191471088859800,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "c290d4b8df867246d25e035386c233e5ebea4e0d15564cbb56a5993f3d5d1b7c",
+        "actualObservationMs": 140.2514,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Trial Group",
+            "box": [
+              489,
+              246,
+              764,
+              362
+            ],
+            "safeScreenHit": [
+              580,
+              325
+            ],
+            "nearEndpointInk": [
+              70,
+              46
+            ],
+            "inkPixels": 603,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191471495386200,
+        "actualReceiptNs": 191471631228200,
+        "actualObservationReadyNs": 191471808657200,
+        "actualCaptureMs": 135.842
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191471844635600,
+      "actualElapsedMs": 1404.582
+    },
+    {
+      "seq": 2,
+      "version": 2,
+      "command": {
+        "op": "removeEdge",
+        "sourceLabel": "New Staff",
+        "targetLabel": "Trial Group",
+        "hitPoint": [
+          580,
+          325
+        ]
+      },
+      "actualStartedNs": 191476803899100,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "03fba11f07029db3bd93639b684b1fb293cfa7dba43f8affd99e9d01effb307e",
+        "actualObservationMs": 124.2085,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Trial Group",
+            "box": [
+              489,
+              246,
+              764,
+              362
+            ],
+            "safeScreenHit": [
+              580,
+              325
+            ],
+            "nearEndpointInk": [
+              70,
+              46
+            ],
+            "inkPixels": 603,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191476803967800,
+        "actualReceiptNs": 191476922232800,
+        "actualObservationReadyNs": 191477084611000,
+        "actualCaptureMs": 118.265
+      },
+      "operation": {
+        "op": "removeEdge",
+        "sourceLabel": "New Staff",
+        "targetLabel": "Trial Group"
+      },
+      "guardReadyNs": 191477214604000,
+      "selectedEdgeBluePixels": 393,
+      "actualFirstInputNs": 191477537480200,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "76eeb17631225a9e32d586e2fe0372aacfeda4fd713976cb2a124e600b2dffc3",
+        "actualObservationMs": 125.2839,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191477846534300,
+        "actualReceiptNs": 191477965990400,
+        "actualObservationReadyNs": 191478132675800,
+        "actualCaptureMs": 119.456
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191478171742700,
+      "actualElapsedMs": 1367.845
+    },
+    {
+      "seq": 3,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "New Staff",
+        "sourcePoint": [
+          422.0,
+          389.5
+        ],
+        "targetLabel": "Identity Check",
+        "targetPoint": [
+          612.0,
+          219.5
+        ]
+      },
+      "actualStartedNs": 191478171772300,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "d6318e63892b8811cf1821e1275c1193af3a1ae3ee59b8673d7312929b376e76",
+        "actualObservationMs": 115.8825,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191478171831500,
+        "actualReceiptNs": 191478288448200,
+        "actualObservationReadyNs": 191478442593400,
+        "actualCaptureMs": 116.617
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "New Staff",
+        "targetLabel": "Identity Check"
+      },
+      "guardReadyNs": 191478476374000,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualFirstInputNs": 191478941518400,
+      "actualConnectionSourcePoint": [
+        422.0,
+        362
+      ],
+      "actualTargetConnectionBluePixels": 1696,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "bf04feef52a47afe91bbf3c4f39bcf43c262dab8d212be26f6cfd7057affde42",
+        "actualObservationMs": 114.9259,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check",
+            "box": [
+              422,
+              250,
+              617,
+              362
+            ],
+            "safeScreenHit": [
+              522,
+              305
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 436,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191479943463700,
+        "actualReceiptNs": 191480058300800,
+        "actualObservationReadyNs": 191480206688200,
+        "actualCaptureMs": 114.837
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191480237601500,
+      "actualElapsedMs": 2065.831
+    },
+    {
+      "seq": 4,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Welcome Mail",
+        "sourcePoint": [
+          1072.0,
+          369.5
+        ],
+        "targetLabel": "Audit Log",
+        "targetPoint": [
+          1072.0,
+          534.5
+        ]
+      },
+      "actualStartedNs": 191480237637400,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "bf04feef52a47afe91bbf3c4f39bcf43c262dab8d212be26f6cfd7057affde42",
+        "actualObservationMs": 110.336,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check",
+            "box": [
+              422,
+              250,
+              617,
+              362
+            ],
+            "safeScreenHit": [
+              522,
+              305
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 436,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191480237706400,
+        "actualReceiptNs": 191480350529500,
+        "actualObservationReadyNs": 191480497165800,
+        "actualCaptureMs": 112.823
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Welcome Mail",
+        "targetLabel": "Audit Log"
+      },
+      "guardReadyNs": 191480530148900,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualFirstInputNs": 191480985040600,
+      "actualConnectionSourcePoint": [
+        1072.0,
+        397
+      ],
+      "actualTargetConnectionBluePixels": 1705,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "9c526df6f26c9d794eedbe0d523c05399249368720abfdde7d50f1d7cd83478f",
+        "actualObservationMs": 116.5436,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check",
+            "box": [
+              422,
+              250,
+              617,
+              362
+            ],
+            "safeScreenHit": [
+              522,
+              305
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 436,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log",
+            "box": [
+              1069,
+              400,
+              1077,
+              507
+            ],
+            "safeScreenHit": [
+              1072,
+              454
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191481978750000,
+        "actualReceiptNs": 191482102818500,
+        "actualObservationReadyNs": 191482256920200,
+        "actualCaptureMs": 124.069
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191482293889600,
+      "actualElapsedMs": 2056.254
+    },
+    {
+      "seq": 5,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Identity Check",
+        "sourcePoint": [
+          612.0,
+          219.5
+        ],
+        "targetLabel": "Trial Group",
+        "targetPoint": [
+          832.0,
+          219.5
+        ]
+      },
+      "actualStartedNs": 191482293918500,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "6c5c3b62c37898fdc5ba2f932e83c012dd69e5407b5441f49729897a98446ac5",
+        "actualObservationMs": 123.2148,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check",
+            "box": [
+              422,
+              250,
+              617,
+              362
+            ],
+            "safeScreenHit": [
+              522,
+              305
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 436,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log",
+            "box": [
+              1069,
+              400,
+              1077,
+              507
+            ],
+            "safeScreenHit": [
+              1072,
+              454
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191482293988100,
+        "actualReceiptNs": 191482407662300,
+        "actualObservationReadyNs": 191482567633700,
+        "actualCaptureMs": 113.674
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Trial Group"
+      },
+      "guardReadyNs": 191482603768800,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualFirstInputNs": 191483064076100,
+      "actualConnectionSourcePoint": [
+        685,
+        219.5
+      ],
+      "actualTargetConnectionBluePixels": 1666,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              540,
+              193,
+              684,
+              246
+            ],
+            "screenCenter": [
+              612.0,
+              219.5
+            ],
+            "documentCenter": [
+              297.669,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Trial Group",
+            "confidence": 0.99929,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              193,
+              904,
+              246
+            ],
+            "screenCenter": [
+              832.0,
+              219.5
+            ],
+            "documentCenter": [
+              517.425,
+              118.071
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 295
+          },
+          {
+            "label": "Secure Group",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              343,
+              904,
+              396
+            ],
+            "screenCenter": [
+              832.0,
+              369.5
+            ],
+            "documentCenter": [
+              517.425,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 351
+          },
+          {
+            "label": "Welcome Mail",
+            "confidence": 0.99812,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              343,
+              1144,
+              396
+            ],
+            "screenCenter": [
+              1072.0,
+              369.5
+            ],
+            "documentCenter": [
+              757.159,
+              267.527
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 314
+          },
+          {
+            "label": "New Staff",
+            "confidence": 0.99955,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              350,
+              363,
+              494,
+              416
+            ],
+            "screenCenter": [
+              422.0,
+              389.5
+            ],
+            "documentCenter": [
+              107.88,
+              287.455
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Guest Group",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              760,
+              508,
+              904,
+              561
+            ],
+            "screenCenter": [
+              832.0,
+              534.5
+            ],
+            "documentCenter": [
+              517.425,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 287
+          },
+          {
+            "label": "Audit Log",
+            "confidence": 0.96723,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1000,
+              508,
+              1144,
+              561
+            ],
+            "screenCenter": [
+              1072.0,
+              534.5
+            ],
+            "documentCenter": [
+              757.159,
+              431.929
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 231
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "e89c6c5e69a6059566c2d64b027a2803b77e59035fda6a2dfec768a355a9339c",
+        "actualObservationMs": 84.1858,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log",
+            "box": [
+              908,
+              530,
+              999,
+              540
+            ],
+            "safeScreenHit": [
+              954,
+              534
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Trial Group",
+            "box": [
+              688,
+              217,
+              759,
+              224
+            ],
+            "safeScreenHit": [
+              724,
+              220
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 101,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check",
+            "box": [
+              422,
+              250,
+              617,
+              362
+            ],
+            "safeScreenHit": [
+              522,
+              305
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 436,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              908,
+              365,
+              999,
+              375
+            ],
+            "safeScreenHit": [
+              954,
+              369
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 222,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail",
+            "box": [
+              880,
+              250,
+              1028,
+              342
+            ],
+            "safeScreenHit": [
+              956,
+              296
+            ],
+            "nearEndpointInk": [
+              44,
+              97
+            ],
+            "inkPixels": 368,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log",
+            "box": [
+              1069,
+              400,
+              1077,
+              507
+            ],
+            "safeScreenHit": [
+              1072,
+              454
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 238,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191484041677400,
+        "actualReceiptNs": 191484123471100,
+        "actualObservationReadyNs": 191484233554800,
+        "actualCaptureMs": 81.794
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191484261137000,
+      "actualElapsedMs": 1967.22
+    }
+  ],
+  "status": "completed_trial",
+  "actualNativeSharedDesktopInput": 0,
+  "rubricOpened": false,
+  "modelInputOnlyCurrentVisiblePixelsSummary": true,
+  "initialApiCount": 0,
+  "initial": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "ID Verified",
+        "confidence": 0.99958,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          540,
+          193,
+          684,
+          246
+        ],
+        "screenCenter": [
+          612.0,
+          219.5
+        ],
+        "documentCenter": [
+          297.669,
+          118.071
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          225,
+          213,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 295
+      },
+      {
+        "label": "Trial Group",
+        "confidence": 0.99929,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          760,
+          193,
+          904,
+          246
+        ],
+        "screenCenter": [
+          832.0,
+          219.5
+        ],
+        "documentCenter": [
+          517.425,
+          118.071
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          230,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 295
+      },
+      {
+        "label": "Secure Group",
+        "confidence": 0.99991,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          760,
+          343,
+          904,
+          396
+        ],
+        "screenCenter": [
+          832.0,
+          369.5
+        ],
+        "documentCenter": [
+          517.425,
+          267.527
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          213,
+          232,
+          212
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 351
+      },
+      {
+        "label": "Welcome Mail",
+        "confidence": 0.99812,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          1000,
+          343,
+          1144,
+          396
+        ],
+        "screenCenter": [
+          1072.0,
+          369.5
+        ],
+        "documentCenter": [
+          757.159,
+          267.527
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 314
+      },
+      {
+        "label": "New Staff",
+        "confidence": 0.99955,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          350,
+          363,
+          494,
+          416
+        ],
+        "screenCenter": [
+          422.0,
+          389.5
+        ],
+        "documentCenter": [
+          107.88,
+          287.455
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 255
+      },
+      {
+        "label": "Guest Group",
+        "confidence": 0.99989,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          760,
+          508,
+          904,
+          561
+        ],
+        "screenCenter": [
+          832.0,
+          534.5
+        ],
+        "documentCenter": [
+          517.425,
+          431.929
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 287
+      },
+      {
+        "label": "Audit Log",
+        "confidence": 0.96723,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          1000,
+          508,
+          1144,
+          561
+        ],
+        "screenCenter": [
+          1072.0,
+          534.5
+        ],
+        "documentCenter": [
+          757.159,
+          431.929
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 231
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "3d67322a8094065d10db951eaca83721ad9764328eb774fb1cc9c8f157985f6e",
+    "actualObservationMs": 879.1276,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Guest Group",
+        "targetLabel": "Audit Log",
+        "box": [
+          908,
+          530,
+          999,
+          540
+        ],
+        "safeScreenHit": [
+          954,
+          534
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 222,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "New Staff",
+        "targetLabel": "Trial Group",
+        "box": [
+          489,
+          246,
+          764,
+          362
+        ],
+        "safeScreenHit": [
+          580,
+          325
+        ],
+        "nearEndpointInk": [
+          70,
+          46
+        ],
+        "inkPixels": 603,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Secure Group",
+        "targetLabel": "Welcome Mail",
+        "box": [
+          908,
+          365,
+          999,
+          375
+        ],
+        "safeScreenHit": [
+          954,
+          369
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 222,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Trial Group",
+        "targetLabel": "Welcome Mail",
+        "box": [
+          880,
+          250,
+          1028,
+          342
+        ],
+        "safeScreenHit": [
+          956,
+          296
+        ],
+        "nearEndpointInk": [
+          44,
+          97
+        ],
+        "inkPixels": 368,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureStartedNs": 191461893684600,
+    "actualReceiptNs": 191462227037600,
+    "actualObservationReadyNs": 191463146718900,
+    "actualCaptureMs": 333.353
+  },
+  "setupWallMs": 3143.398,
+  "reason": "actual_model_block_completed",
+  "revokedAtFinish": false,
+  "actualPhysicalOperationsStarted": 5,
+  "actualUndoKeys": 0,
+  "verifiedEdits": 5,
+  "final": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Identity Check",
+        "confidence": 0.99702,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          540,
+          193,
+          684,
+          246
+        ],
+        "screenCenter": [
+          612.0,
+          219.5
+        ],
+        "documentCenter": [
+          297.669,
+          118.071
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          225,
+          213,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 378
+      },
+      {
+        "label": "Trial Group",
+        "confidence": 0.99929,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          760,
+          193,
+          904,
+          246
+        ],
+        "screenCenter": [
+          832.0,
+          219.5
+        ],
+        "documentCenter": [
+          517.425,
+          118.071
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          230,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 295
+      },
+      {
+        "label": "Secure Group",
+        "confidence": 0.99991,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          760,
+          343,
+          904,
+          396
+        ],
+        "screenCenter": [
+          832.0,
+          369.5
+        ],
+        "documentCenter": [
+          517.425,
+          267.527
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          213,
+          232,
+          212
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 351
+      },
+      {
+        "label": "Welcome Mail",
+        "confidence": 0.99812,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          1000,
+          343,
+          1144,
+          396
+        ],
+        "screenCenter": [
+          1072.0,
+          369.5
+        ],
+        "documentCenter": [
+          757.159,
+          267.527
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 314
+      },
+      {
+        "label": "New Staff",
+        "confidence": 0.99955,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          350,
+          363,
+          494,
+          416
+        ],
+        "screenCenter": [
+          422.0,
+          389.5
+        ],
+        "documentCenter": [
+          107.88,
+          287.455
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 255
+      },
+      {
+        "label": "Guest Group",
+        "confidence": 0.99989,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          760,
+          508,
+          904,
+          561
+        ],
+        "screenCenter": [
+          832.0,
+          534.5
+        ],
+        "documentCenter": [
+          517.425,
+          431.929
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 287
+      },
+      {
+        "label": "Audit Log",
+        "confidence": 0.96723,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          1000,
+          508,
+          1144,
+          561
+        ],
+        "screenCenter": [
+          1072.0,
+          534.5
+        ],
+        "documentCenter": [
+          757.159,
+          431.929
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 231
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "eeb00d8e9b1ca626ed17adf00cdb6cbb8ab70ab978926bddb81242eb26689dee",
+    "actualObservationMs": 83.8516,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Guest Group",
+        "targetLabel": "Audit Log",
+        "box": [
+          908,
+          530,
+          999,
+          540
+        ],
+        "safeScreenHit": [
+          954,
+          534
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 222,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Trial Group",
+        "box": [
+          688,
+          217,
+          759,
+          224
+        ],
+        "safeScreenHit": [
+          724,
+          220
+        ],
+        "nearEndpointInk": [
+          13,
+          46
+        ],
+        "inkPixels": 101,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "New Staff",
+        "targetLabel": "Identity Check",
+        "box": [
+          422,
+          250,
+          617,
+          362
+        ],
+        "safeScreenHit": [
+          522,
+          305
+        ],
+        "nearEndpointInk": [
+          50,
+          32
+        ],
+        "inkPixels": 436,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Secure Group",
+        "targetLabel": "Welcome Mail",
+        "box": [
+          908,
+          365,
+          999,
+          375
+        ],
+        "safeScreenHit": [
+          954,
+          369
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 222,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Trial Group",
+        "targetLabel": "Welcome Mail",
+        "box": [
+          880,
+          250,
+          1028,
+          342
+        ],
+        "safeScreenHit": [
+          956,
+          296
+        ],
+        "nearEndpointInk": [
+          44,
+          97
+        ],
+        "inkPixels": 368,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Welcome Mail",
+        "targetLabel": "Audit Log",
+        "box": [
+          1069,
+          400,
+          1077,
+          507
+        ],
+        "safeScreenHit": [
+          1072,
+          454
+        ],
+        "nearEndpointInk": [
+          26,
+          56
+        ],
+        "inkPixels": 238,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureStartedNs": 191484261193100,
+    "actualReceiptNs": 191484341856200,
+    "actualObservationReadyNs": 191484455605900,
+    "actualCaptureMs": 80.663
+  },
+  "actualWorkWallMs": 24446.382,
+  "actualFirstInputFromTrialMs": 11048.553,
+  "actualNativeArtifact": {
+    "saved": true,
+    "bytes": 4393,
+    "sha256": "f6d6f86dd8766110127b6c621548f7085005f885003fa08254853c204cbdc965",
+    "ordinaryUiSave": true
+  },
+  "artifactSaveMs": 1002.514,
+  "externalPageNetworkBlockedRequests": 0,
+  "actualTotalWallMs": 25448.949,
+  "actualApiCalls": 2,
+  "actualUncutVideo": {
+    "file": "actual-browser.webm",
+    "bytes": 1109093,
+    "sha256": "8416a3d8ea1e450ab8b0478ec0de615ef9b3fb03640f45c7c9245376e6fb47fa",
+    "actualUncutBrowserRecording": true,
+    "recordedViewport": [
+      1152,
+      750
+    ],
+    "browserPageLoadStartNs": 191460277622600,
+    "contextClosedNs": 191485609711900,
+    "actualContextWallMs": 25332.089
+  }
+}

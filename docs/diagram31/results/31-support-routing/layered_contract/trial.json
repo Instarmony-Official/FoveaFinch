@@ -1,0 +1,3261 @@
+{
+  "taskId": "31-support-routing",
+  "mode": "layered_contract",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "starterSha256": "c416699710cb23c6b4a4906cd0e7370b14e5f3a05bece12690e8767c1b6ed6c5",
+  "modelCalls": [
+    {
+      "requestMode": "layered_contract",
+      "goalVersion": 1,
+      "actualStartedNs": 191533377180600,
+      "actualCompletedNs": 191540455523700,
+      "actualObservationSha256": "74021594bd5805f51bb84aa8774ed79a8e4e88d10715b5c053eca655818cbe76",
+      "actualInputVisibleSummary": {
+        "initialUserRequest": "Fix the support handoff without moving any cards. A new ticket is checked for identity before either specialty desk can act. Refund work goes to Billing Desk and profile-access work goes to Account Desk. The two desks must be alternatives: each independently closes its own case, with no forced handoff between desks. Identity Check may no longer directly close a case. Finally rename Billing Desk to Refund Desk. Use actual attached directional arrows; retain other valid arrows and preserve every card's position and appearance.",
+        "currentUserRequest": "Fix the support handoff without moving any cards. A new ticket is checked for identity before either specialty desk can act. Refund work goes to Billing Desk and profile-access work goes to Account Desk. The two desks must be alternatives: each independently closes its own case, with no forced handoff between desks. Identity Check may no longer directly close a case. Finally rename Billing Desk to Refund Desk. Use actual attached directional arrows; retain other valid arrows and preserve every card's position and appearance.",
+        "currentGoalVersion": 1,
+        "alreadyVerifiedOperations": [],
+        "pendingStableOperations": [],
+        "lastGuardFailure": null,
+        "observation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "Billing Desk",
+              "confidence": 0.99974,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                675,
+                198,
+                819,
+                251
+              ],
+              "screenCenter": [
+                747.0,
+                224.5
+              ],
+              "documentCenter": [
+                432.519,
+                123.053
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                230,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 324
+            },
+            {
+              "label": "Account Desk",
+              "confidence": 0.99791,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                880,
+                198,
+                1024,
+                251
+              ],
+              "screenCenter": [
+                952.0,
+                224.5
+              ],
+              "documentCenter": [
+                637.292,
+                123.053
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                213,
+                232,
+                212
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 342
+            },
+            {
+              "label": "New Ticket",
+              "confidence": 0.99781,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                345,
+                453,
+                489,
+                506
+              ],
+              "screenCenter": [
+                417.0,
+                479.5
+              ],
+              "documentCenter": [
+                102.886,
+                377.129
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 245
+            },
+            {
+              "label": "Identity Check",
+              "confidence": 0.99702,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                570,
+                453,
+                714,
+                506
+              ],
+              "screenCenter": [
+                642.0,
+                479.5
+              ],
+              "documentCenter": [
+                327.636,
+                377.129
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                225,
+                213,
+                231
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 378
+            },
+            {
+              "label": "Case Closed",
+              "confidence": 0.99958,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1030,
+                453,
+                1174,
+                506
+              ],
+              "screenCenter": [
+                1102.0,
+                479.5
+              ],
+              "documentCenter": [
+                787.125,
+                377.129
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 289
+            }
+          ],
+          "visibleEdges": [
+            {
+              "sourceLabel": "Account Desk",
+              "targetLabel": "Case Closed",
+              "box": [
+                969,
+                255,
+                1086,
+                452
+              ],
+              "safeScreenHit": [
+                1029,
+                354
+              ],
+              "nearEndpointInk": [
+                30,
+                78
+              ],
+              "inkPixels": 488,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Billing Desk",
+              "targetLabel": "Account Desk",
+              "box": [
+                823,
+                220,
+                879,
+                230
+              ],
+              "safeScreenHit": [
+                851,
+                224
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 152,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Identity Check",
+              "targetLabel": "Billing Desk",
+              "box": [
+                653,
+                255,
+                737,
+                452
+              ],
+              "safeScreenHit": [
+                696,
+                349
+              ],
+              "nearEndpointInk": [
+                69,
+                34
+              ],
+              "inkPixels": 461,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Identity Check",
+              "targetLabel": "Case Closed",
+              "box": [
+                718,
+                475,
+                1029,
+                485
+              ],
+              "safeScreenHit": [
+                874,
+                479
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 662,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "New Ticket",
+              "targetLabel": "Identity Check",
+              "box": [
+                493,
+                475,
+                569,
+                485
+              ],
+              "safeScreenHit": [
+                531,
+                479
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 192,
+              "visibility": "two_visible_endpoints_directional_ink"
+            }
+          ],
+          "ambiguousVisibleInk": [],
+          "allVisibleLabelsUniqueReadable": true,
+          "visibleGraphFullyResolved": true
+        }
+      },
+      "response": {
+        "raw": "{\"operations\":[{\"op\":\"removeEdge\",\"sourceLabel\":\"Identity Check\",\"targetLabel\":\"Case Closed\"},{\"op\":\"removeEdge\",\"sourceLabel\":\"Billing Desk\",\"targetLabel\":\"Account Desk\"},{\"op\":\"addEdge\",\"sourceLabel\":\"Identity Check\",\"targetLabel\":\"Account Desk\"},{\"op\":\"addEdge\",\"sourceLabel\":\"Billing Desk\",\"targetLabel\":\"Case Closed\"},{\"op\":\"rename\",\"sourceLabel\":\"Billing Desk\",\"newLabel\":\"Refund Desk\"}]}",
+        "finish": "stop",
+        "elapsedMs": 7078.2,
+        "inputTokens": 1750,
+        "outputTokens": 1307,
+        "usage": {
+          "prompt_tokens": 1750,
+          "completion_tokens": 1307,
+          "total_tokens": 3057,
+          "completion_tokens_details": {
+            "reasoning_tokens": 1208
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 5361,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "parsedOperations": [
+        {
+          "op": "removeEdge",
+          "sourceLabel": "Identity Check",
+          "targetLabel": "Case Closed"
+        },
+        {
+          "op": "removeEdge",
+          "sourceLabel": "Billing Desk",
+          "targetLabel": "Account Desk"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Identity Check",
+          "targetLabel": "Account Desk"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Billing Desk",
+          "targetLabel": "Case Closed"
+        },
+        {
+          "op": "rename",
+          "sourceLabel": "Billing Desk",
+          "newLabel": "Refund Desk"
+        }
+      ],
+      "parseOk": true,
+      "discardedAfterFailedGuard": 2
+    },
+    {
+      "requestMode": "layered_contract",
+      "goalVersion": 1,
+      "actualStartedNs": 191545364881100,
+      "actualCompletedNs": 191548889492500,
+      "actualObservationSha256": "d33f2c448509c5cdc893a794966cbf07030c58d7e8d11ff1e520e5b2d98288b6",
+      "actualInputVisibleSummary": {
+        "initialUserRequest": "Fix the support handoff without moving any cards. A new ticket is checked for identity before either specialty desk can act. Refund work goes to Billing Desk and profile-access work goes to Account Desk. The two desks must be alternatives: each independently closes its own case, with no forced handoff between desks. Identity Check may no longer directly close a case. Finally rename Billing Desk to Refund Desk. Use actual attached directional arrows; retain other valid arrows and preserve every card's position and appearance.",
+        "currentUserRequest": "Fix the support handoff without moving any cards. A new ticket is checked for identity before either specialty desk can act. Refund work goes to Billing Desk and profile-access work goes to Account Desk. The two desks must be alternatives: each independently closes its own case, with no forced handoff between desks. Identity Check may no longer directly close a case. Finally rename Billing Desk to Refund Desk. Use actual attached directional arrows; retain other valid arrows and preserve every card's position and appearance.",
+        "currentGoalVersion": 1,
+        "alreadyVerifiedOperations": [
+          {
+            "op": "removeEdge",
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Case Closed"
+          },
+          {
+            "op": "removeEdge",
+            "sourceLabel": "Billing Desk",
+            "targetLabel": "Account Desk"
+          }
+        ],
+        "pendingStableOperations": [],
+        "lastGuardFailure": "Visible directed graph delta disagrees with typed action",
+        "observation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "Billing Desk",
+              "confidence": 0.99974,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                675,
+                198,
+                819,
+                251
+              ],
+              "screenCenter": [
+                747.0,
+                224.5
+              ],
+              "documentCenter": [
+                432.519,
+                123.053
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                230,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 324
+            },
+            {
+              "label": "Account Desk",
+              "confidence": 0.99791,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                880,
+                198,
+                1024,
+                251
+              ],
+              "screenCenter": [
+                952.0,
+                224.5
+              ],
+              "documentCenter": [
+                637.292,
+                123.053
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                213,
+                232,
+                212
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 342
+            },
+            {
+              "label": "New Ticket",
+              "confidence": 0.99781,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                345,
+                453,
+                489,
+                506
+              ],
+              "screenCenter": [
+                417.0,
+                479.5
+              ],
+              "documentCenter": [
+                102.886,
+                377.129
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                242,
+                204
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 245
+            },
+            {
+              "label": "Identity Check",
+              "confidence": 0.99702,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                570,
+                453,
+                714,
+                506
+              ],
+              "screenCenter": [
+                642.0,
+                479.5
+              ],
+              "documentCenter": [
+                327.636,
+                377.129
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                225,
+                213,
+                231
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 378
+            },
+            {
+              "label": "Case Closed",
+              "confidence": 0.99958,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1030,
+                453,
+                1174,
+                506
+              ],
+              "screenCenter": [
+                1102.0,
+                479.5
+              ],
+              "documentCenter": [
+                787.125,
+                377.129
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                218,
+                232,
+                252
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 289
+            }
+          ],
+          "visibleEdges": [
+            {
+              "sourceLabel": "Account Desk",
+              "targetLabel": "Case Closed",
+              "box": [
+                969,
+                255,
+                1086,
+                452
+              ],
+              "safeScreenHit": [
+                1029,
+                354
+              ],
+              "nearEndpointInk": [
+                30,
+                78
+              ],
+              "inkPixels": 488,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Identity Check",
+              "targetLabel": "Billing Desk",
+              "box": [
+                653,
+                255,
+                737,
+                452
+              ],
+              "safeScreenHit": [
+                696,
+                349
+              ],
+              "nearEndpointInk": [
+                69,
+                34
+              ],
+              "inkPixels": 461,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "New Ticket",
+              "targetLabel": "Identity Check",
+              "box": [
+                493,
+                475,
+                569,
+                485
+              ],
+              "safeScreenHit": [
+                531,
+                479
+              ],
+              "nearEndpointInk": [
+                26,
+                72
+              ],
+              "inkPixels": 192,
+              "visibility": "two_visible_endpoints_directional_ink"
+            }
+          ],
+          "ambiguousVisibleInk": [],
+          "allVisibleLabelsUniqueReadable": true,
+          "visibleGraphFullyResolved": true
+        }
+      },
+      "response": {
+        "raw": "{\"operations\":[{\"op\":\"addEdge\",\"sourceLabel\":\"Identity Check\",\"targetLabel\":\"Account Desk\"},{\"op\":\"addEdge\",\"sourceLabel\":\"Billing Desk\",\"targetLabel\":\"Case Closed\"},{\"op\":\"rename\",\"sourceLabel\":\"Billing Desk\",\"newLabel\":\"Refund Desk\"}]}",
+        "finish": "stop",
+        "elapsedMs": 3524.42,
+        "inputTokens": 1653,
+        "outputTokens": 640,
+        "usage": {
+          "prompt_tokens": 1653,
+          "completion_tokens": 640,
+          "total_tokens": 2293,
+          "completion_tokens_details": {
+            "reasoning_tokens": 578
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 2781,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "parsedOperations": [
+        {
+          "op": "addEdge",
+          "sourceLabel": "Identity Check",
+          "targetLabel": "Account Desk"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Billing Desk",
+          "targetLabel": "Case Closed"
+        },
+        {
+          "op": "rename",
+          "sourceLabel": "Billing Desk",
+          "newLabel": "Refund Desk"
+        }
+      ],
+      "parseOk": true,
+      "discardedAfterFailedGuard": 2
+    }
+  ],
+  "actualEventReceiptAndRevocations": [],
+  "concurrentWork": [],
+  "edits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "removeEdge",
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Case Closed"
+      },
+      "actualStartedNs": 191540455552400,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "ee04019a15fd081aedc2fa0961badb757ead8f1d19cc23fd049ea95079fde1f4",
+        "actualObservationMs": 114.616,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Billing Desk",
+            "targetLabel": "Account Desk",
+            "box": [
+              823,
+              220,
+              879,
+              230
+            ],
+            "safeScreenHit": [
+              851,
+              224
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 152,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk",
+            "box": [
+              653,
+              255,
+              737,
+              452
+            ],
+            "safeScreenHit": [
+              696,
+              349
+            ],
+            "nearEndpointInk": [
+              69,
+              34
+            ],
+            "inkPixels": 461,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Case Closed",
+            "box": [
+              718,
+              475,
+              1029,
+              485
+            ],
+            "safeScreenHit": [
+              874,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 662,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191540455581200,
+        "actualReceiptNs": 191540568690400,
+        "actualObservationReadyNs": 191540727601100,
+        "actualCaptureMs": 113.109
+      },
+      "operation": {
+        "op": "removeEdge",
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Case Closed"
+      },
+      "guardReadyNs": 191540845156200,
+      "selectedEdgeBluePixels": 433,
+      "actualFirstInputNs": 191541153457800,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "be6ee60bd9370a2493da907a103dfe58a19c81edae079e4ee8c2693c11258858",
+        "actualObservationMs": 110.2407,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Billing Desk",
+            "targetLabel": "Account Desk",
+            "box": [
+              823,
+              220,
+              879,
+              230
+            ],
+            "safeScreenHit": [
+              851,
+              224
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 152,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk",
+            "box": [
+              653,
+              255,
+              737,
+              452
+            ],
+            "safeScreenHit": [
+              696,
+              349
+            ],
+            "nearEndpointInk": [
+              69,
+              34
+            ],
+            "inkPixels": 461,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191541449869600,
+        "actualReceiptNs": 191541544285800,
+        "actualObservationReadyNs": 191541684784600,
+        "actualCaptureMs": 94.416
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191541718443500,
+      "actualElapsedMs": 1262.892
+    },
+    {
+      "seq": 2,
+      "version": 1,
+      "command": {
+        "op": "removeEdge",
+        "sourceLabel": "Billing Desk",
+        "targetLabel": "Account Desk"
+      },
+      "actualStartedNs": 191541718465900,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "23bd8fae3c49bc3f0218ae5dc35b596777513e3a98ec117f860e177bada4e62e",
+        "actualObservationMs": 109.6514,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Billing Desk",
+            "targetLabel": "Account Desk",
+            "box": [
+              823,
+              220,
+              879,
+              230
+            ],
+            "safeScreenHit": [
+              851,
+              224
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 152,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk",
+            "box": [
+              653,
+              255,
+              737,
+              452
+            ],
+            "safeScreenHit": [
+              696,
+              349
+            ],
+            "nearEndpointInk": [
+              69,
+              34
+            ],
+            "inkPixels": 461,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191541718498000,
+        "actualReceiptNs": 191541816957700,
+        "actualObservationReadyNs": 191541954807500,
+        "actualCaptureMs": 98.46
+      },
+      "operation": {
+        "op": "removeEdge",
+        "sourceLabel": "Billing Desk",
+        "targetLabel": "Account Desk"
+      },
+      "guardReadyNs": 191542032304000,
+      "selectedEdgeBluePixels": 264,
+      "actualFirstInputNs": 191542257962800,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "49ee9b04a0fafe85bfe89d3c144b7b90a8ff75d2cb4421af523d7529808d570d",
+        "actualObservationMs": 79.8206,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk",
+            "box": [
+              653,
+              255,
+              737,
+              452
+            ],
+            "safeScreenHit": [
+              696,
+              349
+            ],
+            "nearEndpointInk": [
+              69,
+              34
+            ],
+            "inkPixels": 461,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191542546131000,
+        "actualReceiptNs": 191542628644100,
+        "actualObservationReadyNs": 191542734031300,
+        "actualCaptureMs": 82.513
+      },
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 191542760846700,
+      "actualElapsedMs": 1042.382
+    },
+    {
+      "seq": 3,
+      "version": 1,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Account Desk"
+      },
+      "actualStartedNs": 191542760867700,
+      "authorizedStableAfterRevision": false,
+      "undoSent": true,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "5be91cd9a9a130f2d392e2087300cf1690027c7177b69946c0eac69d13ec44ce",
+        "actualObservationMs": 103.2207,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk",
+            "box": [
+              653,
+              255,
+              737,
+              452
+            ],
+            "safeScreenHit": [
+              696,
+              349
+            ],
+            "nearEndpointInk": [
+              69,
+              34
+            ],
+            "inkPixels": 461,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191542760896400,
+        "actualReceiptNs": 191542852098600,
+        "actualObservationReadyNs": 191542991014100,
+        "actualCaptureMs": 91.202
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Account Desk"
+      },
+      "guardReadyNs": 191543032805200,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualFirstInputNs": 191543439850100,
+      "actualConnectionSourcePoint": [
+        642.0,
+        452
+      ],
+      "actualTargetConnectionBluePixels": 1695,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "ab707339cc4cf0165eebf52f170c88aaac055b563413b219985dc82c66726e46",
+        "actualObservationMs": 69.92,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [
+          {
+            "box": [
+              642,
+              255,
+              957,
+              452
+            ],
+            "touches": [
+              "Billing Desk",
+              "Account Desk",
+              "Identity Check"
+            ],
+            "reason": "not_unique_pair",
+            "inkPixels": 1493
+          }
+        ],
+        "visibleGraphFullyResolved": false,
+        "actualCaptureStartedNs": 191544237971600,
+        "actualReceiptNs": 191544302106300,
+        "actualObservationReadyNs": 191544394825800,
+        "actualCaptureMs": 64.135
+      },
+      "ok": false,
+      "reason": "Visible directed graph delta disagrees with typed action",
+      "rollbackVisuallyVerified": true,
+      "actualCompletedNs": 191545197761200,
+      "actualElapsedMs": 2436.895
+    },
+    {
+      "seq": 4,
+      "version": 1,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Account Desk"
+      },
+      "actualStartedNs": 191548889511100,
+      "authorizedStableAfterRevision": false,
+      "undoSent": true,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "d33f2c448509c5cdc893a794966cbf07030c58d7e8d11ff1e520e5b2d98288b6",
+        "actualObservationMs": 66.549,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Billing Desk",
+            "box": [
+              653,
+              255,
+              737,
+              452
+            ],
+            "safeScreenHit": [
+              696,
+              349
+            ],
+            "nearEndpointInk": [
+              69,
+              34
+            ],
+            "inkPixels": 461,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 191548889526600,
+        "actualReceiptNs": 191548954572000,
+        "actualObservationReadyNs": 191549046917800,
+        "actualCaptureMs": 65.045
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Account Desk"
+      },
+      "guardReadyNs": 191549073373600,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualFirstInputNs": 191549471623700,
+      "actualConnectionSourcePoint": [
+        642.0,
+        452
+      ],
+      "actualTargetConnectionBluePixels": 1695,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Billing Desk",
+            "confidence": 0.99974,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              198,
+              819,
+              251
+            ],
+            "screenCenter": [
+              747.0,
+              224.5
+            ],
+            "documentCenter": [
+              432.519,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              230,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 324
+          },
+          {
+            "label": "Account Desk",
+            "confidence": 0.99791,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              880,
+              198,
+              1024,
+              251
+            ],
+            "screenCenter": [
+              952.0,
+              224.5
+            ],
+            "documentCenter": [
+              637.292,
+              123.053
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              213,
+              232,
+              212
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 342
+          },
+          {
+            "label": "New Ticket",
+            "confidence": 0.99781,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              345,
+              453,
+              489,
+              506
+            ],
+            "screenCenter": [
+              417.0,
+              479.5
+            ],
+            "documentCenter": [
+              102.886,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              255,
+              242,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 245
+          },
+          {
+            "label": "Identity Check",
+            "confidence": 0.99702,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              570,
+              453,
+              714,
+              506
+            ],
+            "screenCenter": [
+              642.0,
+              479.5
+            ],
+            "documentCenter": [
+              327.636,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              225,
+              213,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 378
+          },
+          {
+            "label": "Case Closed",
+            "confidence": 0.99958,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              1030,
+              453,
+              1174,
+              506
+            ],
+            "screenCenter": [
+              1102.0,
+              479.5
+            ],
+            "documentCenter": [
+              787.125,
+              377.129
+            ],
+            "documentSize": [
+              143.84,
+              52.81
+            ],
+            "visibleFillMedian": [
+              218,
+              232,
+              252
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 289
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "ab707339cc4cf0165eebf52f170c88aaac055b563413b219985dc82c66726e46",
+        "actualObservationMs": 61.5549,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Account Desk",
+            "targetLabel": "Case Closed",
+            "box": [
+              969,
+              255,
+              1086,
+              452
+            ],
+            "safeScreenHit": [
+              1029,
+              354
+            ],
+            "nearEndpointInk": [
+              30,
+              78
+            ],
+            "inkPixels": 488,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "New Ticket",
+            "targetLabel": "Identity Check",
+            "box": [
+              493,
+              475,
+              569,
+              485
+            ],
+            "safeScreenHit": [
+              531,
+              479
+            ],
+            "nearEndpointInk": [
+              26,
+              72
+            ],
+            "inkPixels": 192,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [
+          {
+            "box": [
+              642,
+              255,
+              957,
+              452
+            ],
+            "touches": [
+              "Billing Desk",
+              "Account Desk",
+              "Identity Check"
+            ],
+            "reason": "not_unique_pair",
+            "inkPixels": 1493
+          }
+        ],
+        "visibleGraphFullyResolved": false,
+        "actualCaptureStartedNs": 191550272624300,
+        "actualReceiptNs": 191550334095600,
+        "actualObservationReadyNs": 191550415680500,
+        "actualCaptureMs": 61.471
+      },
+      "ok": false,
+      "reason": "Visible directed graph delta disagrees with typed action",
+      "rollbackVisuallyVerified": true,
+      "actualCompletedNs": 191551193166000,
+      "actualElapsedMs": 2303.656
+    }
+  ],
+  "status": "completed_trial",
+  "actualNativeSharedDesktopInput": 0,
+  "rubricOpened": false,
+  "modelInputOnlyCurrentVisiblePixelsSummary": true,
+  "initialApiCount": 4,
+  "initial": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Billing Desk",
+        "confidence": 0.99974,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          675,
+          198,
+          819,
+          251
+        ],
+        "screenCenter": [
+          747.0,
+          224.5
+        ],
+        "documentCenter": [
+          432.519,
+          123.053
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          230,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 324
+      },
+      {
+        "label": "Account Desk",
+        "confidence": 0.99791,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          880,
+          198,
+          1024,
+          251
+        ],
+        "screenCenter": [
+          952.0,
+          224.5
+        ],
+        "documentCenter": [
+          637.292,
+          123.053
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          213,
+          232,
+          212
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 342
+      },
+      {
+        "label": "New Ticket",
+        "confidence": 0.99781,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          345,
+          453,
+          489,
+          506
+        ],
+        "screenCenter": [
+          417.0,
+          479.5
+        ],
+        "documentCenter": [
+          102.886,
+          377.129
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 245
+      },
+      {
+        "label": "Identity Check",
+        "confidence": 0.99702,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          570,
+          453,
+          714,
+          506
+        ],
+        "screenCenter": [
+          642.0,
+          479.5
+        ],
+        "documentCenter": [
+          327.636,
+          377.129
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          225,
+          213,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 378
+      },
+      {
+        "label": "Case Closed",
+        "confidence": 0.99958,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          1030,
+          453,
+          1174,
+          506
+        ],
+        "screenCenter": [
+          1102.0,
+          479.5
+        ],
+        "documentCenter": [
+          787.125,
+          377.129
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 289
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "74021594bd5805f51bb84aa8774ed79a8e4e88d10715b5c053eca655818cbe76",
+    "actualObservationMs": 77.4627,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Account Desk",
+        "targetLabel": "Case Closed",
+        "box": [
+          969,
+          255,
+          1086,
+          452
+        ],
+        "safeScreenHit": [
+          1029,
+          354
+        ],
+        "nearEndpointInk": [
+          30,
+          78
+        ],
+        "inkPixels": 488,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Billing Desk",
+        "targetLabel": "Account Desk",
+        "box": [
+          823,
+          220,
+          879,
+          230
+        ],
+        "safeScreenHit": [
+          851,
+          224
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 152,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Billing Desk",
+        "box": [
+          653,
+          255,
+          737,
+          452
+        ],
+        "safeScreenHit": [
+          696,
+          349
+        ],
+        "nearEndpointInk": [
+          69,
+          34
+        ],
+        "inkPixels": 461,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Case Closed",
+        "box": [
+          718,
+          475,
+          1029,
+          485
+        ],
+        "safeScreenHit": [
+          874,
+          479
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 662,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "New Ticket",
+        "targetLabel": "Identity Check",
+        "box": [
+          493,
+          475,
+          569,
+          485
+        ],
+        "safeScreenHit": [
+          531,
+          479
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 192,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureStartedNs": 191532981847500,
+    "actualReceiptNs": 191533082355300,
+    "actualObservationReadyNs": 191533180032000,
+    "actualCaptureMs": 100.508
+  },
+  "setupWallMs": 1749.729,
+  "reason": "guard_denied_or_unverified_actual_edit",
+  "revokedAtFinish": false,
+  "actualPhysicalOperationsStarted": 4,
+  "actualUndoKeys": 2,
+  "verifiedEdits": 2,
+  "final": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Billing Desk",
+        "confidence": 0.99974,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          675,
+          198,
+          819,
+          251
+        ],
+        "screenCenter": [
+          747.0,
+          224.5
+        ],
+        "documentCenter": [
+          432.519,
+          123.053
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          230,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 324
+      },
+      {
+        "label": "Account Desk",
+        "confidence": 0.99791,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          880,
+          198,
+          1024,
+          251
+        ],
+        "screenCenter": [
+          952.0,
+          224.5
+        ],
+        "documentCenter": [
+          637.292,
+          123.053
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          213,
+          232,
+          212
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 342
+      },
+      {
+        "label": "New Ticket",
+        "confidence": 0.99781,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          345,
+          453,
+          489,
+          506
+        ],
+        "screenCenter": [
+          417.0,
+          479.5
+        ],
+        "documentCenter": [
+          102.886,
+          377.129
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          242,
+          204
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 245
+      },
+      {
+        "label": "Identity Check",
+        "confidence": 0.99702,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          570,
+          453,
+          714,
+          506
+        ],
+        "screenCenter": [
+          642.0,
+          479.5
+        ],
+        "documentCenter": [
+          327.636,
+          377.129
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          225,
+          213,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 378
+      },
+      {
+        "label": "Case Closed",
+        "confidence": 0.99958,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          1030,
+          453,
+          1174,
+          506
+        ],
+        "screenCenter": [
+          1102.0,
+          479.5
+        ],
+        "documentCenter": [
+          787.125,
+          377.129
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          218,
+          232,
+          252
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 289
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "d33f2c448509c5cdc893a794966cbf07030c58d7e8d11ff1e520e5b2d98288b6",
+    "actualObservationMs": 58.8254,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Account Desk",
+        "targetLabel": "Case Closed",
+        "box": [
+          969,
+          255,
+          1086,
+          452
+        ],
+        "safeScreenHit": [
+          1029,
+          354
+        ],
+        "nearEndpointInk": [
+          30,
+          78
+        ],
+        "inkPixels": 488,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Identity Check",
+        "targetLabel": "Billing Desk",
+        "box": [
+          653,
+          255,
+          737,
+          452
+        ],
+        "safeScreenHit": [
+          696,
+          349
+        ],
+        "nearEndpointInk": [
+          69,
+          34
+        ],
+        "inkPixels": 461,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "New Ticket",
+        "targetLabel": "Identity Check",
+        "box": [
+          493,
+          475,
+          569,
+          485
+        ],
+        "safeScreenHit": [
+          531,
+          479
+        ],
+        "nearEndpointInk": [
+          26,
+          72
+        ],
+        "inkPixels": 192,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureStartedNs": 191551193195800,
+    "actualReceiptNs": 191551252606100,
+    "actualObservationReadyNs": 191551329616400,
+    "actualCaptureMs": 59.41
+  },
+  "actualWorkWallMs": 19898.692,
+  "actualFirstInputFromTrialMs": 9702.299,
+  "actualNativeArtifact": {
+    "saved": true,
+    "bytes": 2867,
+    "sha256": "54220205f35b5bdcacf42e78985f6c2bb39fd78fef61e4de7dd3477d6b0e19b8",
+    "ordinaryUiSave": true
+  },
+  "artifactSaveMs": 703.596,
+  "externalPageNetworkBlockedRequests": 0,
+  "actualTotalWallMs": 20602.321,
+  "actualApiCalls": 2,
+  "actualUncutVideo": {
+    "file": "actual-browser.webm",
+    "bytes": 922994,
+    "sha256": "37f7acd7883a50c983d8e564e5a1a78fb43ba7c703575307df82245cbab01f03",
+    "actualUncutBrowserRecording": true,
+    "recordedViewport": [
+      1152,
+      750
+    ],
+    "browserPageLoadStartNs": 191531591883400,
+    "contextClosedNs": 191552180445500,
+    "actualContextWallMs": 20588.562
+  }
+}
