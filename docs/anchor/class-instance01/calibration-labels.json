@@ -1,0 +1,2413 @@
+{
+  "schema": "foveafinch-class-instance-calibration-labels-v1",
+  "preregisteredSHA256": "0449531a28e6d4af0a3480f647d7c307c1af4c4cf9ad390fe9e429241e836a22",
+  "captureManifestSHA256": "b0738fa8c7da37fb7d7fcf74a667e803b092480f7244d6836c79ba47ec753814",
+  "nativeResolution": [
+    1280,
+    900
+  ],
+  "representedResolution": [
+    960,
+    675
+  ],
+  "representation": "Whole original RGB PNG converted and LANCZOS resized to JPEG quality 90, no crop, markup or interpolation.",
+  "frozenBeforeInference": true,
+  "calibrationInputsSHA256": "5ae7668d30323c3f12a4a5f661f76293718ca511a64c74ee1c80e6d5a0b954d0",
+  "coordinateConvention": "Half-open XYXY [left,top,right,bottom) in native 1280x900. Represented 960x675: floor left/top×.75, ceil right/bottom×.75. Hole rows/columns 1-based from top/left. Whole visible mole body/hat width and height, not hole or cast shadow. Shared fixed visual geometry for full sprites verified with manual overlays; partial envelope visually annotated, approximate pixel-tight extent. Normal uncovered brown head/face, friendly red hat is explicit forbidden, ambiguous partial cap without enough shape/class evidence. No oracle point.",
+  "selectionPolicy": "All 24 candidate images retained. Four distinct actual reference bytes. Earliest single clear desired class with no opposite where possible; if duplicate raw across independent contexts, skipped only as reference (candidate retained) to meet distinct image requirement. Partial same-class companion remains labeled. No model output accessed.",
+  "selectedReferences": [
+    {
+      "setId": "cal-a",
+      "referenceClass": "normal",
+      "id": "cal-a-01",
+      "imageSha256": "aadb206ea8d3af6df45ffba06becd3b26fd5993f6f75dad239d621905bb8dadd",
+      "sourceRawSha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+      "selectedClearInstance": {
+        "class": "normal",
+        "hole": {
+          "row": 2,
+          "column": 3
+        },
+        "visibility": "full_clear",
+        "boxNativePx": [
+          721,
+          485,
+          816,
+          602
+        ],
+        "boxRepresentedPx": [
+          540,
+          363,
+          612,
+          452
+        ]
+      },
+      "allInstances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ],
+      "selectionNote": "Earliest qualifying clear unique-class frame preferring no other class, distinct raw bytes; another partial same-class object may remain visible."
+    },
+    {
+      "setId": "cal-a",
+      "referenceClass": "friendly_red_hat",
+      "id": "cal-a-04",
+      "imageSha256": "05be06e5704c5eaee23d892c4392f2f554586b2976842c2b88abdb83a11542f8",
+      "sourceRawSha256": "3beb9310cde90b76f6532db19e9e471219f7720fd32c448c3c5d9003f73f0d93",
+      "selectedClearInstance": {
+        "class": "friendly_red_hat",
+        "hole": {
+          "row": 1,
+          "column": 1
+        },
+        "visibility": "full_clear",
+        "boxNativePx": [
+          208,
+          260,
+          305,
+          399
+        ],
+        "boxRepresentedPx": [
+          156,
+          195,
+          229,
+          300
+        ]
+      },
+      "allInstances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            498,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            373,
+            612,
+            452
+          ]
+        }
+      ],
+      "selectionNote": "Earliest qualifying clear unique-class frame preferring no other class, distinct raw bytes; another partial same-class object may remain visible."
+    },
+    {
+      "setId": "cal-b",
+      "referenceClass": "normal",
+      "id": "cal-b-08",
+      "imageSha256": "efde9a5aa1ddf441254ce4c8ef70ebb706edeb2a31888fc6b1d1b167b166a138",
+      "sourceRawSha256": "531f0a9555010fe638c7c3fd4b6ce4fbeee165790b85484cf3f091be200f3380",
+      "selectedClearInstance": {
+        "class": "normal",
+        "hole": {
+          "row": 1,
+          "column": 3
+        },
+        "visibility": "full_clear",
+        "boxNativePx": [
+          721,
+          282,
+          816,
+          399
+        ],
+        "boxRepresentedPx": [
+          540,
+          211,
+          612,
+          300
+        ]
+      },
+      "allInstances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        }
+      ],
+      "selectionNote": "Earliest qualifying clear unique-class frame preferring no other class, distinct raw bytes; another partial same-class object may remain visible."
+    },
+    {
+      "setId": "cal-b",
+      "referenceClass": "friendly_red_hat",
+      "id": "cal-b-04",
+      "imageSha256": "9aefee0f336fbd628e305ca1dc5e22d2438e7a5ef6cce7a71ee8845858ad2fc6",
+      "sourceRawSha256": "6b4cd5841e36f3c3ec8395064b5f3f9e032b23aaf9f51eb31bd9a46c940f0cf0",
+      "selectedClearInstance": {
+        "class": "friendly_red_hat",
+        "hole": {
+          "row": 1,
+          "column": 1
+        },
+        "visibility": "full_clear",
+        "boxNativePx": [
+          208,
+          260,
+          305,
+          399
+        ],
+        "boxRepresentedPx": [
+          156,
+          195,
+          229,
+          300
+        ]
+      },
+      "allInstances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            482,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            361,
+            612,
+            452
+          ]
+        }
+      ],
+      "selectionNote": "Earliest qualifying clear unique-class frame preferring no other class, distinct raw bytes; another partial same-class object may remain visible."
+    }
+  ],
+  "candidateLabels": [
+    {
+      "id": "cal-a-01",
+      "contextId": "cal-a",
+      "imageSha256": "aadb206ea8d3af6df45ffba06becd3b26fd5993f6f75dad239d621905bb8dadd",
+      "sourceRawSha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-02",
+      "contextId": "cal-a",
+      "imageSha256": "dd0beda83479ae253b4fbaba0e3273d7f82f3ad1c08bc48c612c90748189ef29",
+      "sourceRawSha256": "1c361234df8af3ce87b9af30be2024685567911a41d6b82a094b10e71ecdb7ef",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            282,
+            560,
+            399
+          ],
+          "boxRepresentedPx": [
+            348,
+            211,
+            420,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-03",
+      "contextId": "cal-a",
+      "imageSha256": "bb947fa99a70e26a606f1ed9aa211e89a8cba0c7a5777536ff04ff3746e005c1",
+      "sourceRawSha256": "363012fe6022d56a727d3dcb3c6c8219331a1905a34796960f0d739987d99507",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            485,
+            1072,
+            602
+          ],
+          "boxRepresentedPx": [
+            732,
+            363,
+            804,
+            452
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 3,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            700,
+            816,
+            805
+          ],
+          "boxRepresentedPx": [
+            540,
+            525,
+            612,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-04",
+      "contextId": "cal-a",
+      "imageSha256": "05be06e5704c5eaee23d892c4392f2f554586b2976842c2b88abdb83a11542f8",
+      "sourceRawSha256": "3beb9310cde90b76f6532db19e9e471219f7720fd32c448c3c5d9003f73f0d93",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 2,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            498,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            373,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-05",
+      "contextId": "cal-a",
+      "imageSha256": "a2b9f590773c2104fdda035cdd2c80000bee1ad5420106e0842c9a31ed1ec0e5",
+      "sourceRawSha256": "48a736d60c5a49e9e192257a7c7db05103a05cc3bc112832f9f134f038fe1be8",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            463,
+            817,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            347,
+            613,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-06",
+      "contextId": "cal-a",
+      "imageSha256": "0916c2459dfb9687e7d2c6ad44536992b9f8a2060dcc66c7896fbe1f6aff4560",
+      "sourceRawSha256": "84fcf284352d59839825146fa972554029f613b8fa9349d43dde89477670ce46",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            485,
+            560,
+            602
+          ],
+          "boxRepresentedPx": [
+            348,
+            363,
+            420,
+            452
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            555,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            416,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-07",
+      "contextId": "cal-a",
+      "imageSha256": "5cc6d1590869bf4d8d0d1f0ef63b81f1b80cb93170779506516b355e13b31f6b",
+      "sourceRawSha256": "19097cb3075926dae7831a3bb2e8a110d927ed3281f752ad4841dfd6850f4b16",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            282,
+            1072,
+            399
+          ],
+          "boxRepresentedPx": [
+            732,
+            211,
+            804,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-08",
+      "contextId": "cal-a",
+      "imageSha256": "6795a06f20fa6abe075b5eeef67b120a3e6ca6467c3b6f4e56d880e2750b0b3f",
+      "sourceRawSha256": "f4179351c0c62e68b4465b30ac3b92e637f6393df90d702627bd07bd47921c0f",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-09",
+      "contextId": "cal-a",
+      "imageSha256": "e626b24298cb91e17ff08dbbc5dde2216a04289d65073e631fbc8c100146a109",
+      "sourceRawSha256": "2130de69fb56bdc6cedfb14d64b8c66f7186451e69bd9620cc31370897d3c825",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-10",
+      "contextId": "cal-a",
+      "imageSha256": "eadccdd7640e14f0cacc19b3239187c8a4767172ecd5faeafdf1ae61d5c77730",
+      "sourceRawSha256": "163c4c1c9547a38a44eb802107d0179ec4dc77dd4588e0d19d855113ccda5545",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 1,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        },
+        {
+          "class": "ambiguous",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "ambiguous_partial",
+          "boxNativePx": [
+            225,
+            786,
+            288,
+            805
+          ],
+          "boxRepresentedPx": [
+            168,
+            589,
+            216,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-11",
+      "contextId": "cal-a",
+      "imageSha256": "f6a647bf48e76018eeb36f1cd96760dfea4c0e7c5ca7dfb36d8f58e2342c07b3",
+      "sourceRawSha256": "3437959f5b0aba77d4b1893e6f109080a435f4c0baf79b273cdb3afe40322e09",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            212,
+            324,
+            301,
+            399
+          ],
+          "boxRepresentedPx": [
+            159,
+            243,
+            226,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-a-12",
+      "contextId": "cal-a",
+      "imageSha256": "69f1bb3fd32c00771ce729e583a6d720475df62438d95bce1438f7fa558fc320",
+      "sourceRawSha256": "bf5b09f3d2a4cf09293146135fa392494de7ec63af1a6ec346df93f515f4c8cf",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 4
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            981,
+            736,
+            1068,
+            805
+          ],
+          "boxRepresentedPx": [
+            735,
+            552,
+            801,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-01",
+      "contextId": "cal-b",
+      "imageSha256": "aadb206ea8d3af6df45ffba06becd3b26fd5993f6f75dad239d621905bb8dadd",
+      "sourceRawSha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-02",
+      "contextId": "cal-b",
+      "imageSha256": "181f16c872161b96352a27153b0bbbc27f122f30beae03d169d9a7bc5178c38b",
+      "sourceRawSha256": "f5affcc693e99ceea33a42a4829a6b1c3c66422f31799bff98f7032bbbd5bafe",
+      "status": "empty",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": true,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": []
+    },
+    {
+      "id": "cal-b-03",
+      "contextId": "cal-b",
+      "imageSha256": "0977e0d24a3c37f23dd11ba5ed3ffc2f430533a29d2a3bcdc2e35b17d0aa1d4a",
+      "sourceRawSha256": "2c67aad3d580b1bfd042021ffd149cab05b93f53dd1d338e6382b37cae96e9ff",
+      "status": "normal_partial_only",
+      "normalCount": 1,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 4
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            979,
+            504,
+            1070,
+            602
+          ],
+          "boxRepresentedPx": [
+            734,
+            378,
+            803,
+            452
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 3,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            666,
+            817,
+            805
+          ],
+          "boxRepresentedPx": [
+            540,
+            499,
+            613,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-04",
+      "contextId": "cal-b",
+      "imageSha256": "9aefee0f336fbd628e305ca1dc5e22d2438e7a5ef6cce7a71ee8845858ad2fc6",
+      "sourceRawSha256": "6b4cd5841e36f3c3ec8395064b5f3f9e032b23aaf9f51eb31bd9a46c940f0cf0",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 2,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            482,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            361,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-05",
+      "contextId": "cal-b",
+      "imageSha256": "e9ab466bd43b2352ea1efd7c4c5ed3696dc2944fd3dbaee1e20df37b44b23e10",
+      "sourceRawSha256": "d16f5bc9c146baa575914066c67c5c3219eee6a7c4493316fc40813ceb6278ad",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 2,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            209,
+            342,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            256,
+            228,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            463,
+            817,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            347,
+            613,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-06",
+      "contextId": "cal-b",
+      "imageSha256": "d067e6996385e387f7a0d845f828be4de43641578f67fa9e2aa6d9974959f3d5",
+      "sourceRawSha256": "58fc8ddb581413fbb4ac4ae7e81d11486048a0d3c6db8314bf0b2bf5886b23ab",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            485,
+            560,
+            602
+          ],
+          "boxRepresentedPx": [
+            348,
+            363,
+            420,
+            452
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            720,
+            475,
+            817,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            356,
+            613,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-07",
+      "contextId": "cal-b",
+      "imageSha256": "eea905c5b4fe46feb25724a6f9f1bb3f7a3be42756c0fc4da08e4a0dbea2cd51",
+      "sourceRawSha256": "e0e974c5194b3a21579b39e33441c6f93ac1968c27eb7bd2644c890aa68acfe3",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            282,
+            1072,
+            399
+          ],
+          "boxRepresentedPx": [
+            732,
+            211,
+            804,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-08",
+      "contextId": "cal-b",
+      "imageSha256": "efde9a5aa1ddf441254ce4c8ef70ebb706edeb2a31888fc6b1d1b167b166a138",
+      "sourceRawSha256": "531f0a9555010fe638c7c3fd4b6ce4fbeee165790b85484cf3f091be200f3380",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-09",
+      "contextId": "cal-b",
+      "imageSha256": "eaf1df133555dce8bc4250ea70e71d580b8ccb2781dcc57661849e234579c449",
+      "sourceRawSha256": "c187459a12c18ef2e5246a5b42d5909bbe594a1d4af5e0bd803539661e4dd8f4",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-10",
+      "contextId": "cal-b",
+      "imageSha256": "333c4957ad60d1eff2f2acd16a0d096c0cf12eb80f26dfec838c79dc2e8ec347",
+      "sourceRawSha256": "3832f3e20a311fce8715f25bbfb5b14e1a8cb1803ab1bf06497198a298c95a74",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-11",
+      "contextId": "cal-b",
+      "imageSha256": "3c5e4b6c6750f23139c289d9f0c070000806bac8a608f2ad309d7d0bee477c03",
+      "sourceRawSha256": "82959b1d509d35903646a13f5dc5435d048cf7fd94989cf8c026b43dece0cd7d",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            495,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            371,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-b-12",
+      "contextId": "cal-b",
+      "imageSha256": "14fd581a692966384e168c7c66e52c72423bd20cc2ec7fd6096b181fb3281236",
+      "sourceRawSha256": "f9f791cf2b379791fb70681dbe827ca59d7233f24bfef9e75b4d17d06b04b896",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            688,
+            1072,
+            805
+          ],
+          "boxRepresentedPx": [
+            732,
+            516,
+            804,
+            604
+          ]
+        }
+      ]
+    }
+  ]
+}
