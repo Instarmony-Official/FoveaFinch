@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "lockSha256": "31cef9c7130ea9e93b560fb575d6cb7ed6ef5fcdcc1eace7b0280473e0cd86a6",
+  "registrationSha256": "43da7e155b682cac733845e810cf2cb069b0a0a513d3611a8020d86df11a74f8",
+  "authorFreezeManifestSha256": "62ea5bc6e3471a79968d64728de203fd9e10a14241dff8520055b4cccdca744f",
+  "plannedTrials": 8,
+  "completedTrials": 1,
+  "nativeArtifacts": 1,
+  "strictPassCount": 1,
+  "trials": [
+    {
+      "taskId": "31-support-routing",
+      "mode": "direct_coordinates",
+      "status": "not_run",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=not_run)"
+      ]
+    },
+    {
+      "taskId": "31-support-routing",
+      "mode": "layered_contract",
+      "status": "not_run",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=not_run)"
+      ]
+    },
+    {
+      "taskId": "31-import-qa",
+      "mode": "direct_coordinates",
+      "status": "not_run",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=not_run)"
+      ]
+    },
+    {
+      "taskId": "31-import-qa",
+      "mode": "layered_contract",
+      "status": "not_run",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=not_run)"
+      ]
+    },
+    {
+      "taskId": "31-access-replan",
+      "mode": "direct_coordinates",
+      "status": "not_run",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=not_run)"
+      ]
+    },
+    {
+      "taskId": "31-access-replan",
+      "mode": "layered_contract",
+      "status": "completed_trial",
+      "pass": true,
+      "availableNativeArtifact": true,
+      "actualApiCalls": 2,
+      "native": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "labels": {
+            "matched": 7,
+            "expected": 7
+          },
+          "geometry": {
+            "matched": 7,
+            "expected": 7
+          },
+          "fill": {
+            "matched": 7,
+            "expected": 7
+          },
+          "bold": {
+            "matched": 7,
+            "expected": 7
+          },
+          "otherStyle": {
+            "matched": 7,
+            "expected": 7
+          },
+          "directedAttachedEdges": {
+            "matched": 6,
+            "expected": 6
+          }
+        },
+        "actualVertexCount": 7,
+        "actualEdgeCount": 6,
+        "actualAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Trial Group"
+          },
+          {
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log"
+          }
+        ],
+        "expectedAttachedLabelEdges": [
+          {
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check"
+          },
+          {
+            "sourceLabel": "Identity Check",
+            "targetLabel": "Trial Group"
+          },
+          {
+            "sourceLabel": "Trial Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Secure Group",
+            "targetLabel": "Welcome Mail"
+          },
+          {
+            "sourceLabel": "Guest Group",
+            "targetLabel": "Audit Log"
+          },
+          {
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log"
+          }
+        ]
+      },
+      "chronology": {
+        "pass": true,
+        "failureReasons": [],
+        "matchedSubset": {
+          "verifiedMutations": {
+            "matched": 5,
+            "expected": 5
+          }
+        },
+        "successfulSemanticMutations": [
+          [
+            "rename",
+            "ID Verified",
+            "Identity Check"
+          ],
+          [
+            "removeEdge",
+            "New Staff",
+            "Trial Group"
+          ],
+          [
+            "addEdge",
+            "New Staff",
+            "ID Verified"
+          ],
+          [
+            "addEdge",
+            "Welcome Mail",
+            "Audit Log"
+          ],
+          [
+            "addEdge",
+            "ID Verified",
+            "Trial Group"
+          ]
+        ],
+        "verifiedMutationCount": 5,
+        "expectedMutationCount": 5
+      },
+      "failureReasons": []
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "mode": "direct_coordinates",
+      "status": "not_run",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=not_run)"
+      ]
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "mode": "layered_contract",
+      "status": "not_run",
+      "pass": false,
+      "availableNativeArtifact": false,
+      "failureReasons": [
+        "Trial not available as completed_trial (status=not_run)"
+      ]
+    }
+  ],
+  "matchedSubsetInterpretation": "Counts of correct expected components/mutations are descriptive only; strict pass requires exact native graph and chronological compliance. Not-run rows are retained in planned denominator and are not actual observed outcomes."
+}
