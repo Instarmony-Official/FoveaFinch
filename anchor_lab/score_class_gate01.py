@@ -9,7 +9,7 @@ def score(p,out):
     p=Path(p);lk=json.loads((p.parent/'LOCKED.json').read_text('utf8'));assert lk['futureLabelsOpened'] is False and lk['predictionsSha256']==digest(p) and lk['hashes']==HASHES;pred=json.loads(p.read_text('utf8'));assert pred['status']=='predictions_locked' and pred['hashes']==HASHES and pred['actualInputSent'] is False and len(pred['sets'])==2
     # First explicit annotation access; no predictor has read these bytes.
     cal=read('calibration-labels.json');val=read('validation-labels.json');ci=read('calibration-inputs.json');vi=read('validation-inputs.json');targets={r['id']:r for r in val['frames']};inputs={r['id']:r for r in vi['frames']};assert set(targets)==set(inputs) and len(targets)==48
-    cr={r['referenceId']:r for s in cal['sets'] for r in s['references']};refhash={r['image']['sha256'] for s in ci['sets'] for r in s['references']}
+    cr={r['id']:{'referenceId':r['id'],'instances':r['allInstances']} for r in cal['selectedReferences']};refhash={r['image']['sha256'] for s in ci['sets'] for r in s['references']}
     assert len(cr)==4;results=[]
     def isclear(x):return x['class']=='normal' and x['visibility']=='full_clear'
     def aggregate(rows):
