@@ -1,0 +1,527 @@
+{
+  "actualReady": {
+    "kind": "ready",
+    "workerStartedNs": 187373143703200,
+    "workerReadyNs": 187386184665600,
+    "metadata": {
+      "model": "om-ai-lab/omdet-turbo-swin-tiny-hf",
+      "revision": "e6da9e53bea06e035ce8864ab6a8953c5eb5bf25",
+      "officialWeightSha256": "439d1575d7e237ad565ed6969ea2a2dfcedf2086155e9ca3ac96cd6180a48cfd",
+      "license": "Apache-2.0 (official card and upstream implementation)",
+      "mode": "fp32",
+      "nativeTransformers": "5.8.1",
+      "torch": "2.10.0+cu130",
+      "timm": "1.0.24",
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "actualPixelInput": [
+        640,
+        640
+      ],
+      "nativeFloat32Weights": true,
+      "nativeDeformableKernelsDisabled": true,
+      "actualModelParams": 115406806,
+      "actualLoadedAllocatedBytes": 471823872,
+      "actualModelLoadMs": 745.3555,
+      "processorLoadMs": 423.7001,
+      "gpuFreeBeforeBytes": 11578376192,
+      "gpuTotalBytes": 12792365056,
+      "trustRemoteCode": false,
+      "actualTextGeneration": false,
+      "torchvisionPostprocess": "official CPU NMS on detached actual output tensors",
+      "explicitNativeTimmBackbone": "swin_tiny_patch4_window7_224",
+      "equivalentLegacyBackboneKwargs": {
+        "always_partition": true,
+        "img_size": 640,
+        "out_indices": [
+          1,
+          2,
+          3
+        ]
+      },
+      "pinnedNativeConfigSha256": "43673d91e893700384ce94158a81bab5f1ffc5fc",
+      "usePretrainedBackbone": false,
+      "allNativeStateDictKeysLoaded": true,
+      "noRemoteBackboneMetadataProbe": true
+    },
+    "threads": 2,
+    "textCache": [
+      {
+        "title": "fruit-slicer",
+        "actualTextPreparationMs": 32.3047,
+        "exactTokenShapes": {
+          "tasks_input_ids": [
+            1,
+            77
+          ],
+          "tasks_attention_mask": [
+            1,
+            77
+          ],
+          "classes_input_ids": [
+            4,
+            77
+          ],
+          "classes_attention_mask": [
+            4,
+            77
+          ],
+          "classes_structure": [
+            1
+          ]
+        }
+      },
+      {
+        "title": "mole-patrol",
+        "actualTextPreparationMs": 20.0205,
+        "exactTokenShapes": {
+          "tasks_input_ids": [
+            1,
+            77
+          ],
+          "tasks_attention_mask": [
+            1,
+            77
+          ],
+          "classes_input_ids": [
+            4,
+            77
+          ],
+          "classes_attention_mask": [
+            4,
+            77
+          ],
+          "classes_structure": [
+            1
+          ]
+        }
+      },
+      {
+        "title": "sky-hopper",
+        "actualTextPreparationMs": 25.3791,
+        "exactTokenShapes": {
+          "tasks_input_ids": [
+            1,
+            77
+          ],
+          "tasks_attention_mask": [
+            1,
+            77
+          ],
+          "classes_input_ids": [
+            3,
+            77
+          ],
+          "classes_attention_mask": [
+            3,
+            77
+          ],
+          "classes_structure": [
+            1
+          ]
+        }
+      },
+      {
+        "title": "table-tennis",
+        "actualTextPreparationMs": 25.9464,
+        "exactTokenShapes": {
+          "tasks_input_ids": [
+            1,
+            77
+          ],
+          "tasks_attention_mask": [
+            1,
+            77
+          ],
+          "classes_input_ids": [
+            3,
+            77
+          ],
+          "classes_attention_mask": [
+            3,
+            77
+          ],
+          "classes_structure": [
+            1
+          ]
+        }
+      }
+    ],
+    "actualWarmups": [
+      {
+        "id": "fruit-slicer-ref01-cp00",
+        "title": "fruit-slicer",
+        "currentSha256": "ce0abbedd59a0f40fad8356a9c13f28d453eea037cffdd550f78268bfb547a7e",
+        "actualDetections": [
+          {
+            "candidateId": 0,
+            "box": [
+              585.6831665039062,
+              465.7532958984375,
+              641.2550659179688,
+              521.740478515625
+            ],
+            "point": [
+              613.4691162109375,
+              493.74688720703125
+            ],
+            "classLabel": "whole fruit",
+            "labelIndex": 0,
+            "score": 0.6963396668434143,
+            "rawClassActive": true,
+            "actualInputSent": false
+          },
+          {
+            "candidateId": 1,
+            "box": [
+              585.6831665039062,
+              465.7532958984375,
+              641.2550659179688,
+              521.740478515625
+            ],
+            "point": [
+              613.4691162109375,
+              493.74688720703125
+            ],
+            "classLabel": "partially visible fruit",
+            "labelIndex": 3,
+            "score": 0.42787402868270874,
+            "rawClassActive": false,
+            "actualInputSent": false
+          },
+          {
+            "candidateId": 2,
+            "box": [
+              585.6831665039062,
+              465.7532958984375,
+              641.2550659179688,
+              521.740478515625
+            ],
+            "point": [
+              613.4691162109375,
+              493.74688720703125
+            ],
+            "classLabel": "sliced fruit",
+            "labelIndex": 2,
+            "score": 0.3784537613391876,
+            "rawClassActive": false,
+            "actualInputSent": false
+          }
+        ],
+        "selectedIds": [
+          0
+        ],
+        "timing": {
+          "hashMs": 0.0169,
+          "jpegDecodeMs": 2.2352,
+          "actualTokenSetupMs": 32.3339,
+          "cpuPreprocessMs": 12.1011,
+          "transferWallMs": 2.4995,
+          "transferCudaEventMs": 0.6252480149269104,
+          "forwardSynchronizedWallMs": 3222.6552,
+          "forwardCudaEventMs": 3222.498046875,
+          "readbackWallMs": 6.3804,
+          "cpuNmsSelectorMs": 19.6443,
+          "sourceGeometryMs": 0.0007,
+          "actualWorkerServiceMs": 3297.8696,
+          "actualPeakAllocatedBytes": 610801664,
+          "actualPeakReservedBytes": 719323136
+        },
+        "verifiedActualSource": "ce0abbedd59a0f40fad8356a9c13f28d453eea037cffdd550f78268bfb547a7e"
+      },
+      {
+        "id": "mole-patrol-ref01-cp00",
+        "title": "mole-patrol",
+        "currentSha256": "3af1c1ab16bbcdf54f73d05287bcf6b6e8648cded1c4a8020aec1687965e3536",
+        "actualDetections": [
+          {
+            "candidateId": 0,
+            "box": [
+              539.3338623046875,
+              361.2608642578125,
+              615.105224609375,
+              451.67230224609375
+            ],
+            "point": [
+              577.2195434570312,
+              406.4665832519531
+            ],
+            "classLabel": "mole",
+            "labelIndex": 0,
+            "score": 0.4248293936252594,
+            "rawClassActive": true,
+            "actualInputSent": false
+          },
+          {
+            "candidateId": 1,
+            "box": [
+              539.3338623046875,
+              361.2608642578125,
+              615.105224609375,
+              451.67230224609375
+            ],
+            "point": [
+              577.2195434570312,
+              406.4665832519531
+            ],
+            "classLabel": "mole wearing a red hat",
+            "labelIndex": 1,
+            "score": 0.3996087610721588,
+            "rawClassActive": false,
+            "actualInputSent": false
+          },
+          {
+            "candidateId": 2,
+            "box": [
+              508.19091796875,
+              360.0552520751953,
+              651.3480834960938,
+              460.27105712890625
+            ],
+            "point": [
+              579.7695007324219,
+              410.1631546020508
+            ],
+            "classLabel": "mole",
+            "labelIndex": 0,
+            "score": 0.3566437065601349,
+            "rawClassActive": true,
+            "actualInputSent": false
+          }
+        ],
+        "selectedIds": [
+          0
+        ],
+        "timing": {
+          "hashMs": 0.0265,
+          "jpegDecodeMs": 2.8528,
+          "actualTokenSetupMs": 20.0451,
+          "cpuPreprocessMs": 13.8388,
+          "transferWallMs": 0.718,
+          "transferCudaEventMs": 0.5922240018844604,
+          "forwardSynchronizedWallMs": 49.4614,
+          "forwardCudaEventMs": 49.386688232421875,
+          "readbackWallMs": 0.2913,
+          "cpuNmsSelectorMs": 0.9307,
+          "sourceGeometryMs": 0.0007,
+          "actualWorkerServiceMs": 88.1698,
+          "actualPeakAllocatedBytes": 610869248,
+          "actualPeakReservedBytes": 719323136
+        },
+        "verifiedActualSource": "3af1c1ab16bbcdf54f73d05287bcf6b6e8648cded1c4a8020aec1687965e3536"
+      },
+      {
+        "id": "sky-hopper-ref01-cp00",
+        "title": "sky-hopper",
+        "currentSha256": "d647a38a29fb5cd22bf78e2074f9d4e321ffb8f0e9a8cfce26b77f7fb855136f",
+        "actualDetections": [
+          {
+            "candidateId": 0,
+            "box": [
+              460.1786804199219,
+              328.127685546875,
+              500.25640869140625,
+              367.45086669921875
+            ],
+            "point": [
+              480.21754455566406,
+              347.7892761230469
+            ],
+            "classLabel": "pink ball",
+            "labelIndex": 0,
+            "score": 0.40394139289855957,
+            "rawClassActive": true,
+            "actualInputSent": false
+          },
+          {
+            "candidateId": 1,
+            "box": [
+              316.8943176269531,
+              547.2172546386719,
+              642.6879272460938,
+              595.4267272949219
+            ],
+            "point": [
+              479.79112243652344,
+              571.3219909667969
+            ],
+            "classLabel": "golden platform",
+            "labelIndex": 2,
+            "score": 0.3776637315750122,
+            "rawClassActive": false,
+            "actualInputSent": false
+          }
+        ],
+        "selectedIds": [
+          0
+        ],
+        "timing": {
+          "hashMs": 0.0166,
+          "jpegDecodeMs": 2.345,
+          "actualTokenSetupMs": 25.4001,
+          "cpuPreprocessMs": 15.8868,
+          "transferWallMs": 0.7911,
+          "transferCudaEventMs": 0.5244799852371216,
+          "forwardSynchronizedWallMs": 53.2628,
+          "forwardCudaEventMs": 53.20614242553711,
+          "readbackWallMs": 0.3278,
+          "cpuNmsSelectorMs": 0.865,
+          "sourceGeometryMs": 0.0005,
+          "actualWorkerServiceMs": 98.8979,
+          "actualPeakAllocatedBytes": 610921984,
+          "actualPeakReservedBytes": 719323136
+        },
+        "verifiedActualSource": "d647a38a29fb5cd22bf78e2074f9d4e321ffb8f0e9a8cfce26b77f7fb855136f"
+      },
+      {
+        "id": "table-tennis-ref01-cp00",
+        "title": "table-tennis",
+        "currentSha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+        "actualDetections": [
+          {
+            "candidateId": 0,
+            "box": [
+              468.9772644042969,
+              372.8929748535156,
+              491.2123107910156,
+              394.1724548339844
+            ],
+            "point": [
+              480.09478759765625,
+              383.53271484375
+            ],
+            "classLabel": "table tennis ball",
+            "labelIndex": 0,
+            "score": 0.5355988144874573,
+            "rawClassActive": true,
+            "actualInputSent": false
+          }
+        ],
+        "selectedIds": [
+          0
+        ],
+        "timing": {
+          "hashMs": 0.0178,
+          "jpegDecodeMs": 2.8555,
+          "actualTokenSetupMs": 25.9688,
+          "cpuPreprocessMs": 21.6656,
+          "transferWallMs": 0.8166,
+          "transferCudaEventMs": 0.6144959926605225,
+          "forwardSynchronizedWallMs": 55.4602,
+          "forwardCudaEventMs": 55.395294189453125,
+          "readbackWallMs": 0.2705,
+          "cpuNmsSelectorMs": 0.6501,
+          "sourceGeometryMs": 0.0006,
+          "actualWorkerServiceMs": 107.7085,
+          "actualPeakAllocatedBytes": 610958336,
+          "actualPeakReservedBytes": 719323136
+        },
+        "verifiedActualSource": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84"
+      }
+    ],
+    "actualForwardCount": 4,
+    "offlineFlags": true,
+    "detectorSourceGeometryDisabled": true
+  },
+  "startupMs": 17962.2036,
+  "actualNativeInputs": 0,
+  "workerStopped": true,
+  "actualWarmupCompatibilityAgainstLab28": {
+    "passed": true,
+    "rows": [
+      {
+        "id": "fruit-slicer-ref01-cp00",
+        "exactInput": true,
+        "rawMatch": {
+          "sameCount": true,
+          "matched": 3,
+          "countA": 3,
+          "countB": 3,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "selectedMatch": {
+          "sameCount": true,
+          "matched": 1,
+          "countA": 1,
+          "countB": 1,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "matched": true
+      },
+      {
+        "id": "mole-patrol-ref01-cp00",
+        "exactInput": true,
+        "rawMatch": {
+          "sameCount": true,
+          "matched": 3,
+          "countA": 3,
+          "countB": 3,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "selectedMatch": {
+          "sameCount": true,
+          "matched": 1,
+          "countA": 1,
+          "countB": 1,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "matched": true
+      },
+      {
+        "id": "sky-hopper-ref01-cp00",
+        "exactInput": true,
+        "rawMatch": {
+          "sameCount": true,
+          "matched": 2,
+          "countA": 2,
+          "countB": 2,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "selectedMatch": {
+          "sameCount": true,
+          "matched": 1,
+          "countA": 1,
+          "countB": 1,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "matched": true
+      },
+      {
+        "id": "table-tennis-ref01-cp00",
+        "exactInput": true,
+        "rawMatch": {
+          "sameCount": true,
+          "matched": 1,
+          "countA": 1,
+          "countB": 1,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "selectedMatch": {
+          "sameCount": true,
+          "matched": 1,
+          "countA": 1,
+          "countB": 1,
+          "minIou": 1.0,
+          "maxScoreDifference": 0.0,
+          "pass": true
+        },
+        "matched": true
+      }
+    ]
+  },
+  "priorFirstStrictOfflineInit": "OfflineModeIsEnabled",
+  "actualStackCause": "OmDetTurboConfig.__post_init__ consolidates legacy timm kwargs and calls repo_exists(backbone) despite local_files_only. Fixed through explicit equivalent native TimmBackboneConfig of pinned local model. No new download, no patch installed packages."
+}
