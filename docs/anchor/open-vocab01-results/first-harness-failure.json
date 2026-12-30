@@ -1,0 +1,15 @@
+{
+ "firstFormalAttempt": "failed_after_prior_arm_and_before_open_vocab_first_forward",
+ "frozenHeldoutBothAuthorsBeforeAttempt": true,
+ "plannedPriorRows": 192,
+ "priorCurrentAvailable": 190,
+ "priorCompleted": true,
+ "pairedPredictionsFileCreated": false,
+ "newOmDetFormalForwards": 0,
+ "formalLabelContentsRead": false,
+ "actualNativeInputs": 0,
+ "actualModelApiCalls": 0,
+ "error": "ImportError: TimmBackbone unavailable because native Transformers cached optional dependency availability before project-local wheel path was inserted.",
+ "resolution": "Expose already SHA-verified project-local timm path before first Transformers import in clean process; no global dependency changes; no architecture, input, prompt, precision, threshold or scoring changes. Earlier prior-arm output remained in failed process memory and was not locked; rerun paired evaluation once with identical frozen inputs, report harness failure.",
+ "policy": "Do not adjust algorithm or inspect heldout labels between attempts."
+}

@@ -1,5 +1,5 @@
 """Paired real detection vs prior frozen class features; no heldout labels opened."""
-import argparse,json,time,hashlib,math
+import argparse,json,time,hashlib,math,sys
 from pathlib import Path
 from collections import Counter
 import cv2,numpy as np
@@ -13,6 +13,7 @@ from .geometry05 import iou
 from .tracker import valid_box
 from .event_discovery01 import motion_regions,local_event_proposals
 from .open_vocab_detector01 import OmDet,PROMPTS,ACTIVE_CAP
+from .fetch_open_vocab01 import DEPS, META
 from .score import distribution
 PRIOR=D/'event-vision01-results/predictions.json'
 PRIOR_SHA='7af20374fba69ccc2af2fc19b2776d9124de298d35e502846232408f641c1f1b'
@@ -77,6 +78,13 @@ def omdet_frame(v,row):
     return {'raw':raw,'selectedCandidateIds':active,'dispositions':why,'actualDecodeMs':ms(d-st),'actualTotalProcessingMs':ms(end-st),'detectorTiming':t,'actualNativeInputs':0}
 def run(heldout,out):
     out=Path(out);assert not out.exists() and len(heldout)==2;ls=[digest(p) for p in heldout] # hash only
+    # Native Transformers caches optional-backend availability at its first
+    # import; the previous attempt initialized FrozenVision before the local
+    # timm path was visible. Declare the verified project path BEFORE either
+    # native model is initialized. No model/threshold/input changes.
+    sys.path.insert(0,str(DEPS));import timm
+    from transformers.utils import is_timm_available
+    assert is_timm_available() and timm.__version__==META['dependency']['version']
     cv2.setNumThreads(1);contexts,rows,new_hash,src=load(True);prof=read(PROFILE);assert prof['formalLabelsOpened'] is False and prof['protocolSha256']==digest(PROTO)
     selected=prof['chosenMode'];rr={r['id']:{'id':r['id'],'contextId':r['contextId'],'title':r['title'],'leaseMode':r['leaseMode'],'status':r['status'],'currentSha256':r['current']['sha256'] if r['current'] else None,'previousSha256':r['previous']['sha256'] if r['previous'] else None,'goalAuthorized':r['current']['goalAuthorized'] if r['current'] else None,'methods':{}} for r in rows}
     dev={};metadata={};fwd={};warmups=[]
