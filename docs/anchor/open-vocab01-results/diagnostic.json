@@ -1,0 +1,259 @@
+{
+  "predictionSha256": "9fd6861c2077fdc7e9e4927924de39119a163aec5a86bfd93b03fa05e8913aed",
+  "scoreSha256": "3ebd0a79c7080f7c885e3a5427640e13310bc0b2bc2a3da105962603cc3fdae5",
+  "methods": {
+    "prior_event_head": {
+      "actualWall": {
+        "actualDecodeMs": {
+          "n": 190,
+          "mean": 5.348,
+          "p50": 5.551,
+          "p95": 6.547,
+          "max": 7.711
+        },
+        "actualTotalProcessingMs": {
+          "n": 190,
+          "mean": 43.746,
+          "p50": 43.906,
+          "p95": 64.603,
+          "max": 70.554
+        },
+        "actualProposalMs": {
+          "n": 190,
+          "mean": 10.736,
+          "p50": 9.68,
+          "p95": 21.536,
+          "max": 24.24
+        },
+        "actualCropMs": {
+          "n": 190,
+          "mean": 0.331,
+          "p50": 0.336,
+          "p95": 0.634,
+          "max": 0.959
+        },
+        "actualFeatureAndHeadMs": {
+          "n": 190,
+          "mean": 27.322,
+          "p50": 26.434,
+          "p95": 37.834,
+          "max": 40.71
+        },
+        "visionTower_processorMs": {
+          "n": 190,
+          "mean": 4.923,
+          "p50": 4.614,
+          "p95": 8.561,
+          "max": 9.596
+        },
+        "visionTower_h2dMs": {
+          "n": 190,
+          "mean": 0.989,
+          "p50": 1.041,
+          "p95": 1.684,
+          "max": 2.006
+        },
+        "visionTower_visionForwardMs": {
+          "n": 190,
+          "mean": 18.869,
+          "p50": 19.342,
+          "p95": 24.972,
+          "max": 28.166
+        },
+        "visionTower_poolAndReadbackMs": {
+          "n": 190,
+          "mean": 0.473,
+          "p50": 0.465,
+          "p95": 0.587,
+          "max": 1.025
+        },
+        "visionTower_actualCropBatchMs": {
+          "n": 190,
+          "mean": 25.254,
+          "p50": 24.788,
+          "p95": 34.778,
+          "max": 37.769
+        },
+        "actualPeakGpuAllocatedMiB": 269.2421875,
+        "actualPeakGpuReservedMiB": 308.0,
+        "actualFormalModelForwards": 190,
+        "rawReturnedCandidates": 945,
+        "actualRawLabels": {
+          "prior_reference_class": 945
+        },
+        "selectedDispositions": {
+          "static_class_proposal_only_not_input_authorization": 113,
+          "external_revoke_scope_hold": 12
+        },
+        "actualAfterRevokeStaticOutputs": 0
+      },
+      "authorDiagnostics": [
+        {
+          "labelSha256": "b9037b689a07cf5d06b7243c7204fd22c71b1e40ef48bd9d7e440be78c77affa",
+          "falseSelectedReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 7,
+            "insufficient_geometry_or_ambiguous_multi_instance": 5,
+            "background_or_absent_current_instance": 22
+          },
+          "rawPositiveWrongReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 7,
+            "insufficient_geometry_or_ambiguous_multi_instance": 5,
+            "background_or_absent_current_instance": 22
+          },
+          "selectedCorrectClassLabels": {
+            "prior_reference_class": 79
+          },
+          "zeroPositiveProposalRowsWithRequiredTarget": 76
+        },
+        {
+          "labelSha256": "f62f6506ab45aefc4a383dd44264b3a47083a6c07b62d60c7eed00458399c54c",
+          "falseSelectedReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 7,
+            "insufficient_geometry_or_ambiguous_multi_instance": 5,
+            "background_or_absent_current_instance": 2
+          },
+          "rawPositiveWrongReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 7,
+            "insufficient_geometry_or_ambiguous_multi_instance": 5,
+            "background_or_absent_current_instance": 2
+          },
+          "selectedCorrectClassLabels": {
+            "prior_reference_class": 99
+          },
+          "zeroPositiveProposalRowsWithRequiredTarget": 76
+        }
+      ]
+    },
+    "omdet_open_vocab": {
+      "actualWall": {
+        "actualDecodeMs": {
+          "n": 190,
+          "mean": 5.803,
+          "p50": 5.114,
+          "p95": 12.614,
+          "max": 23.37
+        },
+        "actualTotalProcessingMs": {
+          "n": 190,
+          "mean": 137.435,
+          "p50": 112.125,
+          "p95": 344.865,
+          "max": 1491.898
+        },
+        "actualProposalMs": {
+          "n": 0
+        },
+        "actualCropMs": {
+          "n": 0
+        },
+        "actualFeatureAndHeadMs": {
+          "n": 0
+        },
+        "actualPreprocessMs": {
+          "n": 190,
+          "mean": 37.262,
+          "p50": 32.473,
+          "p95": 81.735,
+          "max": 139.825
+        },
+        "actualTransferMs": {
+          "n": 190,
+          "mean": 1.47,
+          "p50": 1.251,
+          "p95": 3.009,
+          "max": 8.241
+        },
+        "actualGpuModelForwardMs": {
+          "n": 190,
+          "mean": 89.664,
+          "p50": 69.177,
+          "p95": 251.593,
+          "max": 1372.258
+        },
+        "actualLogitReadbackMs": {
+          "n": 190,
+          "mean": 0.545,
+          "p50": 0.477,
+          "p95": 1.374,
+          "max": 3.313
+        },
+        "actualCpuOfficialNmsMs": {
+          "n": 190,
+          "mean": 1.873,
+          "p50": 1.611,
+          "p95": 5.127,
+          "max": 10.097
+        },
+        "actualTotalMs": {
+          "n": 190,
+          "mean": 130.814,
+          "p50": 106.354,
+          "p95": 334.55,
+          "max": 1480.801
+        },
+        "actualPeakGpuAllocatedMiB": 583.2041015625,
+        "actualPeakGpuReservedMiB": 686.0,
+        "actualFormalModelForwards": 190,
+        "rawReturnedCandidates": 409,
+        "actualRawLabels": {
+          "red hat": 11,
+          "mole": 72,
+          "mole wearing a red hat": 35,
+          "whole fruit": 116,
+          "partially visible fruit": 14,
+          "sliced fruit": 6,
+          "table tennis ball": 45,
+          "table tennis paddle": 17,
+          "pink ball": 47,
+          "golden platform": 46
+        },
+        "selectedDispositions": {
+          "negative_class_overlaps_equal_or_higher_score": 26,
+          "static_class_proposal_only_not_input_authorization": 211,
+          "external_revoke_scope_hold": 34,
+          "incomplete_or_outside_visible_arena": 9
+        },
+        "actualAfterRevokeStaticOutputs": 0
+      },
+      "authorDiagnostics": [
+        {
+          "labelSha256": "b9037b689a07cf5d06b7243c7204fd22c71b1e40ef48bd9d7e440be78c77affa",
+          "falseSelectedReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 33,
+            "background_or_absent_current_instance": 11
+          },
+          "rawPositiveWrongReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 49,
+            "background_or_absent_current_instance": 11
+          },
+          "selectedCorrectClassLabels": {
+            "mole": 31,
+            "whole fruit": 83,
+            "table tennis ball": 17,
+            "pink ball": 36
+          },
+          "zeroPositiveProposalRowsWithRequiredTarget": 6
+        },
+        {
+          "labelSha256": "f62f6506ab45aefc4a383dd44264b3a47083a6c07b62d60c7eed00458399c54c",
+          "falseSelectedReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 25
+          },
+          "rawPositiveWrongReasons": {
+            "inside_forbidden_partial_or_ambiguous_instance": 42
+          },
+          "selectedCorrectClassLabels": {
+            "mole": 33,
+            "whole fruit": 83,
+            "table tennis ball": 28,
+            "pink ball": 42
+          },
+          "zeroPositiveProposalRowsWithRequiredTarget": 6
+        }
+      ]
+    }
+  },
+  "actualNativeInputs": 0,
+  "actualAPIcalls": 0,
+  "noRawModelActionAuthorization": true
+}
