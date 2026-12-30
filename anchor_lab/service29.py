@@ -118,7 +118,7 @@ class Coordinator:
     def submit(self,j,raw,frame,prior):
         with self.cv:
             if self.active:return False
-            self.active=j;j['provisionalSubmittedNs']=now();self.bank.begin((j['jobId'],j['epoch']),frame,prior)
+            self.active=j;j['provisionalSubmittedNs']=now();self.bank.begin(j['jobId'],j['epoch'],frame,prior)
             j['submittedNs']=now()
             try:self.service.submit(j|{'raw':raw})
             except queue.Full:self.bank.end((j['jobId'],j['epoch']));self.active=None;return False

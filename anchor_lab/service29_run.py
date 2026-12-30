@@ -13,8 +13,8 @@ from .event_track01 import Observation,now,ms
 from .provisional29 import Frame
 from .service29 import RawService,Coordinator
 from .runtime27_profile import Sampler
-PLAN=D/'service29-dev-plan.json';PIN='76c44bd58cc01ec62945379e20c1aa366bbb56550012ee13751a60835d57f632'
-PROTO=ROOT/'anchor_lab/PROTOCOL_SERVICE29.md'
+PLAN=D/'service29b-dev-plan.json';PIN='95d656cc79007fb4b6c5d5e5ac316bddcbeb691b7d7b632e475c8ccaede2274e'
+PROTO=ROOT/'anchor_lab/PROTOCOL_SERVICE29B.md'
 def clip_run(c,init,packets,g,geom_why,geom_ms,epoch,coordinator,events,jobs,sampler,hz):
     frames=c['frames'];ids={z['frameIndex'] for z in c['checkpoints'] if z['frameIndex'] is not None}
     producer=PacedProducer(frames,packets,c['revokeAtMs'],ids);producer.start();coordinator.epoch_start(epoch,producer);lease=IdentityLease.from_initial(init);policy=None;guard=None;rows=[];prior=None;seen=set();tick=0;ticks=[i*1000/hz for i in range(int(frames[-1]['relativeMs']*hz/1000)+1)]
