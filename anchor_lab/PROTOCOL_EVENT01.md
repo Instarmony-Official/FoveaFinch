@@ -97,3 +97,16 @@ If it fails, no true game input, no model calls, no score resubmission or furthe
 threshold tuning using the formal examples. Preserve all failures. Gate does
 not imply end-to-end model control; separate real Max class initialization and
 independent live native test are still needed.
+
+Clarification fixed before the first formal model call, after both independent
+authors provided their schema (not results): for a visually occluded physical
+ALL-class instance, each independently labeled full-clear visibility interval
+is a fresh eligible event requiring a NEW class verification whose original
+source is at or after that interval's onset. No previously admitted track can
+carry across the interval break. ONE remains closed after its first loss.
+Count every separately annotated interval and preserve author differences,
+including inconsistent interval mappings (gate failure, not silently removed).
+The denominator is the authors' reviewed and documented visible events; authors
+reviewed every fixed checkpoint and transition source crops, not an exhaustive
+semantic audit of each intermediate packet, so very short unannotated events
+cannot be claimed absent and their completeness is a limitation.
