@@ -10,7 +10,9 @@ def score(pred_path,canonical_path,audit_path,expected_hash,out):
     p=Path(pred_path);c=Path(canonical_path);a=Path(audit_path);assert digest(a)==expected_hash;lock=json.loads((p.parent/'LOCKED.json').read_text('utf8'));assert lock['predictionsSha256']==digest(p) and lock['futureLabelsOpened'] is False;pred=json.loads(p.read_text('utf8'));canonical=json.loads(c.read_text('utf8'));assert canonical['predictionSha256']==digest(p);assert canonical['classGatePassedBothReferences'] is False
     # Predictions and old labels unchanged; the second author worked solely
     # from exact RGB input images, separately after the prediction lock.
-    audit=json.loads(a.read_text('utf8'));old=read('validation-labels.json');inp=read('validation-inputs.json');oldby={r['id']:r for r in old['frames']};inby={r['id']:r for r in inp['frames']};newby={r['id']:r for r in audit['frames']};assert set(oldby)==set(inby)==set(newby) and len(newby)==48
+    audit=json.loads(a.read_text('utf8'));old=read('validation-labels.json');inp=read('validation-inputs.json');oldby={r['id']:r for r in old['frames']};inby={r['id']:r for r in inp['frames']}
+    def normalized(r):return r|{'instances':[{'class':x['classLabel'],'visibility':x['visibility'],'boxRepresentedPx':x['bbox'],'auditInstanceId':x['instanceId'],'auditReason':x['reason']} for x in r['instances']]}
+    newby={r['id']:normalized(r) for r in audit['frames']};assert set(oldby)==set(inby)==set(newby) and len(newby)==48
     def clear(r):return [x for x in r['instances'] if x['class']=='normal' and x['visibility']=='full_clear']
     def sig(r):return sorted((x['class'],x['visibility'],tuple(x['boxRepresentedPx'])) for x in r['instances'])
     def cls_sig(r):return sorted((x['class'],x['visibility']) for x in r['instances'])
@@ -21,7 +23,7 @@ def score(pred_path,canonical_path,audit_path,expected_hash,out):
         a0,a1=oldby[i],r
         if cls_sig(a0)!=cls_sig(a1) or status(a0)!=status(a1):label_disagreements.append({'id':i,'imageSha256':r['imageSha256'],'old':status(a0),'audit':status(a1),'oldInstances':a0['instances'],'auditInstances':a1['instances']})
     sets=[];refhash={r['image']['sha256'] for s in read('calibration-inputs.json')['sets'] for r in s['references']}
-    refrows={r['id']:r for r in audit.get('referenceRows',[])}
+    refrows={r['id']:normalized(r) for r in audit.get('referenceRows',[])};assert len(refrows)==4
     for u,v in zip(pred['sets'],canonical['sets']):
         rows=[];refs=[]
         for q in v['references']:
