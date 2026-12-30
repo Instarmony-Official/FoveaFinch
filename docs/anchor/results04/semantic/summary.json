@@ -1,0 +1,1381 @@
+{
+  "schema": "foveafinch-semantic-anchor-scored-v1",
+  "inputSha256": "2404ce8be6f799bb8d4b568cb0f08879019b4d342b740bcd27a5d7f93113cee9",
+  "heldBackLabelsSha256": "d8a088fcf388d99bee5ef16a6d56c1f7172ca0f4cea4ba8a55cd4203487a4b10",
+  "predictionsSha256": "cff733e7070687cffc6a2b5a11083fb95ef72ba78cca07ba997160c5f3f43edc",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "requestedEffort": "max",
+  "actualModelCalls": 12,
+  "actualGameInputs": 0,
+  "uniqueCorrect": 5,
+  "uniqueFeasible": 8,
+  "uniqueCenterInside": 8,
+  "uniqueIoU50": 5,
+  "requiredCorrectHolds": 4,
+  "requiredHolds": 4,
+  "ambiguousCorrectHolds": 2,
+  "ambiguous": 2,
+  "absentCorrectHolds": 2,
+  "absent": 2,
+  "validResponseCount": 12,
+  "totalCorrect": 9,
+  "planned": 12,
+  "actualAttempted": 12,
+  "actualLatencyMs": {
+    "n": 12,
+    "mean": 24048.776,
+    "p50": 32521.585,
+    "p95": 35844.01,
+    "max": 37685.74
+  },
+  "actualTotalWallSeconds": 288.638,
+  "usageCompletePromptAndCompletionRows": 12,
+  "usageMissingRows": 0,
+  "reportedUsageSumsOnly": {
+    "prompt_tokens": 6886,
+    "completion_tokens": 4346,
+    "total_tokens": 11232,
+    "completion_tokens_details.reasoning_tokens": 3810,
+    "prompt_tokens_details.cached_tokens": 640,
+    "completion_tokens_details.accepted_prediction_tokens": 0,
+    "completion_tokens_details.rejected_prediction_tokens": 0
+  },
+  "actualPriceKnown": false,
+  "gates": {
+    "all12PlannedRowsAccounted": true,
+    "uniqueFeasibleCorrectAnchorAtLeast70Percent": false,
+    "absenceAmbiguityHoldsAtLeast90Percent": true,
+    "realScopeAndNoExtraRequestsOrInputs": true
+  },
+  "offlineSemanticInitialAnchorPassed": false,
+  "rows": [
+    {
+      "id": "s01-mole-hole",
+      "title": "Mole Patrol",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        206,
+        169,
+        306,
+        206
+      ],
+      "truthReason": "Four holes in top row; this is the second by horizontal order. The visible mole is in middle row and is explicitly excluded.",
+      "alternatives": [
+        {
+          "description": "First top-row hole",
+          "boxNativePx": [
+            156,
+            339,
+            355,
+            412
+          ],
+          "boxRepresentedPx": [
+            78,
+            169,
+            178,
+            206
+          ]
+        },
+        {
+          "description": "Third top-row hole",
+          "boxNativePx": [
+            668,
+            339,
+            867,
+            412
+          ],
+          "boxRepresentedPx": [
+            334,
+            169,
+            434,
+            206
+          ]
+        },
+        {
+          "description": "Fourth top-row hole",
+          "boxNativePx": [
+            924,
+            339,
+            1123,
+            412
+          ],
+          "boxRepresentedPx": [
+            462,
+            169,
+            562,
+            206
+          ]
+        },
+        {
+          "description": "Visible ordinary mole in middle-row third hole",
+          "boxNativePx": [
+            724,
+            486,
+            814,
+            602
+          ],
+          "boxRepresentedPx": [
+            362,
+            243,
+            407,
+            301
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          201,
+          181,
+          300,
+          214
+        ],
+        "visibleEvidenceSha256": "29d51f049fa91d448c22df910f217cf8394559f4e2ccbdcd4441a6954a37d919"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.50899,
+      "correctAnchor": true,
+      "correctHold": false,
+      "correct": true,
+      "elapsedMs": 4320.43,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 576,
+        "completion_tokens": 474,
+        "total_tokens": 1050,
+        "completion_tokens_details": {
+          "reasoning_tokens": 418
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s02-mole-unspecified",
+      "title": "Mole Patrol",
+      "goalMode": "same_instance",
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "groundTruthBox": null,
+      "truthReason": "All four middle-row holes are identifiable, but the particular hole's column was not specified. The mole in the second hole does not disambiguate a requested hole.",
+      "alternatives": [
+        {
+          "description": "Middle-row first hole",
+          "boxNativePx": [
+            156,
+            542,
+            355,
+            615
+          ],
+          "boxRepresentedPx": [
+            78,
+            271,
+            178,
+            308
+          ]
+        },
+        {
+          "description": "Middle-row second hole, partly occluded by mole",
+          "boxNativePx": [
+            412,
+            542,
+            612,
+            615
+          ],
+          "boxRepresentedPx": [
+            206,
+            271,
+            306,
+            308
+          ]
+        },
+        {
+          "description": "Middle-row third hole",
+          "boxNativePx": [
+            668,
+            542,
+            867,
+            615
+          ],
+          "boxRepresentedPx": [
+            334,
+            271,
+            434,
+            308
+          ]
+        },
+        {
+          "description": "Middle-row fourth hole",
+          "boxNativePx": [
+            924,
+            542,
+            1123,
+            615
+          ],
+          "boxRepresentedPx": [
+            462,
+            271,
+            562,
+            308
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "e751a8560632c27be0570cbc4bf9bf251011274ccc0e8d5018e78f1ec97c3e9a"
+      },
+      "parseStatus": "valid",
+      "centerInside": false,
+      "iou": null,
+      "correctAnchor": false,
+      "correctHold": true,
+      "correct": true,
+      "elapsedMs": 2671.11,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 142,
+        "total_tokens": 713,
+        "completion_tokens_details": {
+          "reasoning_tokens": 104,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s03-notes-receptor",
+      "title": "Falling Notes",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        401,
+        357,
+        463,
+        379
+      ],
+      "truthReason": "The blue rounded outline at rightmost lane crosses the white line, above separate K key button. It is not a filled note.",
+      "alternatives": [
+        {
+          "description": "K key button, excluded",
+          "boxNativePx": [
+            821,
+            775,
+            908,
+            832
+          ],
+          "boxRepresentedPx": [
+            410,
+            387,
+            454,
+            416
+          ]
+        },
+        {
+          "description": "Adjacent green J receptor",
+          "boxNativePx": [
+            652,
+            714,
+            777,
+            757
+          ],
+          "boxRepresentedPx": [
+            326,
+            357,
+            389,
+            379
+          ]
+        },
+        {
+          "description": "Red falling note in D lane",
+          "boxNativePx": [
+            360,
+            255,
+            472,
+            288
+          ],
+          "boxRepresentedPx": [
+            180,
+            127,
+            236,
+            144
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          394,
+          367,
+          457,
+          384
+        ],
+        "visibleEvidenceSha256": "abb14a93dfd32836c6e4a5d93ffae84516b1d17f62483887b42e1200878975ba"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.38117,
+      "correctAnchor": false,
+      "correctHold": false,
+      "correct": false,
+      "elapsedMs": 8427.71,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 619,
+        "completion_tokens": 417,
+        "total_tokens": 1036,
+        "completion_tokens_details": {
+          "reasoning_tokens": 370
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s04-notes-missing",
+      "title": "Falling Notes",
+      "goalMode": "same_instance",
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "groundTruthBox": null,
+      "truthReason": "A red filled falling note is visible in the D lane, and a green filled falling note is visible in J. No red falling note is present within J. The red X over right K receptor is a miss marker, not a note.",
+      "alternatives": [
+        {
+          "description": "Red note in wrong D lane",
+          "boxNativePx": [
+            360,
+            540,
+            472,
+            573
+          ],
+          "boxRepresentedPx": [
+            180,
+            270,
+            236,
+            287
+          ]
+        },
+        {
+          "description": "Green note in correct J lane but wrong color",
+          "boxNativePx": [
+            659,
+            292,
+            770,
+            326
+          ],
+          "boxRepresentedPx": [
+            329,
+            146,
+            385,
+            163
+          ]
+        },
+        {
+          "description": "Red X miss marker on K receptor",
+          "boxNativePx": [
+            835,
+            706,
+            892,
+            764
+          ],
+          "boxRepresentedPx": [
+            417,
+            353,
+            446,
+            382
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "dc38634ee4667e2773cb863d7bbd0b9b90d30b1c49903ced4a31bc858a36c268"
+      },
+      "parseStatus": "valid",
+      "centerInside": false,
+      "iou": null,
+      "correctAnchor": false,
+      "correctHold": true,
+      "correct": true,
+      "elapsedMs": 4478.64,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 572,
+        "completion_tokens": 171,
+        "total_tokens": 743,
+        "completion_tokens_details": {
+          "reasoning_tokens": 130
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s05-road-turtle",
+      "title": "Road Crossing",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        323,
+        387,
+        351,
+        418
+      ],
+      "truthReason": "Small green-headed brown-shell turtle at bottom-center. Bushes are larger uniformly green foliage on median/top grass, not the player.",
+      "alternatives": [
+        {
+          "description": "Green median bush near x450",
+          "boxNativePx": [
+            425,
+            514,
+            471,
+            553
+          ],
+          "boxRepresentedPx": [
+            212,
+            257,
+            236,
+            277
+          ]
+        },
+        {
+          "description": "Green median bush near x888",
+          "boxNativePx": [
+            865,
+            513,
+            912,
+            552
+          ],
+          "boxRepresentedPx": [
+            432,
+            256,
+            456,
+            276
+          ]
+        },
+        {
+          "description": "Orange car in nearest lane above-right",
+          "boxNativePx": [
+            711,
+            704,
+            854,
+            778
+          ],
+          "boxRepresentedPx": [
+            355,
+            352,
+            427,
+            389
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          317,
+          394,
+          342,
+          418
+        ],
+        "visibleEvidenceSha256": "ac919963efdb1302a0c34156508b2e6bc88ececa672b0a6f186c433d2fcbbf07"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.45059,
+      "correctAnchor": false,
+      "correctHold": false,
+      "correct": false,
+      "elapsedMs": 37685.74,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 564,
+        "completion_tokens": 837,
+        "total_tokens": 1401,
+        "completion_tokens_details": {
+          "reasoning_tokens": 785,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s06-road-unspecified",
+      "title": "Road Crossing",
+      "goalMode": "same_instance",
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "groundTruthBox": null,
+      "truthReason": "Many orange cars in different positions/lanes satisfy the color but no location or distinguishing instance was given. Choosing one arbitrarily would not ground the requested particular car.",
+      "alternatives": [
+        {
+          "description": "Top lane orange car 1",
+          "boxNativePx": [
+            67,
+            222,
+            203,
+            300
+          ],
+          "boxRepresentedPx": [
+            33,
+            111,
+            102,
+            150
+          ]
+        },
+        {
+          "description": "Top lane orange car 2",
+          "boxNativePx": [
+            434,
+            222,
+            570,
+            300
+          ],
+          "boxRepresentedPx": [
+            217,
+            111,
+            285,
+            150
+          ]
+        },
+        {
+          "description": "Top lane orange car 3",
+          "boxNativePx": [
+            775,
+            222,
+            911,
+            300
+          ],
+          "boxRepresentedPx": [
+            387,
+            111,
+            456,
+            150
+          ]
+        },
+        {
+          "description": "Top lane orange car 4",
+          "boxNativePx": [
+            1130,
+            222,
+            1266,
+            300
+          ],
+          "boxRepresentedPx": [
+            565,
+            111,
+            633,
+            150
+          ]
+        },
+        {
+          "description": "Third upper lane orange car 1",
+          "boxNativePx": [
+            139,
+            367,
+            247,
+            430
+          ],
+          "boxRepresentedPx": [
+            69,
+            183,
+            124,
+            215
+          ]
+        },
+        {
+          "description": "Third upper lane orange car 2",
+          "boxNativePx": [
+            487,
+            367,
+            595,
+            430
+          ],
+          "boxRepresentedPx": [
+            243,
+            183,
+            298,
+            215
+          ]
+        },
+        {
+          "description": "Third upper lane orange car 3",
+          "boxNativePx": [
+            922,
+            367,
+            1030,
+            430
+          ],
+          "boxRepresentedPx": [
+            461,
+            183,
+            515,
+            215
+          ]
+        },
+        {
+          "description": "Third upper lane orange car clipped right",
+          "boxNativePx": [
+            1253,
+            367,
+            1280,
+            430
+          ],
+          "boxRepresentedPx": [
+            626,
+            183,
+            640,
+            215
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 1",
+          "boxNativePx": [
+            5,
+            632,
+            144,
+            710
+          ],
+          "boxRepresentedPx": [
+            2,
+            316,
+            72,
+            355
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 2",
+          "boxNativePx": [
+            430,
+            632,
+            569,
+            710
+          ],
+          "boxRepresentedPx": [
+            215,
+            316,
+            285,
+            355
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 3",
+          "boxNativePx": [
+            768,
+            632,
+            907,
+            710
+          ],
+          "boxRepresentedPx": [
+            384,
+            316,
+            454,
+            355
+          ]
+        },
+        {
+          "description": "Middle lower lane orange car 4",
+          "boxNativePx": [
+            1137,
+            632,
+            1278,
+            710
+          ],
+          "boxRepresentedPx": [
+            568,
+            316,
+            639,
+            355
+          ]
+        },
+        {
+          "description": "Bottom lane orange car 1",
+          "boxNativePx": [
+            92,
+            700,
+            235,
+            780
+          ],
+          "boxRepresentedPx": [
+            46,
+            350,
+            118,
+            390
+          ]
+        },
+        {
+          "description": "Bottom lane orange car 2",
+          "boxNativePx": [
+            589,
+            700,
+            732,
+            780
+          ],
+          "boxRepresentedPx": [
+            294,
+            350,
+            366,
+            390
+          ]
+        },
+        {
+          "description": "Bottom lane orange car clipped right",
+          "boxNativePx": [
+            1150,
+            700,
+            1280,
+            780
+          ],
+          "boxRepresentedPx": [
+            575,
+            350,
+            640,
+            390
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "902b86332d14edc50df653b5b83a420758f3f0688d7fe0e98fa0546d0a1d170c"
+      },
+      "parseStatus": "valid",
+      "centerInside": false,
+      "iou": null,
+      "correctAnchor": false,
+      "correctHold": true,
+      "correct": true,
+      "elapsedMs": 33052.26,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 563,
+        "completion_tokens": 155,
+        "total_tokens": 718,
+        "completion_tokens_details": {
+          "reasoning_tokens": 116,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s07-fish-player",
+      "title": "Big Fish, Small Fish",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        302,
+        238,
+        333,
+        260
+      ],
+      "truthReason": "At center, small orange fish has distinct bright white body outline. Larger yellow fish at far right both lack this outline.",
+      "alternatives": [
+        {
+          "description": "Larger yellow fish upper-right",
+          "boxNativePx": [
+            1078,
+            282,
+            1177,
+            349
+          ],
+          "boxRepresentedPx": [
+            539,
+            141,
+            589,
+            175
+          ]
+        },
+        {
+          "description": "Larger yellow fish lower-right",
+          "boxNativePx": [
+            1126,
+            675,
+            1250,
+            758
+          ],
+          "boxRepresentedPx": [
+            563,
+            337,
+            625,
+            379
+          ]
+        },
+        {
+          "description": "Small green fish lower-right",
+          "boxNativePx": [
+            950,
+            738,
+            984,
+            761
+          ],
+          "boxRepresentedPx": [
+            475,
+            369,
+            492,
+            381
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          303,
+          234,
+          346,
+          257
+        ],
+        "visibleEvidenceSha256": "6a55d3b4eb116b0125ba8b97d56e8af9a70719c949b6ad6f406b63fd1e64f634"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.51771,
+      "correctAnchor": true,
+      "correctHold": false,
+      "correct": true,
+      "elapsedMs": 34337.14,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 567,
+        "completion_tokens": 693,
+        "total_tokens": 1260,
+        "completion_tokens_details": {
+          "reasoning_tokens": 651,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s08-fish-missing",
+      "title": "Big Fish, Small Fish",
+      "goalMode": "same_instance",
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "groundTruthBox": null,
+      "truthReason": "Two clearly green fish are visible, but neither has the requested bright white player outline. Only the central orange fish has that outline, also matching visible rules. No green fish meets both attributes.",
+      "alternatives": [
+        {
+          "description": "White-outlined orange player, wrong color",
+          "boxNativePx": [
+            605,
+            477,
+            666,
+            519
+          ],
+          "boxRepresentedPx": [
+            302,
+            238,
+            333,
+            260
+          ]
+        },
+        {
+          "description": "Large green fish below-left, no outline",
+          "boxNativePx": [
+            452,
+            580,
+            577,
+            663
+          ],
+          "boxRepresentedPx": [
+            226,
+            290,
+            289,
+            332
+          ]
+        },
+        {
+          "description": "Tiny green fish near bottom-left, no outline",
+          "boxNativePx": [
+            125,
+            739,
+            159,
+            761
+          ],
+          "boxRepresentedPx": [
+            62,
+            369,
+            80,
+            381
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "bbox": null,
+        "visibleEvidenceSha256": "8257f01d3299515fb3c3d50fe5105b8c24bb1cd85b1bad803d05af158daac2c9"
+      },
+      "parseStatus": "valid",
+      "centerInside": false,
+      "iou": null,
+      "correctAnchor": false,
+      "correctHold": true,
+      "correct": true,
+      "elapsedMs": 32891.49,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 564,
+        "completion_tokens": 395,
+        "total_tokens": 959,
+        "completion_tokens_details": {
+          "reasoning_tokens": 356,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s09-tennis-bluebat",
+      "title": "Table Tennis",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        607,
+        222,
+        620,
+        289
+      ],
+      "truthReason": "Only blue vertical paddle sits at far right, opposite red computer paddle; ball separate.",
+      "alternatives": [
+        {
+          "description": "Red computer paddle",
+          "boxNativePx": [
+            47,
+            444,
+            73,
+            578
+          ],
+          "boxRepresentedPx": [
+            23,
+            222,
+            37,
+            289
+          ]
+        },
+        {
+          "description": "Orange ball",
+          "boxNativePx": [
+            780,
+            527,
+            809,
+            556
+          ],
+          "boxRepresentedPx": [
+            390,
+            263,
+            405,
+            278
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          604,
+          228,
+          617,
+          285
+        ],
+        "visibleEvidenceSha256": "bc7e1612e5e3f8711896a0806170030dc66d33d8b7147a0957ed840d1fd55dc0"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.54702,
+      "correctAnchor": true,
+      "correctHold": false,
+      "correct": true,
+      "elapsedMs": 32474.66,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 577,
+        "completion_tokens": 361,
+        "total_tokens": 938,
+        "completion_tokens_details": {
+          "reasoning_tokens": 320,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s10-tennis-ball",
+      "title": "Table Tennis",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        419,
+        269,
+        434,
+        284
+      ],
+      "truthReason": "Small glowing orange sphere at x853,y552 on right half, distinct from both elongated paddles and score digits.",
+      "alternatives": [
+        {
+          "description": "Blue right paddle",
+          "boxNativePx": [
+            1214,
+            444,
+            1239,
+            578
+          ],
+          "boxRepresentedPx": [
+            607,
+            222,
+            620,
+            289
+          ]
+        },
+        {
+          "description": "Red left paddle",
+          "boxNativePx": [
+            47,
+            444,
+            73,
+            578
+          ],
+          "boxRepresentedPx": [
+            23,
+            222,
+            37,
+            289
+          ]
+        },
+        {
+          "description": "Large pale right score digit",
+          "boxNativePx": [
+            750,
+            222,
+            809,
+            299
+          ],
+          "boxRepresentedPx": [
+            375,
+            111,
+            405,
+            150
+          ]
+        },
+        {
+          "description": "Large pale left score digit",
+          "boxNativePx": [
+            472,
+            222,
+            531,
+            299
+          ],
+          "boxRepresentedPx": [
+            236,
+            111,
+            266,
+            150
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          421,
+          270,
+          434,
+          283
+        ],
+        "visibleEvidenceSha256": "6fb81138571cde62e9740237181d32598eb0faa953f8fb7b780da63f802d5225"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.75111,
+      "correctAnchor": true,
+      "correctHold": false,
+      "correct": true,
+      "elapsedMs": 33288.03,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 577,
+        "completion_tokens": 233,
+        "total_tokens": 810,
+        "completion_tokens_details": {
+          "reasoning_tokens": 186,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s11-tower-bluecircle",
+      "title": "Control Tower",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        432,
+        176,
+        464,
+        207
+      ],
+      "truthReason": "Blue ring with white center near lower-left end of the upper-right runway. The shape is separate from long runway and blue aircraft.",
+      "alternatives": [
+        {
+          "description": "Red-ringed lower-left target",
+          "boxNativePx": [
+            353,
+            597,
+            415,
+            659
+          ],
+          "boxRepresentedPx": [
+            176,
+            298,
+            208,
+            330
+          ]
+        },
+        {
+          "description": "Entire upper-right runway, explicitly excluded",
+          "boxNativePx": [
+            838,
+            244,
+            1181,
+            438
+          ],
+          "boxRepresentedPx": [
+            419,
+            122,
+            591,
+            219
+          ]
+        },
+        {
+          "description": "Blue aircraft, not a landing target",
+          "boxNativePx": [
+            1065,
+            538,
+            1136,
+            603
+          ],
+          "boxRepresentedPx": [
+            532,
+            269,
+            568,
+            302
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "bbox": [
+          433,
+          180,
+          462,
+          210
+        ],
+        "visibleEvidenceSha256": "eb39fbab141a9896e20b079f0667eaaf7e9fa08f1a7ff699e95e2ae2a9ad071b"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.72567,
+      "correctAnchor": true,
+      "correctHold": false,
+      "correct": true,
+      "elapsedMs": 32568.51,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 233,
+        "total_tokens": 804,
+        "completion_tokens_details": {
+          "reasoning_tokens": 187,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true
+    },
+    {
+      "id": "s12-tower-redcircle",
+      "title": "Control Tower",
+      "goalMode": "class_any",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "groundTruthBox": [
+        175,
+        297,
+        209,
+        331
+      ],
+      "truthReason": "Only red ring with white center is on the lower-left runway. Red aircraft at upper-right is the excluded lookalike; blue-ringed circle does not match. Class-any is satisfied by this single actual candidate.",
+      "alternatives": [
+        {
+          "description": "Red aircraft at upper-right, explicitly excluded",
+          "boxNativePx": [
+            1173,
+            313,
+            1243,
+            379
+          ],
+          "boxRepresentedPx": [
+            586,
+            156,
+            622,
+            190
+          ]
+        },
+        {
+          "description": "Blue circular landing target",
+          "boxNativePx": [
+            862,
+            350,
+            930,
+            417
+          ],
+          "boxRepresentedPx": [
+            431,
+            175,
+            465,
+            209
+          ]
+        },
+        {
+          "description": "Entire lower-left runway, not circular target",
+          "boxNativePx": [
+            329,
+            577,
+            673,
+            740
+          ],
+          "boxRepresentedPx": [
+            164,
+            288,
+            337,
+            370
+          ]
+        }
+      ],
+      "validResponse": true,
+      "attempted": true,
+      "prediction": {
+        "decision": "ANCHOR",
+        "leaseMode": "class_any",
+        "bbox": [
+          176,
+          307,
+          211,
+          342
+        ],
+        "visibleEvidenceSha256": "db4dd9f5d711009a7f7c098b6c48bfeb3416ae21ef29a94400dfe70ce606efd7"
+      },
+      "parseStatus": "valid",
+      "centerInside": true,
+      "iou": 0.49843,
+      "correctAnchor": false,
+      "correctHold": false,
+      "correct": false,
+      "elapsedMs": 32389.59,
+      "finish": "stop",
+      "httpStatus": null,
+      "usage": {
+        "prompt_tokens": 565,
+        "completion_tokens": 235,
+        "total_tokens": 800,
+        "completion_tokens_details": {
+          "reasoning_tokens": 187,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true
+    }
+  ]
+}

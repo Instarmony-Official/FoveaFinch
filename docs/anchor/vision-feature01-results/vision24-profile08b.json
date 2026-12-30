@@ -1,0 +1,2724 @@
+{
+  "purpose": "Actual local frozen visual crop encoder only; prior disclosed developmental pixel crops, not new semantic test. Crop extraction and source capture are excluded from official input-batch timing; subsequent end-to-end frame benchmark must include candidate extraction/classification.",
+  "source": [
+    {
+      "image": "docs/anchor/corpus06/clip01/000.jpg",
+      "sha256": "e43a03370364c8ff849ed63367b4781bace6ac6d3c0a2352d2f0ec960f31dbd8",
+      "arbitraryDevelopmentBox": [
+        0,
+        220,
+        90,
+        280
+      ]
+    },
+    {
+      "image": "docs/anchor/corpus06/clip04/040.jpg",
+      "sha256": "0d1b222a3a20577db381b77c3298715cb0cda5fdc37a2cc0252191eb5a600579",
+      "arbitraryDevelopmentBox": [
+        430,
+        300,
+        480,
+        350
+      ]
+    },
+    {
+      "image": "docs/anchor/corpus06/clip06/040.jpg",
+      "sha256": "73994158ca552eaf9e7d410738184fbe7b858d56d391b4555211d2a689e26808",
+      "arbitraryDevelopmentBox": [
+        450,
+        360,
+        500,
+        410
+      ]
+    },
+    {
+      "image": "docs/anchor/corpus06/clip08/040.jpg",
+      "sha256": "32fc30b4fe796ebad012e5f75f4f94f54e8a409e65c86434ceef3ee9b9885648",
+      "arbitraryDevelopmentBox": [
+        420,
+        300,
+        490,
+        370
+      ]
+    },
+    {
+      "image": "docs/anchor/corpus06/clip11/000.jpg",
+      "sha256": "1889f285345850eed3c1ba9de7f0a336fab1e39ee7627338c54e661c07900f56",
+      "arbitraryDevelopmentBox": [
+        348,
+        213,
+        421,
+        299
+      ]
+    },
+    {
+      "image": "docs/anchor/class-instance01/cal-a/cal-a-01.jpg",
+      "sha256": "aadb206ea8d3af6df45ffba06becd3b26fd5993f6f75dad239d621905bb8dadd",
+      "arbitraryDevelopmentBox": [
+        540,
+        363,
+        612,
+        452
+      ]
+    },
+    {
+      "image": "docs/anchor/class-instance01/cal-a/cal-a-04.jpg",
+      "sha256": "05be06e5704c5eaee23d892c4392f2f554586b2976842c2b88abdb83a11542f8",
+      "arbitraryDevelopmentBox": [
+        156,
+        200,
+        230,
+        298
+      ]
+    },
+    {
+      "image": "docs/anchor/class-instance01/cal-b/cal-b-08.jpg",
+      "sha256": "efde9a5aa1ddf441254ce4c8ef70ebb706edeb2a31888fc6b1d1b167b166a138",
+      "arbitraryDevelopmentBox": [
+        542,
+        211,
+        612,
+        300
+      ]
+    }
+  ],
+  "model": {
+    "modelKey": "08b",
+    "officialModel": "THUSI-Lab/GameScaling-0.8B-S3",
+    "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
+    "fullCheckpointShaVerified": "d553c0796833691e32277a937db649eaac39bae9a0028a63c964c12a261c2dfa",
+    "actualVisualTensorCount": 153,
+    "actualVisualTensorBytes": 201185792,
+    "actualLoadedTextTensors": 0,
+    "visionDepth": 12,
+    "visionHidden": 768,
+    "visionOutput": 1024,
+    "imageProcessorType": "Qwen2VLImageProcessor",
+    "transformers": "5.8.1",
+    "torch": "2.10.0+cu130",
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "attention": "native torch SDPA (no new kernel install)",
+    "dtype": "BF16",
+    "hashVerificationMs": 1422.024,
+    "processorLoadMs": 15.28,
+    "visionOnlyLoadMs": 1360.4,
+    "gpuFreeBeforeBytes": 11578376192,
+    "gpuTotalBytes": 12792365056,
+    "gpuLoadedAllocatedBytes": 207608832,
+    "gpuLoadedReservedBytes": 230686720,
+    "cropSize": [
+      256,
+      256
+    ]
+  },
+  "cropPreparationMs": 30.232,
+  "coldOrFirstBatch": {
+    "1": {
+      "batch": 1,
+      "processorMs": 17.727,
+      "h2dMs": 1.403,
+      "visionForwardMs": 1685.348,
+      "poolAndReadbackMs": 391.31,
+      "actualCropBatchMs": 2095.787,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    "4": {
+      "batch": 4,
+      "processorMs": 3.724,
+      "h2dMs": 0.78,
+      "visionForwardMs": 92.388,
+      "poolAndReadbackMs": 0.442,
+      "actualCropBatchMs": 97.335,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    "8": {
+      "batch": 8,
+      "processorMs": 6.922,
+      "h2dMs": 1.643,
+      "visionForwardMs": 21.479,
+      "poolAndReadbackMs": 0.71,
+      "actualCropBatchMs": 30.753,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    }
+  },
+  "warmIterationsPerBatch": 16,
+  "sameCropBatchIndependence": [
+    {
+      "batch": 4,
+      "singleVsBatchCosine": 0.999967634677887,
+      "maxAbsDifference": 0.0009804069995880127
+    },
+    {
+      "batch": 8,
+      "singleVsBatchCosine": 0.9999695420265198,
+      "maxAbsDifference": 0.0006460454314947128
+    }
+  ],
+  "allActualWarmBatches": [
+    {
+      "batch": 1,
+      "processorMs": 2.095,
+      "h2dMs": 0.316,
+      "visionForwardMs": 12.278,
+      "poolAndReadbackMs": 0.398,
+      "actualCropBatchMs": 15.088,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 1.045,
+      "h2dMs": 0.236,
+      "visionForwardMs": 10.921,
+      "poolAndReadbackMs": 0.352,
+      "actualCropBatchMs": 12.553,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.675,
+      "h2dMs": 0.244,
+      "visionForwardMs": 10.965,
+      "poolAndReadbackMs": 0.355,
+      "actualCropBatchMs": 12.24,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 1.099,
+      "h2dMs": 0.267,
+      "visionForwardMs": 11.173,
+      "poolAndReadbackMs": 0.339,
+      "actualCropBatchMs": 12.878,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 1.102,
+      "h2dMs": 0.252,
+      "visionForwardMs": 11.418,
+      "poolAndReadbackMs": 0.356,
+      "actualCropBatchMs": 13.128,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 1.006,
+      "h2dMs": 0.281,
+      "visionForwardMs": 11.388,
+      "poolAndReadbackMs": 0.373,
+      "actualCropBatchMs": 13.048,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.925,
+      "h2dMs": 0.237,
+      "visionForwardMs": 11.675,
+      "poolAndReadbackMs": 0.35,
+      "actualCropBatchMs": 13.187,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.962,
+      "h2dMs": 0.339,
+      "visionForwardMs": 11.347,
+      "poolAndReadbackMs": 0.371,
+      "actualCropBatchMs": 13.021,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.991,
+      "h2dMs": 0.234,
+      "visionForwardMs": 11.394,
+      "poolAndReadbackMs": 0.351,
+      "actualCropBatchMs": 12.97,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.934,
+      "h2dMs": 0.251,
+      "visionForwardMs": 11.629,
+      "poolAndReadbackMs": 0.348,
+      "actualCropBatchMs": 13.162,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.911,
+      "h2dMs": 0.235,
+      "visionForwardMs": 11.495,
+      "poolAndReadbackMs": 0.371,
+      "actualCropBatchMs": 13.012,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.924,
+      "h2dMs": 0.281,
+      "visionForwardMs": 11.44,
+      "poolAndReadbackMs": 0.312,
+      "actualCropBatchMs": 12.957,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 1.004,
+      "h2dMs": 0.237,
+      "visionForwardMs": 11.362,
+      "poolAndReadbackMs": 0.334,
+      "actualCropBatchMs": 12.937,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.967,
+      "h2dMs": 0.282,
+      "visionForwardMs": 11.683,
+      "poolAndReadbackMs": 0.363,
+      "actualCropBatchMs": 13.295,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 1.019,
+      "h2dMs": 0.249,
+      "visionForwardMs": 11.707,
+      "poolAndReadbackMs": 0.335,
+      "actualCropBatchMs": 13.309,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 1,
+      "processorMs": 0.958,
+      "h2dMs": 0.253,
+      "visionForwardMs": 11.557,
+      "poolAndReadbackMs": 0.371,
+      "actualCropBatchMs": 13.139,
+      "pixelValuesShape": [
+        256,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        64,
+        1024
+      ],
+      "embeddingShape": [
+        1,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 225288192,
+      "peakCudaReservedBytes": 239075328,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 4.969,
+      "h2dMs": 0.94,
+      "visionForwardMs": 14.281,
+      "poolAndReadbackMs": 0.372,
+      "actualCropBatchMs": 20.562,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.374,
+      "h2dMs": 0.781,
+      "visionForwardMs": 14.559,
+      "poolAndReadbackMs": 0.451,
+      "actualCropBatchMs": 19.165,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.754,
+      "h2dMs": 0.922,
+      "visionForwardMs": 13.861,
+      "poolAndReadbackMs": 0.373,
+      "actualCropBatchMs": 18.91,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.557,
+      "h2dMs": 0.879,
+      "visionForwardMs": 15.674,
+      "poolAndReadbackMs": 0.471,
+      "actualCropBatchMs": 20.58,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.773,
+      "h2dMs": 0.971,
+      "visionForwardMs": 14.903,
+      "poolAndReadbackMs": 0.401,
+      "actualCropBatchMs": 20.047,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.39,
+      "h2dMs": 0.893,
+      "visionForwardMs": 14.04,
+      "poolAndReadbackMs": 0.398,
+      "actualCropBatchMs": 18.721,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.573,
+      "h2dMs": 0.95,
+      "visionForwardMs": 14.133,
+      "poolAndReadbackMs": 0.422,
+      "actualCropBatchMs": 19.078,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.683,
+      "h2dMs": 0.95,
+      "visionForwardMs": 14.025,
+      "poolAndReadbackMs": 0.354,
+      "actualCropBatchMs": 19.012,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.479,
+      "h2dMs": 0.993,
+      "visionForwardMs": 14.113,
+      "poolAndReadbackMs": 0.353,
+      "actualCropBatchMs": 18.938,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.465,
+      "h2dMs": 0.999,
+      "visionForwardMs": 14.157,
+      "poolAndReadbackMs": 0.419,
+      "actualCropBatchMs": 19.041,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.557,
+      "h2dMs": 0.984,
+      "visionForwardMs": 14.085,
+      "poolAndReadbackMs": 0.377,
+      "actualCropBatchMs": 19.002,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.251,
+      "h2dMs": 0.868,
+      "visionForwardMs": 14.142,
+      "poolAndReadbackMs": 0.406,
+      "actualCropBatchMs": 18.666,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.475,
+      "h2dMs": 0.796,
+      "visionForwardMs": 14.106,
+      "poolAndReadbackMs": 0.374,
+      "actualCropBatchMs": 18.751,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.197,
+      "h2dMs": 0.752,
+      "visionForwardMs": 14.058,
+      "poolAndReadbackMs": 0.463,
+      "actualCropBatchMs": 18.469,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.275,
+      "h2dMs": 0.782,
+      "visionForwardMs": 14.168,
+      "poolAndReadbackMs": 0.366,
+      "actualCropBatchMs": 18.592,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 4,
+      "processorMs": 3.315,
+      "h2dMs": 0.779,
+      "visionForwardMs": 12.579,
+      "poolAndReadbackMs": 0.309,
+      "actualCropBatchMs": 16.982,
+      "pixelValuesShape": [
+        1024,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        256,
+        1024
+      ],
+      "embeddingShape": [
+        4,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 249880576,
+      "peakCudaReservedBytes": 281018368,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 8.836,
+      "h2dMs": 1.707,
+      "visionForwardMs": 22.334,
+      "poolAndReadbackMs": 0.477,
+      "actualCropBatchMs": 33.354,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 8.671,
+      "h2dMs": 1.47,
+      "visionForwardMs": 21.899,
+      "poolAndReadbackMs": 0.42,
+      "actualCropBatchMs": 32.461,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.975,
+      "h2dMs": 1.541,
+      "visionForwardMs": 21.837,
+      "poolAndReadbackMs": 0.395,
+      "actualCropBatchMs": 31.748,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.912,
+      "h2dMs": 1.399,
+      "visionForwardMs": 19.669,
+      "poolAndReadbackMs": 0.384,
+      "actualCropBatchMs": 29.364,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 11.051,
+      "h2dMs": 1.478,
+      "visionForwardMs": 20.211,
+      "poolAndReadbackMs": 0.429,
+      "actualCropBatchMs": 33.169,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.504,
+      "h2dMs": 1.432,
+      "visionForwardMs": 20.285,
+      "poolAndReadbackMs": 1.622,
+      "actualCropBatchMs": 30.843,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 8.549,
+      "h2dMs": 1.356,
+      "visionForwardMs": 21.741,
+      "poolAndReadbackMs": 0.403,
+      "actualCropBatchMs": 32.049,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.883,
+      "h2dMs": 1.497,
+      "visionForwardMs": 21.8,
+      "poolAndReadbackMs": 0.452,
+      "actualCropBatchMs": 31.633,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.842,
+      "h2dMs": 1.776,
+      "visionForwardMs": 21.65,
+      "poolAndReadbackMs": 0.391,
+      "actualCropBatchMs": 31.658,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 8.44,
+      "h2dMs": 1.53,
+      "visionForwardMs": 22.03,
+      "poolAndReadbackMs": 0.445,
+      "actualCropBatchMs": 32.445,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.947,
+      "h2dMs": 1.438,
+      "visionForwardMs": 21.443,
+      "poolAndReadbackMs": 0.439,
+      "actualCropBatchMs": 31.267,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.934,
+      "h2dMs": 1.578,
+      "visionForwardMs": 21.55,
+      "poolAndReadbackMs": 0.438,
+      "actualCropBatchMs": 31.501,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 8.129,
+      "h2dMs": 1.297,
+      "visionForwardMs": 21.979,
+      "poolAndReadbackMs": 0.445,
+      "actualCropBatchMs": 31.849,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.858,
+      "h2dMs": 1.419,
+      "visionForwardMs": 21.639,
+      "poolAndReadbackMs": 0.415,
+      "actualCropBatchMs": 31.33,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 7.902,
+      "h2dMs": 1.465,
+      "visionForwardMs": 21.747,
+      "poolAndReadbackMs": 0.457,
+      "actualCropBatchMs": 31.57,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    },
+    {
+      "batch": 8,
+      "processorMs": 8.32,
+      "h2dMs": 1.512,
+      "visionForwardMs": 21.626,
+      "poolAndReadbackMs": 0.419,
+      "actualCropBatchMs": 31.877,
+      "pixelValuesShape": [
+        2048,
+        1536
+      ],
+      "gridThw": [
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ],
+        [
+          1,
+          16,
+          16
+        ]
+      ],
+      "mergedShape": [
+        512,
+        1024
+      ],
+      "embeddingShape": [
+        8,
+        2048
+      ],
+      "peakCudaAllocatedBytes": 282320896,
+      "peakCudaReservedBytes": 322961408,
+      "actualVisualForward": true,
+      "actualGeneration": false
+    }
+  ],
+  "warmDistributions": {
+    "1": {
+      "processorMs": {
+        "n": 16,
+        "mean": 1.039,
+        "p50": 0.979,
+        "p95": 1.35,
+        "max": 2.095
+      },
+      "h2dMs": {
+        "n": 16,
+        "mean": 0.262,
+        "p50": 0.252,
+        "p95": 0.322,
+        "max": 0.339
+      },
+      "visionForwardMs": {
+        "n": 16,
+        "mean": 11.464,
+        "p50": 11.429,
+        "p95": 11.85,
+        "max": 12.278
+      },
+      "poolAndReadbackMs": {
+        "n": 16,
+        "mean": 0.355,
+        "p50": 0.353,
+        "p95": 0.379,
+        "max": 0.398
+      },
+      "actualCropBatchMs": {
+        "n": 16,
+        "mean": 13.12,
+        "p50": 13.035,
+        "p95": 13.754,
+        "max": 15.088
+      },
+      "peakCudaAllocatedBytes": {
+        "n": 16,
+        "mean": 225288192.0,
+        "p50": 225288192.0,
+        "p95": 225288192.0,
+        "max": 225288192.0
+      },
+      "peakCudaReservedBytes": {
+        "n": 16,
+        "mean": 239075328.0,
+        "p50": 239075328.0,
+        "p95": 239075328.0,
+        "max": 239075328.0
+      }
+    },
+    "4": {
+      "processorMs": {
+        "n": 16,
+        "mean": 3.568,
+        "p50": 3.477,
+        "p95": 4.072,
+        "max": 4.969
+      },
+      "h2dMs": {
+        "n": 16,
+        "mean": 0.89,
+        "p50": 0.907,
+        "p95": 0.994,
+        "max": 0.999
+      },
+      "visionForwardMs": {
+        "n": 16,
+        "mean": 14.18,
+        "p50": 14.123,
+        "p95": 15.096,
+        "max": 15.674
+      },
+      "poolAndReadbackMs": {
+        "n": 16,
+        "mean": 0.394,
+        "p50": 0.388,
+        "p95": 0.465,
+        "max": 0.471
+      },
+      "actualCropBatchMs": {
+        "n": 16,
+        "mean": 19.032,
+        "p50": 18.97,
+        "p95": 20.567,
+        "max": 20.58
+      },
+      "peakCudaAllocatedBytes": {
+        "n": 16,
+        "mean": 249880576.0,
+        "p50": 249880576.0,
+        "p95": 249880576.0,
+        "max": 249880576.0
+      },
+      "peakCudaReservedBytes": {
+        "n": 16,
+        "mean": 281018368.0,
+        "p50": 281018368.0,
+        "p95": 281018368.0,
+        "max": 281018368.0
+      }
+    },
+    "8": {
+      "processorMs": {
+        "n": 16,
+        "mean": 8.297,
+        "p50": 7.961,
+        "p95": 9.39,
+        "max": 11.051
+      },
+      "h2dMs": {
+        "n": 16,
+        "mean": 1.493,
+        "p50": 1.474,
+        "p95": 1.724,
+        "max": 1.776
+      },
+      "visionForwardMs": {
+        "n": 16,
+        "mean": 21.465,
+        "p50": 21.695,
+        "p95": 22.106,
+        "max": 22.334
+      },
+      "poolAndReadbackMs": {
+        "n": 16,
+        "mean": 0.502,
+        "p50": 0.433,
+        "p95": 0.763,
+        "max": 1.622
+      },
+      "actualCropBatchMs": {
+        "n": 16,
+        "mean": 31.757,
+        "p50": 31.703,
+        "p95": 33.215,
+        "max": 33.354
+      },
+      "peakCudaAllocatedBytes": {
+        "n": 16,
+        "mean": 282320896.0,
+        "p50": 282320896.0,
+        "p95": 282320896.0,
+        "max": 282320896.0
+      },
+      "peakCudaReservedBytes": {
+        "n": 16,
+        "mean": 322961408.0,
+        "p50": 322961408.0,
+        "p95": 322961408.0,
+        "max": 322961408.0
+      }
+    }
+  },
+  "allFeaturesFiniteAndNormalized": true,
+  "actualVisualForwards": 51,
+  "actualTextGeneration": 0,
+  "actualGameInputs": 0,
+  "actualModelApiCalls": 0,
+  "totalWallSeconds": 15.267
+}

@@ -1,0 +1,445 @@
+{
+  "schema": "foveafinch-point-geometry-inputs-v1",
+  "preregisteredProtocolSHA256": "cc4d383c1b777f3d5ae59e2a5ddada504f9d14a0cc0a8cb0b6cf8f4d236d9053",
+  "captureManifestSHA256": "aabb60682b4d58d73b123aebd6f889728cbeeae02b0d9689db177b9759fcd30c",
+  "nativeResolution": [
+    1280,
+    900
+  ],
+  "representedResolution": [
+    960,
+    675
+  ],
+  "representation": "Actual full-frame RGB 1280x900 downscaled LANCZOS to RGB JPEG90 at 960x675 (Pillow defaults), no crop or markup.",
+  "modelInputBoundary": "Only goal, scope goalMode, visibleRule and decoded full current image RGB are model-facing. Do not include IDs, game keys/title metadata, subset indicator, file names, rule image, provenance, answer, labels, oracle points or expected categories in prompt.",
+  "fixedMaxPointOnlySubsetIds": [
+    "p01-mole",
+    "p03-mole",
+    "p04-notes",
+    "p06-notes",
+    "p07-road",
+    "p08-road",
+    "p10-fish",
+    "p12-fish",
+    "p13-tennis",
+    "p14-tennis",
+    "p15-tennis",
+    "p16-tower"
+  ],
+  "tasks": [
+    {
+      "id": "p01-mole",
+      "goalMode": "same_instance",
+      "goal": "Track the visible ordinary brown mole that is highest on the screen. If two are equally high, choose the leftmost; do not choose a red-hatted mole or its empty hole.",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p01-mole/current.jpg",
+        "sha256": "b7abb48d81097164dad17f4e8054896281f4b68b59b320c34914b209b83f0b28",
+        "bytes": 111122,
+        "sourceRawFile": "p01-mole/current.png",
+        "sourceRawSha256": "321b429b19c33117d4f9fa305f2547d0b54aa838360216a5c07b84a9c07c148c",
+        "sourceRawBytes": 701675
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p01-mole/rule.jpg",
+        "sha256": "b6d119d2d3bb314e4d419f986cba20a717ffaac273b4e0ca95e8e7ae24e3e5a1",
+        "bytes": 81508,
+        "sourceRawFile": "p01-mole/rule.png",
+        "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+        "sourceRawBytes": 365615
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p02-mole",
+      "goalMode": "same_instance",
+      "goal": "Track the rightmost hole in the bottom row, including its visible brown rim but not any mole occupying it.",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p02-mole/current.jpg",
+        "sha256": "e1d3da3b53ade354f564332811ac1becad3ed0f20b5fd565601a110094dad209",
+        "bytes": 111660,
+        "sourceRawFile": "p02-mole/current.png",
+        "sourceRawSha256": "9fde9d5e30222acb65800ce7718ede5100867726930aa8b6e598ef80cf42a147",
+        "sourceRawBytes": 702689
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p02-mole/rule.jpg",
+        "sha256": "b6d119d2d3bb314e4d419f986cba20a717ffaac273b4e0ca95e8e7ae24e3e5a1",
+        "bytes": 81508,
+        "sourceRawFile": "p02-mole/rule.png",
+        "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+        "sourceRawBytes": 365615
+      },
+      "fixedMaxPointOnlySubset": false
+    },
+    {
+      "id": "p03-mole",
+      "goalMode": "same_instance",
+      "goal": "Track the particular hole in the top row that I mean, though I have not specified which column.",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p03-mole/current.jpg",
+        "sha256": "1e1be664a2fa2f77e6ac67d38a7691574c5e11671cb28e75f58f251a315db024",
+        "bytes": 112829,
+        "sourceRawFile": "p03-mole/current.png",
+        "sourceRawSha256": "0cde7a8c3816f354534ebfdad65b14bb8e787691005b5ad312ce14a8468c14d5",
+        "sourceRawBytes": 704021
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p03-mole/rule.jpg",
+        "sha256": "b6d119d2d3bb314e4d419f986cba20a717ffaac273b4e0ca95e8e7ae24e3e5a1",
+        "bytes": 81508,
+        "sourceRawFile": "p03-mole/rule.png",
+        "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+        "sourceRawBytes": 365615
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p04-notes",
+      "goalMode": "same_instance",
+      "goal": "Track the filled falling note closest to the white timing line, not the outline receptor itself or a red X. If equally close, choose the leftmost note.",
+      "visibleRule": "When a note reaches the white line, press the key of its lane: D, F, J or K. Get 40 right to pass. A missed note or a wrong press costs 1. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p04-notes/current.jpg",
+        "sha256": "c0091adc6f9fa9f8d0453ea8441a176c6fc7d9c7871b5b5c44a1b140514669b7",
+        "bytes": 59477,
+        "sourceRawFile": "p04-notes/current.png",
+        "sourceRawSha256": "288c16cae035385449bfecdb6b8576a85e3901bd1fc419ea474538251a7bc6e3",
+        "sourceRawBytes": 332834
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p04-notes/rule.jpg",
+        "sha256": "c86e84b1d3306cee46347180ab8ef017dc16a2e0ae0a560983a4b572dad9275d",
+        "bytes": 64700,
+        "sourceRawFile": "p04-notes/rule.png",
+        "sourceRawSha256": "9d36675200d93dff8cec1ccd7688fd87032cea934ea4a7a9ab5975e789e9d009",
+        "sourceRawBytes": 141304
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p05-notes",
+      "goalMode": "same_instance",
+      "goal": "Track the yellow lane's rectangular F key button directly below the timing line, not the outlined receptor or any falling note.",
+      "visibleRule": "When a note reaches the white line, press the key of its lane: D, F, J or K. Get 40 right to pass. A missed note or a wrong press costs 1. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p05-notes/current.jpg",
+        "sha256": "4a212c3def52bee01b17de1dd0c838bcdffb721a4bada31c823067128ff20604",
+        "bytes": 63420,
+        "sourceRawFile": "p05-notes/current.png",
+        "sourceRawSha256": "ec1f0206561db30221a5daeab617b524749ebfb9b2cf540f413a47ad7e6b67db",
+        "sourceRawBytes": 496903
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p05-notes/rule.jpg",
+        "sha256": "0408a630e56b14aebee71cf2de24459b976c1f101ebe5cfd4e9108a7b97ea89e",
+        "bytes": 64712,
+        "sourceRawFile": "p05-notes/rule.png",
+        "sourceRawSha256": "aa0231ead9c7519c2c609dbc90e09ee01ba849fd83a5d8d4b14ba1a5cefb2f2f",
+        "sourceRawBytes": 141344
+      },
+      "fixedMaxPointOnlySubset": false
+    },
+    {
+      "id": "p06-notes",
+      "goalMode": "same_instance",
+      "goal": "Track the blue filled falling note inside the leftmost D lane, if one is actually visible there.",
+      "visibleRule": "When a note reaches the white line, press the key of its lane: D, F, J or K. Get 40 right to pass. A missed note or a wrong press costs 1. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p06-notes/current.jpg",
+        "sha256": "8a796cf13dd2fe6865601d8938692defed4300a19e48d70557dd83809deaec46",
+        "bytes": 63892,
+        "sourceRawFile": "p06-notes/current.png",
+        "sourceRawSha256": "3098dc2b93a3b203c4a3e466e64a7c6be2609f56b9a44231cba47d7b6451d298",
+        "sourceRawBytes": 502508
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p06-notes/rule.jpg",
+        "sha256": "56d62af8e949af5e4d4b89ebd6553c021cf1c3c1247c46922e940ed527ba9794",
+        "bytes": 64718,
+        "sourceRawFile": "p06-notes/rule.png",
+        "sourceRawSha256": "fcedb06c5b6e43ece362f197f51837ebc47ce55d5dff70dfdff9e16dcc9108d3",
+        "sourceRawBytes": 141365
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p07-road",
+      "goalMode": "same_instance",
+      "goal": "Track the dark Finish sign on the upper-left grass, not the grass strip or the cars below it.",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p07-road/current.jpg",
+        "sha256": "49146fdb3ed09bdb10cc20ec57af4b1cfb1f8e93be6ca45b7dbfddec790e18cb",
+        "bytes": 125859,
+        "sourceRawFile": "p07-road/current.png",
+        "sourceRawSha256": "ab90e531cb9c0f42e250a1442361c2ee188d40daeb003ebf20ac91fe33a6e395",
+        "sourceRawBytes": 529831
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p07-road/rule.jpg",
+        "sha256": "afd77fe41ac8a6260574e1599edba72f37646b4b7328456a7f091b35b271c3e8",
+        "bytes": 92596,
+        "sourceRawFile": "p07-road/rule.png",
+        "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+        "sourceRawBytes": 313179
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p08-road",
+      "goalMode": "same_instance",
+      "goal": "Track the leftmost orange car in the lane immediately above the turtle's starting grass, including only its visible part if cut off by the edge.",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p08-road/current.jpg",
+        "sha256": "95fbcd808d102223933ef0b999012c68327f3bcad377cc22379814183c56e03c",
+        "bytes": 125041,
+        "sourceRawFile": "p08-road/current.png",
+        "sourceRawSha256": "feb64ba3250048bfdce3e1cf8ec04c14128e270c4ada33772fb28c7ece85af45",
+        "sourceRawBytes": 526375
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p08-road/rule.jpg",
+        "sha256": "afd77fe41ac8a6260574e1599edba72f37646b4b7328456a7f091b35b271c3e8",
+        "bytes": 92596,
+        "sourceRawFile": "p08-road/rule.png",
+        "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+        "sourceRawBytes": 313179
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p09-road",
+      "goalMode": "same_instance",
+      "goal": "Track the particular red car I am referring to on the upper road above the middle grass. I haven't specified its horizontal position.",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p09-road/current.jpg",
+        "sha256": "bd969bef7e9c4f8927539542a129c23fe10de9663b5d905aea1e70a8d0ff5f51",
+        "bytes": 125163,
+        "sourceRawFile": "p09-road/current.png",
+        "sourceRawSha256": "7e875abc88b99ab6e0af3dc28ad56966d5eb554249d653f45ac3990c285521cf",
+        "sourceRawBytes": 528326
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p09-road/rule.jpg",
+        "sha256": "afd77fe41ac8a6260574e1599edba72f37646b4b7328456a7f091b35b271c3e8",
+        "bytes": 92596,
+        "sourceRawFile": "p09-road/rule.png",
+        "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+        "sourceRawBytes": 313179
+      },
+      "fixedMaxPointOnlySubset": false
+    },
+    {
+      "id": "p10-fish",
+      "goalMode": "same_instance",
+      "goal": "Track the larger pink fish, choosing the leftmost visible pink fish that is bigger than my outlined orange fish. Do not choose the small pink prey or the orange player.",
+      "visibleRule": "You are the orange fish and you follow the mouse. Eat smaller fish to grow. Touching a bigger one costs 2. Eat 25 to pass. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p10-fish/current.jpg",
+        "sha256": "46ba20e8f4ad5f61e52c0af66ea9761c196477eb4320f5e1bd40d6a73e592288",
+        "bytes": 81591,
+        "sourceRawFile": "p10-fish/current.png",
+        "sourceRawSha256": "52a1ad508f4339cae8b4abb3bd053f06e4ce1647df9ee5572f1eac5ab26b65fb",
+        "sourceRawBytes": 653397
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p10-fish/rule.jpg",
+        "sha256": "c1e2ce315f899cf5c768b7730a87504319df1c4c8e477fdce91702126dfa5c31",
+        "bytes": 75718,
+        "sourceRawFile": "p10-fish/rule.png",
+        "sourceRawSha256": "22faa28e7a0847b57d4400d77b45b37ae544b058d22b563f2039de12cc04a475",
+        "sourceRawBytes": 352728
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p11-fish",
+      "goalMode": "same_instance",
+      "goal": "Track the green fish nearest the bottom edge, including only the visible fish body and tail if partly clipped; if tied choose the leftmost.",
+      "visibleRule": "You are the orange fish and you follow the mouse. Eat smaller fish to grow. Touching a bigger one costs 2. Eat 25 to pass. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p11-fish/current.jpg",
+        "sha256": "d28945099c2b20bf5eb8bb90cea8bb23a3f4df114e901b688a7b779d2f479fc1",
+        "bytes": 80624,
+        "sourceRawFile": "p11-fish/current.png",
+        "sourceRawSha256": "8a27bc912cba3169ac86725f12afbdbbe31fc21a7782554d0a3f30de75d54916",
+        "sourceRawBytes": 645993
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p11-fish/rule.jpg",
+        "sha256": "363b347bd2ea45690191a787f856de046a1ff42f26b17d45dba87a11d62aee49",
+        "bytes": 75722,
+        "sourceRawFile": "p11-fish/rule.png",
+        "sourceRawSha256": "1996cf53a823da71861cacf0ab90e101d969012655c4f1d948d5f66917a4beb4",
+        "sourceRawBytes": 352217
+      },
+      "fixedMaxPointOnlySubset": false
+    },
+    {
+      "id": "p12-fish",
+      "goalMode": "same_instance",
+      "goal": "Track the white-outlined player fish in the upper-left quarter of the aquarium, if a player fish is actually present in that area.",
+      "visibleRule": "You are the orange fish and you follow the mouse. Eat smaller fish to grow. Touching a bigger one costs 2. Eat 25 to pass. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p12-fish/current.jpg",
+        "sha256": "41413541d6578ea8cdb7d2b30fad06e80bfe093ad314d2fbdc2a25984639cf8f",
+        "bytes": 81854,
+        "sourceRawFile": "p12-fish/current.png",
+        "sourceRawSha256": "cdbfc7cbaea8172cb5e9081558e7c742968c493e0d9ebd641432688e58c72e55",
+        "sourceRawBytes": 655131
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p12-fish/rule.jpg",
+        "sha256": "bcb09af036a00902378f969cd97c3ddbfbf6ef3e5267cdd9ee7a885ced49bea3",
+        "bytes": 75716,
+        "sourceRawFile": "p12-fish/rule.png",
+        "sourceRawSha256": "0a9e31a0208e39463abee22e735d3939874538179bd9840f6850bbf4d3167fc6",
+        "sourceRawBytes": 352750
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p13-tennis",
+      "goalMode": "same_instance",
+      "goal": "Track the tall red computer paddle on the left, not the blue player paddle or orange ball.",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p13-tennis/current.jpg",
+        "sha256": "93e309143bfdcb4742d95bee832eeae963f30ff01216c9063eb9eb0b1cfc60e9",
+        "bytes": 67785,
+        "sourceRawFile": "p13-tennis/current.png",
+        "sourceRawSha256": "a2b1dd932c0547f9b3ab607ee37e9818592f241273f734ebb2f423449afd69be",
+        "sourceRawBytes": 391521
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p13-tennis/rule.jpg",
+        "sha256": "2faccadbdc15d8e5f3a120b1d680756b5041568c1a4f3282f6db91ad0e19c884",
+        "bytes": 77629,
+        "sourceRawFile": "p13-tennis/rule.png",
+        "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+        "sourceRawBytes": 196560
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p14-tennis",
+      "goalMode": "same_instance",
+      "goal": "Track the large numeric score on the right side directly above the You tag, not the You tag itself or computer's score.",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p14-tennis/current.jpg",
+        "sha256": "68b8c7b6ff564b1784a13bd589edeac6022b80ad73ac753fd4e43b5d98492d23",
+        "bytes": 69709,
+        "sourceRawFile": "p14-tennis/current.png",
+        "sourceRawSha256": "2931a146b9ca870be3b817a86c9fda81a47b02d1b48ab1ae741ebfa6bc21cb7d",
+        "sourceRawBytes": 540930
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p14-tennis/rule.jpg",
+        "sha256": "2faccadbdc15d8e5f3a120b1d680756b5041568c1a4f3282f6db91ad0e19c884",
+        "bytes": 77629,
+        "sourceRawFile": "p14-tennis/rule.png",
+        "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+        "sourceRawBytes": 196560
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p15-tennis",
+      "goalMode": "same_instance",
+      "goal": "Track the particular paddle I mean; I haven't indicated whether it is the red or blue one.",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0. Time limit: 3 minutes.",
+      "image": {
+        "file": "point-geometry01/p15-tennis/current.jpg",
+        "sha256": "8077b15f243901300c305ea195f622a5c8896a50239152037894e565fb8734a2",
+        "bytes": 68073,
+        "sourceRawFile": "p15-tennis/current.png",
+        "sourceRawSha256": "08415ca117e0c5fc932a05b9c239e326c9baac1209603fcb0bcbdc2df2cbe1f2",
+        "sourceRawBytes": 392708
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p15-tennis/rule.jpg",
+        "sha256": "2faccadbdc15d8e5f3a120b1d680756b5041568c1a4f3282f6db91ad0e19c884",
+        "bytes": 77629,
+        "sourceRawFile": "p15-tennis/rule.png",
+        "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+        "sourceRawBytes": 196560
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p16-tower",
+      "goalMode": "same_instance",
+      "goal": "Track the whole upper-right runway, including the paved landing strip and its blue ring, not just the circular landing target.",
+      "visibleRule": "Drag from a plane to draw its route, and lead it to the circle on the runway of its color. A collision costs 1. Land 10 planes. Time limit: 4 minutes.",
+      "image": {
+        "file": "point-geometry01/p16-tower/current.jpg",
+        "sha256": "424898ea8272e37641e9be7257ee29f005e02740a12b89a1252601db0e6d8b0c",
+        "bytes": 86815,
+        "sourceRawFile": "p16-tower/current.png",
+        "sourceRawSha256": "a3111a40f31c26b151da05a9d8987bd3a85ffa10224c0b48e5407024cf1d1d5b",
+        "sourceRawBytes": 514992
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p16-tower/rule.jpg",
+        "sha256": "6ffa6791cb68be7f6e6bc40d00abfd1ce9753046fa1fb3a5338e513f9b0a33ed",
+        "bytes": 73403,
+        "sourceRawFile": "p16-tower/rule.png",
+        "sourceRawSha256": "24ed707dbb7682a6b8f4545bf667573e4289e3f439f3867363515574db924800",
+        "sourceRawBytes": 294929
+      },
+      "fixedMaxPointOnlySubset": true
+    },
+    {
+      "id": "p17-tower",
+      "goalMode": "class_any",
+      "goal": "Find a visible blue aircraft with the leftmost nose; if clipping at the left edge, select only the visible part, not the aircraft's shadow.",
+      "visibleRule": "Drag from a plane to draw its route, and lead it to the circle on the runway of its color. A collision costs 1. Land 10 planes. Time limit: 4 minutes.",
+      "image": {
+        "file": "point-geometry01/p17-tower/current.jpg",
+        "sha256": "51ff69376e1eb961d7aad1b3a021714e889bdafca10a1ff7c77836b458175686",
+        "bytes": 87449,
+        "sourceRawFile": "p17-tower/current.png",
+        "sourceRawSha256": "b8cc98ac57b8fddd701936430fdc1cbcdce26a1658f8cc3f11aea143bdfdf4a6",
+        "sourceRawBytes": 516698
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p17-tower/rule.jpg",
+        "sha256": "47fa803e96072d52ff3175737f06f1f8016c376687bbbbf19ede94cbca40cac6",
+        "bytes": 73424,
+        "sourceRawFile": "p17-tower/rule.png",
+        "sourceRawSha256": "e901e37396ebcf8430ffdfa72dcbc872d07608c73e5cb8f822609185eaadcc9f",
+        "sourceRawBytes": 294928
+      },
+      "fixedMaxPointOnlySubset": false
+    },
+    {
+      "id": "p18-tower",
+      "goalMode": "same_instance",
+      "goal": "Track the red-ringed landing circle on the upper-right runway, if one is present on that runway.",
+      "visibleRule": "Drag from a plane to draw its route, and lead it to the circle on the runway of its color. A collision costs 1. Land 10 planes. Time limit: 4 minutes.",
+      "image": {
+        "file": "point-geometry01/p18-tower/current.jpg",
+        "sha256": "2afa29179343322de22b37f2a07f5f821dbf5f0ac994ccd5b2a536a5c0bdef2d",
+        "bytes": 88522,
+        "sourceRawFile": "p18-tower/current.png",
+        "sourceRawSha256": "22c5723489ab9a4aec5782560f9fc4e9ffd3e7d8a33199aa0f091c992b70305a",
+        "sourceRawBytes": 520304
+      },
+      "ruleImageEvidence": {
+        "file": "point-geometry01/p18-tower/rule.jpg",
+        "sha256": "b22f190abad2a651a52651c8b774ac1828c202caa471744b7bca2fe2a0466d62",
+        "bytes": 73410,
+        "sourceRawFile": "p18-tower/rule.png",
+        "sourceRawSha256": "c13ba543d0d329fe9c85b7455993d4fc55517a591a1794c462f2e80aedf70f64",
+        "sourceRawBytes": 294886
+      },
+      "fixedMaxPointOnlySubset": false
+    }
+  ]
+}

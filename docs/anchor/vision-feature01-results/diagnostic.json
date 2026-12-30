@@ -1,0 +1,1769 @@
+{
+  "schema": "actual-vision-postlock-diagnostics-v1",
+  "scoreSha256": "c80af5258d9ac98f732db8c12cddbde1b07d1c25c5392b0cd0fe0bb3cf6a11c4",
+  "scope": "Descriptive ranking (AUROC/AP computed on the locked scores with no threshold changes), matched timing and missing-proposal vs classification/guard causes; NOT admission or new inference.",
+  "methods": {
+    "raw_template": {
+      "rankAndBottlenecks": [
+        {
+          "title": "mole-patrol",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 3,
+            "negatives": 61,
+            "AUROC_diagnostic": 1.0,
+            "AP_diagnostic": 1.0,
+            "positiveRawScore": {
+              "n": 3,
+              "mean": 0.502,
+              "p50": 0.5,
+              "p95": 0.504,
+              "max": 0.505
+            },
+            "negativeRawScore": {
+              "n": 61,
+              "mean": 0.457,
+              "p50": 0.458,
+              "p95": 0.496,
+              "max": 0.5
+            }
+          },
+          "actualClearInstances": 4,
+          "theoreticalMaxInstancesByEightCandidateCap": 4,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 3,
+            "no_class_proposal": 1
+          },
+          "rawCorrectButFinalHoldReasons": {},
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 3.925,
+            "p50": 3.851,
+            "p95": 5.089,
+            "max": 5.339
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.227,
+            "p50": 0.214,
+            "p95": 0.274,
+            "max": 0.274
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 67.863,
+            "p50": 62.222,
+            "p95": 91.727,
+            "max": 97.873
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.037,
+            "p50": 0.035,
+            "p95": 0.048,
+            "max": 0.049
+          }
+        },
+        {
+          "title": "fruit-slicer",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 9,
+            "negatives": 55,
+            "AUROC_diagnostic": 0.8969696969696971,
+            "AP_diagnostic": 0.4314981314981315,
+            "positiveRawScore": {
+              "n": 9,
+              "mean": 0.513,
+              "p50": 0.513,
+              "p95": 0.519,
+              "max": 0.521
+            },
+            "negativeRawScore": {
+              "n": 55,
+              "mean": 0.475,
+              "p50": 0.478,
+              "p95": 0.534,
+              "max": 0.574
+            }
+          },
+          "actualClearInstances": 10,
+          "theoreticalMaxInstancesByEightCandidateCap": 10,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 6,
+            "class_active_but_current_guard_hold": 1
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "expired_before_guard": 1
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 4.906,
+            "p50": 4.933,
+            "p95": 5.706,
+            "max": 5.935
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.249,
+            "p50": 0.249,
+            "p95": 0.287,
+            "max": 0.296
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 63.27,
+            "p50": 62.109,
+            "p95": 72.767,
+            "max": 74.668
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 20.532,
+            "p50": 0.059,
+            "p95": 105.392,
+            "max": 160.897
+          }
+        },
+        {
+          "title": "road-crossing",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 21,
+            "negatives": 43,
+            "AUROC_diagnostic": 0.9889258028792912,
+            "AP_diagnostic": 0.9720189251425431,
+            "positiveRawScore": {
+              "n": 21,
+              "mean": 0.533,
+              "p50": 0.534,
+              "p95": 0.541,
+              "max": 0.542
+            },
+            "negativeRawScore": {
+              "n": 43,
+              "mean": 0.449,
+              "p50": 0.443,
+              "p95": 0.505,
+              "max": 0.533
+            }
+          },
+          "actualClearInstances": 92,
+          "theoreticalMaxInstancesByEightCandidateCap": 64,
+          "capUpperBoundRecall": 0.6956521739130435,
+          "missedFeasibleFrameMechanisms": {
+            "class_active_but_current_guard_hold": 1
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 4,
+            "expired_before_guard": 1
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 4.171,
+            "p50": 4.218,
+            "p95": 4.996,
+            "max": 5.346
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.229,
+            "p50": 0.22,
+            "p95": 0.291,
+            "max": 0.302
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 77.351,
+            "p50": 69.91,
+            "p95": 116.719,
+            "max": 134.068
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 3.8,
+            "p50": 3.877,
+            "p95": 5.402,
+            "max": 5.593
+          }
+        },
+        {
+          "title": "table-tennis",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 10,
+            "negatives": 54,
+            "AUROC_diagnostic": 0.9999999999999999,
+            "AP_diagnostic": 1.0,
+            "positiveRawScore": {
+              "n": 10,
+              "mean": 0.534,
+              "p50": 0.533,
+              "p95": 0.556,
+              "max": 0.556
+            },
+            "negativeRawScore": {
+              "n": 54,
+              "mean": 0.447,
+              "p50": 0.451,
+              "p95": 0.492,
+              "max": 0.495
+            }
+          },
+          "actualClearInstances": 8,
+          "theoreticalMaxInstancesByEightCandidateCap": 8,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_class_proposal": 3
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "overlapping_current_instance_suppressed": 2
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 3.969,
+            "p50": 4.047,
+            "p95": 4.213,
+            "max": 4.228
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.24,
+            "p50": 0.227,
+            "p95": 0.321,
+            "max": 0.353
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 51.154,
+            "p50": 52.388,
+            "p95": 53.221,
+            "max": 53.444
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 1.716,
+            "p50": 2.383,
+            "p95": 3.397,
+            "max": 3.903
+          }
+        },
+        {
+          "title": "all",
+          "descriptiveRankOnly": {
+            "candidates": 256,
+            "positives": 43,
+            "negatives": 213,
+            "AUROC_diagnostic": 0.9773992793973142,
+            "AP_diagnostic": 0.7895406763547463,
+            "positiveRawScore": {
+              "n": 43,
+              "mean": 0.527,
+              "p50": 0.529,
+              "p95": 0.554,
+              "max": 0.556
+            },
+            "negativeRawScore": {
+              "n": 213,
+              "mean": 0.457,
+              "p50": 0.456,
+              "p95": 0.499,
+              "max": 0.574
+            }
+          },
+          "actualClearInstances": 114,
+          "theoreticalMaxInstancesByEightCandidateCap": 86,
+          "capUpperBoundRecall": 0.7543859649122807,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 9,
+            "no_class_proposal": 4,
+            "class_active_but_current_guard_hold": 2
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "expired_before_guard": 2,
+            "class_or_capture_deadline": 4,
+            "overlapping_current_instance_suppressed": 2
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 32,
+            "mean": 4.243,
+            "p50": 4.173,
+            "p95": 5.342,
+            "max": 5.935
+          },
+          "actualHeadScoreMs": {
+            "n": 32,
+            "mean": 0.236,
+            "p50": 0.231,
+            "p95": 0.299,
+            "max": 0.353
+          },
+          "actualCandidateProposalMs": {
+            "n": 32,
+            "mean": 64.91,
+            "p50": 61.574,
+            "p95": 90.518,
+            "max": 134.068
+          },
+          "actualGuardMs": {
+            "n": 32,
+            "mean": 6.521,
+            "p50": 0.077,
+            "p95": 5.293,
+            "max": 160.897
+          }
+        }
+      ],
+      "maxFormalVisionCudaPeakAllocatedBytes": 0,
+      "frozenVisualMeta": {},
+      "trainWall": {
+        "featureExtractionWallMs": 265.405,
+        "headFittingWallMs": 17.483
+      },
+      "referenceOOF": {
+        "mole-patrol": {
+          "kind": "raw_template",
+          "referenceCandidateCount": 80,
+          "positiveCandidates": 7,
+          "negativeCandidates": 73,
+          "contexts": [
+            "mole-patrol-01",
+            "mole-patrol-02",
+            "mole-patrol-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.5466183423995972,
+          "positiveOofMax": 0.5438598394393921,
+          "threshold": 0.5616183423995972,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 0,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 73,
+          "featureDimension": 3280,
+          "headParameterSha256": "57357ca383c02e4ea7553f25541f69f6888c14a346310f6b683c457ba9e5becf",
+          "actualReferenceOnly": true
+        },
+        "fruit-slicer": {
+          "kind": "raw_template",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 16,
+          "negativeCandidates": 72,
+          "contexts": [
+            "fruit-slicer-01",
+            "fruit-slicer-02",
+            "fruit-slicer-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.5030906796455383,
+          "positiveOofMax": 0.5386378169059753,
+          "threshold": 0.5180906796455383,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 4,
+          "referenceOOFPositiveCount": 16,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 72,
+          "featureDimension": 3280,
+          "headParameterSha256": "a4b2d844232867a79f964525338f302e6ecb8906c4bd99e06988b33aa06cac22",
+          "actualReferenceOnly": true
+        },
+        "road-crossing": {
+          "kind": "raw_template",
+          "referenceCandidateCount": 96,
+          "positiveCandidates": 26,
+          "negativeCandidates": 70,
+          "contexts": [
+            "road-crossing-01",
+            "road-crossing-02",
+            "road-crossing-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.5102051496505737,
+          "positiveOofMax": 0.5541671514511108,
+          "threshold": 0.5252051496505737,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 20,
+          "referenceOOFPositiveCount": 26,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 70,
+          "featureDimension": 3280,
+          "headParameterSha256": "60782ef3ed4d7189d15a169167940e2ec8a03227c3c7fd55cf8bfe9e46f97412",
+          "actualReferenceOnly": true
+        },
+        "table-tennis": {
+          "kind": "raw_template",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 7,
+          "negativeCandidates": 81,
+          "contexts": [
+            "table-tennis-01",
+            "table-tennis-02",
+            "table-tennis-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.4984297752380371,
+          "positiveOofMax": 0.5531607270240784,
+          "threshold": 0.5134297752380371,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 6,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 81,
+          "featureDimension": 3280,
+          "headParameterSha256": "c08f63159a7c91199380eaffaa7fbf863f08a117fc48aace0cd074a4c0f553a3",
+          "actualReferenceOnly": true
+        }
+      }
+    },
+    "raw_linear": {
+      "rankAndBottlenecks": [
+        {
+          "title": "mole-patrol",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 3,
+            "negatives": 61,
+            "AUROC_diagnostic": 1.0,
+            "AP_diagnostic": 1.0,
+            "positiveRawScore": {
+              "n": 3,
+              "mean": 0.725,
+              "p50": 0.723,
+              "p95": 0.729,
+              "max": 0.73
+            },
+            "negativeRawScore": {
+              "n": 61,
+              "mean": 0.348,
+              "p50": 0.316,
+              "p95": 0.568,
+              "max": 0.715
+            }
+          },
+          "actualClearInstances": 4,
+          "theoreticalMaxInstancesByEightCandidateCap": 4,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 2,
+            "no_class_proposal": 1
+          },
+          "rawCorrectButFinalHoldReasons": {},
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 3.729,
+            "p50": 3.795,
+            "p95": 3.998,
+            "max": 4.048
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.264,
+            "p50": 0.257,
+            "p95": 0.319,
+            "max": 0.337
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 59.095,
+            "p50": 61.69,
+            "p95": 63.19,
+            "max": 63.436
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.208,
+            "p50": 0.036,
+            "p95": 0.943,
+            "max": 1.431
+          }
+        },
+        {
+          "title": "fruit-slicer",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 9,
+            "negatives": 55,
+            "AUROC_diagnostic": 0.9757575757575757,
+            "AP_diagnostic": 0.8593745760412428,
+            "positiveRawScore": {
+              "n": 9,
+              "mean": 0.684,
+              "p50": 0.672,
+              "p95": 0.733,
+              "max": 0.737
+            },
+            "negativeRawScore": {
+              "n": 55,
+              "mean": 0.478,
+              "p50": 0.501,
+              "p95": 0.647,
+              "max": 0.677
+            }
+          },
+          "actualClearInstances": 10,
+          "theoreticalMaxInstancesByEightCandidateCap": 10,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 2
+          },
+          "rawCorrectButFinalHoldReasons": {},
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 3.249,
+            "p50": 3.399,
+            "p95": 3.764,
+            "max": 3.836
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.269,
+            "p50": 0.271,
+            "p95": 0.3,
+            "max": 0.303
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 47.448,
+            "p50": 48.302,
+            "p95": 49.989,
+            "max": 50.117
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 27.468,
+            "p50": 2.791,
+            "p95": 104.649,
+            "max": 141.287
+          }
+        },
+        {
+          "title": "road-crossing",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 21,
+            "negatives": 43,
+            "AUROC_diagnostic": 1.0,
+            "AP_diagnostic": 1.0,
+            "positiveRawScore": {
+              "n": 21,
+              "mean": 0.733,
+              "p50": 0.727,
+              "p95": 0.807,
+              "max": 0.814
+            },
+            "negativeRawScore": {
+              "n": 43,
+              "mean": 0.315,
+              "p50": 0.288,
+              "p95": 0.6,
+              "max": 0.625
+            }
+          },
+          "actualClearInstances": 92,
+          "theoreticalMaxInstancesByEightCandidateCap": 64,
+          "capUpperBoundRecall": 0.6956521739130435,
+          "missedFeasibleFrameMechanisms": {
+            "class_active_but_current_guard_hold": 1
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 2
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 3.536,
+            "p50": 3.548,
+            "p95": 3.777,
+            "max": 3.779
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.254,
+            "p50": 0.25,
+            "p95": 0.298,
+            "max": 0.301
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 70.014,
+            "p50": 64.985,
+            "p95": 92.731,
+            "max": 107.141
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 4.45,
+            "p50": 5.241,
+            "p95": 6.47,
+            "max": 6.527
+          }
+        },
+        {
+          "title": "table-tennis",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 10,
+            "negatives": 54,
+            "AUROC_diagnostic": 0.9925925925925926,
+            "AP_diagnostic": 0.9714285714285713,
+            "positiveRawScore": {
+              "n": 10,
+              "mean": 0.692,
+              "p50": 0.699,
+              "p95": 0.797,
+              "max": 0.801
+            },
+            "negativeRawScore": {
+              "n": 54,
+              "mean": 0.313,
+              "p50": 0.338,
+              "p95": 0.507,
+              "max": 0.51
+            }
+          },
+          "actualClearInstances": 8,
+          "theoreticalMaxInstancesByEightCandidateCap": 8,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_class_proposal": 3
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "overlapping_current_instance_suppressed": 2
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 3.668,
+            "p50": 3.747,
+            "p95": 4.005,
+            "max": 4.017
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.254,
+            "p50": 0.256,
+            "p95": 0.285,
+            "max": 0.294
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 49.036,
+            "p50": 49.974,
+            "p95": 50.602,
+            "max": 50.691
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 1.459,
+            "p50": 1.834,
+            "p95": 2.991,
+            "max": 3.363
+          }
+        },
+        {
+          "title": "all",
+          "descriptiveRankOnly": {
+            "candidates": 256,
+            "positives": 43,
+            "negatives": 213,
+            "AUROC_diagnostic": 0.9854787640572115,
+            "AP_diagnostic": 0.9381148657654791,
+            "positiveRawScore": {
+              "n": 43,
+              "mean": 0.713,
+              "p50": 0.723,
+              "p95": 0.805,
+              "max": 0.814
+            },
+            "negativeRawScore": {
+              "n": 213,
+              "mean": 0.366,
+              "p50": 0.355,
+              "p95": 0.612,
+              "max": 0.715
+            }
+          },
+          "actualClearInstances": 114,
+          "theoreticalMaxInstancesByEightCandidateCap": 86,
+          "capUpperBoundRecall": 0.7543859649122807,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 4,
+            "no_class_proposal": 4,
+            "class_active_but_current_guard_hold": 1
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 2,
+            "overlapping_current_instance_suppressed": 2
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 32,
+            "mean": 3.545,
+            "p50": 3.683,
+            "p95": 3.998,
+            "max": 4.048
+          },
+          "actualHeadScoreMs": {
+            "n": 32,
+            "mean": 0.26,
+            "p50": 0.262,
+            "p95": 0.302,
+            "max": 0.337
+          },
+          "actualCandidateProposalMs": {
+            "n": 32,
+            "mean": 56.398,
+            "p50": 51.005,
+            "p95": 65.687,
+            "max": 107.141
+          },
+          "actualGuardMs": {
+            "n": 32,
+            "mean": 8.396,
+            "p50": 1.766,
+            "p95": 35.673,
+            "max": 141.287
+          }
+        }
+      ],
+      "maxFormalVisionCudaPeakAllocatedBytes": 0,
+      "frozenVisualMeta": {},
+      "trainWall": {
+        "featureExtractionWallMs": 204.097,
+        "headFittingWallMs": 97.408
+      },
+      "referenceOOF": {
+        "mole-patrol": {
+          "kind": "raw_linear",
+          "referenceCandidateCount": 80,
+          "positiveCandidates": 7,
+          "negativeCandidates": 73,
+          "contexts": [
+            "mole-patrol-01",
+            "mole-patrol-02",
+            "mole-patrol-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.7093467240719296,
+          "positiveOofMax": 0.7063552495136459,
+          "threshold": 0.7243467240719296,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 0,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 73,
+          "featureDimension": 3280,
+          "headParameterSha256": "ac30f85b98d1778d337b46275bf8068b645c5d8e935bd7e9bd3cfbac4d591428",
+          "actualReferenceOnly": true
+        },
+        "fruit-slicer": {
+          "kind": "raw_linear",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 16,
+          "negativeCandidates": 72,
+          "contexts": [
+            "fruit-slicer-01",
+            "fruit-slicer-02",
+            "fruit-slicer-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.644131723167201,
+          "positiveOofMax": 0.7202310664232673,
+          "threshold": 0.659131723167201,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 6,
+          "referenceOOFPositiveCount": 16,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 72,
+          "featureDimension": 3280,
+          "headParameterSha256": "5fc6d13af861daab6d3dca3c37ac03f19b97635591014fad49e6e6a23b7b55ca",
+          "actualReferenceOnly": true
+        },
+        "road-crossing": {
+          "kind": "raw_linear",
+          "referenceCandidateCount": 96,
+          "positiveCandidates": 26,
+          "negativeCandidates": 70,
+          "contexts": [
+            "road-crossing-01",
+            "road-crossing-02",
+            "road-crossing-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.6583780698251738,
+          "positiveOofMax": 0.7886516612773179,
+          "threshold": 0.6733780698251738,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 17,
+          "referenceOOFPositiveCount": 26,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 70,
+          "featureDimension": 3280,
+          "headParameterSha256": "370a8dd49ed3826e0dbf91dde15f281c1d4cdd8405c37ac3ab7100c1cf9ac464",
+          "actualReferenceOnly": true
+        },
+        "table-tennis": {
+          "kind": "raw_linear",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 7,
+          "negativeCandidates": 81,
+          "contexts": [
+            "table-tennis-01",
+            "table-tennis-02",
+            "table-tennis-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.5595493860082642,
+          "positiveOofMax": 0.7438721986346181,
+          "threshold": 0.5745493860082642,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 6,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 81,
+          "featureDimension": 3280,
+          "headParameterSha256": "6ffb377a8ec5f1dd855fcd8338bbd67382d5c29998e468b76b9072d0bbf1bf0b",
+          "actualReferenceOnly": true
+        }
+      }
+    },
+    "08b_linear": {
+      "rankAndBottlenecks": [
+        {
+          "title": "mole-patrol",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 3,
+            "negatives": 61,
+            "AUROC_diagnostic": 0.9562841530054644,
+            "AP_diagnostic": 0.4444444444444445,
+            "positiveRawScore": {
+              "n": 3,
+              "mean": 0.657,
+              "p50": 0.654,
+              "p95": 0.663,
+              "max": 0.664
+            },
+            "negativeRawScore": {
+              "n": 61,
+              "mean": 0.345,
+              "p50": 0.311,
+              "p95": 0.644,
+              "max": 0.666
+            }
+          },
+          "actualClearInstances": 4,
+          "theoreticalMaxInstancesByEightCandidateCap": 4,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 3,
+            "no_class_proposal": 1
+          },
+          "rawCorrectButFinalHoldReasons": {},
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 44.77,
+            "p50": 42.773,
+            "p95": 54.187,
+            "max": 59.295
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.383,
+            "p50": 0.349,
+            "p95": 0.487,
+            "max": 0.502
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 77.705,
+            "p50": 75.651,
+            "p95": 89.817,
+            "max": 93.708
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.055,
+            "p50": 0.054,
+            "p95": 0.065,
+            "max": 0.067
+          }
+        },
+        {
+          "title": "fruit-slicer",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 9,
+            "negatives": 55,
+            "AUROC_diagnostic": 0.9616161616161616,
+            "AP_diagnostic": 0.8239750445632799,
+            "positiveRawScore": {
+              "n": 9,
+              "mean": 0.619,
+              "p50": 0.618,
+              "p95": 0.653,
+              "max": 0.654
+            },
+            "negativeRawScore": {
+              "n": 55,
+              "mean": 0.447,
+              "p50": 0.423,
+              "p95": 0.603,
+              "max": 0.619
+            }
+          },
+          "actualClearInstances": 10,
+          "theoreticalMaxInstancesByEightCandidateCap": 10,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 7
+          },
+          "rawCorrectButFinalHoldReasons": {},
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 43.221,
+            "p50": 42.188,
+            "p95": 49.306,
+            "max": 51.817
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.355,
+            "p50": 0.337,
+            "p95": 0.425,
+            "max": 0.441
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 58.516,
+            "p50": 58.584,
+            "p95": 60.912,
+            "max": 61.788
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.051,
+            "p50": 0.051,
+            "p95": 0.058,
+            "max": 0.062
+          }
+        },
+        {
+          "title": "road-crossing",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 21,
+            "negatives": 43,
+            "AUROC_diagnostic": 0.9977851605758583,
+            "AP_diagnostic": 0.9958592132505176,
+            "positiveRawScore": {
+              "n": 21,
+              "mean": 0.673,
+              "p50": 0.677,
+              "p95": 0.712,
+              "max": 0.717
+            },
+            "negativeRawScore": {
+              "n": 43,
+              "mean": 0.343,
+              "p50": 0.303,
+              "p95": 0.537,
+              "max": 0.622
+            }
+          },
+          "actualClearInstances": 92,
+          "theoreticalMaxInstancesByEightCandidateCap": 64,
+          "capUpperBoundRecall": 0.6956521739130435,
+          "missedFeasibleFrameMechanisms": {
+            "class_active_but_current_guard_hold": 8
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 21
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 41.244,
+            "p50": 41.337,
+            "p95": 44.015,
+            "max": 44.535
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.344,
+            "p50": 0.329,
+            "p95": 0.422,
+            "max": 0.437
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 74.13,
+            "p50": 75.567,
+            "p95": 79.947,
+            "max": 80.791
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.068,
+            "p50": 0.067,
+            "p95": 0.077,
+            "max": 0.077
+          }
+        },
+        {
+          "title": "table-tennis",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 10,
+            "negatives": 54,
+            "AUROC_diagnostic": 1.0,
+            "AP_diagnostic": 1.0,
+            "positiveRawScore": {
+              "n": 10,
+              "mean": 0.676,
+              "p50": 0.678,
+              "p95": 0.714,
+              "max": 0.715
+            },
+            "negativeRawScore": {
+              "n": 54,
+              "mean": 0.332,
+              "p50": 0.325,
+              "p95": 0.506,
+              "max": 0.552
+            }
+          },
+          "actualClearInstances": 8,
+          "theoreticalMaxInstancesByEightCandidateCap": 8,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_class_proposal": 3,
+            "class_active_but_current_guard_hold": 5
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 9
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 43.347,
+            "p50": 42.886,
+            "p95": 49.224,
+            "max": 51.946
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.395,
+            "p50": 0.4,
+            "p95": 0.486,
+            "max": 0.491
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 60.138,
+            "p50": 59.522,
+            "p95": 64.676,
+            "max": 66.029
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.065,
+            "p50": 0.069,
+            "p95": 0.078,
+            "max": 0.078
+          }
+        },
+        {
+          "title": "all",
+          "descriptiveRankOnly": {
+            "candidates": 256,
+            "positives": 43,
+            "negatives": 213,
+            "AUROC_diagnostic": 0.9855879462823453,
+            "AP_diagnostic": 0.9232112583655185,
+            "positiveRawScore": {
+              "n": 43,
+              "mean": 0.661,
+              "p50": 0.658,
+              "p95": 0.714,
+              "max": 0.717
+            },
+            "negativeRawScore": {
+              "n": 213,
+              "mean": 0.368,
+              "p50": 0.34,
+              "p95": 0.598,
+              "max": 0.666
+            }
+          },
+          "actualClearInstances": 114,
+          "theoreticalMaxInstancesByEightCandidateCap": 86,
+          "capUpperBoundRecall": 0.7543859649122807,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 10,
+            "no_class_proposal": 4,
+            "class_active_but_current_guard_hold": 13
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 30
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 32,
+            "mean": 43.146,
+            "p50": 42.331,
+            "p95": 51.875,
+            "max": 59.295
+          },
+          "actualHeadScoreMs": {
+            "n": 32,
+            "mean": 0.369,
+            "p50": 0.342,
+            "p95": 0.484,
+            "max": 0.502
+          },
+          "actualCandidateProposalMs": {
+            "n": 32,
+            "mean": 67.622,
+            "p50": 64.629,
+            "p95": 81.601,
+            "max": 93.708
+          },
+          "actualGuardMs": {
+            "n": 32,
+            "mean": 0.059,
+            "p50": 0.06,
+            "p95": 0.077,
+            "max": 0.078
+          }
+        }
+      ],
+      "maxFormalVisionCudaPeakAllocatedBytes": 282320896,
+      "frozenVisualMeta": {
+        "modelKey": "08b",
+        "officialModel": "THUSI-Lab/GameScaling-0.8B-S3",
+        "revision": "f40c5875a145ac9682c9bbe0894fb7aa0394bd14",
+        "fullCheckpointShaVerified": "d553c0796833691e32277a937db649eaac39bae9a0028a63c964c12a261c2dfa",
+        "actualVisualTensorCount": 153,
+        "actualVisualTensorBytes": 201185792,
+        "actualLoadedTextTensors": 0,
+        "visionDepth": 12,
+        "visionHidden": 768,
+        "visionOutput": 1024,
+        "imageProcessorType": "Qwen2VLImageProcessor",
+        "transformers": "5.8.1",
+        "torch": "2.10.0+cu130",
+        "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+        "attention": "native torch SDPA (no new kernel install)",
+        "dtype": "BF16",
+        "hashVerificationMs": 1646.903,
+        "processorLoadMs": 19.997,
+        "visionOnlyLoadMs": 2423.222,
+        "gpuFreeBeforeBytes": 11578376192,
+        "gpuTotalBytes": 12792365056,
+        "gpuLoadedAllocatedBytes": 207608832,
+        "gpuLoadedReservedBytes": 230686720,
+        "cropSize": [
+          256,
+          256
+        ]
+      },
+      "trainWall": {
+        "featureExtractionWallMs": 2122.214,
+        "headFittingWallMs": 72.546
+      },
+      "referenceOOF": {
+        "mole-patrol": {
+          "kind": "08b_linear",
+          "referenceCandidateCount": 80,
+          "positiveCandidates": 7,
+          "negativeCandidates": 73,
+          "contexts": [
+            "mole-patrol-01",
+            "mole-patrol-02",
+            "mole-patrol-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.6649288188015497,
+          "positiveOofMax": 0.6562862817621319,
+          "threshold": 0.6799288188015498,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 0,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 73,
+          "featureDimension": 2048,
+          "headParameterSha256": "82fa852b2238286b6abe881e2bc2899f3f3511812bffab6d15ef99a5ba25bc2d",
+          "actualReferenceOnly": true
+        },
+        "fruit-slicer": {
+          "kind": "08b_linear",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 16,
+          "negativeCandidates": 72,
+          "contexts": [
+            "fruit-slicer-01",
+            "fruit-slicer-02",
+            "fruit-slicer-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.6389824800708507,
+          "positiveOofMax": 0.6305982884027601,
+          "threshold": 0.6539824800708507,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 0,
+          "referenceOOFPositiveCount": 16,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 72,
+          "featureDimension": 2048,
+          "headParameterSha256": "c4fc972d64159fcfcfc245386c915dbadf13641d65034a855862d6a6f138c969",
+          "actualReferenceOnly": true
+        },
+        "road-crossing": {
+          "kind": "08b_linear",
+          "referenceCandidateCount": 96,
+          "positiveCandidates": 26,
+          "negativeCandidates": 70,
+          "contexts": [
+            "road-crossing-01",
+            "road-crossing-02",
+            "road-crossing-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.5755231825308458,
+          "positiveOofMax": 0.6714337715342793,
+          "threshold": 0.5905231825308458,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 25,
+          "referenceOOFPositiveCount": 26,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 70,
+          "featureDimension": 2048,
+          "headParameterSha256": "95187971476129e770143d4a490be56d14e48d2d7a6848e31d23b9a501c88653",
+          "actualReferenceOnly": true
+        },
+        "table-tennis": {
+          "kind": "08b_linear",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 7,
+          "negativeCandidates": 81,
+          "contexts": [
+            "table-tennis-01",
+            "table-tennis-02",
+            "table-tennis-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.622362226010318,
+          "positiveOofMax": 0.6826022363267802,
+          "threshold": 0.637362226010318,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 6,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 81,
+          "featureDimension": 2048,
+          "headParameterSha256": "b6963d86d2649caafcd16970279b66f230928d830c26a2e99e7b1333bc8159c5",
+          "actualReferenceOnly": true
+        }
+      }
+    },
+    "2b_linear": {
+      "rankAndBottlenecks": [
+        {
+          "title": "mole-patrol",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 3,
+            "negatives": 61,
+            "AUROC_diagnostic": 0.9890710382513661,
+            "AP_diagnostic": 0.8333333333333333,
+            "positiveRawScore": {
+              "n": 3,
+              "mean": 0.707,
+              "p50": 0.706,
+              "p95": 0.709,
+              "max": 0.71
+            },
+            "negativeRawScore": {
+              "n": 61,
+              "mean": 0.293,
+              "p50": 0.254,
+              "p95": 0.67,
+              "max": 0.707
+            }
+          },
+          "actualClearInstances": 4,
+          "theoreticalMaxInstancesByEightCandidateCap": 4,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 3,
+            "no_class_proposal": 1
+          },
+          "rawCorrectButFinalHoldReasons": {},
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 77.117,
+            "p50": 73.435,
+            "p95": 90.838,
+            "max": 92.698
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.442,
+            "p50": 0.364,
+            "p95": 0.728,
+            "max": 0.817
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 87.304,
+            "p50": 77.523,
+            "p95": 127.613,
+            "max": 140.044
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.058,
+            "p50": 0.052,
+            "p95": 0.095,
+            "max": 0.105
+          }
+        },
+        {
+          "title": "fruit-slicer",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 9,
+            "negatives": 55,
+            "AUROC_diagnostic": 0.9858585858585859,
+            "AP_diagnostic": 0.94320987654321,
+            "positiveRawScore": {
+              "n": 9,
+              "mean": 0.685,
+              "p50": 0.69,
+              "p95": 0.766,
+              "max": 0.769
+            },
+            "negativeRawScore": {
+              "n": 55,
+              "mean": 0.403,
+              "p50": 0.377,
+              "p95": 0.597,
+              "max": 0.607
+            }
+          },
+          "actualClearInstances": 10,
+          "theoreticalMaxInstancesByEightCandidateCap": 10,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "class_active_but_current_guard_hold": 4,
+            "no_accepted_classification": 3
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 5
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 132.335,
+            "p50": 96.396,
+            "p95": 251.096,
+            "max": 255.059
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.757,
+            "p50": 0.532,
+            "p95": 1.738,
+            "max": 2.254
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 120.498,
+            "p50": 92.562,
+            "p95": 220.203,
+            "max": 273.786
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.123,
+            "p50": 0.1,
+            "p95": 0.271,
+            "max": 0.344
+          }
+        },
+        {
+          "title": "road-crossing",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 21,
+            "negatives": 43,
+            "AUROC_diagnostic": 0.9977851605758583,
+            "AP_diagnostic": 0.9958592132505176,
+            "positiveRawScore": {
+              "n": 21,
+              "mean": 0.722,
+              "p50": 0.726,
+              "p95": 0.764,
+              "max": 0.78
+            },
+            "negativeRawScore": {
+              "n": 43,
+              "mean": 0.295,
+              "p50": 0.239,
+              "p95": 0.626,
+              "max": 0.666
+            }
+          },
+          "actualClearInstances": 92,
+          "theoreticalMaxInstancesByEightCandidateCap": 64,
+          "capUpperBoundRecall": 0.6956521739130435,
+          "missedFeasibleFrameMechanisms": {
+            "class_active_but_current_guard_hold": 8
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 21
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 105.999,
+            "p50": 101.958,
+            "p95": 128.128,
+            "max": 133.624
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.593,
+            "p50": 0.57,
+            "p95": 0.769,
+            "max": 0.81
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 147.118,
+            "p50": 140.007,
+            "p95": 180.761,
+            "max": 182.486
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.123,
+            "p50": 0.116,
+            "p95": 0.162,
+            "max": 0.173
+          }
+        },
+        {
+          "title": "table-tennis",
+          "descriptiveRankOnly": {
+            "candidates": 64,
+            "positives": 10,
+            "negatives": 54,
+            "AUROC_diagnostic": 1.0,
+            "AP_diagnostic": 1.0,
+            "positiveRawScore": {
+              "n": 10,
+              "mean": 0.723,
+              "p50": 0.725,
+              "p95": 0.767,
+              "max": 0.773
+            },
+            "negativeRawScore": {
+              "n": 54,
+              "mean": 0.29,
+              "p50": 0.267,
+              "p95": 0.497,
+              "max": 0.579
+            }
+          },
+          "actualClearInstances": 8,
+          "theoreticalMaxInstancesByEightCandidateCap": 8,
+          "capUpperBoundRecall": 1.0,
+          "missedFeasibleFrameMechanisms": {
+            "no_class_proposal": 3,
+            "class_active_but_current_guard_hold": 5
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 9
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 8,
+            "mean": 78.193,
+            "p50": 73.917,
+            "p95": 91.698,
+            "max": 94.741
+          },
+          "actualHeadScoreMs": {
+            "n": 8,
+            "mean": 0.467,
+            "p50": 0.416,
+            "p95": 0.616,
+            "max": 0.628
+          },
+          "actualCandidateProposalMs": {
+            "n": 8,
+            "mean": 59.618,
+            "p50": 61.816,
+            "p95": 69.825,
+            "max": 72.871
+          },
+          "actualGuardMs": {
+            "n": 8,
+            "mean": 0.073,
+            "p50": 0.068,
+            "p95": 0.095,
+            "max": 0.097
+          }
+        },
+        {
+          "title": "all",
+          "descriptiveRankOnly": {
+            "candidates": 256,
+            "positives": 43,
+            "negatives": 213,
+            "AUROC_diagnostic": 0.9915929686647014,
+            "AP_diagnostic": 0.9606787418323193,
+            "positiveRawScore": {
+              "n": 43,
+              "mean": 0.713,
+              "p50": 0.715,
+              "p95": 0.768,
+              "max": 0.78
+            },
+            "negativeRawScore": {
+              "n": 213,
+              "mean": 0.321,
+              "p50": 0.268,
+              "p95": 0.603,
+              "max": 0.707
+            }
+          },
+          "actualClearInstances": 114,
+          "theoreticalMaxInstancesByEightCandidateCap": 86,
+          "capUpperBoundRecall": 0.7543859649122807,
+          "missedFeasibleFrameMechanisms": {
+            "no_accepted_classification": 6,
+            "no_class_proposal": 4,
+            "class_active_but_current_guard_hold": 17
+          },
+          "rawCorrectButFinalHoldReasons": {
+            "class_or_capture_deadline": 35
+          },
+          "actualRawActivationLatencyMs": {
+            "n": 32,
+            "mean": 98.411,
+            "p50": 90.358,
+            "p95": 183.174,
+            "max": 255.059
+          },
+          "actualHeadScoreMs": {
+            "n": 32,
+            "mean": 0.565,
+            "p50": 0.496,
+            "p95": 0.813,
+            "max": 2.254
+          },
+          "actualCandidateProposalMs": {
+            "n": 32,
+            "mean": 103.634,
+            "p50": 92.118,
+            "p95": 179.776,
+            "max": 273.786
+          },
+          "actualGuardMs": {
+            "n": 32,
+            "mean": 0.094,
+            "p50": 0.082,
+            "p95": 0.156,
+            "max": 0.344
+          }
+        }
+      ],
+      "maxFormalVisionCudaPeakAllocatedBytes": 756157952,
+      "frozenVisualMeta": {
+        "modelKey": "2b",
+        "officialModel": "THUSI-Lab/GameScaling-2B-S3",
+        "revision": "fcfc1e90b83eed3e914bb74eb217ff2d7cafd702",
+        "fullCheckpointShaVerified": "97018239265aed03c16afa0f2acb035a428a3e66195a20518cf3c14dcfe289e8",
+        "actualVisualTensorCount": 297,
+        "actualVisualTensorBytes": 662833152,
+        "actualLoadedTextTensors": 0,
+        "visionDepth": 24,
+        "visionHidden": 1024,
+        "visionOutput": 2048,
+        "imageProcessorType": "Qwen2VLImageProcessor",
+        "transformers": "5.8.1",
+        "torch": "2.10.0+cu130",
+        "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+        "attention": "native torch SDPA (no new kernel install)",
+        "dtype": "BF16",
+        "hashVerificationMs": 6302.223,
+        "processorLoadMs": 27.461,
+        "visionOnlyLoadMs": 6133.739,
+        "gpuFreeBeforeBytes": 11578376192,
+        "gpuTotalBytes": 12792365056,
+        "gpuLoadedAllocatedBytes": 662833664,
+        "gpuLoadedReservedBytes": 702545920,
+        "cropSize": [
+          256,
+          256
+        ]
+      },
+      "trainWall": {
+        "featureExtractionWallMs": 3872.28,
+        "headFittingWallMs": 374.342
+      },
+      "referenceOOF": {
+        "mole-patrol": {
+          "kind": "2b_linear",
+          "referenceCandidateCount": 80,
+          "positiveCandidates": 7,
+          "negativeCandidates": 73,
+          "contexts": [
+            "mole-patrol-01",
+            "mole-patrol-02",
+            "mole-patrol-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.7117986647654168,
+          "positiveOofMax": 0.705533826404347,
+          "threshold": 0.7267986647654168,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 0,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 73,
+          "featureDimension": 4096,
+          "headParameterSha256": "af0211e7495182e22ee833308c72840af2acb1649b05ea6002cde4ea04284200",
+          "actualReferenceOnly": true
+        },
+        "fruit-slicer": {
+          "kind": "2b_linear",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 16,
+          "negativeCandidates": 72,
+          "contexts": [
+            "fruit-slicer-01",
+            "fruit-slicer-02",
+            "fruit-slicer-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.6668485159457177,
+          "positiveOofMax": 0.6961767214567431,
+          "threshold": 0.6818485159457177,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 4,
+          "referenceOOFPositiveCount": 16,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 72,
+          "featureDimension": 4096,
+          "headParameterSha256": "cdaf08cb1413a8df1ba9707017c9f39fcb97765bd20a9e20d108acf90a02f92d",
+          "actualReferenceOnly": true
+        },
+        "road-crossing": {
+          "kind": "2b_linear",
+          "referenceCandidateCount": 96,
+          "positiveCandidates": 26,
+          "negativeCandidates": 70,
+          "contexts": [
+            "road-crossing-01",
+            "road-crossing-02",
+            "road-crossing-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.6254076368012614,
+          "positiveOofMax": 0.7314198005571186,
+          "threshold": 0.6404076368012614,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 23,
+          "referenceOOFPositiveCount": 26,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 70,
+          "featureDimension": 4096,
+          "headParameterSha256": "5ce63b8b2c6e24a519b387c74ffb005c918972eb52ce711a3a016208c2d8a65c",
+          "actualReferenceOnly": true
+        },
+        "table-tennis": {
+          "kind": "2b_linear",
+          "referenceCandidateCount": 88,
+          "positiveCandidates": 7,
+          "negativeCandidates": 81,
+          "contexts": [
+            "table-tennis-01",
+            "table-tennis-02",
+            "table-tennis-03"
+          ],
+          "insufficientContextFolds": [],
+          "negativeOofMax": 0.6340035118404305,
+          "positiveOofMax": 0.7251116413140183,
+          "threshold": 0.6490035118404305,
+          "thresholdRule": "zero_reference_oof_negative_plus_fixed_margin",
+          "referenceOOFPositiveAccepted": 7,
+          "referenceOOFPositiveCount": 7,
+          "referenceOOFNegativeAccepted": 0,
+          "referenceOOFNegativeCount": 81,
+          "featureDimension": 4096,
+          "headParameterSha256": "e6a0f6a702d8e2a024af3f3686008d40ee52101391d366cd177c033cb64d3a8c",
+          "actualReferenceOnly": true
+        }
+      }
+    }
+  },
+  "pairsVsRawTemplate": {
+    "raw_linear": {
+      "sameFeasibleFrames": 27,
+      "bothTimelyCorrectFrames": 11,
+      "onlyTemplateCorrect": 1,
+      "onlyNewCorrect": 7,
+      "neitherCorrect": 8,
+      "bothCorrectActualTemplateMs": {
+        "n": 11,
+        "mean": 74.827,
+        "p50": 69.26,
+        "p95": 93.653,
+        "max": 100.777
+      },
+      "bothCorrectActualNewMs": {
+        "n": 11,
+        "mean": 69.304,
+        "p50": 75.982,
+        "p95": 79.861,
+        "max": 79.926
+      },
+      "bothCorrectActualPairedTimeDifferenceMs": {
+        "n": 11,
+        "mean": -5.523,
+        "p50": -4.065,
+        "p95": 2.062,
+        "max": 6.807
+      }
+    },
+    "08b_linear": {
+      "sameFeasibleFrames": 27,
+      "bothTimelyCorrectFrames": 0,
+      "onlyTemplateCorrect": 12,
+      "onlyNewCorrect": 0,
+      "neitherCorrect": 15,
+      "bothCorrectActualTemplateMs": {
+        "n": 0
+      },
+      "bothCorrectActualNewMs": {
+        "n": 0
+      },
+      "bothCorrectActualPairedTimeDifferenceMs": {
+        "n": 0
+      }
+    },
+    "2b_linear": {
+      "sameFeasibleFrames": 27,
+      "bothTimelyCorrectFrames": 0,
+      "onlyTemplateCorrect": 12,
+      "onlyNewCorrect": 0,
+      "neitherCorrect": 15,
+      "bothCorrectActualTemplateMs": {
+        "n": 0
+      },
+      "bothCorrectActualNewMs": {
+        "n": 0
+      },
+      "bothCorrectActualPairedTimeDifferenceMs": {
+        "n": 0
+      }
+    }
+  }
+}

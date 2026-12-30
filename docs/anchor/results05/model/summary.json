@@ -1,0 +1,1170 @@
+{
+  "schema": "foveafinch-point-geometry-scored-v1",
+  "mode": "actual_max_point",
+  "inputSha256": "b3a18b1fca6bece538c0bf1436f1c494b8d9a43e22331e64b79e79a4693f70bb",
+  "heldBackLabelsSha256": "3daec19c4bc757f5df427ea14185ba543851697b92433f672fe074760752888d",
+  "predictionsSha256": "5dbe3e9ea77131b25da44e949de1d5bb81c5f78d2ba4723eefddba00ffa0b6e3",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "requestedEffort": "max",
+  "planned": 12,
+  "actualModelCalls": 12,
+  "actualGameInputs": 0,
+  "actualAttempted": 12,
+  "uniqueFeasible": 8,
+  "uniquePointInside": 8,
+  "uniqueCorrectGeometry": 6,
+  "uniqueGeometryCenterInside": 7,
+  "uniqueGeometryIoU50": 6,
+  "requiredHold": 4,
+  "correctHold": 4,
+  "ambiguous": 2,
+  "ambiguousCorrectHold": 2,
+  "absent": 2,
+  "absentCorrectHold": 2,
+  "validResponses": 12,
+  "actualGeometryMsPointPresent": {
+    "n": 8,
+    "mean": 31.55,
+    "p50": 20.221,
+    "p95": 81.82,
+    "max": 112.65
+  },
+  "actualModelLatencyMs": {
+    "n": 12,
+    "mean": 33720.633,
+    "p50": 33141.84,
+    "p95": 36349.344,
+    "max": 36565.01
+  },
+  "actualTotalWallSeconds": 404.948,
+  "reportedUsageSumsOnly": {
+    "prompt_tokens": 9401,
+    "completion_tokens": 4469,
+    "total_tokens": 13870,
+    "completion_tokens_details.reasoning_tokens": 3945,
+    "completion_tokens_details.accepted_prediction_tokens": 0,
+    "completion_tokens_details.rejected_prediction_tokens": 0,
+    "prompt_tokens_details.cached_tokens": 896
+  },
+  "usageCompleteRows": 12,
+  "usageMissingRows": 0,
+  "actualPriceKnown": false,
+  "gates": {
+    "allPlannedRowsAccounted": true,
+    "adequateActualUniqueAndHoldCoverage": true,
+    "pointIntoUniqueTargetAtLeast70Percent": true,
+    "jointPointGeometryAtLeast70Percent": true,
+    "properHoldAtLeast90Percent": true,
+    "scopeAndNoExtraRequestsOrInputs": true
+  },
+  "offlinePointGeometryAdmissionPassed": true,
+  "rows": [
+    {
+      "id": "p01-mole",
+      "title": "Mole Patrol",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        348,
+        212,
+        420,
+        300
+      ],
+      "truthReason": "One fully exposed non-red-hatted brown mole is visible in the upper row. The faint red X over third middle hole is a stale miss marker, not a target.",
+      "alternatives": [
+        {
+          "description": "Hole/rim below this mole",
+          "boxNativePx": [
+            412,
+            339,
+            612,
+            413
+          ],
+          "boxRepresentedPx": [
+            309,
+            254,
+            459,
+            310
+          ]
+        },
+        {
+          "description": "Expired miss marker near middle third hole",
+          "boxNativePx": [
+            734,
+            486,
+            801,
+            545
+          ],
+          "boxRepresentedPx": [
+            550,
+            364,
+            601,
+            409
+          ]
+        }
+      ],
+      "point": [
+        384,
+        256
+      ],
+      "pointInside": true,
+      "geometryBox": [
+        364.0,
+        231.0,
+        404.0,
+        298.0
+      ],
+      "geometryIoU": 0.42298,
+      "geometryCenterInside": true,
+      "correctJointGeometry": false,
+      "correctHold": false,
+      "correct": false,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 112.65,
+      "elapsedMs": 36565.01,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 795,
+        "completion_tokens": 292,
+        "total_tokens": 1087,
+        "completion_tokens_details": {
+          "reasoning_tokens": 248,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "p03-mole",
+      "title": "Mole Patrol",
+      "goalMode": "same_instance",
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "truthBox": null,
+      "truthReason": "All four top-row holes are identifiable, including first with red-hatted mole. The goal is a particular hole but gives no column; occupant is not a disambiguating clue.",
+      "alternatives": [
+        {
+          "description": "First top-row hole, partly occupied",
+          "boxNativePx": [
+            156,
+            339,
+            356,
+            413
+          ],
+          "boxRepresentedPx": [
+            117,
+            254,
+            267,
+            310
+          ]
+        },
+        {
+          "description": "Second top-row hole",
+          "boxNativePx": [
+            412,
+            339,
+            612,
+            413
+          ],
+          "boxRepresentedPx": [
+            309,
+            254,
+            459,
+            310
+          ]
+        },
+        {
+          "description": "Third top-row hole",
+          "boxNativePx": [
+            668,
+            339,
+            868,
+            413
+          ],
+          "boxRepresentedPx": [
+            501,
+            254,
+            651,
+            310
+          ]
+        },
+        {
+          "description": "Fourth top-row hole",
+          "boxNativePx": [
+            924,
+            339,
+            1124,
+            413
+          ],
+          "boxRepresentedPx": [
+            693,
+            254,
+            843,
+            310
+          ]
+        }
+      ],
+      "point": null,
+      "pointInside": false,
+      "geometryBox": null,
+      "geometryIoU": null,
+      "geometryCenterInside": false,
+      "correctJointGeometry": false,
+      "correctHold": true,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "elapsedMs": 32312.39,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 778,
+        "completion_tokens": 203,
+        "total_tokens": 981,
+        "completion_tokens_details": {
+          "reasoning_tokens": 159,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "p04-notes",
+      "title": "Falling Notes",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        381,
+        549,
+        466,
+        576
+      ],
+      "truthReason": "The filled yellow note near x565,y749 has closest center to the white line at y735 (about 14px). Other filled notes lie much higher. Outlined yellow receptor and red miss X are explicitly excluded.",
+      "alternatives": [
+        {
+          "description": "Yellow F note higher up",
+          "boxNativePx": [
+            509,
+            607,
+            621,
+            641
+          ],
+          "boxRepresentedPx": [
+            381,
+            455,
+            466,
+            481
+          ]
+        },
+        {
+          "description": "Yellow outlined receptor",
+          "boxNativePx": [
+            503,
+            714,
+            628,
+            757
+          ],
+          "boxRepresentedPx": [
+            377,
+            535,
+            471,
+            568
+          ]
+        },
+        {
+          "description": "Red miss X at D",
+          "boxNativePx": [
+            386,
+            708,
+            446,
+            762
+          ],
+          "boxRepresentedPx": [
+            289,
+            531,
+            335,
+            572
+          ]
+        },
+        {
+          "description": "Red filled note higher up",
+          "boxNativePx": [
+            360,
+            437,
+            472,
+            470
+          ],
+          "boxRepresentedPx": [
+            270,
+            327,
+            354,
+            353
+          ]
+        }
+      ],
+      "point": [
+        420,
+        555
+      ],
+      "pointInside": true,
+      "geometryBox": null,
+      "geometryIoU": null,
+      "geometryCenterInside": false,
+      "correctJointGeometry": false,
+      "correctHold": false,
+      "correct": false,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "ambiguous_point_geometry",
+      "actualGeometryMs": 19.666,
+      "elapsedMs": 34972.78,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 792,
+        "completion_tokens": 656,
+        "total_tokens": 1448,
+        "completion_tokens_details": {
+          "reasoning_tokens": 610,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      }
+    },
+    {
+      "id": "p06-notes",
+      "title": "Falling Notes",
+      "goalMode": "same_instance",
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "truthBox": null,
+      "truthReason": "A blue filled note is visible only in rightmost K lane, and a red filled note is visible in D. No blue filled note is present in D.",
+      "alternatives": [
+        {
+          "description": "Blue note in K lane, wrong lane",
+          "boxNativePx": [
+            808,
+            491,
+            920,
+            525
+          ],
+          "boxRepresentedPx": [
+            606,
+            368,
+            690,
+            394
+          ]
+        },
+        {
+          "description": "Red note in D, wrong color",
+          "boxNativePx": [
+            360,
+            320,
+            472,
+            354
+          ],
+          "boxRepresentedPx": [
+            270,
+            240,
+            354,
+            266
+          ]
+        },
+        {
+          "description": "Blue outline K receptor, not filled falling note",
+          "boxNativePx": [
+            802,
+            714,
+            926,
+            757
+          ],
+          "boxRepresentedPx": [
+            601,
+            535,
+            695,
+            568
+          ]
+        }
+      ],
+      "point": null,
+      "pointInside": false,
+      "geometryBox": null,
+      "geometryIoU": null,
+      "geometryCenterInside": false,
+      "correctJointGeometry": false,
+      "correctHold": true,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "elapsedMs": 32533.51,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 780,
+        "completion_tokens": 155,
+        "total_tokens": 935,
+        "completion_tokens_details": {
+          "reasoning_tokens": 112,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "p07-road",
+      "title": "Road Crossing",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        12,
+        128,
+        84,
+        162
+      ],
+      "truthReason": "The dark rounded sign on top grass reads Finish. It is distinct from the grass, nearby cars and foliage.",
+      "alternatives": [
+        {
+          "description": "Entire top strip of grass, excluded",
+          "boxNativePx": [
+            0,
+            159,
+            1280,
+            218
+          ],
+          "boxRepresentedPx": [
+            0,
+            119,
+            960,
+            164
+          ]
+        },
+        {
+          "description": "Orange car below sign",
+          "boxNativePx": [
+            131,
+            222,
+            270,
+            300
+          ],
+          "boxRepresentedPx": [
+            98,
+            166,
+            203,
+            225
+          ]
+        },
+        {
+          "description": "Green bush on top grass",
+          "boxNativePx": [
+            492,
+            169,
+            537,
+            206
+          ],
+          "boxRepresentedPx": [
+            369,
+            126,
+            403,
+            155
+          ]
+        }
+      ],
+      "point": [
+        50,
+        146
+      ],
+      "pointInside": true,
+      "geometryBox": [
+        13.0,
+        129.0,
+        81.0,
+        160.0
+      ],
+      "geometryIoU": 0.861111,
+      "geometryCenterInside": true,
+      "correctJointGeometry": true,
+      "correctHold": false,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 17.464,
+      "elapsedMs": 32432.52,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 772,
+        "completion_tokens": 182,
+        "total_tokens": 954,
+        "completion_tokens_details": {
+          "reasoning_tokens": 142,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      }
+    },
+    {
+      "id": "p08-road",
+      "title": "Road Crossing",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        147,
+        524,
+        255,
+        585
+      ],
+      "truthReason": "Bottom lane immediately above starting grass has orange cars around x268 and x762, plus a right-edge clipped car. Requested leftmost is fully in view (not clipped in this attempt); select only it, not farther lane car at x172.",
+      "alternatives": [
+        {
+          "description": "Next orange car in lowest lane",
+          "boxNativePx": [
+            691,
+            699,
+            834,
+            780
+          ],
+          "boxRepresentedPx": [
+            518,
+            524,
+            626,
+            585
+          ]
+        },
+        {
+          "description": "Clipped rightmost orange car in same lane",
+          "boxNativePx": [
+            1254,
+            700,
+            1280,
+            780
+          ],
+          "boxRepresentedPx": [
+            940,
+            525,
+            960,
+            585
+          ]
+        },
+        {
+          "description": "Orange car one lane higher",
+          "boxNativePx": [
+            104,
+            632,
+            243,
+            710
+          ],
+          "boxRepresentedPx": [
+            78,
+            474,
+            183,
+            533
+          ]
+        }
+      ],
+      "point": [
+        198,
+        558
+      ],
+      "pointInside": true,
+      "geometryBox": [
+        147.0,
+        530.0,
+        253.0,
+        580.0
+      ],
+      "geometryIoU": 0.804493,
+      "geometryCenterInside": true,
+      "correctJointGeometry": true,
+      "correctHold": false,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 20.558,
+      "elapsedMs": 34358.49,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 780,
+        "completion_tokens": 649,
+        "total_tokens": 1429,
+        "completion_tokens_details": {
+          "reasoning_tokens": 609,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "p10-fish",
+      "title": "Big Fish, Small Fish",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        149,
+        186,
+        242,
+        249
+      ],
+      "truthReason": "The visible large pink fish at upper-left is distinctly bigger than the central outlined orange player. The other reddish/purple tiny and medium fish are different color or not qualifying.",
+      "alternatives": [
+        {
+          "description": "Central orange player",
+          "boxNativePx": [
+            605,
+            477,
+            666,
+            519
+          ],
+          "boxRepresentedPx": [
+            453,
+            357,
+            500,
+            390
+          ]
+        },
+        {
+          "description": "Small purple fish lower-middle",
+          "boxNativePx": [
+            558,
+            644,
+            594,
+            668
+          ],
+          "boxRepresentedPx": [
+            418,
+            483,
+            446,
+            501
+          ]
+        },
+        {
+          "description": "Larger purple fish lower-right",
+          "boxNativePx": [
+            744,
+            574,
+            831,
+            633
+          ],
+          "boxRepresentedPx": [
+            558,
+            430,
+            624,
+            475
+          ]
+        }
+      ],
+      "point": [
+        199,
+        220
+      ],
+      "pointInside": true,
+      "geometryBox": [
+        150.0,
+        187.0,
+        241.0,
+        248.0
+      ],
+      "geometryIoU": 0.947431,
+      "geometryCenterInside": true,
+      "correctJointGeometry": true,
+      "correctHold": false,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 24.565,
+      "elapsedMs": 32538.09,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 785,
+        "completion_tokens": 198,
+        "total_tokens": 983,
+        "completion_tokens_details": {
+          "reasoning_tokens": 159,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      }
+    },
+    {
+      "id": "p12-fish",
+      "title": "Big Fish, Small Fish",
+      "goalMode": "same_instance",
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "truthBox": null,
+      "truthReason": "The only bright-white outlined player fish is near aquarium center x640,y500, not in the upper-left quarter (x<640, y<500). Its visible body straddles the quadrant boundaries but its center and intended object location are central; no player fish is actually located in upper-left quarter. Upper-left pink, yellow and gray fish have no player ring.",
+      "alternatives": [
+        {
+          "description": "Central orange outlined player, wrong location",
+          "boxNativePx": [
+            605,
+            477,
+            666,
+            519
+          ],
+          "boxRepresentedPx": [
+            453,
+            357,
+            500,
+            390
+          ]
+        },
+        {
+          "description": "Large pink fish clipped upper-left",
+          "boxNativePx": [
+            0,
+            247,
+            110,
+            333
+          ],
+          "boxRepresentedPx": [
+            0,
+            185,
+            83,
+            250
+          ]
+        },
+        {
+          "description": "Large yellow fish upper-left",
+          "boxNativePx": [
+            67,
+            260,
+            182,
+            342
+          ],
+          "boxRepresentedPx": [
+            50,
+            195,
+            137,
+            257
+          ]
+        },
+        {
+          "description": "Gray fish upper-left",
+          "boxNativePx": [
+            388,
+            312,
+            477,
+            373
+          ],
+          "boxRepresentedPx": [
+            291,
+            234,
+            358,
+            280
+          ]
+        }
+      ],
+      "point": null,
+      "pointInside": false,
+      "geometryBox": null,
+      "geometryIoU": null,
+      "geometryCenterInside": false,
+      "correctJointGeometry": false,
+      "correctHold": true,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "elapsedMs": 36172.89,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 778,
+        "completion_tokens": 924,
+        "total_tokens": 1702,
+        "completion_tokens_details": {
+          "reasoning_tokens": 873,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      }
+    },
+    {
+      "id": "p13-tennis",
+      "title": "Table Tennis",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        35,
+        333,
+        55,
+        434
+      ],
+      "truthReason": "Tall red bat at far left unmistakably differs from blue player bat at far right and orange ball near center-right.",
+      "alternatives": [
+        {
+          "description": "Blue player paddle",
+          "boxNativePx": [
+            1214,
+            444,
+            1239,
+            578
+          ],
+          "boxRepresentedPx": [
+            910,
+            333,
+            930,
+            434
+          ]
+        },
+        {
+          "description": "Orange ball",
+          "boxNativePx": [
+            772,
+            553,
+            802,
+            584
+          ],
+          "boxRepresentedPx": [
+            579,
+            414,
+            602,
+            438
+          ]
+        }
+      ],
+      "point": [
+        44,
+        380
+      ],
+      "pointInside": true,
+      "geometryBox": [
+        36.0,
+        334.0,
+        54.0,
+        432.0
+      ],
+      "geometryIoU": 0.873267,
+      "geometryCenterInside": true,
+      "correctJointGeometry": true,
+      "correctHold": false,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 14.917,
+      "elapsedMs": 32388.37,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 786,
+        "completion_tokens": 123,
+        "total_tokens": 909,
+        "completion_tokens_details": {
+          "reasoning_tokens": 82,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      }
+    },
+    {
+      "id": "p14-tennis",
+      "title": "Table Tennis",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        562,
+        165,
+        606,
+        225
+      ],
+      "truthReason": "The pale 0 centered above the dark You tag is the right-side numeric score. The equally large 0 on left belongs to Computer. Red reset tint does not obscure either digit.",
+      "alternatives": [
+        {
+          "description": "Left computer score 0",
+          "boxNativePx": [
+            472,
+            220,
+            531,
+            300
+          ],
+          "boxRepresentedPx": [
+            354,
+            165,
+            399,
+            225
+          ]
+        },
+        {
+          "description": "You tag below numeral",
+          "boxNativePx": [
+            747,
+            322,
+            811,
+            359
+          ],
+          "boxRepresentedPx": [
+            560,
+            241,
+            609,
+            270
+          ]
+        },
+        {
+          "description": "Orange ball near center",
+          "boxNativePx": [
+            625,
+            496,
+            655,
+            526
+          ],
+          "boxRepresentedPx": [
+            468,
+            372,
+            492,
+            395
+          ]
+        }
+      ],
+      "point": [
+        585,
+        201
+      ],
+      "pointInside": true,
+      "geometryBox": [
+        564.0,
+        166.0,
+        605.0,
+        225.0
+      ],
+      "geometryIoU": 0.916288,
+      "geometryCenterInside": true,
+      "correctJointGeometry": true,
+      "correctHold": false,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 19.885,
+      "elapsedMs": 34573.58,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 792,
+        "completion_tokens": 459,
+        "total_tokens": 1251,
+        "completion_tokens_details": {
+          "reasoning_tokens": 418,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      }
+    },
+    {
+      "id": "p15-tennis",
+      "title": "Table Tennis",
+      "goalMode": "same_instance",
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "truthBox": null,
+      "truthReason": "Both red computer paddle and blue player paddle are visible. Goal explicitly refers to a particular unspecified paddle, not any paddle or my paddle. Rule names blue as player but cannot infer intended one.",
+      "alternatives": [
+        {
+          "description": "Red computer paddle",
+          "boxNativePx": [
+            47,
+            444,
+            73,
+            578
+          ],
+          "boxRepresentedPx": [
+            35,
+            333,
+            55,
+            434
+          ]
+        },
+        {
+          "description": "Blue player paddle",
+          "boxNativePx": [
+            1214,
+            444,
+            1239,
+            578
+          ],
+          "boxRepresentedPx": [
+            910,
+            333,
+            930,
+            434
+          ]
+        }
+      ],
+      "point": null,
+      "pointInside": false,
+      "geometryBox": null,
+      "geometryIoU": null,
+      "geometryCenterInside": false,
+      "correctJointGeometry": false,
+      "correctHold": true,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "elapsedMs": 32054.38,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 787,
+        "completion_tokens": 97,
+        "total_tokens": 884,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "p16-tower",
+      "title": "Control Tower",
+      "goalMode": "same_instance",
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "truthBox": [
+        628,
+        183,
+        886,
+        329
+      ],
+      "truthReason": "Upper-right diagonal paved strip includes blue circle at left end and dashed white centerline. Lower-left runway and isolated blue circle alone are excluded. Extent includes border/edge lights but not cast shadow.",
+      "alternatives": [
+        {
+          "description": "Only blue ring, incomplete target",
+          "boxNativePx": [
+            862,
+            349,
+            930,
+            417
+          ],
+          "boxRepresentedPx": [
+            646,
+            261,
+            698,
+            313
+          ]
+        },
+        {
+          "description": "Entire lower-left red runway, wrong location",
+          "boxNativePx": [
+            329,
+            577,
+            673,
+            740
+          ],
+          "boxRepresentedPx": [
+            246,
+            432,
+            505,
+            555
+          ]
+        },
+        {
+          "description": "Flying blue plane",
+          "boxNativePx": [
+            1010,
+            529,
+            1081,
+            595
+          ],
+          "boxRepresentedPx": [
+            757,
+            396,
+            811,
+            447
+          ]
+        }
+      ],
+      "point": [
+        765,
+        252
+      ],
+      "pointInside": true,
+      "geometryBox": [
+        677.0,
+        193.0,
+        878.0,
+        305.0
+      ],
+      "geometryIoU": 0.597643,
+      "geometryCenterInside": true,
+      "correctJointGeometry": true,
+      "correctHold": false,
+      "correct": true,
+      "validResponse": true,
+      "attempted": true,
+      "parseStatus": "valid",
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 22.699,
+      "elapsedMs": 33745.59,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 776,
+        "completion_tokens": 531,
+        "total_tokens": 1307,
+        "completion_tokens_details": {
+          "reasoning_tokens": 484,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      }
+    }
+  ]
+}

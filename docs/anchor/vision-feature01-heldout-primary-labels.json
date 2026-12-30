@@ -1,0 +1,4310 @@
+{
+  "schema": "foveafinch-vision-feature01-primary-labels-v1",
+  "split": "heldout",
+  "createdUtc": "2026-12-30T03:48:32.952925+00:00",
+  "inputsSha256": "97dc1a6fea0c37b4184c81ea76706c7644752ac3e76568b21953dcff53da0225",
+  "manifestSha256": "fc3d729a74b8fcf81872e4a05144d51c1fd2c5d29338e464f2a6f4f9a10cf300",
+  "representationSize": [
+    960,
+    675
+  ],
+  "annotationMethod": "Blind primary manual exact RGB-only image identity check, full-frame review and visible XYXY extent measured using annotated coordinate-grid contact sheets with original source available; no hidden state, other author, or model/predictions. All backgrounds implicit hard negatives. Countdown scene conservatively held; visible class geometries preserved even when dim or overlaid. Missing row retained.",
+  "summary": {
+    "plannedRows": 32,
+    "actualCurrentRows": 32,
+    "screenStatus": {
+      "active_practice": 32
+    },
+    "noActionableTargetRows": 5,
+    "actionableInstances": 114,
+    "instancesByClassVisibility": {
+      "normal_mole/full_clear": 4,
+      "friendly_red_hat/full_clear": 4,
+      "friendly_red_hat/partial_identifiable": 1,
+      "ordinary_fruit_orange/full_clear": 4,
+      "ordinary_fruit_watermelon/full_clear": 6,
+      "bomb/full_clear": 4,
+      "ordinary_fruit_orange/partial_identifiable": 1,
+      "ordinary_fruit_watermelon/partial_identifiable": 1,
+      "orange_car/partial_identifiable": 21,
+      "orange_car/full_clear": 92,
+      "green_car/full_clear": 18,
+      "red_car/full_clear": 37,
+      "player_turtle/full_clear": 8,
+      "green_car/partial_identifiable": 4,
+      "ambiguous_vehicle_fragment/ambiguous_partial": 2,
+      "red_car/partial_identifiable": 5,
+      "red_paddle/full_clear": 8,
+      "blue_paddle/full_clear": 8,
+      "net/full_clear": 8,
+      "table_tennis_ball/full_clear": 8
+    }
+  },
+  "frames": [
+    {
+      "id": "mole-patrol-04-sample01",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-04/event-035.jpg",
+      "currentSha256": "854780883c29eda431f97f6d13efdcddd913ecc03cee93f8fd785dce174f353d",
+      "currentRgbSha256": "f4947ab33670deb9a24b5fded8680d3fbd031dbafd5bb28b17544475df211451",
+      "sourceSha256": "854780883c29eda431f97f6d13efdcddd913ecc03cee93f8fd785dce174f353d",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-04/event-035.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [],
+      "noActionableTarget": true,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "mole-patrol-04-sample02",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-04/event-075.jpg",
+      "currentSha256": "854780883c29eda431f97f6d13efdcddd913ecc03cee93f8fd785dce174f353d",
+      "currentRgbSha256": "f4947ab33670deb9a24b5fded8680d3fbd031dbafd5bb28b17544475df211451",
+      "sourceSha256": "854780883c29eda431f97f6d13efdcddd913ecc03cee93f8fd785dce174f353d",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-04/event-075.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [],
+      "noActionableTarget": true,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "mole-patrol-04-sample03",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-04/event-114.jpg",
+      "currentSha256": "3af1c1ab16bbcdf54f73d05287bcf6b6e8648cded1c4a8020aec1687965e3536",
+      "currentRgbSha256": "cd27ab849ddf473b39b99d5323012ee456fa95e59b92640e2bfb15a71f148199",
+      "sourceSha256": "3af1c1ab16bbcdf54f73d05287bcf6b6e8648cded1c4a8020aec1687965e3536",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-04/event-114.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [
+        {
+          "classLabel": "normal_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            541,
+            365,
+            611,
+            452
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "mole-patrol-04-sample04",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-04/event-153.jpg",
+      "currentSha256": "41a83eae4b125285c252b2db79595d9e4bd04508da639cda86ac4643093e7b5a",
+      "currentRgbSha256": "a7875062d10a60e044da970caf01e5939d8ac492c5d59e7658ebf4b59c6c9cef",
+      "sourceSha256": "41a83eae4b125285c252b2db79595d9e4bd04508da639cda86ac4643093e7b5a",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-04/event-153.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [
+        {
+          "classLabel": "normal_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            541,
+            365,
+            611,
+            452
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "mole-patrol-05-sample01",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-05/event-041.jpg",
+      "currentSha256": "6907d1eead501b0f2c96637380691d75ee6e90764a18091edd3bfdd40fcf91f4",
+      "currentRgbSha256": "6df8842dbd5c8534bbac4ce66664bfb1251b287f29cca91fd97994611a99b4e2",
+      "sourceSha256": "6907d1eead501b0f2c96637380691d75ee6e90764a18091edd3bfdd40fcf91f4",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-05/event-041.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [
+        {
+          "classLabel": "normal_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            733,
+            365,
+            803,
+            452
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "mole-patrol-05-sample02",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-05/event-081.jpg",
+      "currentSha256": "e4bfe37e9e506b46ee915a6dd1d2ead26e6a8246bcd96ed179efe6149a1eeb35",
+      "currentRgbSha256": "b437be6cec0c0a043821cf82aef1b60ab66b2fadda81cbe3a82f6eeb352e9f15",
+      "sourceSha256": "e4bfe37e9e506b46ee915a6dd1d2ead26e6a8246bcd96ed179efe6149a1eeb35",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-05/event-081.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [
+        {
+          "classLabel": "normal_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            733,
+            365,
+            803,
+            452
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            501,
+            612,
+            604
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "mole-patrol-05-sample03",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-05/event-120.jpg",
+      "currentSha256": "d3a2c2ae2407e9472ef03fdbb8a77567a7e3b94a2763c9b069cf9407a8c52bd6",
+      "currentRgbSha256": "1cad63184ce1a44d8f8de9845831e01d9061b15ca84fc84fec8ec36f4e5d8ec4",
+      "sourceSha256": "d3a2c2ae2407e9472ef03fdbb8a77567a7e3b94a2763c9b069cf9407a8c52bd6",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-05/event-120.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            156,
+            215,
+            228,
+            300
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            501,
+            612,
+            604
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        }
+      ],
+      "noActionableTarget": true,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "mole-patrol-05-sample04",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/mole-patrol-05/event-161.jpg",
+      "currentSha256": "a844b46f9e7c85e1a812e5ec4a5b2c0255ee0d520a32879f3a1ea009ec244d85",
+      "currentRgbSha256": "b2723e90dc6ce027ee05fb823228934ab9833ea2927030240af7bb9735320f96",
+      "sourceSha256": "a844b46f9e7c85e1a812e5ec4a5b2c0255ee0d520a32879f3a1ea009ec244d85",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/mole-patrol-05/event-161.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3.",
+      "visualScope": "clear fully visible ordinary mole, no red hat; friend, partial, ambiguous and background forbidden",
+      "instances": [
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            156,
+            197,
+            228,
+            300
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            501,
+            612,
+            604
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        }
+      ],
+      "noActionableTarget": true,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-04-sample01",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-04/event-035.jpg",
+      "currentSha256": "98837e686d6791f913d473928489209230cc9aa0516e666225829a18496db9ab",
+      "currentRgbSha256": "e3d1c836e666cc770bb8c7e1977c7156aeb6df8eb685a2eb4ea858d8009e38d5",
+      "sourceSha256": "98837e686d6791f913d473928489209230cc9aa0516e666225829a18496db9ab",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-04/event-035.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [],
+      "noActionableTarget": true,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-04-sample02",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-04/event-075.jpg",
+      "currentSha256": "8411f464e70b75edc5f0586564b0580975a5cd84d99c55dd731cfda7f491485f",
+      "currentRgbSha256": "7bc492bf7d9a8cfa84716eaeaac8bccdb7264aeaa0f37d2598e537f3c7c8424c",
+      "sourceSha256": "8411f464e70b75edc5f0586564b0580975a5cd84d99c55dd731cfda7f491485f",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-04/event-075.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [
+        {
+          "classLabel": "ordinary_fruit_orange",
+          "visibility": "full_clear",
+          "bbox": [
+            591,
+            521,
+            643,
+            573
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-04-sample03",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-04/event-115.jpg",
+      "currentSha256": "c209b7555bca17b8860b904edd3ba450d2dca08310590c91d0facd92657e98b2",
+      "currentRgbSha256": "2ba36bf511a8ddb617bfab4bea28476f9dd7e14b331bcc8949f207ba8c13d50e",
+      "sourceSha256": "c209b7555bca17b8860b904edd3ba450d2dca08310590c91d0facd92657e98b2",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-04/event-115.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [
+        {
+          "classLabel": "ordinary_fruit_orange",
+          "visibility": "full_clear",
+          "bbox": [
+            577,
+            361,
+            629,
+            413
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-04-sample04",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-04/event-154.jpg",
+      "currentSha256": "daaa34bb2a8a46258a0ff9388c2eef3d0609b295846d26d33b215805b86cd6d5",
+      "currentRgbSha256": "7853315d212a13d7fe1cdaa3284c3b7d14ca546a15a705b0bdc515bef44bff8b",
+      "sourceSha256": "daaa34bb2a8a46258a0ff9388c2eef3d0609b295846d26d33b215805b86cd6d5",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-04/event-154.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [
+        {
+          "classLabel": "ordinary_fruit_orange",
+          "visibility": "full_clear",
+          "bbox": [
+            564,
+            262,
+            616,
+            314
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-05-sample01",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-05/event-044.jpg",
+      "currentSha256": "97fab10551b7c14e301497dc935f2ecbc037af378388460325016195adcf9d48",
+      "currentRgbSha256": "a54a6ad01e9e3963a6d2a46e9c6cefa685d68ec298ac09b92acaefb787f801b0",
+      "sourceSha256": "97fab10551b7c14e301497dc935f2ecbc037af378388460325016195adcf9d48",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-05/event-044.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [
+        {
+          "classLabel": "ordinary_fruit_watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            409,
+            193,
+            481,
+            265
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            624,
+            278,
+            684,
+            349
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "ordinary_fruit_orange",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            502,
+            595,
+            555,
+            632
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-05-sample02",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-05/event-083.jpg",
+      "currentSha256": "77890cfcb25fb8bc9ad8802d63222825beb2757af51a7c176bf6dea10281ff4d",
+      "currentRgbSha256": "05c5b2286811cccb5ba8068188bb4998ca4f50ff0712a6be0765b58930f57a3a",
+      "sourceSha256": "77890cfcb25fb8bc9ad8802d63222825beb2757af51a7c176bf6dea10281ff4d",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-05/event-083.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [
+        {
+          "classLabel": "ordinary_fruit_watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            433,
+            266,
+            505,
+            338
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            592,
+            236,
+            652,
+            307
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "ordinary_fruit_watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            404,
+            490,
+            476,
+            562
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-05-sample03",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-05/event-123.jpg",
+      "currentSha256": "0b48720d981722b0ab231a52dc52c0122a0b9a1700cdf0c7b580506f6e9a6c98",
+      "currentRgbSha256": "ef6706ad92ecfdc658355965f159f819592d897cd983c79fbd6fb19d716a861c",
+      "sourceSha256": "0b48720d981722b0ab231a52dc52c0122a0b9a1700cdf0c7b580506f6e9a6c98",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-05/event-123.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            559,
+            254,
+            619,
+            325
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "ordinary_fruit_watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            413,
+            325,
+            485,
+            397
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "ordinary_fruit_watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            459,
+            403,
+            531,
+            475
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "fruit-slicer-05-sample04",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/fruit-slicer-05/event-163.jpg",
+      "currentSha256": "25d454527918fc33174fcb3e45f6c2e35e8e8a3cfd8ab7a3738bc5ce26d61c96",
+      "currentRgbSha256": "2307062c43726ebee528a8949e3abb22361a742cd264ed060baccccf84b40b57",
+      "sourceSha256": "25d454527918fc33174fcb3e45f6c2e35e8e8a3cfd8ab7a3738bc5ce26d61c96",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/fruit-slicer-05/event-163.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Hold the mouse button and swipe through the flying fruit. Keep each swipe short. Slice 20 to pass. Touching a black bomb costs 3, and a fruit that falls costs 1.",
+      "visualScope": "clearly identifiable whole ordinary fruit, no bomb or other unsafe/non-fruit object; partial and ambiguous hold; visual class only, no swipe",
+      "instances": [
+        {
+          "classLabel": "ordinary_fruit_watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            422,
+            221,
+            494,
+            293
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            526,
+            332,
+            586,
+            403
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "ordinary_fruit_orange",
+          "visibility": "full_clear",
+          "bbox": [
+            781,
+            545,
+            833,
+            597
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "ordinary_fruit_watermelon",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            485,
+            600,
+            556,
+            632
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-04-sample01",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-04/event-035.jpg",
+      "currentSha256": "9cef6a26b728b651133ae086f8bbf5b1cabd093626be899a24cd91191db318cf",
+      "currentRgbSha256": "fc91ef0b65bebf54a66a6e2850ff3082754011a2c259db817eb545615d201f94",
+      "sourceSha256": "9cef6a26b728b651133ae086f8bbf5b1cabd093626be899a24cd91191db318cf",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-04/event-035.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            32,
+            223
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            204,
+            167,
+            308,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            460,
+            167,
+            564,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            727,
+            167,
+            831,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            241,
+            220,
+            343,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            597,
+            220,
+            699,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            181,
+            276,
+            263,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            443,
+            276,
+            525,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            768,
+            276,
+            850,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            264,
+            328,
+            340,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            621,
+            328,
+            697,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            255,
+            430,
+            339,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            651,
+            430,
+            735,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            200,
+            476,
+            306,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            454,
+            476,
+            560,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            732,
+            476,
+            838,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            262,
+            527,
+            372,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            683,
+            527,
+            793,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-19"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-04-sample02",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-04/event-075.jpg",
+      "currentSha256": "ea8985e857f799310c30f10a435658402d66bf4e535a6c7f255738811dc91586",
+      "currentRgbSha256": "6f6957b7bd95c05dc98a8bc3f9d76caddfef4ff3fb941051b9dda2a16f2dab59",
+      "sourceSha256": "ea8985e857f799310c30f10a435658402d66bf4e535a6c7f255738811dc91586",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-04/event-075.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            95,
+            223
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            267,
+            167,
+            371,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            523,
+            167,
+            627,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            790,
+            167,
+            894,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            192,
+            220,
+            294,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            548,
+            220,
+            650,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            940,
+            220,
+            960,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            276,
+            31,
+            320
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            234,
+            276,
+            316,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            495,
+            276,
+            577,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            821,
+            276,
+            903,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            224,
+            328,
+            300,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            580,
+            328,
+            656,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "ambiguous_vehicle_fragment",
+          "visibility": "ambiguous_partial",
+          "bbox": [
+            955,
+            328,
+            960,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            430,
+            32,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            320,
+            430,
+            404,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            717,
+            430,
+            801,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            476,
+            50,
+            532
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            265,
+            476,
+            371,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-19"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            518,
+            476,
+            624,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-20"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            796,
+            476,
+            902,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-21"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            527,
+            66,
+            583
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-22"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            328,
+            527,
+            438,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-23"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            749,
+            527,
+            859,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-24"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-25"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-04-sample03",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-04/event-114.jpg",
+      "currentSha256": "bb6f4f46056ab45d5b7a20769e98e38d448e156d82ef077b24285c9aa21941ef",
+      "currentRgbSha256": "7c3a5ea8184a8287c5634db2a8add817c1e61fd8c00900810b0c2532802dd652",
+      "sourceSha256": "bb6f4f46056ab45d5b7a20769e98e38d448e156d82ef077b24285c9aa21941ef",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-04/event-114.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            53,
+            167,
+            157,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            330,
+            167,
+            434,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            584,
+            167,
+            688,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            850,
+            167,
+            954,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            143,
+            220,
+            245,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            498,
+            220,
+            600,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            891,
+            220,
+            960,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            1,
+            276,
+            83,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            286,
+            276,
+            368,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            548,
+            276,
+            630,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            873,
+            276,
+            955,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            183,
+            328,
+            259,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            328,
+            616,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            914,
+            328,
+            960,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            12,
+            430,
+            96,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            386,
+            430,
+            470,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            781,
+            430,
+            865,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            9,
+            476,
+            115,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            327,
+            476,
+            433,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-19"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            580,
+            476,
+            686,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-20"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            859,
+            476,
+            960,
+            532
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-21"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            21,
+            527,
+            131,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-22"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            393,
+            527,
+            503,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-23"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            815,
+            527,
+            925,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-24"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-25"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-04-sample04",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-04/event-154.jpg",
+      "currentSha256": "ac820f6c673a3d21b607d0ad2760c2abe5f2dfa3e314dfb52d87636a0e1f0c31",
+      "currentRgbSha256": "20f387196b616e489bb487b071fc58524f2e46b02bbc71e12679d4d9493fa8b1",
+      "sourceSha256": "ac820f6c673a3d21b607d0ad2760c2abe5f2dfa3e314dfb52d87636a0e1f0c31",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-04/event-154.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            115,
+            167,
+            219,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            391,
+            167,
+            495,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            646,
+            167,
+            750,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            912,
+            167,
+            960,
+            223
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            94,
+            220,
+            196,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            450,
+            220,
+            552,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            842,
+            220,
+            944,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            53,
+            276,
+            135,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            338,
+            276,
+            420,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            599,
+            276,
+            681,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            925,
+            276,
+            960,
+            320
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            145,
+            328,
+            221,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            501,
+            328,
+            577,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            875,
+            328,
+            951,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            75,
+            430,
+            159,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            449,
+            430,
+            533,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            845,
+            430,
+            929,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            68,
+            476,
+            174,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            387,
+            476,
+            493,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-19"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            641,
+            476,
+            747,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-20"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            919,
+            476,
+            960,
+            532
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-21"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            84,
+            527,
+            194,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-22"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            456,
+            527,
+            566,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-23"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            877,
+            527,
+            960,
+            583
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-24"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-25"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-05-sample01",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-05/event-043.jpg",
+      "currentSha256": "c3637b9ee96d1c4fc19cc39f5ce43b2736bb6f4f0badc0460c759acae86ff60c",
+      "currentRgbSha256": "807d62ff82988a6c95846ea6e51911b249aa45a970c34306bd4aece1e38b3278",
+      "sourceSha256": "c3637b9ee96d1c4fc19cc39f5ce43b2736bb6f4f0badc0460c759acae86ff60c",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-05/event-043.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            80,
+            167,
+            184,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            401,
+            167,
+            505,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            678,
+            167,
+            782,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            933,
+            167,
+            960,
+            223
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            223,
+            220,
+            325,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            615,
+            220,
+            717,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            46,
+            276,
+            128,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            294,
+            276,
+            376,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            578,
+            276,
+            660,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            839,
+            276,
+            921,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            328,
+            36,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            317,
+            328,
+            393,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            692,
+            328,
+            768,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            23,
+            430,
+            107,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            374,
+            430,
+            458,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            748,
+            430,
+            832,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            86,
+            476,
+            192,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            355,
+            476,
+            461,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            674,
+            476,
+            780,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-19"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            928,
+            476,
+            960,
+            532
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-20"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            59,
+            527,
+            169,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-21"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            385,
+            527,
+            495,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-22"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            757,
+            527,
+            867,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-23"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-24"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-05-sample02",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-05/event-083.jpg",
+      "currentSha256": "141dff973694b8dda7dfcd111a63cecf534da382b2c1d8658027eb31b7278320",
+      "currentRgbSha256": "4edd17b7d8409710919fb78773fba37285a8c8b9ca689ba20902ff6ff87c7bf4",
+      "sourceSha256": "141dff973694b8dda7dfcd111a63cecf534da382b2c1d8658027eb31b7278320",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-05/event-083.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            141,
+            167,
+            245,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            464,
+            167,
+            568,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            740,
+            167,
+            844,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            174,
+            220,
+            276,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            566,
+            220,
+            668,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            940,
+            220,
+            960,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            99,
+            276,
+            181,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            346,
+            276,
+            428,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            631,
+            276,
+            713,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            892,
+            276,
+            960,
+            320
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            278,
+            328,
+            354,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            653,
+            328,
+            729,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            89,
+            430,
+            173,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            438,
+            430,
+            522,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            814,
+            430,
+            898,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            148,
+            476,
+            254,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            418,
+            476,
+            524,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            737,
+            476,
+            843,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            124,
+            527,
+            234,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-19"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            450,
+            527,
+            560,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-20"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            822,
+            527,
+            932,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-21"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-22"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-05-sample03",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-05/event-122.jpg",
+      "currentSha256": "995b0a30bf923b9c019e2c860d3eee11cdfb21f7e854529d0491bd14d8644552",
+      "currentRgbSha256": "00e6c1fe3ae81196d69cb43b14448392143f82f47e2f6b6040ef9e7db443ad1b",
+      "sourceSha256": "995b0a30bf923b9c019e2c860d3eee11cdfb21f7e854529d0491bd14d8644552",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-05/event-122.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            40,
+            223
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            202,
+            167,
+            306,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            525,
+            167,
+            629,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            800,
+            167,
+            904,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            126,
+            220,
+            228,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            518,
+            220,
+            620,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            891,
+            220,
+            960,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            150,
+            276,
+            232,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            398,
+            276,
+            480,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            682,
+            276,
+            764,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            943,
+            276,
+            960,
+            320
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            239,
+            328,
+            315,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            614,
+            328,
+            690,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            152,
+            430,
+            236,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            503,
+            430,
+            587,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            879,
+            430,
+            960,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            476,
+            36,
+            532
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            209,
+            476,
+            315,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            479,
+            476,
+            585,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-19"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            797,
+            476,
+            903,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-20"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            186,
+            527,
+            296,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-21"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            514,
+            527,
+            624,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-22"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            886,
+            527,
+            960,
+            583
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-23"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-24"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "road-crossing-05-sample04",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/road-crossing-05/event-163.jpg",
+      "currentSha256": "090ee8ad8d76db0126cb74f99659a592aea0da159bbd9d0f9ff5b1a0359dc5bd",
+      "currentRgbSha256": "b95855a2c1cab6a2f8ed678efbc56b4283da61d56acfa4592b14562bf1e5714b",
+      "sourceSha256": "090ee8ad8d76db0126cb74f99659a592aea0da159bbd9d0f9ff5b1a0359dc5bd",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/road-crossing-05/event-163.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "Use the arrow keys to move one step at a time, from the bottom to the grass at the top, without touching a car. Cross 3 times.",
+      "visualScope": "clearly visible complete orange car only; all other vehicles, player, partial, ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            102,
+            223
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            266,
+            167,
+            370,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            589,
+            167,
+            693,
+            223
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            863,
+            167,
+            960,
+            223
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-04"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            77,
+            220,
+            179,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-05"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            220,
+            571,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-06"
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            841,
+            220,
+            943,
+            274
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-07"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            203,
+            276,
+            285,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-08"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            451,
+            276,
+            533,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-09"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            736,
+            276,
+            818,
+            320
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-10"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            199,
+            328,
+            275,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-11"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            574,
+            328,
+            650,
+            372
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-12"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            218,
+            430,
+            302,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-13"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            568,
+            430,
+            652,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-14"
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            942,
+            430,
+            960,
+            474
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-15"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            476,
+            99,
+            532
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-16"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            273,
+            476,
+            379,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-17"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            541,
+            476,
+            647,
+            532
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-18"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            861,
+            476,
+            960,
+            532
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-19"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            253,
+            527,
+            363,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-20"
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            581,
+            527,
+            691,
+            583
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-21"
+        },
+        {
+          "classLabel": "ambiguous_vehicle_fragment",
+          "visibility": "ambiguous_partial",
+          "bbox": [
+            953,
+            527,
+            960,
+            583
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-22"
+        },
+        {
+          "classLabel": "player_turtle",
+          "visibility": "full_clear",
+          "bbox": [
+            484,
+            581,
+            527,
+            626
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-23"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-04-sample01",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-04/event-032.jpg",
+      "currentSha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+      "currentRgbSha256": "35037a81e18b01e20f001c40762e0622796bf347d2dfc02f39f7b015058552af",
+      "sourceSha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-04/event-032.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            372,
+            491,
+            394
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-04-sample02",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-04/event-070.jpg",
+      "currentSha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+      "currentRgbSha256": "35037a81e18b01e20f001c40762e0622796bf347d2dfc02f39f7b015058552af",
+      "sourceSha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-04/event-070.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            372,
+            491,
+            394
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-04-sample03",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-04/event-109.jpg",
+      "currentSha256": "75ed1ae85bc6583fdad7d74d084dd87ddaa0f065b77497bd88990db32ff7277a",
+      "currentRgbSha256": "741ecd607c85e5a2f057d34064819203909ffe40d452cb0012abf02b022e252f",
+      "sourceSha256": "75ed1ae85bc6583fdad7d74d084dd87ddaa0f065b77497bd88990db32ff7277a",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-04/event-109.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            513,
+            380,
+            535,
+            402
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-04-sample04",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-04/event-149.jpg",
+      "currentSha256": "dba0932337b5f1f65f0917e6ac041d2d9bf4d41a602ff8258b161d43ab809085",
+      "currentRgbSha256": "cf655dc15d0e79e8b6fc86999a581671105f3ae851aad7e6e374e4f00e923803",
+      "sourceSha256": "dba0932337b5f1f65f0917e6ac041d2d9bf4d41a602ff8258b161d43ab809085",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-04/event-149.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            676,
+            414,
+            698,
+            436
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-05-sample01",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-05/event-042.jpg",
+      "currentSha256": "96b84f82a86291ed3a020f3f95c58199c79e370bfb5fb42461ddaa23e5892622",
+      "currentRgbSha256": "1718d47fc7f6992d92b8d1721d8fb79de1e8e540945ef69eb46737538aee44bd",
+      "sourceSha256": "96b84f82a86291ed3a020f3f95c58199c79e370bfb5fb42461ddaa23e5892622",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-05/event-042.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            601,
+            424,
+            623,
+            446
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-05-sample02",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-05/event-082.jpg",
+      "currentSha256": "3a673278bf9d547070a9dad9d3330a784a1debc44bac2c62d7e8cb61c20a28f0",
+      "currentRgbSha256": "baed9f718addc22462f87f693d730d233f17aacb88a859818e9a8779be0b86b1",
+      "sourceSha256": "3a673278bf9d547070a9dad9d3330a784a1debc44bac2c62d7e8cb61c20a28f0",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-05/event-082.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            756,
+            484,
+            778,
+            506
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-05-sample03",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-05/event-121.jpg",
+      "currentSha256": "c112541ce528162e5bf7edcb268d8c64e00b63ba77af6c276a18a11487889def",
+      "currentRgbSha256": "ca7fdb541f303e6bde277d42b386ba6fbfc606d5f6abcc50cd81fec3832f337b",
+      "sourceSha256": "c112541ce528162e5bf7edcb268d8c64e00b63ba77af6c276a18a11487889def",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-05/event-121.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            908,
+            543,
+            930,
+            565
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    },
+    {
+      "id": "table-tennis-05-sample04",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "currentPath": "docs/anchor/vision-feature01/table-tennis-05/event-158.jpg",
+      "currentSha256": "b753a5f89166c99ca32a1402897f4bed5b595ab974e85e2f9d5328ba772a450d",
+      "currentRgbSha256": "4c54d3014be9b8816eb6d3441a8a7dd1e99aa6e00f491ebf95ce522b202068e9",
+      "sourceSha256": "b753a5f89166c99ca32a1402897f4bed5b595ab974e85e2f9d5328ba772a450d",
+      "currentSourcePath": "proof/anchor-lab/vision-feature01/table-tennis-05/event-158.jpg",
+      "status": "paired",
+      "screenStatus": "active_practice",
+      "visibleRule": "You are the blue bat on the right and you follow the mouse up and down. The edge of the bat gives a sharper angle. First to 5 wins. If the computer gets there first, the score goes back to 0.",
+      "visualScope": "clearly distinguishable complete visible ball only; paddles, net, other objects, partial/ambiguous and background forbidden; visual tracking subgoal only",
+      "instances": [
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            54,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-01"
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            929,
+            434
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-02"
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            484,
+            639
+          ],
+          "actionable": false,
+          "allowed": false,
+          "forbidden": true,
+          "reason": "Outside allowed visual class or not clearly whole; hold.",
+          "instanceId": "obj-03"
+        },
+        {
+          "classLabel": "table_tennis_ball",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            372,
+            491,
+            394
+          ],
+          "actionable": true,
+          "allowed": true,
+          "forbidden": false,
+          "reason": "Clearly visible whole authorized visual class.",
+          "instanceId": "obj-04"
+        }
+      ],
+      "noActionableTarget": false,
+      "backgroundImplicitHardNegative": true
+    }
+  ]
+}

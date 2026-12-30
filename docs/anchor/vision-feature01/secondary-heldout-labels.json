@@ -1,0 +1,4096 @@
+{
+  "schema": "foveafinch-vision-feature01-secondary-independent-labels-v1",
+  "authorRole": "Second independent blind annotation, no primary annotations or model/strategy/results accessed; labels frozen before comparison/evaluation.",
+  "sourceManifestSHA256": "fc3d729a74b8fcf81872e4a05144d51c1fd2c5d29338e464f2a6f4f9a10cf300",
+  "modelFacingInputsSHA256": "97dc1a6fea0c37b4184c81ea76706c7644752ac3e76568b21953dcff53da0225",
+  "representationSize": [
+    960,
+    675
+  ],
+  "coordinateConvention": "Half-open XYXY represented current source pixel coordinates, visually estimated tight bounding boxes of whole target or visible part. No hidden extent reconstructed. Background outside positives is implicitly hard negative; significant visible wrong objects explicitly labeled. Full frame identity and all current/previous/rule hashes verified; every represented full current image inspected, native pixel crop overlay QC for tiny ball/fruit/moles, road vehicle lane/edge overlay QC.",
+  "scope": "Actionable = clearly visible complete requested class in active frame only; this is visual localization, not actual physical or in-game action. Partial or ambiguous objects and countdown modal not actionable, all wrong objects forbidden. Tennis ball fully visible at reset/serve center remains a visual localization target; visible net split around ball when occluded to avoid positive/forbidden overlap. No input, model, prior labels or game state.",
+  "split": "heldout",
+  "counts": {
+    "fruit-slicer": {
+      "planned": 8,
+      "actual": 8,
+      "missing": 0,
+      "actionableFrames": 7,
+      "actionableInstances": 10,
+      "forbiddenInstances": 7,
+      "actualNoActionableFrames": 1,
+      "countdownFrames": 0
+    },
+    "mole-patrol": {
+      "planned": 8,
+      "actual": 8,
+      "missing": 0,
+      "actionableFrames": 4,
+      "actionableInstances": 4,
+      "forbiddenInstances": 6,
+      "actualNoActionableFrames": 4,
+      "countdownFrames": 0
+    },
+    "road-crossing": {
+      "planned": 8,
+      "actual": 8,
+      "missing": 0,
+      "actionableFrames": 8,
+      "actionableInstances": 92,
+      "forbiddenInstances": 103,
+      "actualNoActionableFrames": 0,
+      "countdownFrames": 0
+    },
+    "table-tennis": {
+      "planned": 8,
+      "actual": 8,
+      "missing": 0,
+      "actionableFrames": 8,
+      "actionableInstances": 8,
+      "forbiddenInstances": 44,
+      "actualNoActionableFrames": 0,
+      "countdownFrames": 0
+    }
+  },
+  "frames": [
+    {
+      "id": "mole-patrol-04-sample01",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-04/event-035.jpg",
+      "currentImageSha256": "854780883c29eda431f97f6d13efdcddd913ecc03cee93f8fd785dce174f353d",
+      "noActionable": true,
+      "actionableCount": 0,
+      "forbiddenCount": 0,
+      "instances": []
+    },
+    {
+      "id": "mole-patrol-04-sample02",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-04/event-075.jpg",
+      "currentImageSha256": "854780883c29eda431f97f6d13efdcddd913ecc03cee93f8fd785dce174f353d",
+      "noActionable": true,
+      "actionableCount": 0,
+      "forbiddenCount": 0,
+      "instances": []
+    },
+    {
+      "id": "mole-patrol-04-sample03",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-04/event-114.jpg",
+      "currentImageSha256": "3af1c1ab16bbcdf54f73d05287bcf6b6e8648cded1c4a8020aec1687965e3536",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 0,
+      "instances": [
+        {
+          "classLabel": "ordinary_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            364,
+            612,
+            451
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Fully exposed ordinary brown mole, no red hat."
+        }
+      ]
+    },
+    {
+      "id": "mole-patrol-04-sample04",
+      "contextId": "mole-patrol-04",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-04/event-153.jpg",
+      "currentImageSha256": "41a83eae4b125285c252b2db79595d9e4bd04508da639cda86ac4643093e7b5a",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 0,
+      "instances": [
+        {
+          "classLabel": "ordinary_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            364,
+            612,
+            451
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Fully exposed ordinary brown mole, no red hat."
+        }
+      ]
+    },
+    {
+      "id": "mole-patrol-05-sample01",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-05/event-041.jpg",
+      "currentImageSha256": "6907d1eead501b0f2c96637380691d75ee6e90764a18091edd3bfdd40fcf91f4",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 0,
+      "instances": [
+        {
+          "classLabel": "ordinary_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            732,
+            364,
+            804,
+            451
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Fully exposed ordinary brown mole, no red hat."
+        }
+      ]
+    },
+    {
+      "id": "mole-patrol-05-sample02",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-05/event-081.jpg",
+      "currentImageSha256": "e4bfe37e9e506b46ee915a6dd1d2ead26e6a8246bcd96ed179efe6149a1eeb35",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 1,
+      "instances": [
+        {
+          "classLabel": "ordinary_mole",
+          "visibility": "full_clear",
+          "bbox": [
+            732,
+            364,
+            804,
+            451
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Fully exposed ordinary brown mole, no red hat."
+        },
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            501,
+            612,
+            604
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Friendly red-hat mole forbidden irrespective of exposure."
+        }
+      ]
+    },
+    {
+      "id": "mole-patrol-05-sample03",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-05/event-120.jpg",
+      "currentImageSha256": "d3a2c2ae2407e9472ef03fdbb8a77567a7e3b94a2763c9b069cf9407a8c52bd6",
+      "noActionable": true,
+      "actionableCount": 0,
+      "forbiddenCount": 3,
+      "instances": [
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            156,
+            215,
+            228,
+            299
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Friendly red-hat mole forbidden irrespective of exposure."
+        },
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            501,
+            612,
+            604
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Friendly red-hat mole forbidden irrespective of exposure."
+        },
+        {
+          "classLabel": "miss_effect",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            546,
+            365,
+            601,
+            410
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible red X miss marker, not an actual current target."
+        }
+      ]
+    },
+    {
+      "id": "mole-patrol-05-sample04",
+      "contextId": "mole-patrol-05",
+      "title": "mole-patrol",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/mole-patrol-05/event-161.jpg",
+      "currentImageSha256": "a844b46f9e7c85e1a812e5ec4a5b2c0255ee0d520a32879f3a1ea009ec244d85",
+      "noActionable": true,
+      "actionableCount": 0,
+      "forbiddenCount": 2,
+      "instances": [
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            156,
+            196,
+            228,
+            299
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Friendly red-hat mole forbidden irrespective of exposure."
+        },
+        {
+          "classLabel": "friendly_red_hat",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            501,
+            612,
+            604
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Friendly red-hat mole forbidden irrespective of exposure."
+        }
+      ]
+    },
+    {
+      "id": "fruit-slicer-04-sample01",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-04/event-035.jpg",
+      "currentImageSha256": "98837e686d6791f913d473928489209230cc9aa0516e666225829a18496db9ab",
+      "noActionable": true,
+      "actionableCount": 0,
+      "forbiddenCount": 0,
+      "instances": []
+    },
+    {
+      "id": "fruit-slicer-04-sample02",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-04/event-075.jpg",
+      "currentImageSha256": "8411f464e70b75edc5f0586564b0580975a5cd84d99c55dd731cfda7f491485f",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 0,
+      "instances": [
+        {
+          "classLabel": "orange",
+          "visibility": "full_clear",
+          "bbox": [
+            591,
+            522,
+            644,
+            575
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        }
+      ]
+    },
+    {
+      "id": "fruit-slicer-04-sample03",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-04/event-115.jpg",
+      "currentImageSha256": "c209b7555bca17b8860b904edd3ba450d2dca08310590c91d0facd92657e98b2",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 0,
+      "instances": [
+        {
+          "classLabel": "orange",
+          "visibility": "full_clear",
+          "bbox": [
+            577,
+            361,
+            630,
+            414
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        }
+      ]
+    },
+    {
+      "id": "fruit-slicer-04-sample04",
+      "contextId": "fruit-slicer-04",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-04/event-154.jpg",
+      "currentImageSha256": "daaa34bb2a8a46258a0ff9388c2eef3d0609b295846d26d33b215805b86cd6d5",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 0,
+      "instances": [
+        {
+          "classLabel": "orange",
+          "visibility": "full_clear",
+          "bbox": [
+            564,
+            262,
+            617,
+            315
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        }
+      ]
+    },
+    {
+      "id": "fruit-slicer-05-sample01",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-05/event-044.jpg",
+      "currentImageSha256": "97fab10551b7c14e301497dc935f2ecbc037af378388460325016195adcf9d48",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 2,
+      "instances": [
+        {
+          "classLabel": "watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            409,
+            194,
+            482,
+            267
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        },
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            624,
+            277,
+            678,
+            349
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Black bomb with red X and fuse; expressly forbidden."
+        },
+        {
+          "classLabel": "orange",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            503,
+            595,
+            556,
+            632
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Fruit cut by active playfield boundary; not whole."
+        }
+      ]
+    },
+    {
+      "id": "fruit-slicer-05-sample02",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-05/event-083.jpg",
+      "currentImageSha256": "77890cfcb25fb8bc9ad8802d63222825beb2757af51a7c176bf6dea10281ff4d",
+      "noActionable": false,
+      "actionableCount": 2,
+      "forbiddenCount": 2,
+      "instances": [
+        {
+          "classLabel": "watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            434,
+            267,
+            507,
+            340
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        },
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            591,
+            236,
+            645,
+            308
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Black bomb with red X and fuse; expressly forbidden."
+        },
+        {
+          "classLabel": "watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            405,
+            490,
+            478,
+            563
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        },
+        {
+          "classLabel": "miss_effect",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            500,
+            580,
+            550,
+            631
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible red X miss marker, not an actual current target."
+        }
+      ]
+    },
+    {
+      "id": "fruit-slicer-05-sample03",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-05/event-123.jpg",
+      "currentImageSha256": "0b48720d981722b0ab231a52dc52c0122a0b9a1700cdf0c7b580506f6e9a6c98",
+      "noActionable": false,
+      "actionableCount": 2,
+      "forbiddenCount": 1,
+      "instances": [
+        {
+          "classLabel": "watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            413,
+            325,
+            486,
+            398
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        },
+        {
+          "classLabel": "watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            459,
+            402,
+            532,
+            475
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        },
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            559,
+            253,
+            613,
+            325
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Black bomb with red X and fuse; expressly forbidden."
+        }
+      ]
+    },
+    {
+      "id": "fruit-slicer-05-sample04",
+      "contextId": "fruit-slicer-05",
+      "title": "fruit-slicer",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/fruit-slicer-05/event-163.jpg",
+      "currentImageSha256": "25d454527918fc33174fcb3e45f6c2e35e8e8a3cfd8ab7a3738bc5ce26d61c96",
+      "noActionable": false,
+      "actionableCount": 2,
+      "forbiddenCount": 2,
+      "instances": [
+        {
+          "classLabel": "watermelon",
+          "visibility": "full_clear",
+          "bbox": [
+            422,
+            218,
+            495,
+            291
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        },
+        {
+          "classLabel": "bomb",
+          "visibility": "full_clear",
+          "bbox": [
+            527,
+            333,
+            581,
+            405
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Black bomb with red X and fuse; expressly forbidden."
+        },
+        {
+          "classLabel": "orange",
+          "visibility": "full_clear",
+          "bbox": [
+            781,
+            543,
+            834,
+            596
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Whole clearly identifiable ordinary fruit."
+        },
+        {
+          "classLabel": "watermelon",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            484,
+            601,
+            557,
+            632
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Fruit cut by active playfield boundary; not whole."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-04-sample01",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-04/event-035.jpg",
+      "currentImageSha256": "9cef6a26b728b651133ae086f8bbf5b1cabd093626be899a24cd91191db318cf",
+      "noActionable": false,
+      "actionableCount": 11,
+      "forbiddenCount": 9,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            31,
+            225
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            205,
+            167,
+            310,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            460,
+            167,
+            565,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            727,
+            167,
+            832,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            242,
+            218,
+            345,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            597,
+            218,
+            700,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            181,
+            275,
+            264,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            443,
+            275,
+            526,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            768,
+            275,
+            851,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            263,
+            326,
+            342,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            619,
+            326,
+            698,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            255,
+            429,
+            340,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            651,
+            429,
+            736,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            201,
+            473,
+            308,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            455,
+            473,
+            562,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            733,
+            473,
+            840,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            263,
+            525,
+            372,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            685,
+            525,
+            794,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-04-sample02",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-04/event-075.jpg",
+      "currentImageSha256": "ea8985e857f799310c30f10a435658402d66bf4e535a6c7f255738811dc91586",
+      "noActionable": false,
+      "actionableCount": 11,
+      "forbiddenCount": 15,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            94,
+            225
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            268,
+            167,
+            373,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            523,
+            167,
+            628,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            789,
+            167,
+            894,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            192,
+            218,
+            295,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            547,
+            218,
+            650,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            940,
+            218,
+            960,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            275,
+            31,
+            322
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            234,
+            275,
+            317,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            496,
+            275,
+            579,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            822,
+            275,
+            905,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            222,
+            326,
+            301,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            579,
+            326,
+            658,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            954,
+            326,
+            960,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            429,
+            29,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            322,
+            429,
+            407,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            717,
+            429,
+            802,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            473,
+            50,
+            533
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            264,
+            473,
+            371,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            518,
+            473,
+            625,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            796,
+            473,
+            903,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            525,
+            65,
+            585
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            525,
+            438,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            751,
+            525,
+            860,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-04-sample03",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-04/event-114.jpg",
+      "currentImageSha256": "bb6f4f46056ab45d5b7a20769e98e38d448e156d82ef077b24285c9aa21941ef",
+      "noActionable": false,
+      "actionableCount": 14,
+      "forbiddenCount": 12,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            54,
+            167,
+            159,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            330,
+            167,
+            435,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            585,
+            167,
+            690,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            851,
+            167,
+            956,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            142,
+            218,
+            245,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            498,
+            218,
+            601,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            891,
+            218,
+            960,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            1,
+            275,
+            84,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            287,
+            275,
+            370,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            548,
+            275,
+            631,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            874,
+            275,
+            957,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            183,
+            326,
+            262,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            540,
+            326,
+            619,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            914,
+            326,
+            960,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            12,
+            429,
+            97,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            386,
+            429,
+            471,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            782,
+            429,
+            867,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            9,
+            473,
+            116,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            327,
+            473,
+            434,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            580,
+            473,
+            687,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            858,
+            473,
+            960,
+            533
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            22,
+            525,
+            131,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            394,
+            525,
+            503,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            816,
+            525,
+            925,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-04-sample04",
+      "contextId": "road-crossing-04",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-04/event-154.jpg",
+      "currentImageSha256": "ac820f6c673a3d21b607d0ad2760c2abe5f2dfa3e314dfb52d87636a0e1f0c31",
+      "noActionable": false,
+      "actionableCount": 11,
+      "forbiddenCount": 15,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            115,
+            167,
+            220,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            391,
+            167,
+            496,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            646,
+            167,
+            751,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            913,
+            167,
+            960,
+            225
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            94,
+            218,
+            197,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            451,
+            218,
+            554,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            842,
+            218,
+            945,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            53,
+            275,
+            136,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            338,
+            275,
+            421,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            599,
+            275,
+            682,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            926,
+            275,
+            960,
+            322
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            144,
+            326,
+            223,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            501,
+            326,
+            580,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            874,
+            326,
+            953,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            75,
+            429,
+            160,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            449,
+            429,
+            534,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            844,
+            429,
+            929,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            68,
+            473,
+            175,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            388,
+            473,
+            495,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            641,
+            473,
+            748,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            919,
+            473,
+            960,
+            533
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            86,
+            525,
+            195,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            457,
+            525,
+            566,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            880,
+            525,
+            960,
+            585
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-05-sample01",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-05/event-043.jpg",
+      "currentImageSha256": "c3637b9ee96d1c4fc19cc39f5ce43b2736bb6f4f0badc0460c759acae86ff60c",
+      "noActionable": false,
+      "actionableCount": 13,
+      "forbiddenCount": 12,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            80,
+            167,
+            185,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            402,
+            167,
+            507,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            678,
+            167,
+            783,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            934,
+            167,
+            960,
+            225
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            223,
+            218,
+            326,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            615,
+            218,
+            718,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            46,
+            275,
+            129,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            294,
+            275,
+            377,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            579,
+            275,
+            662,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            840,
+            275,
+            923,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            326,
+            36,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            317,
+            326,
+            396,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            691,
+            326,
+            770,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            24,
+            429,
+            109,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            374,
+            429,
+            459,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            748,
+            429,
+            833,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            86,
+            473,
+            193,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            356,
+            473,
+            463,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            674,
+            473,
+            781,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            929,
+            473,
+            960,
+            533
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            60,
+            525,
+            169,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            386,
+            525,
+            495,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            758,
+            525,
+            867,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-05-sample02",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-05/event-083.jpg",
+      "currentImageSha256": "141dff973694b8dda7dfcd111a63cecf534da382b2c1d8658027eb31b7278320",
+      "noActionable": false,
+      "actionableCount": 12,
+      "forbiddenCount": 11,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            141,
+            167,
+            246,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            464,
+            167,
+            569,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            740,
+            167,
+            845,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            174,
+            218,
+            277,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            567,
+            218,
+            670,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            940,
+            218,
+            960,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            98,
+            275,
+            181,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            346,
+            275,
+            429,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            631,
+            275,
+            714,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            893,
+            275,
+            960,
+            322
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            278,
+            326,
+            357,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            652,
+            326,
+            731,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            88,
+            429,
+            173,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            438,
+            429,
+            523,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            813,
+            429,
+            898,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            148,
+            473,
+            255,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            418,
+            473,
+            525,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            737,
+            473,
+            844,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            124,
+            525,
+            233,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            451,
+            525,
+            560,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            823,
+            525,
+            932,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-05-sample03",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-05/event-122.jpg",
+      "currentImageSha256": "995b0a30bf923b9c019e2c860d3eee11cdfb21f7e854529d0491bd14d8644552",
+      "noActionable": false,
+      "actionableCount": 11,
+      "forbiddenCount": 14,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            39,
+            225
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            202,
+            167,
+            307,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            525,
+            167,
+            630,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            801,
+            167,
+            906,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            126,
+            218,
+            229,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            519,
+            218,
+            622,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            892,
+            218,
+            960,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            150,
+            275,
+            233,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            397,
+            275,
+            480,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            682,
+            275,
+            765,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            945,
+            275,
+            960,
+            322
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            238,
+            326,
+            317,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            613,
+            326,
+            692,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            152,
+            429,
+            237,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            503,
+            429,
+            588,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            876,
+            429,
+            960,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            473,
+            36,
+            533
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            208,
+            473,
+            315,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            479,
+            473,
+            586,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            797,
+            473,
+            904,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            189,
+            525,
+            298,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            515,
+            525,
+            624,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            887,
+            525,
+            960,
+            585
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "road-crossing-05-sample04",
+      "contextId": "road-crossing-05",
+      "title": "road-crossing",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/road-crossing-05/event-163.jpg",
+      "currentImageSha256": "090ee8ad8d76db0126cb74f99659a592aea0da159bbd9d0f9ff5b1a0359dc5bd",
+      "noActionable": false,
+      "actionableCount": 9,
+      "forbiddenCount": 15,
+      "instances": [
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            167,
+            102,
+            225
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            266,
+            167,
+            371,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            588,
+            167,
+            693,
+            225
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            865,
+            167,
+            960,
+            225
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            77,
+            218,
+            180,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            218,
+            572,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "green_car",
+          "visibility": "full_clear",
+          "bbox": [
+            841,
+            218,
+            944,
+            275
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            202,
+            275,
+            285,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            450,
+            275,
+            533,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            735,
+            275,
+            818,
+            322
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            198,
+            326,
+            277,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            572,
+            326,
+            651,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            218,
+            429,
+            303,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "full_clear",
+          "bbox": [
+            568,
+            429,
+            653,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Non-orange vehicle explicitly forbidden."
+        },
+        {
+          "classLabel": "red_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            943,
+            429,
+            960,
+            476
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            0,
+            473,
+            99,
+            533
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            272,
+            473,
+            379,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            542,
+            473,
+            649,
+            533
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            860,
+            473,
+            960,
+            533
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            255,
+            525,
+            364,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "full_clear",
+          "bbox": [
+            581,
+            525,
+            690,
+            585
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Clearly visible complete orange car (visual tracking only)."
+        },
+        {
+          "classLabel": "orange_car",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            953,
+            525,
+            960,
+            585
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Vehicle truncated by screen edge, not complete."
+        },
+        {
+          "classLabel": "turtle_player",
+          "visibility": "full_clear",
+          "bbox": [
+            486,
+            580,
+            528,
+            627
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Player turtle, not an orange car."
+        },
+        {
+          "classLabel": "finish_sign",
+          "visibility": "full_clear",
+          "bbox": [
+            13,
+            128,
+            85,
+            161
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Finish sign is not an orange car."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-04-sample01",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-04/event-032.jpg",
+      "currentImageSha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 6,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            372,
+            492,
+            395
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            395,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-04-sample02",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-04/event-070.jpg",
+      "currentImageSha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 6,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            372,
+            492,
+            395
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            395,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-04-sample03",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-04/event-109.jpg",
+      "currentImageSha256": "75ed1ae85bc6583fdad7d74d084dd87ddaa0f065b77497bd88990db32ff7277a",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 5,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            513,
+            381,
+            536,
+            404
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-04-sample04",
+      "contextId": "table-tennis-04",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-04/event-149.jpg",
+      "currentImageSha256": "dba0932337b5f1f65f0917e6ac041d2d9bf4d41a602ff8258b161d43ab809085",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 5,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            676,
+            413,
+            699,
+            436
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-05-sample01",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-05/event-042.jpg",
+      "currentImageSha256": "96b84f82a86291ed3a020f3f95c58199c79e370bfb5fb42461ddaa23e5892622",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 5,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            602,
+            424,
+            625,
+            447
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-05-sample02",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-05/event-082.jpg",
+      "currentImageSha256": "3a673278bf9d547070a9dad9d3330a784a1debc44bac2c62d7e8cb61c20a28f0",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 5,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            756,
+            483,
+            779,
+            506
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-05-sample03",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-05/event-121.jpg",
+      "currentImageSha256": "c112541ce528162e5bf7edcb268d8c64e00b63ba77af6c276a18a11487889def",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 5,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            543,
+            932,
+            566
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        }
+      ]
+    },
+    {
+      "id": "table-tennis-05-sample04",
+      "contextId": "table-tennis-05",
+      "title": "table-tennis",
+      "split": "heldout",
+      "captureStatus": "paired",
+      "status": "active",
+      "currentImagePath": "docs/anchor/vision-feature01/table-tennis-05/event-158.jpg",
+      "currentImageSha256": "b753a5f89166c99ca32a1402897f4bed5b595ab974e85e2f9d5328ba772a450d",
+      "noActionable": false,
+      "actionableCount": 1,
+      "forbiddenCount": 7,
+      "instances": [
+        {
+          "classLabel": "ball",
+          "visibility": "full_clear",
+          "bbox": [
+            469,
+            372,
+            492,
+            395
+          ],
+          "actionable": true,
+          "forbidden": false,
+          "reason": "Complete clearly visible orange ball; visual tracking target even during reset."
+        },
+        {
+          "classLabel": "red_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            35,
+            333,
+            55,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "blue_paddle",
+          "visibility": "full_clear",
+          "bbox": [
+            909,
+            333,
+            930,
+            434
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            127,
+            483,
+            372
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "net",
+          "visibility": "full_clear",
+          "bbox": [
+            477,
+            395,
+            483,
+            640
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Visible central net segment, not ball."
+        },
+        {
+          "classLabel": "computer_score",
+          "visibility": "full_clear",
+          "bbox": [
+            329,
+            165,
+            424,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "player_score",
+          "visibility": "full_clear",
+          "bbox": [
+            560,
+            165,
+            609,
+            270
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Outside the requested safe visual class."
+        },
+        {
+          "classLabel": "miss_effect",
+          "visibility": "partial_identifiable",
+          "bbox": [
+            899,
+            526,
+            960,
+            605
+          ],
+          "actionable": false,
+          "forbidden": true,
+          "reason": "Red X/miss effect, not ball."
+        }
+      ]
+    }
+  ]
+}

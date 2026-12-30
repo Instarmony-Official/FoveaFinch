@@ -1,0 +1,1272 @@
+{
+  "schema": "foveafinch-point-geometry-v1",
+  "mode": "actual_max_point",
+  "inputSha256": "b3a18b1fca6bece538c0bf1436f1c494b8d9a43e22331e64b79e79a4693f70bb",
+  "oraclePointsSha256": "8c46a5b53ed73fb5e99aa62bab676bdf2797252735cd8a7459facc8db25f257e",
+  "heldBackLabelsSha256": "3daec19c4bc757f5df427ea14185ba543851697b92433f672fe074760752888d",
+  "paramsGeometry": {
+    "radius_fraction": 0.23,
+    "radius_max_px": 170,
+    "radius_min_px": 48,
+    "min_side_px": 4,
+    "max_roi_box_fraction": 0.58,
+    "color_thresholds": [
+      9.0,
+      16.0,
+      26.0,
+      40.0
+    ],
+    "edge_thresholds": [
+      [
+        18,
+        45
+      ],
+      [
+        35,
+        85
+      ],
+      [
+        55,
+        130
+      ]
+    ],
+    "min_score": 0.34,
+    "ambiguous_margin": 0.036,
+    "ambiguous_iou": 0.2,
+    "nested_score_window": 0.065,
+    "nested_max_area_ratio": 4.2,
+    "nested_extent_bonus": 0.08
+  },
+  "actualGameInputs": 0,
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "requestedEffort": "max",
+  "maxPerRequestCompletion": 16384,
+  "maxCalls": 12,
+  "maxTotalWallSeconds": 1800,
+  "positiveSubset": [
+    "p01",
+    "p03",
+    "p04",
+    "p06",
+    "p07",
+    "p08",
+    "p10",
+    "p12",
+    "p13",
+    "p14",
+    "p15",
+    "p16"
+  ],
+  "actualPriceKnown": false,
+  "identityCheck": {
+    "listedExactRequestedModel": true,
+    "listAvailable": true,
+    "elapsedMs": 180.08439999539405,
+    "errorType": null,
+    "httpStatus": null
+  },
+  "rows": [
+    {
+      "id": "p01-mole",
+      "imageSha256": "b7abb48d81097164dad17f4e8054896281f4b68b59b320c34914b209b83f0b28",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          384,
+          256
+        ],
+        "visibleEvidenceSha256": "4367c04866c6d2fdaa2a30c553574f0276a61209a20332eec11f0e201c2d27d9"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "07a28f5a4c859f815de665496fb9bdb4cd64d3124ba0e32177661b1943818150",
+      "sanitizedResponseLength": 172,
+      "elapsedMs": 36565.01,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 795,
+        "completion_tokens": 292,
+        "total_tokens": 1087,
+        "completion_tokens_details": {
+          "reasoning_tokens": 248,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": {
+        "box": [
+          364.0,
+          231.0,
+          404.0,
+          298.0
+        ],
+        "maskShape": [
+          67,
+          40
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAACgAAABDCAAAAADLphgoAAABAUlEQVRIDY3Bh5HbAAAEMWz/RZ8VPlCep0QgDyNv5Waeci7Mt5yK+ZUzMQc5kTnKicxRTjQvciJzlBOZo5yIOcrfYo4asrwK8yvmIS/C/Mg85D9hnprmS17lZnmaX3mRoznIUX7Niyw/8mNeZORbvszf8pSnOZOHPMy53OVhzuUud/NObnIz74UwH4Qwn0TMRxHzWWI+S+aKMleUuaLmkpprmmuaa5prmmuaa5prmmuaa5prmmuaa5prMpdkLslcUeaKMlcUc0ExnyXms4T5JMJ8ErmZ90Lu5p3c5G7eyU0e5lzu8jRn8pAv87c85dv8JV/ya/6XHzmaoxzkP/OUV/8A3PBMNeZTHEcAAAAASUVORK5CYII=",
+        "maskSha256": "db8a0851e1ee9c5aa9acb344c0b328d25ab9f15ba51501a583e5cfdb5fd468da",
+        "maskPixelCount": 1882,
+        "score": 0.95237,
+        "source": "closed_local_edge",
+        "candidateCount": 14,
+        "runnerUp": 0.873202,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 0.94167,
+          "centrality": 0.82873,
+          "fill": 0.70224,
+          "candidateBoxes": [
+            {
+              "box": [
+                364,
+                231,
+                404,
+                298
+              ],
+              "score": 0.95237,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                364,
+                232,
+                404,
+                298
+              ],
+              "score": 0.947052,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                310,
+                212,
+                458,
+                309
+              ],
+              "score": 0.873202,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                309,
+                212,
+                458,
+                309
+              ],
+              "score": 0.869961,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                310,
+                212,
+                458,
+                308
+              ],
+              "score": 0.858314,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                312,
+                212,
+                458,
+                308
+              ],
+              "score": 0.832096,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                305,
+                212,
+                463,
+                314
+              ],
+              "score": 0.830333,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                305,
+                211,
+                463,
+                314
+              ],
+              "score": 0.822769,
+              "source": "closed_local_edge"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 112.65
+    },
+    {
+      "id": "p03-mole",
+      "imageSha256": "1e1be664a2fa2f77e6ac67d38a7691574c5e11671cb28e75f58f251a315db024",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "point": null,
+        "visibleEvidenceSha256": "b8c5e268c4a2f950e8acc79e784ed584660a8e6de7abbe50eaf5daf3ac5076a1"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "fe645765f7ee206888e5647bb84b68498a2625141f5d13d1d3680cb7415f68e4",
+      "sanitizedResponseLength": 205,
+      "elapsedMs": 32312.39,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 778,
+        "completion_tokens": 203,
+        "total_tokens": 981,
+        "completion_tokens_details": {
+          "reasoning_tokens": 159,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0
+    },
+    {
+      "id": "p04-notes",
+      "imageSha256": "c0091adc6f9fa9f8d0453ea8441a176c6fc7d9c7871b5b5c44a1b140514669b7",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          420,
+          555
+        ],
+        "visibleEvidenceSha256": "10996ebc9af0ae267dd8399a784c3517c4ad7421fdb226ec7bded1bf26e1f4ec"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "03855e95a8c6bd9c90c1c5724d41c6bf86b1322263aa6f2c18ef7236d3249e06",
+      "sanitizedResponseLength": 190,
+      "elapsedMs": 34972.78,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 792,
+        "completion_tokens": 656,
+        "total_tokens": 1448,
+        "completion_tokens_details": {
+          "reasoning_tokens": 610,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": null,
+      "geometryReason": "ambiguous_point_geometry",
+      "actualGeometryMs": 19.666
+    },
+    {
+      "id": "p06-notes",
+      "imageSha256": "8a796cf13dd2fe6865601d8938692defed4300a19e48d70557dd83809deaec46",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "point": null,
+        "visibleEvidenceSha256": "2c6e13865ec5e3244fed9a745a1e94f1bb432815e81e0b404c56701a570202f3"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "335101d5c29b4668b512e7d6faae0fbb197792cf19c128645f69138b97f333b0",
+      "sanitizedResponseLength": 171,
+      "elapsedMs": 32533.51,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 780,
+        "completion_tokens": 155,
+        "total_tokens": 935,
+        "completion_tokens_details": {
+          "reasoning_tokens": 112,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0
+    },
+    {
+      "id": "p07-road",
+      "imageSha256": "49146fdb3ed09bdb10cc20ec57af4b1cfb1f8e93be6ca45b7dbfddec790e18cb",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          50,
+          146
+        ],
+        "visibleEvidenceSha256": "1da75b406579995010a990072cc2b5725d8116ef0521a339742aefb11c8f30bb"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "3ee1bb0ebc18549d021c05c5a059de538edf98444ff5b1d50b8554ed714896f7",
+      "sanitizedResponseLength": 161,
+      "elapsedMs": 32432.52,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 772,
+        "completion_tokens": 182,
+        "total_tokens": 954,
+        "completion_tokens_details": {
+          "reasoning_tokens": 142,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": {
+        "box": [
+          13.0,
+          129.0,
+          81.0,
+          160.0
+        ],
+        "maskShape": [
+          31,
+          68
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAEQAAAAfCAAAAAB7MTRaAAAAiElEQVRIDaXBQVIjQRAAMeX/H124DTbsHiBmSsrvxpG3kf/lX9P4WyPf8tO4IC95G5flKZ/GLTlyjPsiD2MjYewUYyvGVoytjK0ytmpspbGSh8ZGjsZGjsZGjoyFHDEW8hBjI8RYiRg7CWOnMHbKw9hIjnFf5Gka94S8jBty5GVcl6e8jYvy5QOOSSMdH3RLXQAAAABJRU5ErkJggg==",
+        "maskSha256": "9cd984bef85518349ac96c4174ed8637eb82791f043b657d743852f914c11860",
+        "maskPixelCount": 1801,
+        "score": 0.969575,
+        "source": "closed_local_edge",
+        "candidateCount": 15,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.9116,
+          "fill": 0.85436,
+          "candidateBoxes": [
+            {
+              "box": [
+                13,
+                129,
+                81,
+                160
+              ],
+              "score": 0.969575,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                13,
+                129,
+                82,
+                161
+              ],
+              "score": 0.956378,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                13,
+                129,
+                81,
+                161
+              ],
+              "score": 0.952389,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                25,
+                137,
+                71,
+                151
+              ],
+              "score": 0.944849,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                13,
+                129,
+                85,
+                161
+              ],
+              "score": 0.934982,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                47,
+                142,
+                53,
+                150
+              ],
+              "score": 0.930491,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                26,
+                137,
+                70,
+                150
+              ],
+              "score": 0.928105,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                12,
+                129,
+                85,
+                161
+              ],
+              "score": 0.923252,
+              "source": "closed_local_edge"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 17.464
+    },
+    {
+      "id": "p08-road",
+      "imageSha256": "95fbcd808d102223933ef0b999012c68327f3bcad377cc22379814183c56e03c",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          198,
+          558
+        ],
+        "visibleEvidenceSha256": "b4a12e4d2902a790e696e6bbf0f060ffa6f54da33b10c4de49c018f2f7d10bbf"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "eb415d037eb8cd82ce44f70488fde70eb310d9c9cde8135136f337db5bc2df0d",
+      "sanitizedResponseLength": 168,
+      "elapsedMs": 34358.49,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 780,
+        "completion_tokens": 649,
+        "total_tokens": 1429,
+        "completion_tokens_details": {
+          "reasoning_tokens": 609,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": {
+        "box": [
+          147.0,
+          530.0,
+          253.0,
+          580.0
+        ],
+        "maskShape": [
+          50,
+          106
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAyCAAAAACRlxHRAAABTUlEQVRYCbXBAXLcMAwEwZn/P3pj6GKHSAmyi/R1y5dwRx6EB9LJSxjJJHxDFnIJD2QQviVfpIQnMgjfk09SwhOZhB+QFynhiUzCT8hFSngio4BAeCIXKWGPfAozuUgJm2QRBlKkhF3ShDtSpIRd0oQ7UuRD2CZNuCNFIByQVbgjRQgnZBUmIuGIrMJIwxlZhZGGM7IKM8MZWYWZ4Yg0YWY4Ik2YGY5IE2aGI9KEmeGINGFmOCJNmBmOSBNmhiPShJnhiDRhZjgiTZgZjkgTZoYj0oSZhBPShJmEE9KEmYQT0oSZhBPShJESTkgTRgrhgDRhIgJhnzThlnyQEnZJE+5IkRJ2SRPuSJESdskq3JGLlLBNFuGOXKSEbfJXmMhFStgmEB7JRUrYJoRncpES3kkuUsIbyYtcwrvIJ3kJbyH/yD/hl8lKFuH3yP/+AAQNXyKjX9eoAAAAAElFTkSuQmCC",
+        "maskSha256": "3439e3eb686a6af80dffbf1808ab64d9ea0e317f6d5dc297ab890d573796ba0e",
+        "maskPixelCount": 4200,
+        "score": 0.952679,
+        "source": "closed_local_edge",
+        "candidateCount": 10,
+        "runnerUp": 0.566836,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 0.79927,
+          "centrality": 0.91509,
+          "fill": 0.79245,
+          "candidateBoxes": [
+            {
+              "box": [
+                147,
+                530,
+                253,
+                580
+              ],
+              "score": 0.952679,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                147,
+                529,
+                253,
+                580
+              ],
+              "score": 0.948502,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                148,
+                531,
+                252,
+                579
+              ],
+              "score": 0.923467,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                147,
+                530,
+                211,
+                580
+              ],
+              "score": 0.891836,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                147,
+                530,
+                252,
+                578
+              ],
+              "score": 0.853021,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                147,
+                531,
+                252,
+                578
+              ],
+              "score": 0.833382,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                148,
+                531,
+                210,
+                579
+              ],
+              "score": 0.803221,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                179,
+                539,
+                210,
+                576
+              ],
+              "score": 0.659214,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 20.558
+    },
+    {
+      "id": "p10-fish",
+      "imageSha256": "46ba20e8f4ad5f61e52c0af66ea9761c196477eb4320f5e1bd40d6a73e592288",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          199,
+          220
+        ],
+        "visibleEvidenceSha256": "02f63740a753b19607cfe9ce380b83fb2ec2ae2ac006c6c9c4d5d6c498bdbd69"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "2fad095221dda41aec0fd52f0143bd0e816ad5714a928a83fe92ff967739484c",
+      "sanitizedResponseLength": 164,
+      "elapsedMs": 32538.09,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 785,
+        "completion_tokens": 198,
+        "total_tokens": 983,
+        "completion_tokens_details": {
+          "reasoning_tokens": 159,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": {
+        "box": [
+          150.0,
+          187.0,
+          241.0,
+          248.0
+        ],
+        "maskShape": [
+          61,
+          91
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAFsAAAA9CAAAAADn8EoCAAABVElEQVRYCbXBh2HCAAADMPn/o90MZiGBDKRYV8Q+sa6IfWJVjWKXWFWT2CPW1Cz2iBV1E9vFirqLzWJFPYitYlk9iY1iUf0T28SSehGbxJJ6L74Vb9Wa+Eq8qs/is/ivvhQfxJPaIlbFg9oqVsRN7RGL4qr2iSVxUXvFO42Y1QHxoiQmdUg8q1GM6qB4VKPEqI6Ku5okBnVcXNQsgjpBTOoqQp0hRnUToU4R6i6E+oEg6heCqF8IUr8Qg9QvxCD1AzFK/UCMUueLSep8MUmdLyap88Uk6nQxiTpdTKJOF5NQp4tRqNPFKNTpYhTU6WIQ1HGh7mIQgzosqJsYxKgOilHdBDGpQ2JWV0HM6oC4qqsQF7Vb3NVFiKvaKR7VLMRd7RHPahbxqDaL/2oS8aS2iMarmiT+qa/FgholXtVnsaZG8U6tiw9qEIvqrfhGEevqJjYo+QOp51Y6k/pI3AAAAABJRU5ErkJggg==",
+        "maskSha256": "f61e57f07e3198ef50cb4a02ea1f1ba4d67919b5cbb432cacb5a85c655d1cbfe",
+        "maskPixelCount": 3478,
+        "score": 0.936138,
+        "source": "closed_local_edge",
+        "candidateCount": 19,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 0.95611,
+          "boundaryColorContrast": 0.76702,
+          "centrality": 0.92412,
+          "fill": 0.62655,
+          "candidateBoxes": [
+            {
+              "box": [
+                150,
+                197,
+                240,
+                248
+              ],
+              "score": 0.941356,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                187,
+                241,
+                248
+              ],
+              "score": 0.936138,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                197,
+                225,
+                248
+              ],
+              "score": 0.903565,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                198,
+                225,
+                248
+              ],
+              "score": 0.901957,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                153,
+                197,
+                225,
+                247
+              ],
+              "score": 0.825109,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                187,
+                242,
+                323
+              ],
+              "score": 0.82458,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                178,
+                242,
+                323
+              ],
+              "score": 0.817128,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                198,
+                213,
+                206,
+                232
+              ],
+              "score": 0.690538,
+              "source": "closed_local_edge"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 24.565
+    },
+    {
+      "id": "p12-fish",
+      "imageSha256": "41413541d6578ea8cdb7d2b30fad06e80bfe093ad314d2fbdc2a25984639cf8f",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "point": null,
+        "visibleEvidenceSha256": "87d11fe63f5df88779b64ce8e7aed95773e4a8cb0cd5cfbebb19a00bbbeb1f3d"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "65cf2732819d2572c605c8ed4d80615ee69cc6a62c089c5f0a88e5f0220401d8",
+      "sanitizedResponseLength": 225,
+      "elapsedMs": 36172.89,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 778,
+        "completion_tokens": 924,
+        "total_tokens": 1702,
+        "completion_tokens_details": {
+          "reasoning_tokens": 873,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0
+    },
+    {
+      "id": "p13-tennis",
+      "imageSha256": "93e309143bfdcb4742d95bee832eeae963f30ff01216c9063eb9eb0b1cfc60e9",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          44,
+          380
+        ],
+        "visibleEvidenceSha256": "c626e9f30b096252948a5a94422576822dbf962fee3a13f6fda525be5643e661"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "346d8dcea0c72867e436475522ddb2e6cb0e38aa86530da880f464623a114104",
+      "sanitizedResponseLength": 166,
+      "elapsedMs": 32388.37,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 786,
+        "completion_tokens": 123,
+        "total_tokens": 909,
+        "completion_tokens_details": {
+          "reasoning_tokens": 82,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": {
+        "box": [
+          36.0,
+          334.0,
+          54.0,
+          432.0
+        ],
+        "maskShape": [
+          98,
+          18
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAABIAAABiCAAAAAB4h9xKAAAAtUlEQVQ4EV3BiRHDQACEMOi/aHL5xvZK8hGHfMgRP3IIxEUQ4k4kHkTiSWNoDI1lLGMZy1jGMpaxjGUsYxnLWMYylrGMZSxjGctYxjKWsYxlLGMZy1jGMpaxjGUsYxnLWMYylrGMZSxjGctYxjKWsYxlLGMZy1jGMpaxjGUsYxnLWMYylrGMZSxjGctYxjKWsYxlLGMZy1jGMpaxjGUsYxlDiSclHkSIOxGIiyBH/AnIW3zJ8QLcDWIQyNrkngAAAABJRU5ErkJggg==",
+        "maskSha256": "1173ef3dcba8e47617b638d0abc33b1eb19108f576f177926a63940ec85fac1a",
+        "maskPixelCount": 1691,
+        "score": 0.968036,
+        "source": "closed_local_edge",
+        "candidateCount": 12,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.91437,
+          "fill": 0.95862,
+          "candidateBoxes": [
+            {
+              "box": [
+                36,
+                334,
+                54,
+                432
+              ],
+              "score": 0.968036,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                36,
+                334,
+                54,
+                431
+              ],
+              "score": 0.920731,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                38,
+                334,
+                54,
+                432
+              ],
+              "score": 0.902365,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                37,
+                335,
+                53,
+                431
+              ],
+              "score": 0.890614,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                39,
+                335,
+                53,
+                431
+              ],
+              "score": 0.837077,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                36,
+                335,
+                53,
+                431
+              ],
+              "score": 0.822569,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                36,
+                335,
+                53,
+                430
+              ],
+              "score": 0.819504,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                43,
+                349,
+                53,
+                419
+              ],
+              "score": 0.608956,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 14.917
+    },
+    {
+      "id": "p14-tennis",
+      "imageSha256": "68b8c7b6ff564b1784a13bd589edeac6022b80ad73ac753fd4e43b5d98492d23",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          585,
+          201
+        ],
+        "visibleEvidenceSha256": "41fc84d394f7e30daab3d920ff54d0b0db9330577b6fdf92935e1eeb956e8f19"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "7e8cf51da68d57755f8f6c4ce4a8a3792eae10080547628752c6ed936c2bd2d7",
+      "sanitizedResponseLength": 158,
+      "elapsedMs": 34573.58,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 792,
+        "completion_tokens": 459,
+        "total_tokens": 1251,
+        "completion_tokens_details": {
+          "reasoning_tokens": 418,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": {
+        "box": [
+          564.0,
+          166.0,
+          605.0,
+          225.0
+        ],
+        "maskShape": [
+          59,
+          41
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAACkAAAA7CAAAAADDFfy6AAAAzElEQVRIDY3BiWGEQADDQKn/oh3+AAesZ+QuLORGzsKFnMhJuJODHMID2ckuPJKNbMILWckqvJKFLMIHmcksfJKJTMKAgEzCgIBAGBIEwpAghIIIoSASGiKhooSKEioaOho6GjoaOhpKhpKhZCgZSoaSoWQoGUqGkqFkKBk6GjoaOho6GjoaOho6SmiIhIZIaIiEgiCEMUEIQwICYURAJuGbTGQSPslMZuGLzGQR3slCVuGNrGQTnslGduGBHOQQfsg/OQkXciZXYSM3f1w8OzA9HLjfAAAAAElFTkSuQmCC",
+        "maskSha256": "ef7390329564612a6c3414c147bac37f139fcb22966d9a03a56dc38f5c82c080",
+        "maskPixelCount": 1984,
+        "score": 0.909292,
+        "source": "closed_local_edge",
+        "candidateCount": 5,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 0.90416,
+          "boundaryColorContrast": 0.73418,
+          "centrality": 0.87308,
+          "fill": 0.82017,
+          "candidateBoxes": [
+            {
+              "box": [
+                564,
+                166,
+                605,
+                225
+              ],
+              "score": 0.909292,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                576,
+                175,
+                593,
+                216
+              ],
+              "score": 0.893797,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                576,
+                176,
+                592,
+                215
+              ],
+              "score": 0.892781,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                576,
+                175,
+                592,
+                216
+              ],
+              "score": 0.881363,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                577,
+                176,
+                592,
+                215
+              ],
+              "score": 0.838113,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 19.885
+    },
+    {
+      "id": "p15-tennis",
+      "imageSha256": "8077b15f243901300c305ea195f622a5c8896a50239152037894e565fb8734a2",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "HOLD",
+        "leaseMode": "same_instance",
+        "point": null,
+        "visibleEvidenceSha256": "9c2df7b816c7fd24b86317780de1f86b17401866e8116c46304db8ac0183af18"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "af4b69e587c4eaf30c8b78bb9987e15de6cb060ebca074b013c878a3bec44fdf",
+      "sanitizedResponseLength": 198,
+      "elapsedMs": 32054.38,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 787,
+        "completion_tokens": 97,
+        "total_tokens": 884,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0
+    },
+    {
+      "id": "p16-tower",
+      "imageSha256": "424898ea8272e37641e9be7257ee29f005e02740a12b89a1252601db0e6d8b0c",
+      "goalMode": "same_instance",
+      "attempted": true,
+      "actualGameInputs": 0,
+      "parsed": {
+        "decision": "ANCHOR",
+        "leaseMode": "same_instance",
+        "point": [
+          765,
+          252
+        ],
+        "visibleEvidenceSha256": "f7ddef28ba26cf3f52e041fd98d2dcf5cda628f2a91f81e00af3da76d4d714e3"
+      },
+      "parseStatus": "valid",
+      "sanitizedResponseSha256": "7c207046d63036df173e8f3248872782d8d10f5863dd36bcad95f165f38faf96",
+      "sanitizedResponseLength": 203,
+      "elapsedMs": 33745.59,
+      "finish": "stop",
+      "httpStatus": null,
+      "errorType": null,
+      "usage": {
+        "prompt_tokens": 776,
+        "completion_tokens": 531,
+        "total_tokens": 1307,
+        "completion_tokens_details": {
+          "reasoning_tokens": 484,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "reasoningReturned": true,
+      "imageCount": 1,
+      "geometry": {
+        "box": [
+          677.0,
+          193.0,
+          878.0,
+          305.0
+        ],
+        "maskShape": [
+          112,
+          201
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAMkAAABwCAAAAACRaAtkAAACSklEQVR4AdXBAUKjQBQFwe77H/qtbjQSxhggM8OnSi4ofJIHcjXhmyzJpYQFWZILCQ9kSa4iNGRBLiH8RhakvvCM/JDqwnPyQ0oLf5IfUld4Se6kqLCF3ElJYRu5k3rCdvJNigm7yDepJOwl36SOcIB8kSLCMfJFKgjHyY2cLrxFbuRk4U1yI2cKHch/cprQh/wnJwm9yH9yhtCTfJLpQmfySWYL3ckHmS10Jx9knjCIfJA5wkgCMkEYTECGC8MJyFhhCkEGCrMIMkqYSJAxwlwiA4TpRHoLZxDpK5xE6SicR+klnEu6CKeTDkIB8q5Qg7wllCHHhUrkqFCKckioRZD9Qi3ySXYKxciN7BJqkTvZLtQiS7JRqEVWZItQjDTktVCL/EZeCLXIE/KXUIw8Jc+FWuQv8kSoRV6Q34Ra5DVphFpkE1kJtchGshRqke3kLtQiu8hNqEX2kk+hFtlPCLXIIRIqkaMMhchxhirkLYYS5F0STicdyIdwJulCbsI5pBf5EuaTjuRbmEv6kh9hHulNFsIcMoAshfFkDHkQxpJh5FEYSAaSR2EUGUtWwggynKyF3mQGWQt9yRyyFjqSaaQR+pCppBF6kMmkEd4n00krvEfOIK3wBjmJtMJhchpphWPkTNIKB8jJpBX2kvNJK+wjFUgr7CBFSCtsJXVIK2wipUgrbCDFSCu8IvVIK/xJSpJG+INUJY3wlNQljfA7KU3Wwm+kOlkLLalPVsKaXIKshAdyFfIoLMiFyKNwJ5cij8KNXI2sBJAL+gdKpHBrcOb/BQAAAABJRU5ErkJggg==",
+        "maskSha256": "f34409f45755774c4e9f3f43a320c7a7195e41028257f5a0ceb3b9a3b893d343",
+        "maskPixelCount": 9480,
+        "score": 0.961065,
+        "source": "closed_local_edge",
+        "candidateCount": 10,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.90859,
+          "fill": 0.42111,
+          "candidateBoxes": [
+            {
+              "box": [
+                677,
+                193,
+                878,
+                305
+              ],
+              "score": 0.961065,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                672,
+                192,
+                879,
+                306
+              ],
+              "score": 0.960846,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                757,
+                249,
+                772,
+                258
+              ],
+              "score": 0.90178,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                757,
+                250,
+                772,
+                258
+              ],
+              "score": 0.888522,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                761,
+                250,
+                770,
+                256
+              ],
+              "score": 0.886036,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                758,
+                250,
+                771,
+                257
+              ],
+              "score": 0.877102,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                758,
+                251,
+                771,
+                257
+              ],
+              "score": 0.859221,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                758,
+                251,
+                770,
+                257
+              ],
+              "score": 0.847382,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 22.699
+    }
+  ],
+  "actualModelCalls": 12,
+  "totalWallSeconds": 404.948,
+  "status": "predictions_locked"
+}

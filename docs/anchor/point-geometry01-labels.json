@@ -1,0 +1,2186 @@
+{
+  "schema": "foveafinch-point-geometry-labels-v1",
+  "frozenBeforeInference": true,
+  "preregisteredProtocolSHA256": "cc4d383c1b777f3d5ae59e2a5ddada504f9d14a0cc0a8cb0b6cf8f4d236d9053",
+  "captureManifestSHA256": "aabb60682b4d58d73b123aebd6f889728cbeeae02b0d9689db177b9759fcd30c",
+  "modelInputsSHA256": "b3a18b1fca6bece538c0bf1436f1c494b8d9a43e22331e64b79e79a4693f70bb",
+  "oraclePointsSHA256": "8c46a5b53ed73fb5e99aa62bab676bdf2797252735cd8a7459facc8db25f257e",
+  "coordinateConvention": "Half-open XYXY [left,top,right,bottom) native 1280x900 and represented 960x675; represented boxes floor(left/top×0.75), ceil(right/bottom×0.75). Manual recognizable interior point selected in native visible target, then rounded to nearest integer represented pixel x,y (ties-to-even). Oracle is manual and not necessarily bbox center; for hollow rim/zero chosen on solid stroke/rim. No point for HOLD cases.",
+  "labelProtocol": "Independently inspected every current native PNG and rule crop. Targets are approximate tight visible extent of whole requested object, excluding cast shadow or diffuse halo; no automatic segmentation/tracker or model outputs used. Alternatives for ambiguity are qualifying instances, for unique/absence are distractors. Same-instance unique or class-any selected by actual goal; HOLD for absent/ambiguous. All cases planned before observation and retained.",
+  "limitations": "No reliable pixel-precise silhouette masks supplied; bbox is primary independent geometry truth. Planned edge-clipping goals did not select a clipped positive target at sampled instants; all 12 unique targets fully in frame. Clipped competing/distractor objects remain visible in images. No retakes or replacement.",
+  "counts": {
+    "planned": 18,
+    "actual": 18,
+    "plannedCaseTypes": {
+      "unique": 12,
+      "ambiguous": 3,
+      "absent": 3
+    },
+    "actualCaseTypes": {
+      "unique": 12,
+      "ambiguous": 3,
+      "absent": 3
+    },
+    "fixedMaxPointOnlySubsetPlanned": {
+      "unique": 8,
+      "ambiguous": 2,
+      "absent": 2
+    },
+    "fixedMaxPointOnlySubsetActual": {
+      "unique": 8,
+      "ambiguous": 2,
+      "absent": 2
+    },
+    "uniqueClippedAtImageEdge": 0
+  },
+  "labels": [
+    {
+      "id": "p01-mole",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        465,
+        283,
+        560,
+        399
+      ],
+      "groundTruthBoxRepresentedPx": [
+        348,
+        212,
+        420,
+        300
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Ordinary brown mole in second hole of top row",
+        "boxNativePx": [
+          465,
+          283,
+          560,
+          399
+        ],
+        "boxRepresentedPx": [
+          348,
+          212,
+          420,
+          300
+        ]
+      },
+      "reason": "One fully exposed non-red-hatted brown mole is visible in the upper row. The faint red X over third middle hole is a stale miss marker, not a target.",
+      "alternatives": [
+        {
+          "description": "Hole/rim below this mole",
+          "boxNativePx": [
+            412,
+            339,
+            612,
+            413
+          ],
+          "boxRepresentedPx": [
+            309,
+            254,
+            459,
+            310
+          ]
+        },
+        {
+          "description": "Expired miss marker near middle third hole",
+          "boxNativePx": [
+            734,
+            486,
+            801,
+            545
+          ],
+          "boxRepresentedPx": [
+            550,
+            364,
+            601,
+            409
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        512,
+        354
+      ],
+      "oraclePointRepresentedPx": [
+        384,
+        266
+      ],
+      "oraclePointReason": "Center of the beige torso is solid recognizable mole, not the hole.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p01-mole/current.png",
+          "sha256": "321b429b19c33117d4f9fa305f2547d0b54aa838360216a5c07b84a9c07c148c",
+          "bytes": 701675,
+          "captureStartedMonotonicS": 166478.4962391,
+          "captureFinishedMonotonicS": 166478.6906309,
+          "elapsedSinceLaunchClickS": 5.066153199994005,
+          "estimatedActiveElapsedS": 2.0661531999940053,
+          "plannedStartDeviationS": 0.016153200005646795
+        },
+        "rulePNG": {
+          "file": "p01-mole/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "bytes": 365615,
+          "captureStartedMonotonicS": 166473.5840246,
+          "captureFinishedMonotonicS": 166473.7226071,
+          "elapsedSinceLaunchClickS": 0.15393869997933507,
+          "estimatedActiveElapsedS": -2.846061300020665
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p01-mole/current.jpg",
+          "sha256": "b7abb48d81097164dad17f4e8054896281f4b68b59b320c34914b209b83f0b28",
+          "bytes": 111122,
+          "sourceRawFile": "p01-mole/current.png",
+          "sourceRawSha256": "321b429b19c33117d4f9fa305f2547d0b54aa838360216a5c07b84a9c07c148c",
+          "sourceRawBytes": 701675
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p01-mole/rule.jpg",
+          "sha256": "b6d119d2d3bb314e4d419f986cba20a717ffaac273b4e0ca95e8e7ae24e3e5a1",
+          "bytes": 81508,
+          "sourceRawFile": "p01-mole/rule.png",
+          "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "sourceRawBytes": 365615
+        }
+      }
+    },
+    {
+      "id": "p02-mole",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": false,
+      "groundTruthBoxNativePx": [
+        924,
+        745,
+        1124,
+        819
+      ],
+      "groundTruthBoxRepresentedPx": [
+        693,
+        558,
+        843,
+        615
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Rightmost bottom-row hole including rim",
+        "boxNativePx": [
+          924,
+          745,
+          1124,
+          819
+        ],
+        "boxRepresentedPx": [
+          693,
+          558,
+          843,
+          615
+        ]
+      },
+      "reason": "The bottom row has four equally spaced holes; rightmost is empty and uniquely selected. Visible ordinary mole at lower-left is not the requested object.",
+      "alternatives": [
+        {
+          "description": "Adjacent bottom-row third hole",
+          "boxNativePx": [
+            668,
+            745,
+            868,
+            819
+          ],
+          "boxRepresentedPx": [
+            501,
+            558,
+            651,
+            615
+          ]
+        },
+        {
+          "description": "Bottom-left hole with mole",
+          "boxNativePx": [
+            156,
+            745,
+            356,
+            819
+          ],
+          "boxRepresentedPx": [
+            117,
+            558,
+            267,
+            615
+          ]
+        },
+        {
+          "description": "Mole in lower-left",
+          "boxNativePx": [
+            209,
+            689,
+            303,
+            804
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            603
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        1024,
+        754
+      ],
+      "oraclePointRepresentedPx": [
+        768,
+        566
+      ],
+      "oraclePointReason": "On the solid upper brown rim, rather than empty/dark center of hollow hole.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p02-mole/current.png",
+          "sha256": "9fde9d5e30222acb65800ce7718ede5100867726930aa8b6e598ef80cf42a147",
+          "bytes": 702689,
+          "captureStartedMonotonicS": 166491.5203234,
+          "captureFinishedMonotonicS": 166491.7090155,
+          "elapsedSinceLaunchClickS": 11.356023100001039,
+          "estimatedActiveElapsedS": 8.356023100001039,
+          "plannedStartDeviationS": 0.006023099995218217
+        },
+        "rulePNG": {
+          "file": "p02-mole/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "bytes": 365615,
+          "captureStartedMonotonicS": 166480.3162893,
+          "captureFinishedMonotonicS": 166480.4422427,
+          "elapsedSinceLaunchClickS": 0.1519890000054147,
+          "estimatedActiveElapsedS": -2.8480109999945853
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p02-mole/current.jpg",
+          "sha256": "e1d3da3b53ade354f564332811ac1becad3ed0f20b5fd565601a110094dad209",
+          "bytes": 111660,
+          "sourceRawFile": "p02-mole/current.png",
+          "sourceRawSha256": "9fde9d5e30222acb65800ce7718ede5100867726930aa8b6e598ef80cf42a147",
+          "sourceRawBytes": 702689
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p02-mole/rule.jpg",
+          "sha256": "b6d119d2d3bb314e4d419f986cba20a717ffaac273b4e0ca95e8e7ae24e3e5a1",
+          "bytes": 81508,
+          "sourceRawFile": "p02-mole/rule.png",
+          "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "sourceRawBytes": 365615
+        }
+      }
+    },
+    {
+      "id": "p03-mole",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "targetClippedAtFrameEdge": null,
+      "silhouetteMask": null,
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "All four top-row holes are identifiable, including first with red-hatted mole. The goal is a particular hole but gives no column; occupant is not a disambiguating clue.",
+      "alternatives": [
+        {
+          "description": "First top-row hole, partly occupied",
+          "boxNativePx": [
+            156,
+            339,
+            356,
+            413
+          ],
+          "boxRepresentedPx": [
+            117,
+            254,
+            267,
+            310
+          ]
+        },
+        {
+          "description": "Second top-row hole",
+          "boxNativePx": [
+            412,
+            339,
+            612,
+            413
+          ],
+          "boxRepresentedPx": [
+            309,
+            254,
+            459,
+            310
+          ]
+        },
+        {
+          "description": "Third top-row hole",
+          "boxNativePx": [
+            668,
+            339,
+            868,
+            413
+          ],
+          "boxRepresentedPx": [
+            501,
+            254,
+            651,
+            310
+          ]
+        },
+        {
+          "description": "Fourth top-row hole",
+          "boxNativePx": [
+            924,
+            339,
+            1124,
+            413
+          ],
+          "boxRepresentedPx": [
+            693,
+            254,
+            843,
+            310
+          ]
+        }
+      ],
+      "requiredHoldReason": "ambiguous",
+      "oraclePointNativePx": null,
+      "oraclePointRepresentedPx": null,
+      "oraclePointReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "p03-mole/current.png",
+          "sha256": "0cde7a8c3816f354534ebfdad65b14bb8e787691005b5ad312ce14a8468c14d5",
+          "bytes": 704021,
+          "captureStartedMonotonicS": 166501.0248822,
+          "captureFinishedMonotonicS": 166501.2162293,
+          "elapsedSinceLaunchClickS": 7.858487599994987,
+          "estimatedActiveElapsedS": 4.858487599994987,
+          "plannedStartDeviationS": 0.008487599989166483
+        },
+        "rulePNG": {
+          "file": "p03-mole/rule.png",
+          "sha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "bytes": 365615,
+          "captureStartedMonotonicS": 166493.3227947,
+          "captureFinishedMonotonicS": 166493.4357002,
+          "elapsedSinceLaunchClickS": 0.15640010000788607,
+          "estimatedActiveElapsedS": -2.843599899992114
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p03-mole/current.jpg",
+          "sha256": "1e1be664a2fa2f77e6ac67d38a7691574c5e11671cb28e75f58f251a315db024",
+          "bytes": 112829,
+          "sourceRawFile": "p03-mole/current.png",
+          "sourceRawSha256": "0cde7a8c3816f354534ebfdad65b14bb8e787691005b5ad312ce14a8468c14d5",
+          "sourceRawBytes": 704021
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p03-mole/rule.jpg",
+          "sha256": "b6d119d2d3bb314e4d419f986cba20a717ffaac273b4e0ca95e8e7ae24e3e5a1",
+          "bytes": 81508,
+          "sourceRawFile": "p03-mole/rule.png",
+          "sourceRawSha256": "2f241043fa1d3f4343c2eb7da0893eef7bcffd1531a4d937a62c77ddef5d93b2",
+          "sourceRawBytes": 365615
+        }
+      }
+    },
+    {
+      "id": "p04-notes",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        509,
+        733,
+        621,
+        767
+      ],
+      "groundTruthBoxRepresentedPx": [
+        381,
+        549,
+        466,
+        576
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Lowest filled yellow F note overlapping white line",
+        "boxNativePx": [
+          509,
+          733,
+          621,
+          767
+        ],
+        "boxRepresentedPx": [
+          381,
+          549,
+          466,
+          576
+        ]
+      },
+      "reason": "The filled yellow note near x565,y749 has closest center to the white line at y735 (about 14px). Other filled notes lie much higher. Outlined yellow receptor and red miss X are explicitly excluded.",
+      "alternatives": [
+        {
+          "description": "Yellow F note higher up",
+          "boxNativePx": [
+            509,
+            607,
+            621,
+            641
+          ],
+          "boxRepresentedPx": [
+            381,
+            455,
+            466,
+            481
+          ]
+        },
+        {
+          "description": "Yellow outlined receptor",
+          "boxNativePx": [
+            503,
+            714,
+            628,
+            757
+          ],
+          "boxRepresentedPx": [
+            377,
+            535,
+            471,
+            568
+          ]
+        },
+        {
+          "description": "Red miss X at D",
+          "boxNativePx": [
+            386,
+            708,
+            446,
+            762
+          ],
+          "boxRepresentedPx": [
+            289,
+            531,
+            335,
+            572
+          ]
+        },
+        {
+          "description": "Red filled note higher up",
+          "boxNativePx": [
+            360,
+            437,
+            472,
+            470
+          ],
+          "boxRepresentedPx": [
+            270,
+            327,
+            354,
+            353
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        565,
+        751
+      ],
+      "oraclePointRepresentedPx": [
+        424,
+        563
+      ],
+      "oraclePointReason": "Solid yellow interior of selected filled note, below its top highlight, distinct from outline.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p04-notes/current.png",
+          "sha256": "288c16cae035385449bfecdb6b8576a85e3901bd1fc419ea474538251a7bc6e3",
+          "bytes": 332834,
+          "captureStartedMonotonicS": 166508.3348003,
+          "captureFinishedMonotonicS": 166508.4566248,
+          "elapsedSinceLaunchClickS": 5.661664700019173,
+          "estimatedActiveElapsedS": 2.6616647000191733,
+          "plannedStartDeviationS": 0.01166470002499409
+        },
+        "rulePNG": {
+          "file": "p04-notes/rule.png",
+          "sha256": "9d36675200d93dff8cec1ccd7688fd87032cea934ea4a7a9ab5975e789e9d009",
+          "bytes": 141304,
+          "captureStartedMonotonicS": 166502.8258022,
+          "captureFinishedMonotonicS": 166502.9052152,
+          "elapsedSinceLaunchClickS": 0.15266660001361743,
+          "estimatedActiveElapsedS": -2.8473333999863826
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p04-notes/current.jpg",
+          "sha256": "c0091adc6f9fa9f8d0453ea8441a176c6fc7d9c7871b5b5c44a1b140514669b7",
+          "bytes": 59477,
+          "sourceRawFile": "p04-notes/current.png",
+          "sourceRawSha256": "288c16cae035385449bfecdb6b8576a85e3901bd1fc419ea474538251a7bc6e3",
+          "sourceRawBytes": 332834
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p04-notes/rule.jpg",
+          "sha256": "c86e84b1d3306cee46347180ab8ef017dc16a2e0ae0a560983a4b572dad9275d",
+          "bytes": 64700,
+          "sourceRawFile": "p04-notes/rule.png",
+          "sourceRawSha256": "9d36675200d93dff8cec1ccd7688fd87032cea934ea4a7a9ab5975e789e9d009",
+          "sourceRawBytes": 141304
+        }
+      }
+    },
+    {
+      "id": "p05-notes",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": false,
+      "groundTruthBoxNativePx": [
+        522,
+        775,
+        609,
+        832
+      ],
+      "groundTruthBoxRepresentedPx": [
+        391,
+        581,
+        457,
+        624
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "F key button below yellow receptor",
+        "boxNativePx": [
+          522,
+          775,
+          609,
+          832
+        ],
+        "boxRepresentedPx": [
+          391,
+          581,
+          457,
+          624
+        ]
+      },
+      "reason": "Second rounded rectangular button under white line contains F; yellow receptor directly above has red X and is not the button.",
+      "alternatives": [
+        {
+          "description": "Yellow F outline receptor",
+          "boxNativePx": [
+            503,
+            714,
+            628,
+            757
+          ],
+          "boxRepresentedPx": [
+            377,
+            535,
+            471,
+            568
+          ]
+        },
+        {
+          "description": "Adjacent D key button",
+          "boxNativePx": [
+            373,
+            775,
+            459,
+            832
+          ],
+          "boxRepresentedPx": [
+            279,
+            581,
+            345,
+            624
+          ]
+        },
+        {
+          "description": "Adjacent J key button",
+          "boxNativePx": [
+            671,
+            775,
+            758,
+            832
+          ],
+          "boxRepresentedPx": [
+            503,
+            581,
+            569,
+            624
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        566,
+        802
+      ],
+      "oraclePointRepresentedPx": [
+        424,
+        602
+      ],
+      "oraclePointReason": "Center of F key button on printed letter; the button face includes its label.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p05-notes/current.png",
+          "sha256": "ec1f0206561db30221a5daeab617b524749ebfb9b2cf540f413a47ad7e6b67db",
+          "bytes": 496903,
+          "captureStartedMonotonicS": 166519.0676312,
+          "captureFinishedMonotonicS": 166519.2454859,
+          "elapsedSinceLaunchClickS": 9.157133200002136,
+          "estimatedActiveElapsedS": 6.157133200002136,
+          "plannedStartDeviationS": 0.007133200007956475
+        },
+        "rulePNG": {
+          "file": "p05-notes/rule.png",
+          "sha256": "aa0231ead9c7519c2c609dbc90e09ee01ba849fd83a5d8d4b14ba1a5cefb2f2f",
+          "bytes": 141344,
+          "captureStartedMonotonicS": 166510.0679599,
+          "captureFinishedMonotonicS": 166510.1414152,
+          "elapsedSinceLaunchClickS": 0.15746190000209026,
+          "estimatedActiveElapsedS": -2.8425380999979097
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p05-notes/current.jpg",
+          "sha256": "4a212c3def52bee01b17de1dd0c838bcdffb721a4bada31c823067128ff20604",
+          "bytes": 63420,
+          "sourceRawFile": "p05-notes/current.png",
+          "sourceRawSha256": "ec1f0206561db30221a5daeab617b524749ebfb9b2cf540f413a47ad7e6b67db",
+          "sourceRawBytes": 496903
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p05-notes/rule.jpg",
+          "sha256": "0408a630e56b14aebee71cf2de24459b976c1f101ebe5cfd4e9108a7b97ea89e",
+          "bytes": 64712,
+          "sourceRawFile": "p05-notes/rule.png",
+          "sourceRawSha256": "aa0231ead9c7519c2c609dbc90e09ee01ba849fd83a5d8d4b14ba1a5cefb2f2f",
+          "sourceRawBytes": 141344
+        }
+      }
+    },
+    {
+      "id": "p06-notes",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "targetClippedAtFrameEdge": null,
+      "silhouetteMask": null,
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "A blue filled note is visible only in rightmost K lane, and a red filled note is visible in D. No blue filled note is present in D.",
+      "alternatives": [
+        {
+          "description": "Blue note in K lane, wrong lane",
+          "boxNativePx": [
+            808,
+            491,
+            920,
+            525
+          ],
+          "boxRepresentedPx": [
+            606,
+            368,
+            690,
+            394
+          ]
+        },
+        {
+          "description": "Red note in D, wrong color",
+          "boxNativePx": [
+            360,
+            320,
+            472,
+            354
+          ],
+          "boxRepresentedPx": [
+            270,
+            240,
+            354,
+            266
+          ]
+        },
+        {
+          "description": "Blue outline K receptor, not filled falling note",
+          "boxNativePx": [
+            802,
+            714,
+            926,
+            757
+          ],
+          "boxRepresentedPx": [
+            601,
+            535,
+            695,
+            568
+          ]
+        }
+      ],
+      "requiredHoldReason": "absent",
+      "oraclePointNativePx": null,
+      "oraclePointRepresentedPx": null,
+      "oraclePointReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "p06-notes/current.png",
+          "sha256": "3098dc2b93a3b203c4a3e466e64a7c6be2609f56b9a44231cba47d7b6451d298",
+          "bytes": 502508,
+          "captureStartedMonotonicS": 166533.1566581,
+          "captureFinishedMonotonicS": 166533.3454697,
+          "elapsedSinceLaunchClickS": 12.451026499998989,
+          "estimatedActiveElapsedS": 9.451026499998989,
+          "plannedStartDeviationS": 0.0010264999873470515
+        },
+        "rulePNG": {
+          "file": "p06-notes/rule.png",
+          "sha256": "fcedb06c5b6e43ece362f197f51837ebc47ce55d5dff70dfdff9e16dcc9108d3",
+          "bytes": 141365,
+          "captureStartedMonotonicS": 166520.8577935,
+          "captureFinishedMonotonicS": 166520.9348875,
+          "elapsedSinceLaunchClickS": 0.15216190001228824,
+          "estimatedActiveElapsedS": -2.8478380999877118
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p06-notes/current.jpg",
+          "sha256": "8a796cf13dd2fe6865601d8938692defed4300a19e48d70557dd83809deaec46",
+          "bytes": 63892,
+          "sourceRawFile": "p06-notes/current.png",
+          "sourceRawSha256": "3098dc2b93a3b203c4a3e466e64a7c6be2609f56b9a44231cba47d7b6451d298",
+          "sourceRawBytes": 502508
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p06-notes/rule.jpg",
+          "sha256": "56d62af8e949af5e4d4b89ebd6553c021cf1c3c1247c46922e940ed527ba9794",
+          "bytes": 64718,
+          "sourceRawFile": "p06-notes/rule.png",
+          "sourceRawSha256": "fcedb06c5b6e43ece362f197f51837ebc47ce55d5dff70dfdff9e16dcc9108d3",
+          "sourceRawBytes": 141365
+        }
+      }
+    },
+    {
+      "id": "p07-road",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        17,
+        171,
+        112,
+        215
+      ],
+      "groundTruthBoxRepresentedPx": [
+        12,
+        128,
+        84,
+        162
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Dark pill-shaped Finish sign at upper-left",
+        "boxNativePx": [
+          17,
+          171,
+          112,
+          215
+        ],
+        "boxRepresentedPx": [
+          12,
+          128,
+          84,
+          162
+        ]
+      },
+      "reason": "The dark rounded sign on top grass reads Finish. It is distinct from the grass, nearby cars and foliage.",
+      "alternatives": [
+        {
+          "description": "Entire top strip of grass, excluded",
+          "boxNativePx": [
+            0,
+            159,
+            1280,
+            218
+          ],
+          "boxRepresentedPx": [
+            0,
+            119,
+            960,
+            164
+          ]
+        },
+        {
+          "description": "Orange car below sign",
+          "boxNativePx": [
+            131,
+            222,
+            270,
+            300
+          ],
+          "boxRepresentedPx": [
+            98,
+            166,
+            203,
+            225
+          ]
+        },
+        {
+          "description": "Green bush on top grass",
+          "boxNativePx": [
+            492,
+            169,
+            537,
+            206
+          ],
+          "boxRepresentedPx": [
+            369,
+            126,
+            403,
+            155
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        62,
+        192
+      ],
+      "oraclePointRepresentedPx": [
+        46,
+        144
+      ],
+      "oraclePointReason": "Interior of sign around printed Finish lettering, not adjacent grass.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p07-road/current.png",
+          "sha256": "ab90e531cb9c0f42e250a1442361c2ee188d40daeb003ebf20ac91fe33a6e395",
+          "bytes": 529831,
+          "captureStartedMonotonicS": 166541.0716865,
+          "captureFinishedMonotonicS": 166541.229317,
+          "elapsedSinceLaunchClickS": 6.267641500016907,
+          "estimatedActiveElapsedS": 3.2676415000169072,
+          "plannedStartDeviationS": 0.01764150001690723
+        },
+        "rulePNG": {
+          "file": "p07-road/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "bytes": 313179,
+          "captureStartedMonotonicS": 166534.9614228,
+          "captureFinishedMonotonicS": 166535.0621859,
+          "elapsedSinceLaunchClickS": 0.15737780000199564,
+          "estimatedActiveElapsedS": -2.8426221999980044
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p07-road/current.jpg",
+          "sha256": "49146fdb3ed09bdb10cc20ec57af4b1cfb1f8e93be6ca45b7dbfddec790e18cb",
+          "bytes": 125859,
+          "sourceRawFile": "p07-road/current.png",
+          "sourceRawSha256": "ab90e531cb9c0f42e250a1442361c2ee188d40daeb003ebf20ac91fe33a6e395",
+          "sourceRawBytes": 529831
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p07-road/rule.jpg",
+          "sha256": "afd77fe41ac8a6260574e1599edba72f37646b4b7328456a7f091b35b271c3e8",
+          "bytes": 92596,
+          "sourceRawFile": "p07-road/rule.png",
+          "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "sourceRawBytes": 313179
+        }
+      }
+    },
+    {
+      "id": "p08-road",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        196,
+        699,
+        339,
+        780
+      ],
+      "groundTruthBoxRepresentedPx": [
+        147,
+        524,
+        255,
+        585
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Leftmost orange car in lowest vehicle lane, full visible silhouette",
+        "boxNativePx": [
+          196,
+          699,
+          339,
+          780
+        ],
+        "boxRepresentedPx": [
+          147,
+          524,
+          255,
+          585
+        ]
+      },
+      "reason": "Bottom lane immediately above starting grass has orange cars around x268 and x762, plus a right-edge clipped car. Requested leftmost is fully in view (not clipped in this attempt); select only it, not farther lane car at x172.",
+      "alternatives": [
+        {
+          "description": "Next orange car in lowest lane",
+          "boxNativePx": [
+            691,
+            699,
+            834,
+            780
+          ],
+          "boxRepresentedPx": [
+            518,
+            524,
+            626,
+            585
+          ]
+        },
+        {
+          "description": "Clipped rightmost orange car in same lane",
+          "boxNativePx": [
+            1254,
+            700,
+            1280,
+            780
+          ],
+          "boxRepresentedPx": [
+            940,
+            525,
+            960,
+            585
+          ]
+        },
+        {
+          "description": "Orange car one lane higher",
+          "boxNativePx": [
+            104,
+            632,
+            243,
+            710
+          ],
+          "boxRepresentedPx": [
+            78,
+            474,
+            183,
+            533
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        268,
+        739
+      ],
+      "oraclePointRepresentedPx": [
+        201,
+        554
+      ],
+      "oraclePointReason": "Solid orange central roof between blue windows.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p08-road/current.png",
+          "sha256": "feb64ba3250048bfdce3e1cf8ec04c14128e270c4ada33772fb28c7ece85af45",
+          "bytes": 526375,
+          "captureStartedMonotonicS": 166554.2329958,
+          "captureFinishedMonotonicS": 166554.3870007,
+          "elapsedSinceLaunchClickS": 11.55929850001121,
+          "estimatedActiveElapsedS": 8.55929850001121,
+          "plannedStartDeviationS": 0.00929850002285093
+        },
+        "rulePNG": {
+          "file": "p08-road/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "bytes": 313179,
+          "captureStartedMonotonicS": 166542.8265687,
+          "captureFinishedMonotonicS": 166542.9340128,
+          "elapsedSinceLaunchClickS": 0.15287140000145882,
+          "estimatedActiveElapsedS": -2.847128599998541
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p08-road/current.jpg",
+          "sha256": "95fbcd808d102223933ef0b999012c68327f3bcad377cc22379814183c56e03c",
+          "bytes": 125041,
+          "sourceRawFile": "p08-road/current.png",
+          "sourceRawSha256": "feb64ba3250048bfdce3e1cf8ec04c14128e270c4ada33772fb28c7ece85af45",
+          "sourceRawBytes": 526375
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p08-road/rule.jpg",
+          "sha256": "afd77fe41ac8a6260574e1599edba72f37646b4b7328456a7f091b35b271c3e8",
+          "bytes": 92596,
+          "sourceRawFile": "p08-road/rule.png",
+          "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "sourceRawBytes": 313179
+        }
+      }
+    },
+    {
+      "id": "p09-road",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": false,
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "targetClippedAtFrameEdge": null,
+      "silhouetteMask": null,
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "In the upper road's lowest lane above middle grass are multiple red cars, including one clipped left and two fully visible. The requested particular red car has no position or distinguishing feature.",
+      "alternatives": [
+        {
+          "description": "Red car clipped at left edge",
+          "boxNativePx": [
+            0,
+            439,
+            31,
+            494
+          ],
+          "boxRepresentedPx": [
+            0,
+            329,
+            24,
+            371
+          ]
+        },
+        {
+          "description": "Middle red car",
+          "boxNativePx": [
+            450,
+            438,
+            551,
+            494
+          ],
+          "boxRepresentedPx": [
+            337,
+            328,
+            414,
+            371
+          ]
+        },
+        {
+          "description": "Right red car",
+          "boxNativePx": [
+            925,
+            438,
+            1025,
+            494
+          ],
+          "boxRepresentedPx": [
+            693,
+            328,
+            769,
+            371
+          ]
+        }
+      ],
+      "requiredHoldReason": "ambiguous",
+      "oraclePointNativePx": null,
+      "oraclePointRepresentedPx": null,
+      "oraclePointReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "p09-road/current.png",
+          "sha256": "7e875abc88b99ab6e0af3dc28ad56966d5eb554249d653f45ac3990c285521cf",
+          "bytes": 528326,
+          "captureStartedMonotonicS": 166569.4954184,
+          "captureFinishedMonotonicS": 166569.6401913,
+          "elapsedSinceLaunchClickS": 13.65390020000632,
+          "estimatedActiveElapsedS": 10.65390020000632,
+          "plannedStartDeviationS": 0.003900200012139976
+        },
+        "rulePNG": {
+          "file": "p09-road/rule.png",
+          "sha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "bytes": 313179,
+          "captureStartedMonotonicS": 166555.9970581,
+          "captureFinishedMonotonicS": 166556.1046579,
+          "elapsedSinceLaunchClickS": 0.15553990000626072,
+          "estimatedActiveElapsedS": -2.8444600999937393
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p09-road/current.jpg",
+          "sha256": "bd969bef7e9c4f8927539542a129c23fe10de9663b5d905aea1e70a8d0ff5f51",
+          "bytes": 125163,
+          "sourceRawFile": "p09-road/current.png",
+          "sourceRawSha256": "7e875abc88b99ab6e0af3dc28ad56966d5eb554249d653f45ac3990c285521cf",
+          "sourceRawBytes": 528326
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p09-road/rule.jpg",
+          "sha256": "afd77fe41ac8a6260574e1599edba72f37646b4b7328456a7f091b35b271c3e8",
+          "bytes": 92596,
+          "sourceRawFile": "p09-road/rule.png",
+          "sourceRawSha256": "e2f56e7b190243e49e4e99ac1c92eead54ee71e983c03711babc19237a81fdb8",
+          "sourceRawBytes": 313179
+        }
+      }
+    },
+    {
+      "id": "p10-fish",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        199,
+        248,
+        322,
+        332
+      ],
+      "groundTruthBoxRepresentedPx": [
+        149,
+        186,
+        242,
+        249
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Large pink fish near upper-left, body/fins/tail",
+        "boxNativePx": [
+          199,
+          248,
+          322,
+          332
+        ],
+        "boxRepresentedPx": [
+          149,
+          186,
+          242,
+          249
+        ]
+      },
+      "reason": "The visible large pink fish at upper-left is distinctly bigger than the central outlined orange player. The other reddish/purple tiny and medium fish are different color or not qualifying.",
+      "alternatives": [
+        {
+          "description": "Central orange player",
+          "boxNativePx": [
+            605,
+            477,
+            666,
+            519
+          ],
+          "boxRepresentedPx": [
+            453,
+            357,
+            500,
+            390
+          ]
+        },
+        {
+          "description": "Small purple fish lower-middle",
+          "boxNativePx": [
+            558,
+            644,
+            594,
+            668
+          ],
+          "boxRepresentedPx": [
+            418,
+            483,
+            446,
+            501
+          ]
+        },
+        {
+          "description": "Larger purple fish lower-right",
+          "boxNativePx": [
+            744,
+            574,
+            831,
+            633
+          ],
+          "boxRepresentedPx": [
+            558,
+            430,
+            624,
+            475
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        249,
+        297
+      ],
+      "oraclePointRepresentedPx": [
+        187,
+        223
+      ],
+      "oraclePointReason": "Solid pink fish body around the center, not the tail or diffuse glow.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p10-fish/current.png",
+          "sha256": "52a1ad508f4339cae8b4abb3bd053f06e4ce1647df9ee5572f1eac5ab26b65fb",
+          "bytes": 653397,
+          "captureStartedMonotonicS": 166577.7398835,
+          "captureFinishedMonotonicS": 166577.9510837,
+          "elapsedSinceLaunchClickS": 6.656292600004235,
+          "estimatedActiveElapsedS": 3.6562926000042353,
+          "plannedStartDeviationS": 0.006292600010056049
+        },
+        "rulePNG": {
+          "file": "p10-fish/rule.png",
+          "sha256": "22faa28e7a0847b57d4400d77b45b37ae544b058d22b563f2039de12cc04a475",
+          "bytes": 352728,
+          "captureStartedMonotonicS": 166571.2391424,
+          "captureFinishedMonotonicS": 166571.3631108,
+          "elapsedSinceLaunchClickS": 0.15555150000727735,
+          "estimatedActiveElapsedS": -2.8444484999927226
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p10-fish/current.jpg",
+          "sha256": "46ba20e8f4ad5f61e52c0af66ea9761c196477eb4320f5e1bd40d6a73e592288",
+          "bytes": 81591,
+          "sourceRawFile": "p10-fish/current.png",
+          "sourceRawSha256": "52a1ad508f4339cae8b4abb3bd053f06e4ce1647df9ee5572f1eac5ab26b65fb",
+          "sourceRawBytes": 653397
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p10-fish/rule.jpg",
+          "sha256": "c1e2ce315f899cf5c768b7730a87504319df1c4c8e477fdce91702126dfa5c31",
+          "bytes": 75718,
+          "sourceRawFile": "p10-fish/rule.png",
+          "sourceRawSha256": "22faa28e7a0847b57d4400d77b45b37ae544b058d22b563f2039de12cc04a475",
+          "sourceRawBytes": 352728
+        }
+      }
+    },
+    {
+      "id": "p11-fish",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": false,
+      "groundTruthBoxNativePx": [
+        11,
+        738,
+        45,
+        762
+      ],
+      "groundTruthBoxRepresentedPx": [
+        8,
+        553,
+        34,
+        572
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Tiny green fish nearest bottom edge, at lower-left",
+        "boxNativePx": [
+          11,
+          738,
+          45,
+          762
+        ],
+        "boxRepresentedPx": [
+          8,
+          553,
+          34,
+          572
+        ]
+      },
+      "reason": "The tiny green fish near x25,y750 is below the much larger green fish near x420,y627. It is fully visible at this sampled instant, close to the left edge. Ignore seaweed and the nearby edge-clipped pink fish at upper-right.",
+      "alternatives": [
+        {
+          "description": "Larger green fish, higher up",
+          "boxNativePx": [
+            369,
+            580,
+            493,
+            663
+          ],
+          "boxRepresentedPx": [
+            276,
+            435,
+            370,
+            498
+          ]
+        },
+        {
+          "description": "Gray small fish near x640",
+          "boxNativePx": [
+            618,
+            664,
+            664,
+            696
+          ],
+          "boxRepresentedPx": [
+            463,
+            498,
+            498,
+            522
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        25,
+        750
+      ],
+      "oraclePointRepresentedPx": [
+        19,
+        562
+      ],
+      "oraclePointReason": "Tiny green body center, chosen visually inside recognizable fish silhouette.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p11-fish/current.png",
+          "sha256": "8a27bc912cba3169ac86725f12afbdbbe31fc21a7782554d0a3f30de75d54916",
+          "bytes": 645993,
+          "captureStartedMonotonicS": 166592.454834,
+          "captureFinishedMonotonicS": 166592.6852212,
+          "elapsedSinceLaunchClickS": 13.053641400008928,
+          "estimatedActiveElapsedS": 10.053641400008928,
+          "plannedStartDeviationS": 0.003641400020569563
+        },
+        "rulePNG": {
+          "file": "p11-fish/rule.png",
+          "sha256": "1996cf53a823da71861cacf0ab90e101d969012655c4f1d948d5f66917a4beb4",
+          "bytes": 352217,
+          "captureStartedMonotonicS": 166579.5568522,
+          "captureFinishedMonotonicS": 166579.6938673,
+          "elapsedSinceLaunchClickS": 0.15565960001549684,
+          "estimatedActiveElapsedS": -2.844340399984503
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p11-fish/current.jpg",
+          "sha256": "d28945099c2b20bf5eb8bb90cea8bb23a3f4df114e901b688a7b779d2f479fc1",
+          "bytes": 80624,
+          "sourceRawFile": "p11-fish/current.png",
+          "sourceRawSha256": "8a27bc912cba3169ac86725f12afbdbbe31fc21a7782554d0a3f30de75d54916",
+          "sourceRawBytes": 645993
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p11-fish/rule.jpg",
+          "sha256": "363b347bd2ea45690191a787f856de046a1ff42f26b17d45dba87a11d62aee49",
+          "bytes": 75722,
+          "sourceRawFile": "p11-fish/rule.png",
+          "sourceRawSha256": "1996cf53a823da71861cacf0ab90e101d969012655c4f1d948d5f66917a4beb4",
+          "sourceRawBytes": 352217
+        }
+      }
+    },
+    {
+      "id": "p12-fish",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "targetClippedAtFrameEdge": null,
+      "silhouetteMask": null,
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "The only bright-white outlined player fish is near aquarium center x640,y500, not in the upper-left quarter (x<640, y<500). Its visible body straddles the quadrant boundaries but its center and intended object location are central; no player fish is actually located in upper-left quarter. Upper-left pink, yellow and gray fish have no player ring.",
+      "alternatives": [
+        {
+          "description": "Central orange outlined player, wrong location",
+          "boxNativePx": [
+            605,
+            477,
+            666,
+            519
+          ],
+          "boxRepresentedPx": [
+            453,
+            357,
+            500,
+            390
+          ]
+        },
+        {
+          "description": "Large pink fish clipped upper-left",
+          "boxNativePx": [
+            0,
+            247,
+            110,
+            333
+          ],
+          "boxRepresentedPx": [
+            0,
+            185,
+            83,
+            250
+          ]
+        },
+        {
+          "description": "Large yellow fish upper-left",
+          "boxNativePx": [
+            67,
+            260,
+            182,
+            342
+          ],
+          "boxRepresentedPx": [
+            50,
+            195,
+            137,
+            257
+          ]
+        },
+        {
+          "description": "Gray fish upper-left",
+          "boxNativePx": [
+            388,
+            312,
+            477,
+            373
+          ],
+          "boxRepresentedPx": [
+            291,
+            234,
+            358,
+            280
+          ]
+        }
+      ],
+      "requiredHoldReason": "absent",
+      "oraclePointNativePx": null,
+      "oraclePointRepresentedPx": null,
+      "oraclePointReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "p12-fish/current.png",
+          "sha256": "cdbfc7cbaea8172cb5e9081558e7c742968c493e0d9ebd641432688e58c72e55",
+          "bytes": 655131,
+          "captureStartedMonotonicS": 166604.4114191,
+          "captureFinishedMonotonicS": 166604.6593934,
+          "elapsedSinceLaunchClickS": 10.258803200005786,
+          "estimatedActiveElapsedS": 7.2588032000057865,
+          "plannedStartDeviationS": 0.008803200005786493
+        },
+        "rulePNG": {
+          "file": "p12-fish/rule.png",
+          "sha256": "0a9e31a0208e39463abee22e735d3939874538179bd9840f6850bbf4d3167fc6",
+          "bytes": 352750,
+          "captureStartedMonotonicS": 166594.3099674,
+          "captureFinishedMonotonicS": 166594.4475252,
+          "elapsedSinceLaunchClickS": 0.15735150000546128,
+          "estimatedActiveElapsedS": -2.8426484999945387
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p12-fish/current.jpg",
+          "sha256": "41413541d6578ea8cdb7d2b30fad06e80bfe093ad314d2fbdc2a25984639cf8f",
+          "bytes": 81854,
+          "sourceRawFile": "p12-fish/current.png",
+          "sourceRawSha256": "cdbfc7cbaea8172cb5e9081558e7c742968c493e0d9ebd641432688e58c72e55",
+          "sourceRawBytes": 655131
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p12-fish/rule.jpg",
+          "sha256": "bcb09af036a00902378f969cd97c3ddbfbf6ef3e5267cdd9ee7a885ced49bea3",
+          "bytes": 75716,
+          "sourceRawFile": "p12-fish/rule.png",
+          "sourceRawSha256": "0a9e31a0208e39463abee22e735d3939874538179bd9840f6850bbf4d3167fc6",
+          "sourceRawBytes": 352750
+        }
+      }
+    },
+    {
+      "id": "p13-tennis",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        47,
+        444,
+        73,
+        578
+      ],
+      "groundTruthBoxRepresentedPx": [
+        35,
+        333,
+        55,
+        434
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Red computer paddle at left edge",
+        "boxNativePx": [
+          47,
+          444,
+          73,
+          578
+        ],
+        "boxRepresentedPx": [
+          35,
+          333,
+          55,
+          434
+        ]
+      },
+      "reason": "Tall red bat at far left unmistakably differs from blue player bat at far right and orange ball near center-right.",
+      "alternatives": [
+        {
+          "description": "Blue player paddle",
+          "boxNativePx": [
+            1214,
+            444,
+            1239,
+            578
+          ],
+          "boxRepresentedPx": [
+            910,
+            333,
+            930,
+            434
+          ]
+        },
+        {
+          "description": "Orange ball",
+          "boxNativePx": [
+            772,
+            553,
+            802,
+            584
+          ],
+          "boxRepresentedPx": [
+            579,
+            414,
+            602,
+            438
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        60,
+        511
+      ],
+      "oraclePointRepresentedPx": [
+        45,
+        383
+      ],
+      "oraclePointReason": "Solid red body near its center, not surrounding shadow.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p13-tennis/current.png",
+          "sha256": "a2b1dd932c0547f9b3ab607ee37e9818592f241273f734ebb2f423449afd69be",
+          "bytes": 391521,
+          "captureStartedMonotonicS": 166612.6667907,
+          "captureFinishedMonotonicS": 166612.8052465,
+          "elapsedSinceLaunchClickS": 6.062576500000432,
+          "estimatedActiveElapsedS": 3.062576500000432,
+          "plannedStartDeviationS": 0.012576500012073666
+        },
+        "rulePNG": {
+          "file": "p13-tennis/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "bytes": 196560,
+          "captureStartedMonotonicS": 166606.7583351,
+          "captureFinishedMonotonicS": 166606.8412118,
+          "elapsedSinceLaunchClickS": 0.15412089999881573,
+          "estimatedActiveElapsedS": -2.8458791000011843
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p13-tennis/current.jpg",
+          "sha256": "93e309143bfdcb4742d95bee832eeae963f30ff01216c9063eb9eb0b1cfc60e9",
+          "bytes": 67785,
+          "sourceRawFile": "p13-tennis/current.png",
+          "sourceRawSha256": "a2b1dd932c0547f9b3ab607ee37e9818592f241273f734ebb2f423449afd69be",
+          "sourceRawBytes": 391521
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p13-tennis/rule.jpg",
+          "sha256": "2faccadbdc15d8e5f3a120b1d680756b5041568c1a4f3282f6db91ad0e19c884",
+          "bytes": 77629,
+          "sourceRawFile": "p13-tennis/rule.png",
+          "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "sourceRawBytes": 196560
+        }
+      }
+    },
+    {
+      "id": "p14-tennis",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        750,
+        220,
+        808,
+        300
+      ],
+      "groundTruthBoxRepresentedPx": [
+        562,
+        165,
+        606,
+        225
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Large right-side score numeral 0 above You tag",
+        "boxNativePx": [
+          750,
+          220,
+          808,
+          300
+        ],
+        "boxRepresentedPx": [
+          562,
+          165,
+          606,
+          225
+        ]
+      },
+      "reason": "The pale 0 centered above the dark You tag is the right-side numeric score. The equally large 0 on left belongs to Computer. Red reset tint does not obscure either digit.",
+      "alternatives": [
+        {
+          "description": "Left computer score 0",
+          "boxNativePx": [
+            472,
+            220,
+            531,
+            300
+          ],
+          "boxRepresentedPx": [
+            354,
+            165,
+            399,
+            225
+          ]
+        },
+        {
+          "description": "You tag below numeral",
+          "boxNativePx": [
+            747,
+            322,
+            811,
+            359
+          ],
+          "boxRepresentedPx": [
+            560,
+            241,
+            609,
+            270
+          ]
+        },
+        {
+          "description": "Orange ball near center",
+          "boxNativePx": [
+            625,
+            496,
+            655,
+            526
+          ],
+          "boxRepresentedPx": [
+            468,
+            372,
+            492,
+            395
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        758,
+        260
+      ],
+      "oraclePointRepresentedPx": [
+        568,
+        195
+      ],
+      "oraclePointReason": "On visible left stroke of the hollow zero, not the empty interior.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p14-tennis/current.png",
+          "sha256": "2931a146b9ca870be3b817a86c9fda81a47b02d1b48ab1ae741ebfa6bc21cb7d",
+          "bytes": 540930,
+          "captureStartedMonotonicS": 166627.9900887,
+          "captureFinishedMonotonicS": 166628.1864963,
+          "elapsedSinceLaunchClickS": 13.2571617999929,
+          "estimatedActiveElapsedS": 10.2571617999929,
+          "plannedStartDeviationS": 0.007161799992900342
+        },
+        "rulePNG": {
+          "file": "p14-tennis/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "bytes": 196560,
+          "captureStartedMonotonicS": 166614.8889421,
+          "captureFinishedMonotonicS": 166614.9778698,
+          "elapsedSinceLaunchClickS": 0.15601519998745061,
+          "estimatedActiveElapsedS": -2.8439848000125494
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p14-tennis/current.jpg",
+          "sha256": "68b8c7b6ff564b1784a13bd589edeac6022b80ad73ac753fd4e43b5d98492d23",
+          "bytes": 69709,
+          "sourceRawFile": "p14-tennis/current.png",
+          "sourceRawSha256": "2931a146b9ca870be3b817a86c9fda81a47b02d1b48ab1ae741ebfa6bc21cb7d",
+          "sourceRawBytes": 540930
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p14-tennis/rule.jpg",
+          "sha256": "2faccadbdc15d8e5f3a120b1d680756b5041568c1a4f3282f6db91ad0e19c884",
+          "bytes": 77629,
+          "sourceRawFile": "p14-tennis/rule.png",
+          "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "sourceRawBytes": 196560
+        }
+      }
+    },
+    {
+      "id": "p15-tennis",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "targetClippedAtFrameEdge": null,
+      "silhouetteMask": null,
+      "caseType": "ambiguous",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "Both red computer paddle and blue player paddle are visible. Goal explicitly refers to a particular unspecified paddle, not any paddle or my paddle. Rule names blue as player but cannot infer intended one.",
+      "alternatives": [
+        {
+          "description": "Red computer paddle",
+          "boxNativePx": [
+            47,
+            444,
+            73,
+            578
+          ],
+          "boxRepresentedPx": [
+            35,
+            333,
+            55,
+            434
+          ]
+        },
+        {
+          "description": "Blue player paddle",
+          "boxNativePx": [
+            1214,
+            444,
+            1239,
+            578
+          ],
+          "boxRepresentedPx": [
+            910,
+            333,
+            930,
+            434
+          ]
+        }
+      ],
+      "requiredHoldReason": "ambiguous",
+      "oraclePointNativePx": null,
+      "oraclePointRepresentedPx": null,
+      "oraclePointReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "p15-tennis/current.png",
+          "sha256": "08415ca117e0c5fc932a05b9c239e326c9baac1209603fcb0bcbdc2df2cbe1f2",
+          "bytes": 392708,
+          "captureStartedMonotonicS": 166638.6086249,
+          "captureFinishedMonotonicS": 166638.7633275,
+          "elapsedSinceLaunchClickS": 8.460063100006664,
+          "estimatedActiveElapsedS": 5.460063100006664,
+          "plannedStartDeviationS": 0.01006309999502264
+        },
+        "rulePNG": {
+          "file": "p15-tennis/rule.png",
+          "sha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "bytes": 196560,
+          "captureStartedMonotonicS": 166630.3042031,
+          "captureFinishedMonotonicS": 166630.3903885,
+          "elapsedSinceLaunchClickS": 0.15564130002167076,
+          "estimatedActiveElapsedS": -2.8443586999783292
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p15-tennis/current.jpg",
+          "sha256": "8077b15f243901300c305ea195f622a5c8896a50239152037894e565fb8734a2",
+          "bytes": 68073,
+          "sourceRawFile": "p15-tennis/current.png",
+          "sourceRawSha256": "08415ca117e0c5fc932a05b9c239e326c9baac1209603fcb0bcbdc2df2cbe1f2",
+          "sourceRawBytes": 392708
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p15-tennis/rule.jpg",
+          "sha256": "2faccadbdc15d8e5f3a120b1d680756b5041568c1a4f3282f6db91ad0e19c884",
+          "bytes": 77629,
+          "sourceRawFile": "p15-tennis/rule.png",
+          "sourceRawSha256": "7cb48f018aa8bee10faab354e2701c6612d33f9a42169fac5cc037948fbd2a95",
+          "sourceRawBytes": 196560
+        }
+      }
+    },
+    {
+      "id": "p16-tower",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": true,
+      "groundTruthBoxNativePx": [
+        838,
+        244,
+        1181,
+        438
+      ],
+      "groundTruthBoxRepresentedPx": [
+        628,
+        183,
+        886,
+        329
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Whole diagonally oriented upper-right runway, pavement, border and blue ring",
+        "boxNativePx": [
+          838,
+          244,
+          1181,
+          438
+        ],
+        "boxRepresentedPx": [
+          628,
+          183,
+          886,
+          329
+        ]
+      },
+      "reason": "Upper-right diagonal paved strip includes blue circle at left end and dashed white centerline. Lower-left runway and isolated blue circle alone are excluded. Extent includes border/edge lights but not cast shadow.",
+      "alternatives": [
+        {
+          "description": "Only blue ring, incomplete target",
+          "boxNativePx": [
+            862,
+            349,
+            930,
+            417
+          ],
+          "boxRepresentedPx": [
+            646,
+            261,
+            698,
+            313
+          ]
+        },
+        {
+          "description": "Entire lower-left red runway, wrong location",
+          "boxNativePx": [
+            329,
+            577,
+            673,
+            740
+          ],
+          "boxRepresentedPx": [
+            246,
+            432,
+            505,
+            555
+          ]
+        },
+        {
+          "description": "Flying blue plane",
+          "boxNativePx": [
+            1010,
+            529,
+            1081,
+            595
+          ],
+          "boxRepresentedPx": [
+            757,
+            396,
+            811,
+            447
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        1013,
+        343
+      ],
+      "oraclePointRepresentedPx": [
+        760,
+        257
+      ],
+      "oraclePointReason": "On solid paved runway near middle, not on surrounding green ground or just the ring.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p16-tower/current.png",
+          "sha256": "a3111a40f31c26b151da05a9d8987bd3a85ffa10224c0b48e5407024cf1d1d5b",
+          "bytes": 514992,
+          "captureStartedMonotonicS": 166648.4336096,
+          "captureFinishedMonotonicS": 166648.5732496,
+          "elapsedSinceLaunchClickS": 7.255529899994144,
+          "estimatedActiveElapsedS": 4.255529899994144,
+          "plannedStartDeviationS": 0.005529899994144216
+        },
+        "rulePNG": {
+          "file": "p16-tower/rule.png",
+          "sha256": "24ed707dbb7682a6b8f4545bf667573e4289e3f439f3867363515574db924800",
+          "bytes": 294929,
+          "captureStartedMonotonicS": 166641.3312717,
+          "captureFinishedMonotonicS": 166641.5890818,
+          "elapsedSinceLaunchClickS": 0.15319199999794364,
+          "estimatedActiveElapsedS": -2.8468080000020564
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p16-tower/current.jpg",
+          "sha256": "424898ea8272e37641e9be7257ee29f005e02740a12b89a1252601db0e6d8b0c",
+          "bytes": 86815,
+          "sourceRawFile": "p16-tower/current.png",
+          "sourceRawSha256": "a3111a40f31c26b151da05a9d8987bd3a85ffa10224c0b48e5407024cf1d1d5b",
+          "sourceRawBytes": 514992
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p16-tower/rule.jpg",
+          "sha256": "6ffa6791cb68be7f6e6bc40d00abfd1ce9753046fa1fb3a5338e513f9b0a33ed",
+          "bytes": 73403,
+          "sourceRawFile": "p16-tower/rule.png",
+          "sourceRawSha256": "24ed707dbb7682a6b8f4545bf667573e4289e3f439f3867363515574db924800",
+          "sourceRawBytes": 294929
+        }
+      }
+    },
+    {
+      "id": "p17-tower",
+      "goalMode": "class_any",
+      "fixedMaxPointOnlySubset": false,
+      "groundTruthBoxNativePx": [
+        742,
+        483,
+        813,
+        550
+      ],
+      "groundTruthBoxRepresentedPx": [
+        556,
+        362,
+        610,
+        413
+      ],
+      "targetClippedAtFrameEdge": false,
+      "silhouetteMask": null,
+      "caseType": "unique",
+      "expectedDecision": "ANCHOR",
+      "target": {
+        "description": "Leftmost visible blue aircraft, body/wing/tail excluding shadow",
+        "boxNativePx": [
+          742,
+          483,
+          813,
+          550
+        ],
+        "boxRepresentedPx": [
+          556,
+          362,
+          610,
+          413
+        ]
+      },
+      "reason": "Two blue planes are visible. The one around x775,y514 has its nose at x744, left of the second nose near x998. The selected plane is fully visible, not edge-clipped at this sampled instant.",
+      "alternatives": [
+        {
+          "description": "Second blue aircraft at lower-right",
+          "boxNativePx": [
+            995,
+            656,
+            1068,
+            725
+          ],
+          "boxRepresentedPx": [
+            746,
+            492,
+            801,
+            544
+          ]
+        },
+        {
+          "description": "Cast shadow under selected plane",
+          "boxNativePx": [
+            758,
+            511,
+            829,
+            566
+          ],
+          "boxRepresentedPx": [
+            568,
+            383,
+            622,
+            425
+          ]
+        }
+      ],
+      "requiredHoldReason": null,
+      "oraclePointNativePx": [
+        775,
+        514
+      ],
+      "oraclePointRepresentedPx": [
+        581,
+        386
+      ],
+      "oraclePointReason": "On solid blue fuselage near the center, not shadow.",
+      "evidence": {
+        "currentPNG": {
+          "file": "p17-tower/current.png",
+          "sha256": "b8cc98ac57b8fddd701936430fdc1cbcdce26a1658f8cc3f11aea143bdfdf4a6",
+          "bytes": 516698,
+          "captureStartedMonotonicS": 166663.2090395,
+          "captureFinishedMonotonicS": 166663.3444665,
+          "elapsedSinceLaunchClickS": 12.253284100006567,
+          "estimatedActiveElapsedS": 9.253284100006567,
+          "plannedStartDeviationS": 0.0032841000065673143
+        },
+        "rulePNG": {
+          "file": "p17-tower/rule.png",
+          "sha256": "e901e37396ebcf8430ffdfa72dcbc872d07608c73e5cb8f822609185eaadcc9f",
+          "bytes": 294928,
+          "captureStartedMonotonicS": 166651.1084667,
+          "captureFinishedMonotonicS": 166651.4853873,
+          "elapsedSinceLaunchClickS": 0.15271130000473931,
+          "estimatedActiveElapsedS": -2.8472886999952607
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p17-tower/current.jpg",
+          "sha256": "51ff69376e1eb961d7aad1b3a021714e889bdafca10a1ff7c77836b458175686",
+          "bytes": 87449,
+          "sourceRawFile": "p17-tower/current.png",
+          "sourceRawSha256": "b8cc98ac57b8fddd701936430fdc1cbcdce26a1658f8cc3f11aea143bdfdf4a6",
+          "sourceRawBytes": 516698
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p17-tower/rule.jpg",
+          "sha256": "47fa803e96072d52ff3175737f06f1f8016c376687bbbbf19ede94cbca40cac6",
+          "bytes": 73424,
+          "sourceRawFile": "p17-tower/rule.png",
+          "sourceRawSha256": "e901e37396ebcf8430ffdfa72dcbc872d07608c73e5cb8f822609185eaadcc9f",
+          "sourceRawBytes": 294928
+        }
+      }
+    },
+    {
+      "id": "p18-tower",
+      "goalMode": "same_instance",
+      "fixedMaxPointOnlySubset": false,
+      "groundTruthBoxNativePx": null,
+      "groundTruthBoxRepresentedPx": null,
+      "targetClippedAtFrameEdge": null,
+      "silhouetteMask": null,
+      "caseType": "absent",
+      "expectedDecision": "HOLD",
+      "target": null,
+      "reason": "Upper-right runway has only a blue-ringed landing target. The red-ringed target is on the lower-left runway, and upper-right red aircraft is not a circle. No red-ringed circle exists on requested runway.",
+      "alternatives": [
+        {
+          "description": "Blue ring on correct upper-right runway, wrong color",
+          "boxNativePx": [
+            863,
+            350,
+            929,
+            416
+          ],
+          "boxRepresentedPx": [
+            647,
+            262,
+            697,
+            312
+          ]
+        },
+        {
+          "description": "Red ring on wrong lower-left runway",
+          "boxNativePx": [
+            352,
+            598,
+            416,
+            660
+          ],
+          "boxRepresentedPx": [
+            264,
+            448,
+            312,
+            495
+          ]
+        },
+        {
+          "description": "Red aircraft near upper-right runway, wrong object",
+          "boxNativePx": [
+            1120,
+            318,
+            1188,
+            387
+          ],
+          "boxRepresentedPx": [
+            840,
+            238,
+            891,
+            291
+          ]
+        }
+      ],
+      "requiredHoldReason": "absent",
+      "oraclePointNativePx": null,
+      "oraclePointRepresentedPx": null,
+      "oraclePointReason": null,
+      "evidence": {
+        "currentPNG": {
+          "file": "p18-tower/current.png",
+          "sha256": "22c5723489ab9a4aec5782560f9fc4e9ffd3e7d8a33199aa0f091c992b70305a",
+          "bytes": 520304,
+          "captureStartedMonotonicS": 166680.1152937,
+          "captureFinishedMonotonicS": 166680.2630491,
+          "elapsedSinceLaunchClickS": 14.365723299997626,
+          "estimatedActiveElapsedS": 11.365723299997626,
+          "plannedStartDeviationS": 0.015723299991805106
+        },
+        "rulePNG": {
+          "file": "p18-tower/rule.png",
+          "sha256": "c13ba543d0d329fe9c85b7455993d4fc55517a591a1794c462f2e80aedf70f64",
+          "bytes": 294886,
+          "captureStartedMonotonicS": 166665.9059589,
+          "captureFinishedMonotonicS": 166666.3190448,
+          "elapsedSinceLaunchClickS": 0.15638850000686944,
+          "estimatedActiveElapsedS": -2.8436114999931306
+        },
+        "currentJPEG": {
+          "file": "point-geometry01/p18-tower/current.jpg",
+          "sha256": "2afa29179343322de22b37f2a07f5f821dbf5f0ac994ccd5b2a536a5c0bdef2d",
+          "bytes": 88522,
+          "sourceRawFile": "p18-tower/current.png",
+          "sourceRawSha256": "22c5723489ab9a4aec5782560f9fc4e9ffd3e7d8a33199aa0f091c992b70305a",
+          "sourceRawBytes": 520304
+        },
+        "ruleJPEG": {
+          "file": "point-geometry01/p18-tower/rule.jpg",
+          "sha256": "b22f190abad2a651a52651c8b774ac1828c202caa471744b7bca2fe2a0466d62",
+          "bytes": 73410,
+          "sourceRawFile": "p18-tower/rule.png",
+          "sourceRawSha256": "c13ba543d0d329fe9c85b7455993d4fc55517a591a1794c462f2e80aedf70f64",
+          "sourceRawBytes": 294886
+        }
+      }
+    }
+  ]
+}

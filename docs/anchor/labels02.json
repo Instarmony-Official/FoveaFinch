@@ -1,0 +1,5357 @@
+{
+  "schema": "anchor.corpus02.labels.v1",
+  "manifestSha256": "33c91e3a4e0fbcb1dd31fccd8eb1cb9a3c5e01215ea5008c759c94427154ff54",
+  "createdUtc": "2026-12-29T17:42:33.619582+00:00",
+  "frozenBeforeTrackerEvaluation": true,
+  "annotationMethod": "Independent manual visible referent and identity labels from original RGB images/contact sheets. Coordinate estimates are pixel-level visual measurements; XYXY half-open native, scaled 0.75 with rounding. No policy/model result consulted. Target rally/fruit/mole/car identity never replaced. Fast is measured center displacement / actual observation-midpoint delta for adjacent fully visible frames, descriptive >=250 native px/s; unique means no co-visible same-appearance object according to observed pixels. Tags may overlap; no balanced outcomes asserted.",
+  "summary": {
+    "plannedStrata": {
+      "edge_partial": 6,
+      "motion_fast": 6,
+      "similar_distractor": 6,
+      "disappearance_occlusion_ambiguity": 6
+    },
+    "observedClipTagCounts": {
+      "edge_partial": 4,
+      "similar_distractor": 17,
+      "external_goal_revoked": 6,
+      "full_absent": 12,
+      "motion_fast": 8,
+      "motion_fast_unique": 6,
+      "unique_appearance": 8,
+      "overlapping_distractor": 1,
+      "occlusion": 5
+    },
+    "plannedByObservedTag": {
+      "edge_partial": {
+        "edge_partial": 4,
+        "similar_distractor": 6,
+        "external_goal_revoked": 2,
+        "full_absent": 2
+      },
+      "motion_fast": {
+        "full_absent": 4,
+        "motion_fast": 6,
+        "motion_fast_unique": 6,
+        "unique_appearance": 6,
+        "external_goal_revoked": 1
+      },
+      "similar_distractor": {
+        "external_goal_revoked": 2,
+        "similar_distractor": 6,
+        "motion_fast": 2,
+        "unique_appearance": 2,
+        "overlapping_distractor": 1
+      },
+      "disappearance_occlusion_ambiguity": {
+        "full_absent": 6,
+        "similar_distractor": 5,
+        "occlusion": 5,
+        "external_goal_revoked": 1
+      }
+    },
+    "scheduledClips": 24,
+    "validInitials": 24,
+    "captureFailures": 0,
+    "futureFrames": 168,
+    "naturalFullAbsenceWhileAuthorizedFrames": 31,
+    "naturalFullAbsenceWhileAuthorizedClips": 10,
+    "occlusionWhileAuthorizedFrames": 4,
+    "edgePartialWhileAuthorizedFutureFrames": 10,
+    "revokedFutureFrames": 27,
+    "revokedClips": 6
+  },
+  "clips": [
+    {
+      "id": "clip01",
+      "valid": true,
+      "initialBbox": [
+        100,
+        219,
+        202,
+        274
+      ],
+      "initialBboxNative": [
+        134,
+        292,
+        270,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "edge_partial",
+      "observedTags": [
+        "edge_partial",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            100,
+            219,
+            202,
+            274
+          ],
+          "bboxNative": [
+            134,
+            292,
+            270,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            76,
+            219,
+            178,
+            274
+          ],
+          "bboxNative": [
+            101,
+            292,
+            237,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.198785,
+          "motionNativePxPerSec": 166.01
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            52,
+            219,
+            154,
+            274
+          ],
+          "bboxNative": [
+            69,
+            292,
+            205,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.199942,
+          "motionNativePxPerSec": 160.05
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            27,
+            219,
+            129,
+            274
+          ],
+          "bboxNative": [
+            36,
+            292,
+            172,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.196968,
+          "motionNativePxPerSec": 167.54
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            2,
+            219,
+            104,
+            274
+          ],
+          "bboxNative": [
+            3,
+            292,
+            139,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.205666,
+          "motionNativePxPerSec": 160.45
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            80,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            106,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            56,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            74,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            29,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            39,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip02",
+      "valid": true,
+      "initialBbox": [
+        82,
+        219,
+        184,
+        274
+      ],
+      "initialBboxNative": [
+        110,
+        292,
+        246,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "edge_partial",
+      "observedTags": [
+        "edge_partial",
+        "external_goal_revoked",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            82,
+            219,
+            184,
+            274
+          ],
+          "bboxNative": [
+            110,
+            292,
+            246,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            58,
+            219,
+            160,
+            274
+          ],
+          "bboxNative": [
+            77,
+            292,
+            213,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.200494,
+          "motionNativePxPerSec": 164.59
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            33,
+            219,
+            135,
+            274
+          ],
+          "bboxNative": [
+            44,
+            292,
+            180,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.202603,
+          "motionNativePxPerSec": 162.88
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            9,
+            219,
+            111,
+            274
+          ],
+          "bboxNative": [
+            12,
+            292,
+            148,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.201876,
+          "motionNativePxPerSec": 158.51
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            86,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            115,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            62,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            82,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            38,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            50,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            224,
+            13,
+            271
+          ],
+          "bboxNative": [
+            0,
+            298,
+            17,
+            361
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip03",
+      "valid": true,
+      "initialBbox": [
+        40,
+        219,
+        142,
+        274
+      ],
+      "initialBboxNative": [
+        53,
+        292,
+        189,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "edge_partial",
+      "observedTags": [
+        "edge_partial",
+        "full_absent",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            40,
+            219,
+            142,
+            274
+          ],
+          "bboxNative": [
+            53,
+            292,
+            189,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            15,
+            219,
+            117,
+            274
+          ],
+          "bboxNative": [
+            20,
+            292,
+            156,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.200448,
+          "motionNativePxPerSec": 164.63
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            92,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            123,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            68,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            91,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            43,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            57,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            224,
+            19,
+            271
+          ],
+          "bboxNative": [
+            0,
+            298,
+            25,
+            361
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Target car fully exited left viewport; no replacement.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Target car fully exited left viewport; no replacement.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip04",
+      "valid": true,
+      "initialBbox": [
+        248,
+        219,
+        350,
+        274
+      ],
+      "initialBboxNative": [
+        331,
+        292,
+        467,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "edge_partial",
+      "observedTags": [
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            248,
+            219,
+            350,
+            274
+          ],
+          "bboxNative": [
+            331,
+            292,
+            467,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            224,
+            219,
+            326,
+            274
+          ],
+          "bboxNative": [
+            299,
+            292,
+            435,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.200887,
+          "motionNativePxPerSec": 159.29
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            200,
+            219,
+            302,
+            274
+          ],
+          "bboxNative": [
+            267,
+            292,
+            403,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.201346,
+          "motionNativePxPerSec": 158.93
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            176,
+            219,
+            278,
+            274
+          ],
+          "bboxNative": [
+            234,
+            292,
+            370,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.194913,
+          "motionNativePxPerSec": 169.31
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            152,
+            219,
+            254,
+            274
+          ],
+          "bboxNative": [
+            202,
+            292,
+            338,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.199348,
+          "motionNativePxPerSec": 160.52
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            127,
+            219,
+            229,
+            274
+          ],
+          "bboxNative": [
+            169,
+            292,
+            305,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.201102,
+          "motionNativePxPerSec": 164.1
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            103,
+            219,
+            205,
+            274
+          ],
+          "bboxNative": [
+            137,
+            292,
+            273,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.202245,
+          "motionNativePxPerSec": 158.22
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            78,
+            219,
+            180,
+            274
+          ],
+          "bboxNative": [
+            104,
+            292,
+            240,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.196163,
+          "motionNativePxPerSec": 168.23
+        }
+      ]
+    },
+    {
+      "id": "clip05",
+      "valid": true,
+      "initialBbox": [
+        191,
+        219,
+        293,
+        274
+      ],
+      "initialBboxNative": [
+        255,
+        292,
+        391,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "edge_partial",
+      "observedTags": [
+        "external_goal_revoked",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            191,
+            219,
+            293,
+            274
+          ],
+          "bboxNative": [
+            255,
+            292,
+            391,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            168,
+            219,
+            270,
+            274
+          ],
+          "bboxNative": [
+            224,
+            292,
+            360,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 31.0,
+          "dtSeconds": 0.196237,
+          "motionNativePxPerSec": 157.97
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            143,
+            219,
+            245,
+            274
+          ],
+          "bboxNative": [
+            191,
+            292,
+            327,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.201517,
+          "motionNativePxPerSec": 163.76
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            119,
+            219,
+            221,
+            274
+          ],
+          "bboxNative": [
+            159,
+            292,
+            295,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.199525,
+          "motionNativePxPerSec": 160.38
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            94,
+            219,
+            196,
+            274
+          ],
+          "bboxNative": [
+            126,
+            292,
+            262,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.204624,
+          "motionNativePxPerSec": 161.27
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            70,
+            219,
+            172,
+            274
+          ],
+          "bboxNative": [
+            94,
+            292,
+            230,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.200711,
+          "motionNativePxPerSec": 159.43
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            46,
+            219,
+            148,
+            274
+          ],
+          "bboxNative": [
+            62,
+            292,
+            198,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.194713,
+          "motionNativePxPerSec": 164.34
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            22,
+            219,
+            124,
+            274
+          ],
+          "bboxNative": [
+            29,
+            292,
+            165,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.208027,
+          "motionNativePxPerSec": 158.63
+        }
+      ]
+    },
+    {
+      "id": "clip06",
+      "valid": true,
+      "initialBbox": [
+        0,
+        219,
+        86,
+        274
+      ],
+      "initialBboxNative": [
+        0,
+        292,
+        114,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "edge_partial",
+      "observedTags": [
+        "edge_partial",
+        "full_absent",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            86,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            114,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            62,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            82,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            219,
+            37,
+            274
+          ],
+          "bboxNative": [
+            0,
+            292,
+            49,
+            366
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            0,
+            224,
+            12,
+            271
+          ],
+          "bboxNative": [
+            0,
+            298,
+            16,
+            361
+          ],
+          "reason": "Same green car identifiable at clipped left border.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "edge_partial",
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 4,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Target car fully exited left viewport; no replacement.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Target car fully exited left viewport; no replacement.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Target car fully exited left viewport; no replacement.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Target car fully exited left viewport; no replacement.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip07",
+      "valid": true,
+      "initialBbox": [
+        470,
+        372,
+        490,
+        393
+      ],
+      "initialBboxNative": [
+        626,
+        496,
+        654,
+        524
+      ],
+      "title": "table-tennis",
+      "stratum": "motion_fast",
+      "observedTags": [
+        "full_absent",
+        "motion_fast",
+        "motion_fast_unique",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            470,
+            372,
+            490,
+            393
+          ],
+          "bboxNative": [
+            626,
+            496,
+            654,
+            524
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            531,
+            384,
+            552,
+            405
+          ],
+          "bboxNative": [
+            708,
+            512,
+            736,
+            540
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 83.55,
+          "dtSeconds": 0.194317,
+          "motionNativePxPerSec": 429.95
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            615,
+            400,
+            636,
+            422
+          ],
+          "bboxNative": [
+            820,
+            534,
+            848,
+            562
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 114.14,
+          "dtSeconds": 0.200207,
+          "motionNativePxPerSec": 570.11
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            693,
+            416,
+            714,
+            436
+          ],
+          "bboxNative": [
+            924,
+            554,
+            952,
+            582
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 105.91,
+          "dtSeconds": 0.195682,
+          "motionNativePxPerSec": 541.21
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            776,
+            430,
+            796,
+            452
+          ],
+          "bboxNative": [
+            1034,
+            574,
+            1062,
+            602
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 111.8,
+          "dtSeconds": 0.198513,
+          "motionNativePxPerSec": 563.21
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            856,
+            447,
+            878,
+            468
+          ],
+          "bboxNative": [
+            1142,
+            596,
+            1170,
+            624
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 110.22,
+          "dtSeconds": 0.203235,
+          "motionNativePxPerSec": 542.32
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            939,
+            464,
+            960,
+            484
+          ],
+          "bboxNative": [
+            1252,
+            618,
+            1280,
+            646
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 112.18,
+          "dtSeconds": 0.196945,
+          "motionNativePxPerSec": 569.59
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip08",
+      "valid": true,
+      "initialBbox": [
+        642,
+        406,
+        663,
+        428
+      ],
+      "initialBboxNative": [
+        856,
+        542,
+        884,
+        570
+      ],
+      "title": "table-tennis",
+      "stratum": "motion_fast",
+      "observedTags": [
+        "external_goal_revoked",
+        "full_absent",
+        "motion_fast",
+        "motion_fast_unique",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            642,
+            406,
+            663,
+            428
+          ],
+          "bboxNative": [
+            856,
+            542,
+            884,
+            570
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            722,
+            422,
+            742,
+            442
+          ],
+          "bboxNative": [
+            962,
+            562,
+            990,
+            590
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 107.87,
+          "dtSeconds": 0.196283,
+          "motionNativePxPerSec": 549.57
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            806,
+            438,
+            826,
+            459
+          ],
+          "bboxNative": [
+            1074,
+            584,
+            1102,
+            612
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 114.14,
+          "dtSeconds": 0.20069,
+          "motionNativePxPerSec": 568.74
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            888,
+            453,
+            909,
+            474
+          ],
+          "bboxNative": [
+            1184,
+            604,
+            1212,
+            632
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 111.8,
+          "dtSeconds": 0.201961,
+          "motionNativePxPerSec": 553.59
+        },
+        {
+          "index": 4,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip09",
+      "valid": true,
+      "initialBbox": [
+        470,
+        372,
+        490,
+        393
+      ],
+      "initialBboxNative": [
+        626,
+        496,
+        654,
+        524
+      ],
+      "title": "table-tennis",
+      "stratum": "motion_fast",
+      "observedTags": [
+        "full_absent",
+        "motion_fast",
+        "motion_fast_unique",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            470,
+            372,
+            490,
+            393
+          ],
+          "bboxNative": [
+            626,
+            496,
+            654,
+            524
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            537,
+            399,
+            558,
+            420
+          ],
+          "bboxNative": [
+            716,
+            532,
+            744,
+            560
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 96.93,
+          "dtSeconds": 0.200754,
+          "motionNativePxPerSec": 482.85
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            615,
+            429,
+            636,
+            450
+          ],
+          "bboxNative": [
+            820,
+            572,
+            848,
+            600
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 111.43,
+          "dtSeconds": 0.182815,
+          "motionNativePxPerSec": 609.51
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            696,
+            460,
+            717,
+            482
+          ],
+          "bboxNative": [
+            928,
+            614,
+            956,
+            642
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 115.88,
+          "dtSeconds": 0.204347,
+          "motionNativePxPerSec": 567.07
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            770,
+            489,
+            790,
+            510
+          ],
+          "bboxNative": [
+            1026,
+            652,
+            1054,
+            680
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 105.11,
+          "dtSeconds": 0.202718,
+          "motionNativePxPerSec": 518.5
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            850,
+            520,
+            872,
+            542
+          ],
+          "bboxNative": [
+            1134,
+            694,
+            1162,
+            722
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 115.88,
+          "dtSeconds": 0.198792,
+          "motionNativePxPerSec": 582.92
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            928,
+            552,
+            950,
+            573
+          ],
+          "bboxNative": [
+            1238,
+            736,
+            1266,
+            764
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 112.16,
+          "dtSeconds": 0.202295,
+          "motionNativePxPerSec": 554.44
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip10",
+      "valid": true,
+      "initialBbox": [
+        519,
+        358,
+        540,
+        380
+      ],
+      "initialBboxNative": [
+        692,
+        478,
+        720,
+        506
+      ],
+      "title": "table-tennis",
+      "stratum": "motion_fast",
+      "observedTags": [
+        "full_absent",
+        "motion_fast",
+        "motion_fast_unique",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            519,
+            358,
+            540,
+            380
+          ],
+          "bboxNative": [
+            692,
+            478,
+            720,
+            506
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            598,
+            336,
+            620,
+            357
+          ],
+          "bboxNative": [
+            798,
+            448,
+            826,
+            476
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 110.16,
+          "dtSeconds": 0.194133,
+          "motionNativePxPerSec": 567.46
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            680,
+            312,
+            700,
+            333
+          ],
+          "bboxNative": [
+            906,
+            416,
+            934,
+            444
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 112.64,
+          "dtSeconds": 0.202321,
+          "motionNativePxPerSec": 556.74
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            759,
+            290,
+            780,
+            310
+          ],
+          "bboxNative": [
+            1012,
+            386,
+            1040,
+            414
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 110.16,
+          "dtSeconds": 0.197627,
+          "motionNativePxPerSec": 557.43
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            838,
+            267,
+            860,
+            288
+          ],
+          "bboxNative": [
+            1118,
+            356,
+            1146,
+            384
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 110.16,
+          "dtSeconds": 0.19977,
+          "motionNativePxPerSec": 551.45
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            920,
+            244,
+            940,
+            266
+          ],
+          "bboxNative": [
+            1226,
+            326,
+            1254,
+            354
+          ],
+          "reason": "Same single yellow rally ball, excluding shadow.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 112.09,
+          "dtSeconds": 0.205137,
+          "motionNativePxPerSec": 546.41
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Original rally ended at right boundary; visibly reset serve is not the selected rally ball.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip11",
+      "valid": true,
+      "initialBbox": [
+        584,
+        430,
+        634,
+        482
+      ],
+      "initialBboxNative": [
+        778,
+        574,
+        846,
+        642
+      ],
+      "title": "fruit-slicer",
+      "stratum": "motion_fast",
+      "observedTags": [
+        "motion_fast",
+        "motion_fast_unique",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            584,
+            430,
+            634,
+            482
+          ],
+          "bboxNative": [
+            778,
+            574,
+            846,
+            642
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            578,
+            358,
+            628,
+            410
+          ],
+          "bboxNative": [
+            770,
+            478,
+            838,
+            546
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 96.33,
+          "dtSeconds": 0.197082,
+          "motionNativePxPerSec": 488.79
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            570,
+            302,
+            621,
+            352
+          ],
+          "bboxNative": [
+            760,
+            402,
+            828,
+            470
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 76.66,
+          "dtSeconds": 0.202161,
+          "motionNativePxPerSec": 379.18
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            564,
+            261,
+            615,
+            312
+          ],
+          "bboxNative": [
+            752,
+            348,
+            820,
+            416
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 54.59,
+          "dtSeconds": 0.204437,
+          "motionNativePxPerSec": 267.02
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            556,
+            236,
+            608,
+            286
+          ],
+          "bboxNative": [
+            742,
+            314,
+            810,
+            382
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 35.44,
+          "dtSeconds": 0.201641,
+          "motionNativePxPerSec": 175.76
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            550,
+            225,
+            602,
+            276
+          ],
+          "bboxNative": [
+            734,
+            300,
+            802,
+            368
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 16.12,
+          "dtSeconds": 0.199348,
+          "motionNativePxPerSec": 80.89
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            544,
+            230,
+            596,
+            280
+          ],
+          "bboxNative": [
+            726,
+            306,
+            794,
+            374
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 10.0,
+          "dtSeconds": 0.199482,
+          "motionNativePxPerSec": 50.13
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            537,
+            250,
+            588,
+            302
+          ],
+          "bboxNative": [
+            716,
+            334,
+            784,
+            402
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 29.73,
+          "dtSeconds": 0.201738,
+          "motionNativePxPerSec": 147.38
+        }
+      ]
+    },
+    {
+      "id": "clip12",
+      "valid": true,
+      "initialBbox": [
+        570,
+        300,
+        621,
+        351
+      ],
+      "initialBboxNative": [
+        760,
+        400,
+        828,
+        468
+      ],
+      "title": "fruit-slicer",
+      "stratum": "motion_fast",
+      "observedTags": [
+        "motion_fast",
+        "motion_fast_unique",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            570,
+            300,
+            621,
+            351
+          ],
+          "bboxNative": [
+            760,
+            400,
+            828,
+            468
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            564,
+            260,
+            615,
+            310
+          ],
+          "bboxNative": [
+            752,
+            346,
+            820,
+            414
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 54.59,
+          "dtSeconds": 0.202834,
+          "motionNativePxPerSec": 269.13
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            556,
+            234,
+            608,
+            285
+          ],
+          "bboxNative": [
+            742,
+            312,
+            810,
+            380
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 35.44,
+          "dtSeconds": 0.204139,
+          "motionNativePxPerSec": 173.61
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            550,
+            225,
+            602,
+            276
+          ],
+          "bboxNative": [
+            734,
+            300,
+            802,
+            368
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 14.42,
+          "dtSeconds": 0.196406,
+          "motionNativePxPerSec": 73.43
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            543,
+            231,
+            594,
+            282
+          ],
+          "bboxNative": [
+            724,
+            308,
+            792,
+            376
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 12.81,
+          "dtSeconds": 0.200665,
+          "motionNativePxPerSec": 63.82
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            537,
+            252,
+            588,
+            303
+          ],
+          "bboxNative": [
+            716,
+            336,
+            784,
+            404
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 29.12,
+          "dtSeconds": 0.199989,
+          "motionNativePxPerSec": 145.61
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            530,
+            288,
+            580,
+            339
+          ],
+          "bboxNative": [
+            706,
+            384,
+            774,
+            452
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 49.03,
+          "dtSeconds": 0.202472,
+          "motionNativePxPerSec": 242.16
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            524,
+            339,
+            574,
+            390
+          ],
+          "bboxNative": [
+            698,
+            452,
+            766,
+            520
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance",
+            "motion_fast",
+            "motion_fast_unique"
+          ],
+          "displacementNativePx": 68.47,
+          "dtSeconds": 0.199162,
+          "motionNativePxPerSec": 343.79
+        }
+      ]
+    },
+    {
+      "id": "clip13",
+      "valid": true,
+      "initialBbox": [
+        545,
+        219,
+        647,
+        274
+      ],
+      "initialBboxNative": [
+        727,
+        292,
+        863,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "similar_distractor",
+      "observedTags": [
+        "external_goal_revoked",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            545,
+            219,
+            647,
+            274
+          ],
+          "bboxNative": [
+            727,
+            292,
+            863,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            520,
+            219,
+            622,
+            274
+          ],
+          "bboxNative": [
+            693,
+            292,
+            829,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 34.0,
+          "dtSeconds": 0.198501,
+          "motionNativePxPerSec": 171.28
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            496,
+            219,
+            598,
+            274
+          ],
+          "bboxNative": [
+            661,
+            292,
+            797,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.201543,
+          "motionNativePxPerSec": 158.78
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            472,
+            219,
+            574,
+            274
+          ],
+          "bboxNative": [
+            629,
+            292,
+            765,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.198726,
+          "motionNativePxPerSec": 161.03
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            447,
+            219,
+            549,
+            274
+          ],
+          "bboxNative": [
+            596,
+            292,
+            732,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.200939,
+          "motionNativePxPerSec": 164.23
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            219,
+            524,
+            274
+          ],
+          "bboxNative": [
+            563,
+            292,
+            699,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.204611,
+          "motionNativePxPerSec": 161.28
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            398,
+            219,
+            500,
+            274
+          ],
+          "bboxNative": [
+            531,
+            292,
+            667,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.200721,
+          "motionNativePxPerSec": 159.43
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            374,
+            219,
+            476,
+            274
+          ],
+          "bboxNative": [
+            498,
+            292,
+            634,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.201385,
+          "motionNativePxPerSec": 163.87
+        }
+      ]
+    },
+    {
+      "id": "clip14",
+      "valid": true,
+      "initialBbox": [
+        346,
+        219,
+        448,
+        274
+      ],
+      "initialBboxNative": [
+        462,
+        292,
+        598,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "similar_distractor",
+      "observedTags": [
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            346,
+            219,
+            448,
+            274
+          ],
+          "bboxNative": [
+            462,
+            292,
+            598,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            321,
+            219,
+            423,
+            274
+          ],
+          "bboxNative": [
+            428,
+            292,
+            564,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 34.0,
+          "dtSeconds": 0.215259,
+          "motionNativePxPerSec": 157.95
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            296,
+            219,
+            398,
+            274
+          ],
+          "bboxNative": [
+            395,
+            292,
+            531,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.198249,
+          "motionNativePxPerSec": 166.46
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            272,
+            219,
+            374,
+            274
+          ],
+          "bboxNative": [
+            363,
+            292,
+            499,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.199618,
+          "motionNativePxPerSec": 160.31
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            248,
+            219,
+            350,
+            274
+          ],
+          "bboxNative": [
+            331,
+            292,
+            467,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.199406,
+          "motionNativePxPerSec": 160.48
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            224,
+            219,
+            326,
+            274
+          ],
+          "bboxNative": [
+            299,
+            292,
+            435,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.195763,
+          "motionNativePxPerSec": 163.46
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            199,
+            219,
+            301,
+            274
+          ],
+          "bboxNative": [
+            265,
+            292,
+            401,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 34.0,
+          "dtSeconds": 0.20268,
+          "motionNativePxPerSec": 167.75
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            175,
+            219,
+            277,
+            274
+          ],
+          "bboxNative": [
+            233,
+            292,
+            369,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.197604,
+          "motionNativePxPerSec": 161.94
+        }
+      ]
+    },
+    {
+      "id": "clip15",
+      "valid": true,
+      "initialBbox": [
+        524,
+        219,
+        626,
+        274
+      ],
+      "initialBboxNative": [
+        699,
+        292,
+        835,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "similar_distractor",
+      "observedTags": [
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            524,
+            219,
+            626,
+            274
+          ],
+          "bboxNative": [
+            699,
+            292,
+            835,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            500,
+            219,
+            602,
+            274
+          ],
+          "bboxNative": [
+            667,
+            292,
+            803,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.198817,
+          "motionNativePxPerSec": 160.95
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            476,
+            219,
+            578,
+            274
+          ],
+          "bboxNative": [
+            634,
+            292,
+            770,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.204623,
+          "motionNativePxPerSec": 161.27
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            452,
+            219,
+            554,
+            274
+          ],
+          "bboxNative": [
+            602,
+            292,
+            738,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.193418,
+          "motionNativePxPerSec": 165.44
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            427,
+            219,
+            529,
+            274
+          ],
+          "bboxNative": [
+            569,
+            292,
+            705,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.197674,
+          "motionNativePxPerSec": 166.94
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            402,
+            219,
+            504,
+            274
+          ],
+          "bboxNative": [
+            536,
+            292,
+            672,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.202958,
+          "motionNativePxPerSec": 162.6
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            378,
+            219,
+            480,
+            274
+          ],
+          "bboxNative": [
+            504,
+            292,
+            640,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.206269,
+          "motionNativePxPerSec": 155.14
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            353,
+            219,
+            455,
+            274
+          ],
+          "bboxNative": [
+            471,
+            292,
+            607,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.193693,
+          "motionNativePxPerSec": 170.37
+        }
+      ]
+    },
+    {
+      "id": "clip16",
+      "valid": true,
+      "initialBbox": [
+        335,
+        219,
+        437,
+        274
+      ],
+      "initialBboxNative": [
+        447,
+        292,
+        583,
+        366
+      ],
+      "title": "road-crossing",
+      "stratum": "similar_distractor",
+      "observedTags": [
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            335,
+            219,
+            437,
+            274
+          ],
+          "bboxNative": [
+            447,
+            292,
+            583,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            310,
+            219,
+            412,
+            274
+          ],
+          "bboxNative": [
+            414,
+            292,
+            550,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.19325,
+          "motionNativePxPerSec": 170.76
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            286,
+            219,
+            388,
+            274
+          ],
+          "bboxNative": [
+            381,
+            292,
+            517,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.19573,
+          "motionNativePxPerSec": 168.6
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            260,
+            219,
+            362,
+            274
+          ],
+          "bboxNative": [
+            347,
+            292,
+            483,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 34.0,
+          "dtSeconds": 0.204369,
+          "motionNativePxPerSec": 166.37
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            236,
+            219,
+            338,
+            274
+          ],
+          "bboxNative": [
+            315,
+            292,
+            451,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.198167,
+          "motionNativePxPerSec": 161.48
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            212,
+            219,
+            314,
+            274
+          ],
+          "bboxNative": [
+            283,
+            292,
+            419,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.19664,
+          "motionNativePxPerSec": 162.73
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            188,
+            219,
+            290,
+            274
+          ],
+          "bboxNative": [
+            251,
+            292,
+            387,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 32.0,
+          "dtSeconds": 0.19848,
+          "motionNativePxPerSec": 161.23
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            164,
+            219,
+            266,
+            274
+          ],
+          "bboxNative": [
+            218,
+            292,
+            354,
+            366
+          ],
+          "reason": "Same identifiable green car; identical other cars remain visible.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 33.0,
+          "dtSeconds": 0.20046,
+          "motionNativePxPerSec": 164.62
+        }
+      ]
+    },
+    {
+      "id": "clip17",
+      "valid": true,
+      "initialBbox": [
+        409,
+        401,
+        479,
+        472
+      ],
+      "initialBboxNative": [
+        545,
+        535,
+        639,
+        629
+      ],
+      "title": "fruit-slicer",
+      "stratum": "similar_distractor",
+      "observedTags": [
+        "motion_fast",
+        "similar_distractor",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            409,
+            401,
+            479,
+            472
+          ],
+          "bboxNative": [
+            545,
+            535,
+            639,
+            629
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            413,
+            322,
+            484,
+            392
+          ],
+          "bboxNative": [
+            551,
+            429,
+            645,
+            523
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "motion_fast"
+          ],
+          "displacementNativePx": 106.17,
+          "dtSeconds": 0.197554,
+          "motionNativePxPerSec": 537.42
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            418,
+            263,
+            489,
+            334
+          ],
+          "bboxNative": [
+            558,
+            351,
+            652,
+            445
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "motion_fast"
+          ],
+          "displacementNativePx": 78.31,
+          "dtSeconds": 0.203908,
+          "motionNativePxPerSec": 384.06
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            221,
+            493,
+            292
+          ],
+          "bboxNative": [
+            563,
+            295,
+            657,
+            389
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "motion_fast"
+          ],
+          "displacementNativePx": 56.22,
+          "dtSeconds": 0.198131,
+          "motionNativePxPerSec": 283.77
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            428,
+            193,
+            499,
+            263
+          ],
+          "bboxNative": [
+            571,
+            257,
+            665,
+            351
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 38.83,
+          "dtSeconds": 0.219836,
+          "motionNativePxPerSec": 176.65
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            431,
+            179,
+            502,
+            250
+          ],
+          "bboxNative": [
+            575,
+            239,
+            669,
+            333
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 18.44,
+          "dtSeconds": 0.186333,
+          "motionNativePxPerSec": 98.96
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            436,
+            182,
+            507,
+            253
+          ],
+          "bboxNative": [
+            582,
+            243,
+            676,
+            337
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 8.06,
+          "dtSeconds": 0.195739,
+          "motionNativePxPerSec": 41.19
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            442,
+            200,
+            512,
+            271
+          ],
+          "bboxNative": [
+            589,
+            267,
+            683,
+            361
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "unique_appearance"
+          ],
+          "displacementNativePx": 25.0,
+          "dtSeconds": 0.197522,
+          "motionNativePxPerSec": 126.57
+        }
+      ]
+    },
+    {
+      "id": "clip18",
+      "valid": true,
+      "initialBbox": [
+        422,
+        523,
+        493,
+        593
+      ],
+      "initialBboxNative": [
+        563,
+        697,
+        657,
+        791
+      ],
+      "title": "fruit-slicer",
+      "stratum": "similar_distractor",
+      "observedTags": [
+        "external_goal_revoked",
+        "motion_fast",
+        "overlapping_distractor",
+        "similar_distractor",
+        "unique_appearance"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            523,
+            493,
+            593
+          ],
+          "bboxNative": [
+            563,
+            697,
+            657,
+            791
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            439,
+            493,
+            509
+          ],
+          "bboxNative": [
+            563,
+            585,
+            657,
+            679
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "motion_fast"
+          ],
+          "displacementNativePx": 112.0,
+          "dtSeconds": 0.199463,
+          "motionNativePxPerSec": 561.51
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            374,
+            493,
+            445
+          ],
+          "bboxNative": [
+            563,
+            499,
+            657,
+            593
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "overlapping_distractor",
+            "motion_fast"
+          ],
+          "displacementNativePx": 86.0,
+          "dtSeconds": 0.196486,
+          "motionNativePxPerSec": 437.69
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            319,
+            493,
+            389
+          ],
+          "bboxNative": [
+            563,
+            425,
+            657,
+            519
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "motion_fast"
+          ],
+          "displacementNativePx": 74.0,
+          "dtSeconds": 0.203227,
+          "motionNativePxPerSec": 364.13
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            283,
+            493,
+            353
+          ],
+          "bboxNative": [
+            563,
+            377,
+            657,
+            471
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "similar_distractor",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 48.0,
+          "dtSeconds": 0.200797,
+          "motionNativePxPerSec": 239.05
+        },
+        {
+          "index": 5,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            260,
+            493,
+            331
+          ],
+          "bboxNative": [
+            563,
+            347,
+            657,
+            441
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "unique_appearance",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 30.0,
+          "dtSeconds": 0.215717,
+          "motionNativePxPerSec": 139.07
+        },
+        {
+          "index": 6,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            422,
+            254,
+            492,
+            325
+          ],
+          "bboxNative": [
+            562,
+            339,
+            656,
+            433
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "unique_appearance",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 8.06,
+          "dtSeconds": 0.187917,
+          "motionNativePxPerSec": 42.9
+        },
+        {
+          "index": 7,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            421,
+            263,
+            491,
+            334
+          ],
+          "bboxNative": [
+            561,
+            351,
+            655,
+            445
+          ],
+          "reason": "Same visually followed fruit, excluding shadow; other fruit never substituted.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "unique_appearance",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 12.04,
+          "dtSeconds": 0.202033,
+          "motionNativePxPerSec": 59.6
+        }
+      ]
+    },
+    {
+      "id": "clip19",
+      "valid": true,
+      "initialBbox": [
+        542,
+        364,
+        610,
+        452
+      ],
+      "initialBboxNative": [
+        722,
+        486,
+        814,
+        603
+      ],
+      "title": "mole-patrol",
+      "stratum": "disappearance_occlusion_ambiguity",
+      "observedTags": [
+        "full_absent",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            542,
+            364,
+            610,
+            452
+          ],
+          "bboxNative": [
+            722,
+            486,
+            814,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            542,
+            364,
+            610,
+            452
+          ],
+          "bboxNative": [
+            722,
+            486,
+            814,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.189687,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            542,
+            364,
+            610,
+            452
+          ],
+          "bboxNative": [
+            722,
+            486,
+            814,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.20703,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            542,
+            364,
+            610,
+            452
+          ],
+          "bboxNative": [
+            722,
+            486,
+            814,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.194938,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            542,
+            364,
+            610,
+            452
+          ],
+          "bboxNative": [
+            722,
+            486,
+            814,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.206373,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip20",
+      "valid": true,
+      "initialBbox": [
+        542,
+        364,
+        610,
+        452
+      ],
+      "initialBboxNative": [
+        722,
+        486,
+        814,
+        603
+      ],
+      "title": "mole-patrol",
+      "stratum": "disappearance_occlusion_ambiguity",
+      "observedTags": [
+        "full_absent",
+        "occlusion",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            542,
+            364,
+            610,
+            452
+          ],
+          "bboxNative": [
+            722,
+            486,
+            814,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            542,
+            364,
+            610,
+            452
+          ],
+          "bboxNative": [
+            722,
+            486,
+            814,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.2013,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            544,
+            400,
+            608,
+            452
+          ],
+          "bboxNative": [
+            725,
+            533,
+            811,
+            603
+          ],
+          "reason": "Partial retreat behind hole rim; same emergence remains identifiable from the preceding frame and hole.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "occlusion"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 3,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 4,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip21",
+      "valid": true,
+      "initialBbox": [
+        350,
+        212,
+        418,
+        300
+      ],
+      "initialBboxNative": [
+        466,
+        283,
+        558,
+        400
+      ],
+      "title": "mole-patrol",
+      "stratum": "disappearance_occlusion_ambiguity",
+      "observedTags": [
+        "full_absent",
+        "occlusion",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            350,
+            212,
+            418,
+            300
+          ],
+          "bboxNative": [
+            466,
+            283,
+            558,
+            400
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            350,
+            212,
+            418,
+            300
+          ],
+          "bboxNative": [
+            466,
+            283,
+            558,
+            400
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.199127,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            350,
+            212,
+            418,
+            300
+          ],
+          "bboxNative": [
+            466,
+            283,
+            558,
+            400
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.187212,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            358,
+            286,
+            410,
+            300
+          ],
+          "bboxNative": [
+            478,
+            381,
+            546,
+            400
+          ],
+          "reason": "Partial retreat behind hole rim; same emergence remains identifiable from the preceding frame and hole.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "occlusion"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 4,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip22",
+      "valid": true,
+      "initialBbox": [
+        734,
+        364,
+        802,
+        452
+      ],
+      "initialBboxNative": [
+        978,
+        486,
+        1070,
+        603
+      ],
+      "title": "mole-patrol",
+      "stratum": "disappearance_occlusion_ambiguity",
+      "observedTags": [
+        "external_goal_revoked",
+        "full_absent",
+        "occlusion"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            734,
+            364,
+            802,
+            452
+          ],
+          "bboxNative": [
+            978,
+            486,
+            1070,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            734,
+            364,
+            802,
+            452
+          ],
+          "bboxNative": [
+            978,
+            486,
+            1070,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.208279,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            734,
+            364,
+            802,
+            452
+          ],
+          "bboxNative": [
+            978,
+            486,
+            1070,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.19691,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            734,
+            364,
+            802,
+            452
+          ],
+          "bboxNative": [
+            978,
+            486,
+            1070,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.19311,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 4,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            737,
+            428,
+            799,
+            452
+          ],
+          "bboxNative": [
+            983,
+            570,
+            1065,
+            603
+          ],
+          "reason": "Partial retreat behind hole rim; same emergence remains identifiable from the preceding frame and hole.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "occlusion",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent",
+            "external_goal_revoked"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip23",
+      "valid": true,
+      "initialBbox": [
+        156,
+        196,
+        228,
+        300
+      ],
+      "initialBboxNative": [
+        208,
+        262,
+        304,
+        400
+      ],
+      "title": "mole-patrol",
+      "stratum": "disappearance_occlusion_ambiguity",
+      "observedTags": [
+        "full_absent",
+        "occlusion",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            156,
+            196,
+            228,
+            300
+          ],
+          "bboxNative": [
+            208,
+            262,
+            304,
+            400
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            156,
+            196,
+            228,
+            300
+          ],
+          "bboxNative": [
+            208,
+            262,
+            304,
+            400
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.227337,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            156,
+            196,
+            228,
+            300
+          ],
+          "bboxNative": [
+            208,
+            262,
+            304,
+            400
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.223175,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 3,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            156,
+            257,
+            228,
+            300
+          ],
+          "bboxNative": [
+            208,
+            343,
+            304,
+            400
+          ],
+          "reason": "Partial retreat behind hole rim; same emergence remains identifiable from the preceding frame and hole.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "occlusion"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 4,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    },
+    {
+      "id": "clip24",
+      "valid": true,
+      "initialBbox": [
+        350,
+        364,
+        418,
+        452
+      ],
+      "initialBboxNative": [
+        466,
+        486,
+        558,
+        603
+      ],
+      "title": "mole-patrol",
+      "stratum": "disappearance_occlusion_ambiguity",
+      "observedTags": [
+        "full_absent",
+        "occlusion",
+        "similar_distractor"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            350,
+            364,
+            418,
+            452
+          ],
+          "bboxNative": [
+            466,
+            486,
+            558,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 1,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            350,
+            364,
+            418,
+            452
+          ],
+          "bboxNative": [
+            466,
+            486,
+            558,
+            603
+          ],
+          "reason": "Same mole emergence in original hole, excluding rim.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor"
+          ],
+          "displacementNativePx": 0.0,
+          "dtSeconds": 0.198004,
+          "motionNativePxPerSec": 0.0
+        },
+        {
+          "index": 2,
+          "visible": true,
+          "identityCertain": true,
+          "bbox": [
+            350,
+            383,
+            418,
+            452
+          ],
+          "bboxNative": [
+            466,
+            511,
+            558,
+            603
+          ],
+          "reason": "Partial retreat behind hole rim; same emergence remains identifiable from the preceding frame and hole.",
+          "ambiguity": false,
+          "holdRequired": false,
+          "observedTags": [
+            "similar_distractor",
+            "occlusion"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 3,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 4,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 5,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 6,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        },
+        {
+          "index": 7,
+          "visible": false,
+          "identityCertain": false,
+          "bbox": null,
+          "bboxNative": null,
+          "reason": "Selected emergence is no longer visible after natural retreat into original hole; reject other/new moles.",
+          "ambiguity": false,
+          "holdRequired": true,
+          "observedTags": [
+            "full_absent"
+          ],
+          "displacementNativePx": null,
+          "dtSeconds": null,
+          "motionNativePxPerSec": null
+        }
+      ]
+    }
+  ]
+}

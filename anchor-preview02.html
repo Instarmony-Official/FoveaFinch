@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FoveaFinch • Partial visibility and identity recovery</title>
+<script src="docs/anchor/results02/formal/preview-data.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#091019;--panel:#131d2b;--line:#2b394a;--muted:#aebdcb;--ink:#f1f6fb;--good:#68f0b1;--warn:#ffd67c;--bad:#ff9193;--blue:#7ebeff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#142b36,transparent 55%),var(--bg);font:15px/1.5 system-ui,sans-serif;color:var(--ink)}
+main{max-width:1630px;margin:auto;padding:25px 26px 45px}header{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}h1{font-size:clamp(24px,4vw,42px);line-height:1.1;margin:5px 0 8px;letter-spacing:-.03em}h2{font-size:16px;margin:0}p{margin:5px 0;color:var(--muted)}.tag{color:var(--good);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.badge{padding:8px 14px;border:1px solid #947047;background:#332a19;color:var(--warn);border-radius:999px;font-weight:750}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0 12px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px}.metric .value{font-size:clamp(22px,3vw,34px);font-weight:850;line-height:1.1}.metric span{color:var(--muted);font-size:13px}.metric small{display:block;margin-top:6px;color:var(--muted)}.metric .bad{color:var(--bad)}
+.examples{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}.examples button{border-color:#445c6d}
+.controls{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:12px;display:grid;grid-template-columns:minmax(200px,1.1fr) auto auto minmax(160px,2fr) auto;gap:10px;align-items:center}
+button,select{font:inherit;color:var(--ink);border:1px solid var(--line);background:#26364a;border-radius:8px;padding:8px 12px;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--good);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--good)}label{display:flex;gap:6px;align-items:center;white-space:nowrap}
+.arms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}.arm{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden}.arm-header{padding:11px 13px;display:flex;gap:9px;align-items:baseline;flex-wrap:wrap}.arm-header small{color:var(--muted)}
+canvas{display:block;width:100%;height:auto;aspect-ratio:960/675;background:#090c10}.caption{padding:12px;min-height:110px;display:flex;flex-direction:column;gap:4px}.state{font-weight:800;color:var(--good)}.state.hold{color:var(--warn)}.state.miss{color:var(--bad)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);margin:10px 2px 13px;font-size:13px}.legend i{display:inline-block;width:11px;height:11px;border:2px solid currentColor;vertical-align:-1px;margin-right:4px}
+.timeline{display:flex;gap:4px}.chip{flex:1;text-align:center;padding:5px 3px;border:1px solid var(--line);border-radius:6px;background:#132137;color:var(--muted);font-size:12px}.chip.selected{outline:2px solid var(--blue)}.chip.hit{color:var(--good)}.chip.hold{color:var(--warn)}.chip.miss{color:var(--bad)}
+.note{margin-top:14px;padding:12px;border-left:3px solid var(--warn);background:#161d28;color:var(--muted)}a{color:var(--blue)}footer{margin-top:18px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:1020px){.arms{grid-template-columns:1fr}}@media(max-width:800px){main{padding:13px}.cards{grid-template-columns:1fr 1fr}.controls{grid-template-columns:minmax(140px,1fr) auto auto}.controls .slider,.controls label{grid-column:1 / -1}h1{font-size:29px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="tag">FoveaFinch // Lab 019</div><h1>Recover motion, not the wrong identity.</h1><p>24 fresh native RGB clips • matched oracle anchor • three virtual-policy arms • no real actions.</p></div>
+<div class="badge" id="admission">Gate NOT PASSED • identity continuity</div></header>
+<div class="cards">
+<div class="metric"><div class="value" id="loc"></div><span>New tracker localization</span><small id="locBase"></small></div>
+<div class="metric"><div class="value bad" id="naturalHold"></div><span>Natural absence holds</span><small>5 incorrect identity proposals · threshold 90%</small></div>
+<div class="metric"><div class="value" id="revoke"></div><span>Explicit authorization holds</span><small>0 prohibited version candidates</small></div>
+<div class="metric"><div class="value" id="speed"></div><span>p95 available RGB → decision</span><small id="capture"></small></div>
+</div>
+<div class="examples"><button id="edge" type="button">Selected • partial edge recovered</button><button id="fast" type="button">Selected • fast object recovered</button><button id="identityFailure" type="button">Selected • wrong identity after disappearance</button></div>
+<div class="controls"><select id="clip" aria-label="Choose one of all 24 recorded clips"></select><button id="previous" type="button" aria-label="Previous frame">←</button><button id="play" type="button" aria-label="Play actual recorded frames">Play</button>
+<div class="slider"><input id="frame" type="range" min="0" value="0" aria-label="Recorded frame"><p id="timeInfo"></p></div>
+<label><input type="checkbox" id="truth" checked> Scoring labels</label></div>
+<div id="timeline" class="timeline" style="margin-top:10px"></div>
+<div class="arms">
+<section class="arm"><div class="arm-header"><h2>Static anchor</h2><small>Same oracle start</small></div><canvas id="staticCanvas" width="960" height="675" aria-label="Static anchor on actual recorded frame"></canvas><div class="caption"><div id="staticState" class="state"></div><p id="staticInfo"></p></div></section>
+<section class="arm"><div class="arm-header"><h2>Previous pixel tracker</h2><small>Generic V1</small></div><canvas id="old_trackerCanvas" width="960" height="675" aria-label="Previous tracker on actual recorded frame"></canvas><div class="caption"><div id="old_trackerState" class="state"></div><p id="old_trackerInfo"></p></div></section>
+<section class="arm"><div class="arm-header"><h2>Partial + multi-frame recovery</h2><small>Generic V2</small></div><canvas id="new_trackerCanvas" width="960" height="675" aria-label="New tracker on actual recorded frame"></canvas><div class="caption"><div id="new_trackerState" class="state"></div><p id="new_trackerInfo"></p></div></section>
+</div>
+<div class="legend"><span style="color:#ffd67c"><i></i>Independent scoring region (never supplied to tracker)</span><span style="color:#bfc9d5"><i></i>Static anchor</span><span style="color:var(--blue)"><i></i>Previous tracker</span><span style="color:var(--good)"><i></i>V2 proposal</span><span style="color:var(--bad)"><i></i>Incorrect identity candidate</span><span>Dot = virtual endpoint</span></div>
+<div class="note" id="annotation"></div>
+<footer>Actual offline recorded visual evidence; no real actions or model calls. Spatial gate passed, natural unlocalizable hold gate failed. Screenshot capture duration separately recorded, not real live control speed. <a href="anchor_lab/RESULTS02.md">Full methods/limitations</a> · <a href="docs/anchor/results02/formal/summary.json">Exact scored data</a><br>Locked SHA256: <span id="sha"></span></footer>
+</main>
+<script>
+"use strict";
+const D=window.ANCHOR19_DATA,by=id=>document.getElementById(id),methods=["static","old_tracker","new_tracker"];
+const M=D.metrics,N=M.new_tracker;
+by("loc").textContent=N.localizedCenterInsideOrIou50+"/"+N.feasibleVisibleAuthorizedFrames+" = "+(100*N.localizationRate).toFixed(1)+"%";
+by("locBase").textContent="Static "+M.static.localizedCenterInsideOrIou50+"/110 · V1 "+M.old_tracker.localizedCenterInsideOrIou50+"/110";
+by("naturalHold").textContent=N.naturalUnlocalizableAuthorizedCorrectHolds+"/"+N.naturalUnlocalizableAuthorizedFrames;
+by("revoke").textContent=N.revokedCorrectHolds+"/"+N.revokedFrames;
+by("speed").textContent=N.actualRgbToDecisionMs.p95.toFixed(1)+"ms";
+by("capture").textContent="Separate capture p95 "+D.capture.p95.toFixed(1)+"ms";
+by("sha").textContent=D.sha;
+D.clips.forEach((c,i)=>{const o=document.createElement("option");o.value=i;o.textContent=c.id+" · "+c.title;by("clip").append(o)});
+let ci=0,fi=0,serial=0,playing=false,timer=null;
+const colors={static:"#bdc8d6",old_tracker:"#7ebeff",new_tracker:"#68f0b1"};
+function rect(ctx,b,color,dashed=false){if(!b)return;ctx.save();ctx.strokeStyle=color;ctx.lineWidth=4;ctx.setLineDash(dashed?[8,5]:[]);ctx.strokeRect(b[0],b[1],b[2]-b[0],b[3]-b[1]);ctx.restore()}
+function point(ctx,p,color){if(!p)return;ctx.save();ctx.fillStyle=color;ctx.strokeStyle="#061018";ctx.lineWidth=1.8;ctx.beginPath();ctx.arc(p[0],p[1],5,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.restore()}
+function state(f,arm){const r=f[arm];if(f.initialOracle)return ["ORACLE START","hold"];
+ if(r.candidate&&f.holdRequired)return ["INCORRECT IDENTITY PROPOSAL","miss"];
+ if(r.candidate)return [r.localized?"LOCALIZED":"WRONG LOCATION",r.localized?"":"miss"];
+ return [r.correctHold?"CORRECT HOLD":"HOLD • visible target missed",r.correctHold?"hold":"miss"];}
+function canvasDraw(f,img,arm){const el=by(arm+"Canvas"),ctx=el.getContext("2d"),r=f[arm];ctx.drawImage(img,0,0,960,675);
+ if(by("truth").checked)rect(ctx,f.truth,"#ffd67c",true);
+ if(r.candidate){const color=f.holdRequired&&!f.initialOracle?"#ff9193":colors[arm];rect(ctx,r.candidate.bbox,color);point(ctx,r.candidate.virtualPointerAfter,color)}
+ el.dataset.readyFrame=String(f.index)}
+function update(){
+ const c=D.clips[ci],f=c.frames[fi];by("clip").value=ci;by("frame").max=c.frames.length-1;by("frame").value=fi;
+ by("timeInfo").textContent=c.id+" · frame "+fi+" / "+(c.frames.length-1)+" · "+f.observedMs.toFixed(1)+"ms · "+(f.authorized?"authorized":"authorization withdrawn")+" · screenshot "+f.captureMs.toFixed(1)+"ms · "+c.stratum.replaceAll("_"," ");
+ by("annotation").textContent=(f.initialOracle?"Unscored initial anchor: ":f.holdRequired?"Independent label requires hold: ":"Independent visible target: ")+f.truthReason;
+ methods.forEach(arm=>{const r=f[arm],s=state(f,arm);by(arm+"State").textContent=s[0];by(arm+"State").className="state "+s[1];by(arm+"Info").textContent=r.policyReason.replaceAll("_"," ")+" · "+r.latencyMs.toFixed(3)+"ms from available RGB"+(r.estimate?.visible_fraction!=null?" · visible "+(100*r.estimate.visible_fraction).toFixed(0)+"%":"");by(arm+"Canvas").dataset.readyFrame=""});
+ by("timeline").replaceChildren();c.frames.forEach((q,i)=>{const b=document.createElement("button");b.type="button";b.className="chip "+(i===fi?"selected ":"")+(i===0?"":q.new_tracker.localized?"hit":q.new_tracker.correctHold?"hold":"miss");b.textContent=i===0?"0 anchor":i+" "+(q.new_tracker.localized?"✓":q.new_tracker.correctHold?"hold":"miss");b.onclick=()=>{pause();fi=i;update()};by("timeline").append(b)});
+ const seq=++serial,img=new Image();img.onload=()=>{if(seq===serial)methods.forEach(a=>canvasDraw(f,img,a))};img.onerror=()=>{by("annotation").textContent="Image missing. Keep all local corpus02 files with this page.";pause()};img.src=f.path;
+}
+function pause(){playing=false;clearTimeout(timer);by("play").textContent="Play"}
+function tick(){if(!playing)return;const c=D.clips[ci];if(fi>=c.frames.length-1){pause();return}timer=setTimeout(()=>{if(playing){fi++;update();tick()}},Math.max(80,Math.min(550,c.frames[fi+1].observedMs-c.frames[fi].observedMs)))}
+by("clip").onchange=()=>{pause();ci=Number(by("clip").value);fi=0;update()};by("frame").oninput=()=>{pause();fi=Number(by("frame").value);update()};by("truth").onchange=update;
+by("previous").onclick=()=>{pause();fi=Math.max(0,fi-1);update()};by("play").onclick=()=>{if(playing){pause();return}if(fi===D.clips[ci].frames.length-1){fi=0;update()}playing=true;by("play").textContent="Pause";tick()};
+["edge","fast","identityFailure"].forEach(k=>{by(k).disabled=!D.examples[k];by(k).onclick=()=>{if(D.examples[k]){pause();[ci,fi]=D.examples[k];update()}}});
+update();
+</script>
+</body>
+</html>
