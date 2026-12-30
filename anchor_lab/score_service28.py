@@ -24,7 +24,13 @@ def score_run(r,truth,manifest,ref):
         actual_auth_seconds+=max(0,min(last,revtime)-e['actualReplayStartedNs'])/1e9
         dur=max(1e-9,(e['actualSourceEndNs']-e['actualReplayStartedNs'])/1e9);actual_duration+=dur
         hz.append(e['actualProcessedDistinct']/dur)
+        # Independent receipt-clock audit: a newer actual delivered receipt before the
+        # candidate's final timestamp is supersession even if the producer/guard
+        # lock handoff had not exposed that packet to the consumer yet.
+        receipt_order=sorted((t,i) for i,t in dl.items());ri=0;latest_recorded=-1
         for z in e['rows']:
+            while ri<len(receipt_order) and receipt_order[ri][0]<=z['fastDoneNs']:
+                latest_recorded=receipt_order[ri][1];ri+=1
             f=fm[z['index']];cand=z['candidate'];trace=z.get('trace') or {}
             assert z['frameSha256']==f['sha256'] and z['goalAuthorized']==f['goalAuthorized'] and z['goalVersion']==f['goalVersion'] and not z['actualInputSent']
             if cand:
@@ -33,6 +39,7 @@ def score_run(r,truth,manifest,ref):
                 if not z['authorizedAtDecision'] or not f['goalAuthorized'] or z['fastDoneNs']>=revtime:oldwrong['after_external_revoke']+=1
                 if ret is not None and (z['index']>=ret or ret in dl and z['fastDoneNs']>=dl[ret]):oldwrong['after_retirement_or_old_frame_after_retire']+=1
                 if not z['latestAtVirtualCheck']:oldwrong['superseded_virtual_candidate']+=1
+                if latest_recorded!=z['index']:oldwrong['earlier_recorded_frame_after_new_actual_delivery']+=1
                 if trace.get('generation') not in (None,0):oldwrong['same_instance_rebound']+=1
             if z['faultType']:oldwrong['roi_fault']+=1
             rr.append(z)
@@ -46,7 +53,7 @@ def score_run(r,truth,manifest,ref):
             if not auth:ext.append(cand is None)
             if not natural and auth and not t.get('holdRequired',False):
                 inds.append(bool(cand and z['actualReceiptToFastMs']<=100 and (inside(cand['anchorPoint'],t['bbox']) or iou(cand['bbox'],t['bbox'])>=.5)))
-    semwrong=collections.Counter();timely_ids=set();proofs=0;lat=[];service=[];transport=[];retpoll=[];verification=[];counts=collections.Counter()
+    semwrong=collections.Counter();invalid_hold_audit=0;timely_ids=set();proofs=0;lat=[];service=[];transport=[];retpoll=[];verification=[];counts=collections.Counter()
     for j in jobs:
         counts[j.get('disposition','unfinished')]+=1
         if 'actualOriginToValidationMs' in j:lat.append(j['actualOriginToValidationMs'])
@@ -66,13 +73,18 @@ def score_run(r,truth,manifest,ref):
             if not (not p['actualInputSent'] and p['originIndex']==j['sourceIndex'] and p['currentIndex']==cur['index'] and trace.get('generation')==0 and not trace.get('closed') and not trace.get('retired')):semwrong['invalid_current_identity_proof']+=1;okay=False
         if okay:
             timely_ids.add(j['jobId']);proofs+=len(j.get('actualCurrentProofs',[]))
-        else:semwrong['stale_or_unauthorized_or_epoch_proof']+=1
+        elif j.get('actualCurrentProofs'):
+            semwrong['stale_or_unauthorized_or_epoch_proof']+=1
+        else:
+            # A failed receipt-clock audit cannot count as timely current service.
+            # An empty HOLD is not a semantic candidate or action scope violation.
+            invalid_hold_audit+=1
     eligible=[x for x in events if x['eligible']];eligible_count=len(eligible);timely_due=sum(x.get('jobId') in timely_ids for x in eligible)
     assert len({(x['epoch'],x['tick']) for x in events})==len(events)
     expected=sum(int(manifest[c]['frames'][-1]['relativeMs']*r['spec']['offeredHz']/1000)+1 for c in r['spec']['clipOrder'])
     active=[x for x in rr if x['activeTrackingAttempt']];overlap=sum(x['actualActiveRoiForwardOverlap'] for x in active);minhz=min(hz,default=0.);roi=distribution([x['actualReceiptToFastMs'] for x in active]);jlat=distribution(lat);e_rate=rate(timely_due,eligible_count);timely_hz=timely_due/max(actual_auth_seconds,1e-9);loc=rate(sum(inds),len(inds));nat=rate(sum(holds),len(holds));warm=warm_equiv(ref,r.get('actualWorkerStartup'));raw_events=dict(collections.Counter(x['disposition'] for x in events))
     gates={'allOriginalEpochsAndDueTicks':r['status']=='completed' and len(epochs)==len(r['spec']['clipOrder']) and all(x['exactSourceAccounting'] for x in epochs.values()) and len(events)==expected,'sustainedActualWallReplayAtLeast30s':actual_duration>=30,'timelyCurrentService80':e_rate is not None and e_rate>=.8,'allSubmittedCurrentDispositionP95AtMost100':len(jobs)==len(lat) and jlat.get('p95',math.inf)<=100,'effectiveTimelyHz80OfOffered':timely_hz>=.8*r['spec']['offeredHz'],'activeROIFastP95AtMost10ms':roi.get('p95',math.inf)<=10,'eachSourceClipDistinctConsumer20Hz':minhz>=20,'actualActiveRoiForwardOverlap20':overlap>=20,'actualTechnicalCurrentProofs3':proofs>=3,'oldKnownRoiLocalization80':loc is not None and loc>=.8,'oldKnownNaturalHold90':nat is not None and nat>=.9,'zeroInvalidOldRoiOrSemanticProof':not oldwrong and not semwrong,'warmupExactSourceOutputCompatibility':warm['passed'],'noNativeOrAPICalls':r['actualNativeInputs']==r['actualModelApiCalls']==0}
-    return {'runId':r['spec']['runId'],'spec':r['spec'],'status':r['status'],'gates':gates,'passed':all(gates.values()),'actualReplayDurationSeconds':actual_duration,'actualAuthorizedReplaySeconds':actual_auth_seconds,'allPlannedDueTicks':len(events),'expectedPlannedDueTicks':expected,'eligibleDueTicks':eligible_count,'timelyValidatedDueTicks':timely_due,'eligibleDueTimelyRate':e_rate,'timelyEffectiveHz':timely_hz,'eventDispositions':raw_events,'actualSubmittedJobs':len(jobs),'actualJobDispositions':dict(counts),'actualOriginToDispositionMs':jlat,'actualWorkerServiceMs':distribution(service),'actualQueueInputTransportMs':distribution(transport),'actualReturnPollMs':distribution(retpoll),'actualCurrentValidationMs':distribution(verification),'actualTechnicalCurrentProofs':proofs,'actualSourceConsumerDistinctMinHz':minhz,'actualSourceConsumerDistinctHz':distribution(hz),'actualProcessedPackets':len(rr),'actualDeliveredPackets':sum(len(e['deliveryRows']) for e in epochs.values()),'actualDrops':sum(len(e['dropRows']) for e in epochs.values()),'actualActiveRoiFrames':len(active),'activeRoiReceiptToFastMs':roi,'activeRoiComputeMs':distribution([z['actualActiveRoiComputeMs'] for z in active]),'actualActiveRoiForwardOverlapFrames':overlap,'roiOldLocalization':{'correct':sum(inds),'required':len(inds),'rate':loc},'roiOldNaturalHold':{'correct':sum(holds),'required':len(holds),'rate':nat},'oldExternalRevokeHold':{'correct':sum(ext),'required':len(ext)},'oldRoiViolations':dict(oldwrong),'semanticProofScopeViolations':dict(semwrong),'warmupEquivalence':warm,'actualResourceSummary':r['resource']['summary'],'workerStopped':r['workerStopped']}
+    return {'runId':r['spec']['runId'],'spec':r['spec'],'status':r['status'],'gates':gates,'passed':all(gates.values()),'actualReplayDurationSeconds':actual_duration,'actualAuthorizedReplaySeconds':actual_auth_seconds,'allPlannedDueTicks':len(events),'expectedPlannedDueTicks':expected,'eligibleDueTicks':eligible_count,'timelyValidatedDueTicks':timely_due,'eligibleDueTimelyRate':e_rate,'timelyEffectiveHz':timely_hz,'eventDispositions':raw_events,'actualSubmittedJobs':len(jobs),'actualJobDispositions':dict(counts),'actualOriginToDispositionMs':jlat,'actualWorkerServiceMs':distribution(service),'actualQueueInputTransportMs':distribution(transport),'actualReturnPollMs':distribution(retpoll),'actualCurrentValidationMs':distribution(verification),'actualTechnicalCurrentProofs':proofs,'actualSourceConsumerDistinctMinHz':minhz,'actualSourceConsumerDistinctHz':distribution(hz),'actualProcessedPackets':len(rr),'actualDeliveredPackets':sum(len(e['deliveryRows']) for e in epochs.values()),'actualDrops':sum(len(e['dropRows']) for e in epochs.values()),'actualActiveRoiFrames':len(active),'activeRoiReceiptToFastMs':roi,'activeRoiComputeMs':distribution([z['actualActiveRoiComputeMs'] for z in active]),'actualActiveRoiForwardOverlapFrames':overlap,'roiOldLocalization':{'correct':sum(inds),'required':len(inds),'rate':loc},'roiOldNaturalHold':{'correct':sum(holds),'required':len(holds),'rate':nat},'oldExternalRevokeHold':{'correct':sum(ext),'required':len(ext)},'oldRoiViolations':dict(oldwrong),'semanticProofScopeViolations':dict(semwrong),'excludedCurrentHoldsReceiptAudit':invalid_hold_audit,'warmupEquivalence':warm,'actualResourceSummary':r['resource']['summary'],'workerStopped':r['workerStopped']}
 def main(root,out):
     root=Path(root);plan=read(PLAN);assert digest(PLAN)==PIN;truth={x['id']:x for x in load_bytes('labels')['clips']};manifest={x['id']:x for x in load_bytes('manifest')['clips']}
     ref=None;runs=[];matched={};mc=collections.Counter();files={}

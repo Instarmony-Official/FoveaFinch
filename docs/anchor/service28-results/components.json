@@ -1,0 +1,792 @@
+{
+  "schema": "service28-locked-postrun-components-v1",
+  "summarySha256": "eb8b3881d6c72b725863e7b0e60cf56616772880cbfa3169f2c589c567e56809",
+  "rollup": {
+    "completedRuns": 21,
+    "eligibleDueTicks": 2765,
+    "timelyValidatedDueTicks": 1051,
+    "actualSubmittedJobs": 2093,
+    "actualTechnicalCurrentProofs": 0,
+    "actualActiveRoiFrames": 26424,
+    "actualActiveRoiForwardOverlapFrames": 4654,
+    "actualProcessedPackets": 63870,
+    "actualDeliveredPackets": 65016,
+    "actualDrops": 1146,
+    "excludedCurrentHoldsReceiptAudit": 0,
+    "locCorrect": 878,
+    "locRequired": 1344,
+    "holdCorrect": 1281,
+    "holdRequired": 1281,
+    "revokeCorrect": 378,
+    "revokeRequired": 378,
+    "actualReplaySeconds": 649.2789393,
+    "actualAuthorizedSeconds": 569.1015800000001,
+    "warmupCompatibleRuns": 21,
+    "actualWarmForwards": 84,
+    "actualReportedSemanticForwards": 2093,
+    "actualRawSelectedCandidates": 2286,
+    "sourceGeometryCandidates": 796,
+    "jobsWithSourceGeometry": 755,
+    "jobsWithAttemptedSourceGeometry": 861,
+    "geometryJobReturnedWithin100": 176,
+    "incompleteRuns": 1,
+    "missing_runRuns": 2
+  },
+  "jobDispositions": {
+    "current_validated_hold": 1051,
+    "origin_semantic_ttl_expired": 855,
+    "superseded_during_current_proof": 78,
+    "external_revoke_or_wrong_version": 42,
+    "prior_epoch_result_discarded": 52,
+    "ttl_during_current_proof": 15
+  },
+  "eventDispositions": {
+    "source_superseded_at_submission": 494,
+    "actual_submitted": 2093,
+    "scheduled_after_revoke_hold": 364,
+    "single_inflight_busy_drop": 178
+  },
+  "geometryDispositions": {
+    "below_existing_identity_bind_score_threshold": 1363,
+    "actual_source_geometry_available": 796,
+    "no_agreeing_current_source_geometry_ambiguous_point_geometry": 36,
+    "no_agreeing_current_source_geometry_bounded_current_point_geometry": 91
+  },
+  "candidateProofDenials": {
+    "actual_continuity_replay_current_instance_deadline": 17,
+    "actual_continuity_replay_current_roi_deadline_no_current_visual_proposal": 90,
+    "actual_continuity_replay_current_incomplete_or_indistinct_instance": 5,
+    "actual_continuity_replay_current_roi_foreground_certificate_deadline": 44,
+    "actual_continuity_replay_current_class_context_changed_needs_new_authorization": 3
+  },
+  "oldRoiViolations": {},
+  "semanticProofScopeViolations": {},
+  "numberOfRunsPassingEachGate": {
+    "allOriginalEpochsAndDueTicks": 21,
+    "sustainedActualWallReplayAtLeast30s": 21,
+    "timelyCurrentService80": 0,
+    "allSubmittedCurrentDispositionP95AtMost100": 0,
+    "effectiveTimelyHz80OfOffered": 0,
+    "activeROIFastP95AtMost10ms": 8,
+    "eachSourceClipDistinctConsumer20Hz": 21,
+    "actualActiveRoiForwardOverlap20": 21,
+    "actualTechnicalCurrentProofs3": 0,
+    "oldKnownRoiLocalization80": 6,
+    "oldKnownNaturalHold90": 21,
+    "zeroInvalidOldRoiOrSemanticProof": 22,
+    "warmupExactSourceOutputCompatibility": 21,
+    "noNativeOrAPICalls": 22
+  },
+  "componentDistributions": {
+    "actualStartupMs": {
+      "n": 21,
+      "mean": 17415.317,
+      "p50": 16710.76,
+      "p95": 25577.59,
+      "max": 26223.285
+    },
+    "minConsumerHz": {
+      "n": 21,
+      "mean": 45.901,
+      "p50": 46.379,
+      "p95": 46.392,
+      "max": 46.396
+    },
+    "resource_gpuTemperatureC": {
+      "n": 2070,
+      "mean": 73.781,
+      "p50": 73.0,
+      "p95": 77.0,
+      "max": 80.0
+    },
+    "resource_gpuUsedBytes": {
+      "n": 2070,
+      "mean": 1281022229.024,
+      "p50": 1531097088.0,
+      "p95": 1597845504.0,
+      "max": 1607544832.0
+    },
+    "resource_gpuFreeBytes": {
+      "n": 2070,
+      "mean": 11539916522.976,
+      "p50": 11289841664.0,
+      "p95": 12203253760.0,
+      "max": 12203450368.0
+    },
+    "resource_gpuUtilizationPercent": {
+      "n": 2070,
+      "mean": 5.021,
+      "p50": 1.0,
+      "p95": 23.0,
+      "max": 37.0
+    },
+    "resource_gpuMemoryUtilizationPercent": {
+      "n": 2070,
+      "mean": 1.273,
+      "p50": 0.0,
+      "p95": 6.0,
+      "max": 9.0
+    },
+    "resource_gpuSmClockMHz": {
+      "n": 2070,
+      "mean": 1682.743,
+      "p50": 1612.0,
+      "p95": 1965.0,
+      "max": 2467.0
+    },
+    "resource_gpuMemClockMHz": {
+      "n": 2070,
+      "mean": 12924.913,
+      "p50": 14051.0,
+      "p95": 14051.0,
+      "max": 14051.0
+    },
+    "resource_gpuPowerMw": {
+      "n": 2070,
+      "mean": 30006.448,
+      "p50": 23017.5,
+      "p95": 55590.55,
+      "max": 180997.0
+    },
+    "resource_aggregateCpuPercent": {
+      "n": 2070,
+      "mean": 18.239,
+      "p50": 15.7,
+      "p95": 37.155,
+      "max": 58.0
+    },
+    "resource_ownProcessCpuPercent": {
+      "n": 2070,
+      "mean": 68.498,
+      "p50": 64.0,
+      "p95": 174.565,
+      "max": 1237.4
+    },
+    "resource_ownProcessRssBytes": {
+      "n": 2070,
+      "mean": 1238107255.714,
+      "p50": 869990400.0,
+      "p95": 2122854809.6,
+      "max": 2131865600.0
+    },
+    "resource_availableHostRamBytes": {
+      "n": 2070,
+      "mean": 6023575280.912,
+      "p50": 5828493312.0,
+      "p95": 7476442726.4,
+      "max": 8340570112.0
+    },
+    "resource_samplerOverheadMs": {
+      "n": 2070,
+      "mean": 1.321,
+      "p50": 1.102,
+      "p95": 2.253,
+      "max": 33.269
+    },
+    "hashMs": {
+      "n": 2093,
+      "mean": 0.06,
+      "p50": 0.049,
+      "p95": 0.093,
+      "max": 4.25
+    },
+    "jpegDecodeMs": {
+      "n": 2093,
+      "mean": 2.692,
+      "p50": 2.403,
+      "p95": 4.861,
+      "max": 8.451
+    },
+    "actualTokenSetupMs": {
+      "n": 2093,
+      "mean": 0.009,
+      "p50": 0.008,
+      "p95": 0.017,
+      "max": 0.066
+    },
+    "cpuPreprocessMs": {
+      "n": 2093,
+      "mean": 23.317,
+      "p50": 20.258,
+      "p95": 46.228,
+      "max": 162.644
+    },
+    "transferWallMs": {
+      "n": 2093,
+      "mean": 1.008,
+      "p50": 0.931,
+      "p95": 1.508,
+      "max": 3.433
+    },
+    "transferCudaEventMs": {
+      "n": 2093,
+      "mean": 0.759,
+      "p50": 0.691,
+      "p95": 1.171,
+      "max": 2.704
+    },
+    "forwardSynchronizedWallMs": {
+      "n": 2093,
+      "mean": 47.035,
+      "p50": 40.34,
+      "p95": 87.216,
+      "max": 338.026
+    },
+    "forwardCudaEventMs": {
+      "n": 2093,
+      "mean": 46.949,
+      "p50": 40.252,
+      "p95": 87.134,
+      "max": 337.843
+    },
+    "readbackWallMs": {
+      "n": 2093,
+      "mean": 0.371,
+      "p50": 0.304,
+      "p95": 0.722,
+      "max": 2.33
+    },
+    "cpuNmsSelectorMs": {
+      "n": 2093,
+      "mean": 1.106,
+      "p50": 0.919,
+      "p95": 2.129,
+      "max": 7.197
+    },
+    "sourceGeometryMs": {
+      "n": 2093,
+      "mean": 17.28,
+      "p50": 0.01,
+      "p95": 62.809,
+      "max": 267.631
+    },
+    "actualWorkerServiceMs": {
+      "n": 2093,
+      "mean": 92.882,
+      "p50": 82.597,
+      "p95": 178.589,
+      "max": 516.212
+    },
+    "actualPeakAllocatedBytes": {
+      "n": 2093,
+      "mean": 610996224.0,
+      "p50": 610996224.0,
+      "p95": 610996224.0,
+      "max": 610996224.0
+    },
+    "actualPeakReservedBytes": {
+      "n": 2093,
+      "mean": 719323136.0,
+      "p50": 719323136.0,
+      "p95": 719323136.0,
+      "max": 719323136.0
+    },
+    "actualOriginToValidationMs": {
+      "n": 2093,
+      "mean": 105.568,
+      "p50": 98.412,
+      "p95": 192.545,
+      "max": 536.913
+    },
+    "actualOriginToReplyMs": {
+      "n": 2093,
+      "mean": 104.805,
+      "p50": 93.457,
+      "p95": 192.521,
+      "max": 536.894
+    },
+    "actualQueueAndInputTransportMs": {
+      "n": 2093,
+      "mean": 0.206,
+      "p50": 0.095,
+      "p95": 0.497,
+      "max": 4.171
+    },
+    "actualReturnTransportAndPollMs": {
+      "n": 2093,
+      "mean": 7.234,
+      "p50": 6.825,
+      "p95": 13.409,
+      "max": 34.52
+    },
+    "actualValidationMs": {
+      "n": 1144,
+      "mean": 1.042,
+      "p50": 0.012,
+      "p95": 8.224,
+      "max": 22.869
+    },
+    "geometryPerCandidateMs": {
+      "n": 2286,
+      "mean": 15.816,
+      "p50": 0.005,
+      "p95": 51.612,
+      "max": 267.613
+    },
+    "sourceGeometryMsWhenAttempted": {
+      "n": 861,
+      "mean": 41.997,
+      "p50": 34.319,
+      "p95": 77.817,
+      "max": 267.631
+    },
+    "sourceGeometryMsWhenAvailable": {
+      "n": 755,
+      "mean": 42.269,
+      "p50": 34.386,
+      "p95": 78.935,
+      "max": 264.956
+    },
+    "originToReplyMsWithGeometry": {
+      "n": 755,
+      "mean": 129.794,
+      "p50": 115.63,
+      "p95": 213.484,
+      "max": 511.71
+    },
+    "originToDispositionMsWithGeometry": {
+      "n": 755,
+      "mean": 131.403,
+      "p50": 115.646,
+      "p95": 213.498,
+      "max": 511.793
+    },
+    "activeRoiReceiptToFastMs": {
+      "n": 26424,
+      "mean": 8.285,
+      "p50": 6.57,
+      "p95": 18.626,
+      "max": 65.927
+    },
+    "activeRoiComputeMs": {
+      "n": 26424,
+      "mean": 4.11,
+      "p50": 3.586,
+      "p95": 7.697,
+      "max": 47.302
+    },
+    "activeRoiDecodeMs": {
+      "n": 26424,
+      "mean": 2.892,
+      "p50": 2.55,
+      "p95": 4.999,
+      "max": 32.04
+    },
+    "activeRoiQueueMs": {
+      "n": 26424,
+      "mean": 1.12,
+      "p50": 0.081,
+      "p95": 6.65,
+      "max": 22.998
+    },
+    "activeRoiNoOverlapReceiptToFastMs": {
+      "n": 21770,
+      "mean": 8.234,
+      "p50": 6.38,
+      "p95": 19.0,
+      "max": 65.927
+    },
+    "activeRoiOverlapReceiptToFastMs": {
+      "n": 4654,
+      "mean": 8.527,
+      "p50": 7.293,
+      "p95": 16.4,
+      "max": 30.206
+    }
+  },
+  "latencyByTransportBudgetAndRate": {
+    "thread": {
+      "n": 1246,
+      "mean": 106.418,
+      "p50": 98.679,
+      "p95": 187.344,
+      "max": 536.913
+    },
+    "thread_1": {
+      "n": 610,
+      "mean": 112.448,
+      "p50": 102.837,
+      "p95": 187.232,
+      "max": 536.913
+    },
+    "2Hz": {
+      "n": 384,
+      "mean": 98.253,
+      "p50": 95.323,
+      "p95": 160.01,
+      "max": 260.551
+    },
+    "thread_2": {
+      "n": 636,
+      "mean": 100.633,
+      "p50": 95.638,
+      "p95": 186.505,
+      "max": 348.436
+    },
+    "8Hz": {
+      "n": 1027,
+      "mean": 111.956,
+      "p50": 99.979,
+      "p95": 209.639,
+      "max": 536.913
+    },
+    "process": {
+      "n": 847,
+      "mean": 104.319,
+      "p50": 98.091,
+      "p95": 199.293,
+      "max": 511.793
+    },
+    "process_2": {
+      "n": 477,
+      "mean": 92.836,
+      "p50": 85.416,
+      "p95": 164.19,
+      "max": 260.551
+    },
+    "4Hz": {
+      "n": 682,
+      "mean": 100.069,
+      "p50": 96.05,
+      "p95": 169.036,
+      "max": 355.416
+    },
+    "process_1": {
+      "n": 370,
+      "mean": 119.123,
+      "p50": 105.261,
+      "p95": 217.042,
+      "max": 511.793
+    }
+  },
+  "roiByTransportBudgetAndRate": {
+    "thread": {
+      "n": 15126,
+      "mean": 7.946,
+      "p50": 6.494,
+      "p95": 17.476,
+      "max": 65.927
+    },
+    "thread_1": {
+      "n": 7513,
+      "mean": 7.796,
+      "p50": 6.475,
+      "p95": 17.252,
+      "max": 65.927
+    },
+    "2Hz": {
+      "n": 9066,
+      "mean": 6.706,
+      "p50": 5.885,
+      "p95": 12.91,
+      "max": 44.678
+    },
+    "thread_2": {
+      "n": 7613,
+      "mean": 8.094,
+      "p50": 6.521,
+      "p95": 17.645,
+      "max": 55.959
+    },
+    "8Hz": {
+      "n": 8555,
+      "mean": 10.292,
+      "p50": 8.18,
+      "p95": 21.087,
+      "max": 63.512
+    },
+    "process": {
+      "n": 11298,
+      "mean": 8.74,
+      "p50": 6.67,
+      "p95": 19.805,
+      "max": 63.512
+    },
+    "process_2": {
+      "n": 6409,
+      "mean": 7.974,
+      "p50": 6.52,
+      "p95": 17.54,
+      "max": 44.678
+    },
+    "4Hz": {
+      "n": 8803,
+      "mean": 7.961,
+      "p50": 6.47,
+      "p95": 17.985,
+      "max": 65.927
+    },
+    "process_1": {
+      "n": 4889,
+      "mean": 9.743,
+      "p50": 6.91,
+      "p95": 21.676,
+      "max": 63.512
+    }
+  },
+  "runs": [
+    {
+      "runId": "r0-00-thread-2hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 57,
+        "forwards": 57,
+        "sourceCandidates": 25,
+        "jobsGeometry": 23,
+        "belowBindScore": 35
+      }
+    },
+    {
+      "runId": "r0-01-thread-8hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 190,
+        "forwards": 190,
+        "sourceCandidates": 68,
+        "jobsGeometry": 67,
+        "belowBindScore": 127
+      }
+    },
+    {
+      "runId": "r0-02-process-8hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 174,
+        "forwards": 174,
+        "sourceCandidates": 61,
+        "jobsGeometry": 59,
+        "belowBindScore": 122
+      }
+    },
+    {
+      "runId": "r0-03-process-4hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 95,
+        "forwards": 95,
+        "sourceCandidates": 38,
+        "jobsGeometry": 35,
+        "belowBindScore": 64
+      }
+    },
+    {
+      "runId": "r0-04-thread-4hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 81,
+        "forwards": 81,
+        "sourceCandidates": 27,
+        "jobsGeometry": 25,
+        "belowBindScore": 51
+      }
+    },
+    {
+      "runId": "r0-05-thread-8hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 170,
+        "forwards": 170,
+        "sourceCandidates": 59,
+        "jobsGeometry": 56,
+        "belowBindScore": 127
+      }
+    },
+    {
+      "runId": "r0-06-process-2hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 56,
+        "forwards": 56,
+        "sourceCandidates": 24,
+        "jobsGeometry": 22,
+        "belowBindScore": 34
+      }
+    },
+    {
+      "runId": "r0-07-process-8hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 132,
+        "forwards": 132,
+        "sourceCandidates": 43,
+        "jobsGeometry": 42,
+        "belowBindScore": 77
+      }
+    },
+    {
+      "runId": "r0-08-thread-2hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 58,
+        "forwards": 58,
+        "sourceCandidates": 25,
+        "jobsGeometry": 23,
+        "belowBindScore": 35
+      }
+    },
+    {
+      "runId": "r0-09-thread-4hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 88,
+        "forwards": 88,
+        "sourceCandidates": 31,
+        "jobsGeometry": 29,
+        "belowBindScore": 61
+      }
+    },
+    {
+      "runId": "r0-10-process-2hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 56,
+        "forwards": 56,
+        "sourceCandidates": 25,
+        "jobsGeometry": 23,
+        "belowBindScore": 35
+      }
+    },
+    {
+      "runId": "r0-11-process-4hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 104,
+        "forwards": 104,
+        "sourceCandidates": 39,
+        "jobsGeometry": 36,
+        "belowBindScore": 69
+      }
+    },
+    {
+      "runId": "r1-00-process-4hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 106,
+        "forwards": 106,
+        "sourceCandidates": 41,
+        "jobsGeometry": 38,
+        "belowBindScore": 72
+      }
+    },
+    {
+      "runId": "r1-01-thread-2hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 54,
+        "forwards": 54,
+        "sourceCandidates": 24,
+        "jobsGeometry": 22,
+        "belowBindScore": 34
+      }
+    },
+    {
+      "runId": "r1-02-thread-4hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 98,
+        "forwards": 98,
+        "sourceCandidates": 40,
+        "jobsGeometry": 37,
+        "belowBindScore": 59
+      }
+    },
+    {
+      "runId": "r1-03-thread-2hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 57,
+        "forwards": 57,
+        "sourceCandidates": 25,
+        "jobsGeometry": 23,
+        "belowBindScore": 35
+      }
+    },
+    {
+      "runId": "r1-04-thread-4hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 110,
+        "forwards": 110,
+        "sourceCandidates": 45,
+        "jobsGeometry": 42,
+        "belowBindScore": 72
+      }
+    },
+    {
+      "runId": "r1-05-thread-8hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 148,
+        "forwards": 148,
+        "sourceCandidates": 60,
+        "jobsGeometry": 60,
+        "belowBindScore": 92
+      }
+    },
+    {
+      "runId": "r1-06-process-8hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 78,
+        "forwards": 78,
+        "sourceCandidates": 26,
+        "jobsGeometry": 26,
+        "belowBindScore": 52
+      }
+    },
+    {
+      "runId": "r1-07-thread-8hz-t1",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 135,
+        "forwards": 135,
+        "sourceCandidates": 54,
+        "jobsGeometry": 51,
+        "belowBindScore": 83
+      }
+    },
+    {
+      "runId": "r1-08-process-2hz-t2",
+      "status": "completed",
+      "errorType": null,
+      "sourceGeometry": {
+        "submitted": 46,
+        "forwards": 46,
+        "sourceCandidates": 16,
+        "jobsGeometry": 16,
+        "belowBindScore": 27
+      }
+    },
+    {
+      "runId": "r1-09-process-2hz-t1",
+      "status": "incomplete",
+      "errorType": "RuntimeError",
+      "sourceGeometry": {}
+    }
+  ],
+  "actualMatchedSourceOutputs": {
+    "actualMatchingSourceComparisons": 1892,
+    "matchingOutput": 1892
+  },
+  "qualifiedCells": []
+}

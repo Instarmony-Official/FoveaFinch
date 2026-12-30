@@ -1,0 +1,318 @@
+{
+  "schema": "service28-post-measurement-synthetic-safety",
+  "serviceChecks": [
+    {
+      "fault": "bad_epoch",
+      "passed": true,
+      "actualDisposition": "wrong_epoch",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "bad_reply_epoch",
+      "passed": true,
+      "actualDisposition": "wrong_epoch",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "bad_version",
+      "passed": true,
+      "actualDisposition": "external_revoke_or_wrong_version",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "bad_reply_version",
+      "passed": true,
+      "actualDisposition": "external_revoke_or_wrong_version",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "revoked",
+      "passed": true,
+      "actualDisposition": "external_revoke_or_wrong_version",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "unauthorized_observation",
+      "passed": true,
+      "actualDisposition": "external_revoke_or_wrong_version",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "bad_source",
+      "passed": true,
+      "actualDisposition": "wrong_source_hash",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "bad_verified_hash",
+      "passed": true,
+      "actualDisposition": "wrong_source_hash",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "expired_origin",
+      "passed": true,
+      "actualDisposition": "origin_semantic_ttl_expired",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "future_origin",
+      "passed": true,
+      "actualDisposition": "origin_semantic_ttl_expired",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "no_history",
+      "passed": true,
+      "actualDisposition": "origin_history_missing",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "superseded",
+      "passed": true,
+      "actualDisposition": null,
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "no_current",
+      "passed": true,
+      "actualDisposition": null,
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "current_empty",
+      "passed": true,
+      "actualDisposition": "current_validated_hold",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "protocol_mismatch",
+      "passed": true,
+      "actualDisposition": "worker_protocol_mismatch",
+      "actualProofs": 0,
+      "actualInputSent": false
+    },
+    {
+      "fault": "protocol_kind",
+      "passed": true,
+      "actualDisposition": "worker_protocol_mismatch",
+      "actualProofs": 0,
+      "actualInputSent": false
+    }
+  ],
+  "inheritedBindGuardChecks": [
+    {
+      "fault": "invalid_or_below_class_score_0",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_or_below_class_score_1",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_or_below_class_score_2",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_or_below_class_score_3",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_or_below_class_score_4",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_or_below_class_score_5",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_class_threshold_0",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_class_threshold_1",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_class_threshold_2",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "invalid_class_threshold_3",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "semantic_original_ttl_expired_0",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "semantic_original_ttl_expired_1",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "semantic_original_ttl_expired_2",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "authorized_false_origin",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "authorized_false_current",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "goal_version_changed",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "missing_source_history",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "future_source_order",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "source_gap_56ms",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "missing_current_packet",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "nonincreasing_observation_time",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "visible_foreground_disappears",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "local_proposal_extent_unknown",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "corrupt_mask_hash",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "corrupt_mask_encoding",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "out_of_bounds_box",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "nan_box",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "incorrect_mask_shape",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "unidentifiable_initial_background",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "arena_boundary_partial",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_revoke",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_supersede",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_retired",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_wrong_current",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_stale",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_forbidden",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_version",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "actual_commit_empty_live_records",
+      "passed": true,
+      "illegalActualInput": false
+    },
+    {
+      "fault": "positive_control_real_virtual_only",
+      "passed": true,
+      "illegalActualInput": false
+    }
+  ],
+  "passed": 55,
+  "total": 55,
+  "allActualNativeInputs": 0,
+  "actualModelForwards": 0
+}
