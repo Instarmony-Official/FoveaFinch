@@ -1,0 +1,3071 @@
+{
+  "sourceIsDisclosedBeforePhase26": true,
+  "formalLabelsOpened": false,
+  "protocolSha256": "f34753a7b7daad23c7af5f6aa0565abdf897d00a0e96b779a70148986e970a83",
+  "modes": {
+    "fp32": {
+      "status": "completed",
+      "metadata": {
+        "model": "om-ai-lab/omdet-turbo-swin-tiny-hf",
+        "revision": "e6da9e53bea06e035ce8864ab6a8953c5eb5bf25",
+        "officialWeightSha256": "439d1575d7e237ad565ed6969ea2a2dfcedf2086155e9ca3ac96cd6180a48cfd",
+        "license": "Apache-2.0 (official card and upstream implementation)",
+        "mode": "fp32",
+        "nativeTransformers": "5.8.1",
+        "torch": "2.10.0+cu130",
+        "timm": "1.0.24",
+        "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+        "actualPixelInput": [
+          640,
+          640
+        ],
+        "nativeFloat32Weights": true,
+        "nativeDeformableKernelsDisabled": true,
+        "actualModelParams": 115406806,
+        "actualLoadedAllocatedBytes": 471823872,
+        "actualModelLoadMs": 677.0462,
+        "processorLoadMs": 3008.7578,
+        "gpuFreeBeforeBytes": 11578376192,
+        "gpuTotalBytes": 12792365056,
+        "trustRemoteCode": false,
+        "actualTextGeneration": false,
+        "torchvisionPostprocess": "official CPU NMS on detached actual output tensors"
+      },
+      "coldRows": {
+        "mole-patrol": {
+          "path": "docs/anchor/event-vision01/mole-patrol-ref01/018.jpg",
+          "sha256": "3af1c1ab16bbcdf54f73d05287bcf6b6e8648cded1c4a8020aec1687965e3536",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                534.3338623046875,
+                242.2608642578125,
+                610.105224609375,
+                332.67230224609375
+              ],
+              "point": [
+                572.2195434570312,
+                287.4665832519531
+              ],
+              "classLabel": "mole",
+              "labelIndex": 0,
+              "score": 0.4248293936252594,
+              "rawClassActive": true,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 1,
+              "box": [
+                534.3338623046875,
+                242.2608642578125,
+                610.105224609375,
+                332.67230224609375
+              ],
+              "point": [
+                572.2195434570312,
+                287.4665832519531
+              ],
+              "classLabel": "mole wearing a red hat",
+              "labelIndex": 1,
+              "score": 0.3996087610721588,
+              "rawClassActive": false,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 2,
+              "box": [
+                503.19091796875,
+                241.0552520751953,
+                646.3480834960938,
+                341.27105712890625
+              ],
+              "point": [
+                574.7695007324219,
+                291.1631546020508
+              ],
+              "classLabel": "mole",
+              "labelIndex": 0,
+              "score": 0.3566437065601349,
+              "rawClassActive": true,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 21.4311,
+            "actualTransferMs": 1.0179,
+            "actualGpuModelForwardMs": 2826.4397,
+            "actualLogitReadbackMs": 0.3732,
+            "actualCpuOfficialNmsMs": 1.8662,
+            "actualTotalMs": 2851.1281,
+            "actualPeakGpuAllocatedBytes": 610801664,
+            "actualPeakGpuReservedBytes": 719323136,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              4
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        },
+        "fruit-slicer": {
+          "path": "docs/anchor/event-vision01/fruit-slicer-ref01/025.jpg",
+          "sha256": "85220b68c0fe89d1d3a3ff7cc14de9bd03c4251912516e86b401cbec2ad8b315",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                577.6387329101562,
+                312.83477783203125,
+                633.8475952148438,
+                368.11517333984375
+              ],
+              "point": [
+                605.7431640625,
+                340.4749755859375
+              ],
+              "classLabel": "whole fruit",
+              "labelIndex": 0,
+              "score": 0.6860989332199097,
+              "rawClassActive": true,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 1,
+              "box": [
+                577.6387329101562,
+                312.83477783203125,
+                633.8475952148438,
+                368.11517333984375
+              ],
+              "point": [
+                605.7431640625,
+                340.4749755859375
+              ],
+              "classLabel": "partially visible fruit",
+              "labelIndex": 3,
+              "score": 0.4245466887950897,
+              "rawClassActive": false,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 2,
+              "box": [
+                577.6387329101562,
+                312.83477783203125,
+                633.8475952148438,
+                368.11517333984375
+              ],
+              "point": [
+                605.7431640625,
+                340.4749755859375
+              ],
+              "classLabel": "sliced fruit",
+              "labelIndex": 2,
+              "score": 0.328664094209671,
+              "rawClassActive": false,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 14.6268,
+            "actualTransferMs": 0.706,
+            "actualGpuModelForwardMs": 44.3922,
+            "actualLogitReadbackMs": 0.2237,
+            "actualCpuOfficialNmsMs": 0.6758,
+            "actualTotalMs": 60.6245,
+            "actualPeakGpuAllocatedBytes": 610867712,
+            "actualPeakGpuReservedBytes": 719323136,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              4
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        },
+        "table-tennis": {
+          "path": "docs/anchor/event-vision01/table-tennis-ref01/030.jpg",
+          "sha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                463.9772644042969,
+                253.89297485351562,
+                486.2123107910156,
+                275.1724548339844
+              ],
+              "point": [
+                475.09478759765625,
+                264.53271484375
+              ],
+              "classLabel": "table tennis ball",
+              "labelIndex": 0,
+              "score": 0.5355988144874573,
+              "rawClassActive": true,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 15.4984,
+            "actualTransferMs": 0.8852,
+            "actualGpuModelForwardMs": 41.0028,
+            "actualLogitReadbackMs": 0.2165,
+            "actualCpuOfficialNmsMs": 0.6061,
+            "actualTotalMs": 58.209,
+            "actualPeakGpuAllocatedBytes": 610906624,
+            "actualPeakGpuReservedBytes": 719323136,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              3
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        },
+        "sky-hopper": {
+          "path": "docs/anchor/event-vision01/sky-hopper-ref01/030.jpg",
+          "sha256": "a135003f3814fb52467fcdacf52c05b19c9da4b3b93fbd6057665da169898347",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                455.1919250488281,
+                263.9320983886719,
+                495.3476867675781,
+                303.7793273925781
+              ],
+              "point": [
+                475.2698059082031,
+                283.855712890625
+              ],
+              "classLabel": "pink ball",
+              "labelIndex": 0,
+              "score": 0.4382048547267914,
+              "rawClassActive": true,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 1,
+              "box": [
+                311.85205078125,
+                428.2738342285156,
+                637.7202758789062,
+                476.5274353027344
+              ],
+              "point": [
+                474.7861633300781,
+                452.400634765625
+              ],
+              "classLabel": "golden platform",
+              "labelIndex": 2,
+              "score": 0.3837325870990753,
+              "rawClassActive": false,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 14.638,
+            "actualTransferMs": 0.7861,
+            "actualGpuModelForwardMs": 47.6757,
+            "actualLogitReadbackMs": 0.3289,
+            "actualCpuOfficialNmsMs": 0.7109,
+            "actualTotalMs": 64.1396,
+            "actualPeakGpuAllocatedBytes": 610944512,
+            "actualPeakGpuReservedBytes": 719323136,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              3
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        }
+      },
+      "warmRows": {
+        "mole-patrol": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.4248293936252594,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3996087610721588,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.19091796875,
+                  241.0552520751953,
+                  646.3480834960938,
+                  341.27105712890625
+                ],
+                "point": [
+                  574.7695007324219,
+                  291.1631546020508
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3566437065601349,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 16.9414,
+              "actualTransferMs": 0.8187,
+              "actualGpuModelForwardMs": 29.2635,
+              "actualLogitReadbackMs": 0.2334,
+              "actualCpuOfficialNmsMs": 1.4455,
+              "actualTotalMs": 48.7025,
+              "actualPeakGpuAllocatedBytes": 610867712,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.4248293936252594,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3996087610721588,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.19091796875,
+                  241.0552520751953,
+                  646.3480834960938,
+                  341.27105712890625
+                ],
+                "point": [
+                  574.7695007324219,
+                  291.1631546020508
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3566437065601349,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 12.1873,
+              "actualTransferMs": 0.9409,
+              "actualGpuModelForwardMs": 27.9847,
+              "actualLogitReadbackMs": 0.2888,
+              "actualCpuOfficialNmsMs": 0.8013,
+              "actualTotalMs": 42.203,
+              "actualPeakGpuAllocatedBytes": 610867712,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.4248293936252594,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3996087610721588,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.19091796875,
+                  241.0552520751953,
+                  646.3480834960938,
+                  341.27105712890625
+                ],
+                "point": [
+                  574.7695007324219,
+                  291.1631546020508
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3566437065601349,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 15.6251,
+              "actualTransferMs": 0.9864,
+              "actualGpuModelForwardMs": 28.5279,
+              "actualLogitReadbackMs": 0.2127,
+              "actualCpuOfficialNmsMs": 0.5888,
+              "actualTotalMs": 45.9409,
+              "actualPeakGpuAllocatedBytes": 610867712,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.4248293936252594,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.3338623046875,
+                  242.2608642578125,
+                  610.105224609375,
+                  332.67230224609375
+                ],
+                "point": [
+                  572.2195434570312,
+                  287.4665832519531
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3996087610721588,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.19091796875,
+                  241.0552520751953,
+                  646.3480834960938,
+                  341.27105712890625
+                ],
+                "point": [
+                  574.7695007324219,
+                  291.1631546020508
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3566437065601349,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 14.4162,
+              "actualTransferMs": 0.8311,
+              "actualGpuModelForwardMs": 28.5801,
+              "actualLogitReadbackMs": 0.228,
+              "actualCpuOfficialNmsMs": 0.7657,
+              "actualTotalMs": 44.8211,
+              "actualPeakGpuAllocatedBytes": 610867712,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ],
+        "fruit-slicer": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6860989332199097,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4245466887950897,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.328664094209671,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.4205,
+              "actualTransferMs": 0.7928,
+              "actualGpuModelForwardMs": 29.9328,
+              "actualLogitReadbackMs": 0.1896,
+              "actualCpuOfficialNmsMs": 0.579,
+              "actualTotalMs": 44.9147,
+              "actualPeakGpuAllocatedBytes": 610907648,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6860989332199097,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4245466887950897,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.328664094209671,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.4514,
+              "actualTransferMs": 0.8934,
+              "actualGpuModelForwardMs": 29.2726,
+              "actualLogitReadbackMs": 0.2838,
+              "actualCpuOfficialNmsMs": 0.5788,
+              "actualTotalMs": 44.48,
+              "actualPeakGpuAllocatedBytes": 610907648,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6860989332199097,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4245466887950897,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.328664094209671,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.4645,
+              "actualTransferMs": 0.9362,
+              "actualGpuModelForwardMs": 41.6383,
+              "actualLogitReadbackMs": 0.3948,
+              "actualCpuOfficialNmsMs": 0.8289,
+              "actualTotalMs": 57.2627,
+              "actualPeakGpuAllocatedBytes": 610907648,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6860989332199097,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4245466887950897,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.6387329101562,
+                  312.83477783203125,
+                  633.8475952148438,
+                  368.11517333984375
+                ],
+                "point": [
+                  605.7431640625,
+                  340.4749755859375
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.328664094209671,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 15.4539,
+              "actualTransferMs": 0.8563,
+              "actualGpuModelForwardMs": 30.7389,
+              "actualLogitReadbackMs": 0.2335,
+              "actualCpuOfficialNmsMs": 0.6471,
+              "actualTotalMs": 47.9297,
+              "actualPeakGpuAllocatedBytes": 610907648,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ],
+        "table-tennis": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9772644042969,
+                  253.89297485351562,
+                  486.2123107910156,
+                  275.1724548339844
+                ],
+                "point": [
+                  475.09478759765625,
+                  264.53271484375
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5355988144874573,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.9885,
+              "actualTransferMs": 1.0286,
+              "actualGpuModelForwardMs": 28.0881,
+              "actualLogitReadbackMs": 0.2622,
+              "actualCpuOfficialNmsMs": 0.7381,
+              "actualTotalMs": 44.1055,
+              "actualPeakGpuAllocatedBytes": 610944512,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9772644042969,
+                  253.89297485351562,
+                  486.2123107910156,
+                  275.1724548339844
+                ],
+                "point": [
+                  475.09478759765625,
+                  264.53271484375
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5355988144874573,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 15.18,
+              "actualTransferMs": 0.9177,
+              "actualGpuModelForwardMs": 28.6948,
+              "actualLogitReadbackMs": 0.1916,
+              "actualCpuOfficialNmsMs": 0.5842,
+              "actualTotalMs": 45.5683,
+              "actualPeakGpuAllocatedBytes": 610944512,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9772644042969,
+                  253.89297485351562,
+                  486.2123107910156,
+                  275.1724548339844
+                ],
+                "point": [
+                  475.09478759765625,
+                  264.53271484375
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5355988144874573,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 14.0386,
+              "actualTransferMs": 0.7327,
+              "actualGpuModelForwardMs": 31.7456,
+              "actualLogitReadbackMs": 0.2729,
+              "actualCpuOfficialNmsMs": 0.9758,
+              "actualTotalMs": 47.7656,
+              "actualPeakGpuAllocatedBytes": 610944512,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9772644042969,
+                  253.89297485351562,
+                  486.2123107910156,
+                  275.1724548339844
+                ],
+                "point": [
+                  475.09478759765625,
+                  264.53271484375
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5355988144874573,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.6855,
+              "actualTransferMs": 0.8355,
+              "actualGpuModelForwardMs": 30.533,
+              "actualLogitReadbackMs": 0.2763,
+              "actualCpuOfficialNmsMs": 0.7008,
+              "actualTotalMs": 46.0311,
+              "actualPeakGpuAllocatedBytes": 610944512,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ],
+        "sky-hopper": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.1919250488281,
+                  263.9320983886719,
+                  495.3476867675781,
+                  303.7793273925781
+                ],
+                "point": [
+                  475.2698059082031,
+                  283.855712890625
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4382048547267914,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.85205078125,
+                  428.2738342285156,
+                  637.7202758789062,
+                  476.5274353027344
+                ],
+                "point": [
+                  474.7861633300781,
+                  452.400634765625
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3837325870990753,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 14.8313,
+              "actualTransferMs": 1.6785,
+              "actualGpuModelForwardMs": 41.3314,
+              "actualLogitReadbackMs": 0.22,
+              "actualCpuOfficialNmsMs": 0.5298,
+              "actualTotalMs": 58.591,
+              "actualPeakGpuAllocatedBytes": 610974208,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.1919250488281,
+                  263.9320983886719,
+                  495.3476867675781,
+                  303.7793273925781
+                ],
+                "point": [
+                  475.2698059082031,
+                  283.855712890625
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4382048547267914,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.85205078125,
+                  428.2738342285156,
+                  637.7202758789062,
+                  476.5274353027344
+                ],
+                "point": [
+                  474.7861633300781,
+                  452.400634765625
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3837325870990753,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.4591,
+              "actualTransferMs": 0.8079,
+              "actualGpuModelForwardMs": 28.0731,
+              "actualLogitReadbackMs": 0.2179,
+              "actualCpuOfficialNmsMs": 0.7007,
+              "actualTotalMs": 43.2587,
+              "actualPeakGpuAllocatedBytes": 610974208,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.1919250488281,
+                  263.9320983886719,
+                  495.3476867675781,
+                  303.7793273925781
+                ],
+                "point": [
+                  475.2698059082031,
+                  283.855712890625
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4382048547267914,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.85205078125,
+                  428.2738342285156,
+                  637.7202758789062,
+                  476.5274353027344
+                ],
+                "point": [
+                  474.7861633300781,
+                  452.400634765625
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3837325870990753,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 14.348,
+              "actualTransferMs": 0.9073,
+              "actualGpuModelForwardMs": 28.834,
+              "actualLogitReadbackMs": 0.2488,
+              "actualCpuOfficialNmsMs": 0.5385,
+              "actualTotalMs": 44.8766,
+              "actualPeakGpuAllocatedBytes": 610974208,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.1919250488281,
+                  263.9320983886719,
+                  495.3476867675781,
+                  303.7793273925781
+                ],
+                "point": [
+                  475.2698059082031,
+                  283.855712890625
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4382048547267914,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.85205078125,
+                  428.2738342285156,
+                  637.7202758789062,
+                  476.5274353027344
+                ],
+                "point": [
+                  474.7861633300781,
+                  452.400634765625
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3837325870990753,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.6754,
+              "actualTransferMs": 1.0723,
+              "actualGpuModelForwardMs": 29.2053,
+              "actualLogitReadbackMs": 0.2331,
+              "actualCpuOfficialNmsMs": 0.7213,
+              "actualTotalMs": 44.9074,
+              "actualPeakGpuAllocatedBytes": 610974208,
+              "actualPeakGpuReservedBytes": 719323136,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ]
+      },
+      "actualForwards": 20,
+      "actualWarmTotalMs": {
+        "n": 16,
+        "mean": 46.96,
+        "p50": 45.242,
+        "p95": 57.595,
+        "max": 58.591
+      },
+      "actualWarmForwardMs": {
+        "n": 16,
+        "mean": 30.778,
+        "p50": 29.234,
+        "p95": 41.408,
+        "max": 41.638
+      }
+    },
+    "autocast_bf16": {
+      "status": "completed",
+      "metadata": {
+        "model": "om-ai-lab/omdet-turbo-swin-tiny-hf",
+        "revision": "e6da9e53bea06e035ce8864ab6a8953c5eb5bf25",
+        "officialWeightSha256": "439d1575d7e237ad565ed6969ea2a2dfcedf2086155e9ca3ac96cd6180a48cfd",
+        "license": "Apache-2.0 (official card and upstream implementation)",
+        "mode": "autocast_bf16",
+        "nativeTransformers": "5.8.1",
+        "torch": "2.10.0+cu130",
+        "timm": "1.0.24",
+        "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+        "actualPixelInput": [
+          640,
+          640
+        ],
+        "nativeFloat32Weights": true,
+        "nativeDeformableKernelsDisabled": true,
+        "actualModelParams": 115406806,
+        "actualLoadedAllocatedBytes": 531974656,
+        "actualModelLoadMs": 631.7062,
+        "processorLoadMs": 960.0142,
+        "gpuFreeBeforeBytes": 11437867008,
+        "gpuTotalBytes": 12792365056,
+        "trustRemoteCode": false,
+        "actualTextGeneration": false,
+        "torchvisionPostprocess": "official CPU NMS on detached actual output tensors"
+      },
+      "coldRows": {
+        "mole-patrol": {
+          "path": "docs/anchor/event-vision01/mole-patrol-ref01/018.jpg",
+          "sha256": "3af1c1ab16bbcdf54f73d05287bcf6b6e8648cded1c4a8020aec1687965e3536",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                534.0369873046875,
+                242.26927185058594,
+                610.2030639648438,
+                332.7183837890625
+              ],
+              "point": [
+                572.1200256347656,
+                287.4938278198242
+              ],
+              "classLabel": "mole",
+              "labelIndex": 0,
+              "score": 0.43062615394592285,
+              "rawClassActive": true,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 1,
+              "box": [
+                534.0369873046875,
+                242.26927185058594,
+                610.2030639648438,
+                332.7183837890625
+              ],
+              "point": [
+                572.1200256347656,
+                287.4938278198242
+              ],
+              "classLabel": "mole wearing a red hat",
+              "labelIndex": 1,
+              "score": 0.3965354263782501,
+              "rawClassActive": false,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 2,
+              "box": [
+                503.5286865234375,
+                240.9967041015625,
+                646.3082885742188,
+                341.15203857421875
+              ],
+              "point": [
+                574.9184875488281,
+                291.0743713378906
+              ],
+              "classLabel": "mole",
+              "labelIndex": 0,
+              "score": 0.3584653437137604,
+              "rawClassActive": true,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 18.8512,
+            "actualTransferMs": 0.7787,
+            "actualGpuModelForwardMs": 5035.8172,
+            "actualLogitReadbackMs": 0.3649,
+            "actualCpuOfficialNmsMs": 2.1718,
+            "actualTotalMs": 5057.9838,
+            "actualPeakGpuAllocatedBytes": 639021568,
+            "actualPeakGpuReservedBytes": 738197504,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              4
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        },
+        "fruit-slicer": {
+          "path": "docs/anchor/event-vision01/fruit-slicer-ref01/025.jpg",
+          "sha256": "85220b68c0fe89d1d3a3ff7cc14de9bd03c4251912516e86b401cbec2ad8b315",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                577.5687866210938,
+                312.8245849609375,
+                633.8472290039062,
+                368.1776123046875
+              ],
+              "point": [
+                605.7080078125,
+                340.5010986328125
+              ],
+              "classLabel": "whole fruit",
+              "labelIndex": 0,
+              "score": 0.6757646203041077,
+              "rawClassActive": true,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 1,
+              "box": [
+                577.5687866210938,
+                312.8245849609375,
+                633.8472290039062,
+                368.1776123046875
+              ],
+              "point": [
+                605.7080078125,
+                340.5010986328125
+              ],
+              "classLabel": "partially visible fruit",
+              "labelIndex": 3,
+              "score": 0.4172714650630951,
+              "rawClassActive": false,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 2,
+              "box": [
+                577.5687866210938,
+                312.8245849609375,
+                633.8472290039062,
+                368.1776123046875
+              ],
+              "point": [
+                605.7080078125,
+                340.5010986328125
+              ],
+              "classLabel": "sliced fruit",
+              "labelIndex": 2,
+              "score": 0.3250918686389923,
+              "rawClassActive": false,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 13.8515,
+            "actualTransferMs": 0.8934,
+            "actualGpuModelForwardMs": 79.2053,
+            "actualLogitReadbackMs": 0.4306,
+            "actualCpuOfficialNmsMs": 0.9321,
+            "actualTotalMs": 95.3129,
+            "actualPeakGpuAllocatedBytes": 639959552,
+            "actualPeakGpuReservedBytes": 738197504,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              4
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        },
+        "table-tennis": {
+          "path": "docs/anchor/event-vision01/table-tennis-ref01/030.jpg",
+          "sha256": "f3c8c5b28e373e909d0c8eca3c1dba7e6cac3fcd3ecfb46723e3d88eb2678a84",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                463.9131774902344,
+                253.79063415527344,
+                486.203125,
+                275.3408203125
+              ],
+              "point": [
+                475.0581512451172,
+                264.5657272338867
+              ],
+              "classLabel": "table tennis ball",
+              "labelIndex": 0,
+              "score": 0.5341265201568604,
+              "rawClassActive": true,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 17.1303,
+            "actualTransferMs": 0.9229,
+            "actualGpuModelForwardMs": 59.1736,
+            "actualLogitReadbackMs": 1.3428,
+            "actualCpuOfficialNmsMs": 0.7049,
+            "actualTotalMs": 79.2745,
+            "actualPeakGpuAllocatedBytes": 639994368,
+            "actualPeakGpuReservedBytes": 738197504,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              3
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        },
+        "sky-hopper": {
+          "path": "docs/anchor/event-vision01/sky-hopper-ref01/030.jpg",
+          "sha256": "a135003f3814fb52467fcdacf52c05b19c9da4b3b93fbd6057665da169898347",
+          "detections": [
+            {
+              "candidateId": 0,
+              "box": [
+                455.2884216308594,
+                263.9949645996094,
+                495.2772521972656,
+                303.6981506347656
+              ],
+              "point": [
+                475.2828369140625,
+                283.8465576171875
+              ],
+              "classLabel": "pink ball",
+              "labelIndex": 0,
+              "score": 0.4383043050765991,
+              "rawClassActive": true,
+              "actualInputSent": false
+            },
+            {
+              "candidateId": 1,
+              "box": [
+                311.79205322265625,
+                428.1894836425781,
+                638.2999267578125,
+                476.5963439941406
+              ],
+              "point": [
+                475.0459899902344,
+                452.3929138183594
+              ],
+              "classLabel": "golden platform",
+              "labelIndex": 2,
+              "score": 0.3835258483886719,
+              "rawClassActive": false,
+              "actualInputSent": false
+            }
+          ],
+          "timing": {
+            "actualPreprocessMs": 13.6195,
+            "actualTransferMs": 0.8108,
+            "actualGpuModelForwardMs": 53.5871,
+            "actualLogitReadbackMs": 0.2373,
+            "actualCpuOfficialNmsMs": 0.6658,
+            "actualTotalMs": 68.9205,
+            "actualPeakGpuAllocatedBytes": 640029184,
+            "actualPeakGpuReservedBytes": 738197504,
+            "actualPixelValuesShape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "actualCoordShape": [
+              1,
+              900,
+              4
+            ],
+            "actualClassShape": [
+              1,
+              900,
+              3
+            ],
+            "actualModelForward": true,
+            "textTokensGenerated": 0
+          }
+        }
+      },
+      "warmRows": {
+        "mole-patrol": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.43062615394592285,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3965354263782501,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.5286865234375,
+                  240.9967041015625,
+                  646.3082885742188,
+                  341.15203857421875
+                ],
+                "point": [
+                  574.9184875488281,
+                  291.0743713378906
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3584653437137604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 19.1846,
+              "actualTransferMs": 1.0827,
+              "actualGpuModelForwardMs": 46.1477,
+              "actualLogitReadbackMs": 0.3181,
+              "actualCpuOfficialNmsMs": 0.7025,
+              "actualTotalMs": 67.4356,
+              "actualPeakGpuAllocatedBytes": 639959552,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.43062615394592285,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3965354263782501,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.5286865234375,
+                  240.9967041015625,
+                  646.3082885742188,
+                  341.15203857421875
+                ],
+                "point": [
+                  574.9184875488281,
+                  291.0743713378906
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3584653437137604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 14.2771,
+              "actualTransferMs": 0.9265,
+              "actualGpuModelForwardMs": 39.7636,
+              "actualLogitReadbackMs": 0.2743,
+              "actualCpuOfficialNmsMs": 0.7179,
+              "actualTotalMs": 55.9594,
+              "actualPeakGpuAllocatedBytes": 639959552,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.43062615394592285,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3965354263782501,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.5286865234375,
+                  240.9967041015625,
+                  646.3082885742188,
+                  341.15203857421875
+                ],
+                "point": [
+                  574.9184875488281,
+                  291.0743713378906
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3584653437137604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.681,
+              "actualTransferMs": 0.9393,
+              "actualGpuModelForwardMs": 37.6499,
+              "actualLogitReadbackMs": 0.2241,
+              "actualCpuOfficialNmsMs": 0.5688,
+              "actualTotalMs": 53.0631,
+              "actualPeakGpuAllocatedBytes": 639959552,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.43062615394592285,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  534.0369873046875,
+                  242.26927185058594,
+                  610.2030639648438,
+                  332.7183837890625
+                ],
+                "point": [
+                  572.1200256347656,
+                  287.4938278198242
+                ],
+                "classLabel": "mole wearing a red hat",
+                "labelIndex": 1,
+                "score": 0.3965354263782501,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  503.5286865234375,
+                  240.9967041015625,
+                  646.3082885742188,
+                  341.15203857421875
+                ],
+                "point": [
+                  574.9184875488281,
+                  291.0743713378906
+                ],
+                "classLabel": "mole",
+                "labelIndex": 0,
+                "score": 0.3584653437137604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.8773,
+              "actualTransferMs": 0.7205,
+              "actualGpuModelForwardMs": 37.6793,
+              "actualLogitReadbackMs": 0.3005,
+              "actualCpuOfficialNmsMs": 0.6476,
+              "actualTotalMs": 53.2252,
+              "actualPeakGpuAllocatedBytes": 639959552,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ],
+        "fruit-slicer": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6757646203041077,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4172714650630951,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.3250918686389923,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 16.334,
+              "actualTransferMs": 0.8671,
+              "actualGpuModelForwardMs": 37.1159,
+              "actualLogitReadbackMs": 0.3328,
+              "actualCpuOfficialNmsMs": 0.7521,
+              "actualTotalMs": 55.4019,
+              "actualPeakGpuAllocatedBytes": 639995392,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6757646203041077,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4172714650630951,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.3250918686389923,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.4199,
+              "actualTransferMs": 0.935,
+              "actualGpuModelForwardMs": 38.1276,
+              "actualLogitReadbackMs": 0.2294,
+              "actualCpuOfficialNmsMs": 0.524,
+              "actualTotalMs": 53.2359,
+              "actualPeakGpuAllocatedBytes": 639995392,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6757646203041077,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4172714650630951,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.3250918686389923,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.9654,
+              "actualTransferMs": 0.6921,
+              "actualGpuModelForwardMs": 37.5626,
+              "actualLogitReadbackMs": 0.2148,
+              "actualCpuOfficialNmsMs": 0.5118,
+              "actualTotalMs": 52.9467,
+              "actualPeakGpuAllocatedBytes": 639995392,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "whole fruit",
+                "labelIndex": 0,
+                "score": 0.6757646203041077,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "partially visible fruit",
+                "labelIndex": 3,
+                "score": 0.4172714650630951,
+                "rawClassActive": false,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 2,
+                "box": [
+                  577.5687866210938,
+                  312.8245849609375,
+                  633.8472290039062,
+                  368.1776123046875
+                ],
+                "point": [
+                  605.7080078125,
+                  340.5010986328125
+                ],
+                "classLabel": "sliced fruit",
+                "labelIndex": 2,
+                "score": 0.3250918686389923,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 13.6822,
+              "actualTransferMs": 0.8394,
+              "actualGpuModelForwardMs": 39.1961,
+              "actualLogitReadbackMs": 0.2708,
+              "actualCpuOfficialNmsMs": 0.7109,
+              "actualTotalMs": 54.6994,
+              "actualPeakGpuAllocatedBytes": 639995392,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                4
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ],
+        "table-tennis": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9131774902344,
+                  253.79063415527344,
+                  486.203125,
+                  275.3408203125
+                ],
+                "point": [
+                  475.0581512451172,
+                  264.5657272338867
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5341265201568604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 18.3161,
+              "actualTransferMs": 1.1047,
+              "actualGpuModelForwardMs": 38.8264,
+              "actualLogitReadbackMs": 0.2592,
+              "actualCpuOfficialNmsMs": 0.708,
+              "actualTotalMs": 59.2144,
+              "actualPeakGpuAllocatedBytes": 640029184,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9131774902344,
+                  253.79063415527344,
+                  486.203125,
+                  275.3408203125
+                ],
+                "point": [
+                  475.0581512451172,
+                  264.5657272338867
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5341265201568604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 17.3326,
+              "actualTransferMs": 0.869,
+              "actualGpuModelForwardMs": 36.9726,
+              "actualLogitReadbackMs": 0.2316,
+              "actualCpuOfficialNmsMs": 0.4981,
+              "actualTotalMs": 55.9039,
+              "actualPeakGpuAllocatedBytes": 640029184,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9131774902344,
+                  253.79063415527344,
+                  486.203125,
+                  275.3408203125
+                ],
+                "point": [
+                  475.0581512451172,
+                  264.5657272338867
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5341265201568604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 12.7078,
+              "actualTransferMs": 0.7898,
+              "actualGpuModelForwardMs": 39.0416,
+              "actualLogitReadbackMs": 0.3034,
+              "actualCpuOfficialNmsMs": 0.6707,
+              "actualTotalMs": 53.5133,
+              "actualPeakGpuAllocatedBytes": 640029184,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  463.9131774902344,
+                  253.79063415527344,
+                  486.203125,
+                  275.3408203125
+                ],
+                "point": [
+                  475.0581512451172,
+                  264.5657272338867
+                ],
+                "classLabel": "table tennis ball",
+                "labelIndex": 0,
+                "score": 0.5341265201568604,
+                "rawClassActive": true,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 15.9316,
+              "actualTransferMs": 0.874,
+              "actualGpuModelForwardMs": 38.257,
+              "actualLogitReadbackMs": 0.2518,
+              "actualCpuOfficialNmsMs": 0.5364,
+              "actualTotalMs": 55.8508,
+              "actualPeakGpuAllocatedBytes": 640029184,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ],
+        "sky-hopper": [
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.2884216308594,
+                  263.9949645996094,
+                  495.2772521972656,
+                  303.6981506347656
+                ],
+                "point": [
+                  475.2828369140625,
+                  283.8465576171875
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4383043050765991,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.79205322265625,
+                  428.1894836425781,
+                  638.2999267578125,
+                  476.5963439941406
+                ],
+                "point": [
+                  475.0459899902344,
+                  452.3929138183594
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3835258483886719,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 14.3274,
+              "actualTransferMs": 1.0332,
+              "actualGpuModelForwardMs": 35.9033,
+              "actualLogitReadbackMs": 0.27,
+              "actualCpuOfficialNmsMs": 0.8302,
+              "actualTotalMs": 52.3641,
+              "actualPeakGpuAllocatedBytes": 640055808,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.2884216308594,
+                  263.9949645996094,
+                  495.2772521972656,
+                  303.6981506347656
+                ],
+                "point": [
+                  475.2828369140625,
+                  283.8465576171875
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4383043050765991,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.79205322265625,
+                  428.1894836425781,
+                  638.2999267578125,
+                  476.5963439941406
+                ],
+                "point": [
+                  475.0459899902344,
+                  452.3929138183594
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3835258483886719,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 15.7697,
+              "actualTransferMs": 0.9467,
+              "actualGpuModelForwardMs": 39.9143,
+              "actualLogitReadbackMs": 0.2431,
+              "actualCpuOfficialNmsMs": 0.5342,
+              "actualTotalMs": 57.408,
+              "actualPeakGpuAllocatedBytes": 640055808,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.2884216308594,
+                  263.9949645996094,
+                  495.2772521972656,
+                  303.6981506347656
+                ],
+                "point": [
+                  475.2828369140625,
+                  283.8465576171875
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4383043050765991,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.79205322265625,
+                  428.1894836425781,
+                  638.2999267578125,
+                  476.5963439941406
+                ],
+                "point": [
+                  475.0459899902344,
+                  452.3929138183594
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3835258483886719,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 14.0279,
+              "actualTransferMs": 0.7119,
+              "actualGpuModelForwardMs": 40.9681,
+              "actualLogitReadbackMs": 0.2834,
+              "actualCpuOfficialNmsMs": 0.7078,
+              "actualTotalMs": 56.6991,
+              "actualPeakGpuAllocatedBytes": 640055808,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          },
+          {
+            "detections": [
+              {
+                "candidateId": 0,
+                "box": [
+                  455.2884216308594,
+                  263.9949645996094,
+                  495.2772521972656,
+                  303.6981506347656
+                ],
+                "point": [
+                  475.2828369140625,
+                  283.8465576171875
+                ],
+                "classLabel": "pink ball",
+                "labelIndex": 0,
+                "score": 0.4383043050765991,
+                "rawClassActive": true,
+                "actualInputSent": false
+              },
+              {
+                "candidateId": 1,
+                "box": [
+                  311.79205322265625,
+                  428.1894836425781,
+                  638.2999267578125,
+                  476.5963439941406
+                ],
+                "point": [
+                  475.0459899902344,
+                  452.3929138183594
+                ],
+                "classLabel": "golden platform",
+                "labelIndex": 2,
+                "score": 0.3835258483886719,
+                "rawClassActive": false,
+                "actualInputSent": false
+              }
+            ],
+            "timing": {
+              "actualPreprocessMs": 17.2189,
+              "actualTransferMs": 0.9748,
+              "actualGpuModelForwardMs": 41.4551,
+              "actualLogitReadbackMs": 0.282,
+              "actualCpuOfficialNmsMs": 0.8265,
+              "actualTotalMs": 60.7573,
+              "actualPeakGpuAllocatedBytes": 640055808,
+              "actualPeakGpuReservedBytes": 738197504,
+              "actualPixelValuesShape": [
+                1,
+                3,
+                640,
+                640
+              ],
+              "actualCoordShape": [
+                1,
+                900,
+                4
+              ],
+              "actualClassShape": [
+                1,
+                900,
+                3
+              ],
+              "actualModelForward": true,
+              "textTokensGenerated": 0
+            }
+          }
+        ]
+      },
+      "actualForwards": 20,
+      "actualWarmTotalMs": {
+        "n": 16,
+        "mean": 56.105,
+        "p50": 55.626,
+        "p95": 62.427,
+        "max": 67.436
+      },
+      "actualWarmForwardMs": {
+        "n": 16,
+        "mean": 39.036,
+        "p50": 38.542,
+        "p95": 42.628,
+        "max": 46.148
+      }
+    }
+  },
+  "chosenMode": "fp32",
+  "agreement": {
+    "perTitle": [
+      {
+        "title": "fruit-slicer",
+        "fp32Count": 3,
+        "bf16Count": 3,
+        "sameClassIou70Matches": 3,
+        "symmetricAgreement": 1.0
+      },
+      {
+        "title": "mole-patrol",
+        "fp32Count": 3,
+        "bf16Count": 3,
+        "sameClassIou70Matches": 3,
+        "symmetricAgreement": 1.0
+      },
+      {
+        "title": "sky-hopper",
+        "fp32Count": 2,
+        "bf16Count": 2,
+        "sameClassIou70Matches": 2,
+        "symmetricAgreement": 1.0
+      },
+      {
+        "title": "table-tennis",
+        "fp32Count": 1,
+        "bf16Count": 1,
+        "sameClassIou70Matches": 1,
+        "symmetricAgreement": 1.0
+      }
+    ],
+    "meanAgreement": 1.0
+  },
+  "actualNativeInputs": 0,
+  "actualModelApiCalls": 0
+}
