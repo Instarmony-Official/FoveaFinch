@@ -1,0 +1,46 @@
+{
+  "schema": "separate-native-edge-attachment-diagnostic-v1",
+  "fixtureOnly": true,
+  "actualNativeModelTrialsAffected": false,
+  "officialReference": "https://www.drawio.com/docs/reference/file-format/#24-root-and-mxcell",
+  "tests": [
+    {
+      "fixture": "attached.drawio",
+      "expectedAttachedRelation": true,
+      "actualAttachedRelation": true,
+      "actualResolvedLabelEdges": [
+        [
+          "Start",
+          "Finish"
+        ]
+      ],
+      "passedDiagnostic": true
+    },
+    {
+      "fixture": "aligned-detached.drawio",
+      "expectedAttachedRelation": false,
+      "actualAttachedRelation": false,
+      "actualResolvedLabelEdges": [
+        [
+          null,
+          null
+        ]
+      ],
+      "passedDiagnostic": true
+    },
+    {
+      "fixture": "regenerated-ids.drawio",
+      "expectedAttachedRelation": true,
+      "actualAttachedRelation": true,
+      "actualResolvedLabelEdges": [
+        [
+          "Start",
+          "Finish"
+        ]
+      ],
+      "passedDiagnostic": true
+    }
+  ],
+  "total": 3,
+  "passed": 3
+}

@@ -1,0 +1,644 @@
+{
+  "taskId": "30-repair-routing",
+  "mode": "direct_coordinates",
+  "starterSha256": "642a68803ee6bd6ad6d6b9fc081f69e25e69d9014e4626f4eabea1dff00277d8",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "modelCalls": [
+    {
+      "requestMode": "direct_coordinates",
+      "goalVersion": 1,
+      "actualStartedNs": 189951374481100,
+      "actualCompletedNs": 190041405383800,
+      "actualObservationSha256": "b1959e572006da46f5a979418b52885ebe940088ae6715f277feb666349b7827",
+      "actualInputVisibleSummary": {
+        "initialUserRequest": "Rebuild this workflow as a top-to-bottom routing fork. Incoming work enters the Intake card, then reaches the policy decision. Exceptions should branch to the human reviewer on the left; clear cases should branch to automated response on the right, at the same height as the reviewer. Both paths converge at the audit log below them, centered under the initial path. Keep the title fixed. A visual arrangement alone is enough; no connectors are required.",
+        "currentUserRequest": "Rebuild this workflow as a top-to-bottom routing fork. Incoming work enters the Intake card, then reaches the policy decision. Exceptions should branch to the human reviewer on the left; clear cases should branch to automated response on the right, at the same height as the reviewer. Both paths converge at the audit log below them, centered under the initial path. Keep the title fixed. A visual arrangement alone is enough; no connectors are required.",
+        "currentGoalVersion": 1,
+        "explicitOnlyVisibleLabel": null,
+        "alreadyVerifiedEdits": [],
+        "lastGuardFailure": null,
+        "observation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "Routing Repair",
+              "confidence": 0.99877,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                615,
+                123,
+                914,
+                164
+              ],
+              "screenCenter": [
+                764.5,
+                143.5
+              ],
+              "documentCenter": [
+                450.0,
+                42.346
+              ],
+              "documentSize": [
+                298.67,
+                40.85
+              ],
+              "visibleFillMedian": [
+                219,
+                234,
+                254
+              ],
+              "wideHeaderGeometry": true
+            },
+            {
+              "label": "Final Log",
+              "confidence": 0.99945,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                995,
+                203,
+                1139,
+                256
+              ],
+              "screenCenter": [
+                1067.0,
+                229.5
+              ],
+              "documentCenter": [
+                752.164,
+                128.034
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                252,
+                231,
+                243
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "Auto Reply",
+              "confidence": 0.99996,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                360,
+                258,
+                504,
+                311
+              ],
+              "screenCenter": [
+                432.0,
+                284.5
+              ],
+              "documentCenter": [
+                117.869,
+                182.835
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                220,
+                252,
+                231
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "Policy Check",
+              "confidence": 0.99976,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                365,
+                493,
+                509,
+                546
+              ],
+              "screenCenter": [
+                437.0,
+                519.5
+              ],
+              "documentCenter": [
+                122.863,
+                416.984
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                254,
+                243,
+                199
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "Manual Review",
+              "confidence": 0.99982,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                692,
+                493,
+                836,
+                546
+              ],
+              "screenCenter": [
+                764.0,
+                519.5
+              ],
+              "documentCenter": [
+                449.501,
+                416.984
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                237,
+                213
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "Intake",
+              "confidence": 0.99975,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                995,
+                493,
+                1139,
+                546
+              ],
+              "screenCenter": [
+                1067.0,
+                519.5
+              ],
+              "documentCenter": [
+                752.164,
+                416.984
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                243,
+                232,
+                255
+              ],
+              "wideHeaderGeometry": false
+            }
+          ],
+          "allVisibleLabelsUniqueReadable": true
+        }
+      },
+      "response": {
+        "raw": "",
+        "finish": "transport_error",
+        "elapsedMs": 90030.73,
+        "inputTokens": null,
+        "outputTokens": null,
+        "usage": {},
+        "errorType": "TimeoutError",
+        "httpStatus": null,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      }
+    }
+  ],
+  "actualEventReceiptAndRevocations": [],
+  "edits": [],
+  "status": "completed_trial",
+  "actualNativeSharedDesktopInput": 0,
+  "actualInitialApiCallCount": 9,
+  "rubricOpened": false,
+  "modelInputOnlyCurrentVisiblePixelsSummary": true,
+  "initial": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Routing Repair",
+        "confidence": 0.99877,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          615,
+          123,
+          914,
+          164
+        ],
+        "screenCenter": [
+          764.5,
+          143.5
+        ],
+        "documentCenter": [
+          450.0,
+          42.346
+        ],
+        "documentSize": [
+          298.67,
+          40.85
+        ],
+        "visibleFillMedian": [
+          219,
+          234,
+          254
+        ],
+        "wideHeaderGeometry": true
+      },
+      {
+        "label": "Final Log",
+        "confidence": 0.99945,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          995,
+          203,
+          1139,
+          256
+        ],
+        "screenCenter": [
+          1067.0,
+          229.5
+        ],
+        "documentCenter": [
+          752.164,
+          128.034
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          252,
+          231,
+          243
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Auto Reply",
+        "confidence": 0.99996,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          360,
+          258,
+          504,
+          311
+        ],
+        "screenCenter": [
+          432.0,
+          284.5
+        ],
+        "documentCenter": [
+          117.869,
+          182.835
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Policy Check",
+        "confidence": 0.99976,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          365,
+          493,
+          509,
+          546
+        ],
+        "screenCenter": [
+          437.0,
+          519.5
+        ],
+        "documentCenter": [
+          122.863,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          254,
+          243,
+          199
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Manual Review",
+        "confidence": 0.99982,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          692,
+          493,
+          836,
+          546
+        ],
+        "screenCenter": [
+          764.0,
+          519.5
+        ],
+        "documentCenter": [
+          449.501,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          237,
+          213
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Intake",
+        "confidence": 0.99975,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          995,
+          493,
+          1139,
+          546
+        ],
+        "screenCenter": [
+          1067.0,
+          519.5
+        ],
+        "documentCenter": [
+          752.164,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          243,
+          232,
+          255
+        ],
+        "wideHeaderGeometry": false
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "b1959e572006da46f5a979418b52885ebe940088ae6715f277feb666349b7827",
+    "actualObservationMs": 163.7545,
+    "actualFreshPixelRecognition": true,
+    "actualCaptureMs": 77.958,
+    "actualCaptureStartedNs": 189950962621200,
+    "actualReceiptNs": 189951040579300,
+    "actualObservationReadyNs": 189951204378200
+  },
+  "setupWallMs": 1735.53,
+  "reason": "real_model_transport_error",
+  "apiBudgetUsed": 1,
+  "actualPointerDrags": 0,
+  "actualUndoKeys": 0,
+  "verifiedEdits": 0,
+  "revokedAtFinish": false,
+  "final": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Routing Repair",
+        "confidence": 0.99877,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          615,
+          123,
+          914,
+          164
+        ],
+        "screenCenter": [
+          764.5,
+          143.5
+        ],
+        "documentCenter": [
+          450.0,
+          42.346
+        ],
+        "documentSize": [
+          298.67,
+          40.85
+        ],
+        "visibleFillMedian": [
+          219,
+          234,
+          254
+        ],
+        "wideHeaderGeometry": true
+      },
+      {
+        "label": "Final Log",
+        "confidence": 0.99945,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          995,
+          203,
+          1139,
+          256
+        ],
+        "screenCenter": [
+          1067.0,
+          229.5
+        ],
+        "documentCenter": [
+          752.164,
+          128.034
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          252,
+          231,
+          243
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Auto Reply",
+        "confidence": 0.99996,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          360,
+          258,
+          504,
+          311
+        ],
+        "screenCenter": [
+          432.0,
+          284.5
+        ],
+        "documentCenter": [
+          117.869,
+          182.835
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Policy Check",
+        "confidence": 0.99976,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          365,
+          493,
+          509,
+          546
+        ],
+        "screenCenter": [
+          437.0,
+          519.5
+        ],
+        "documentCenter": [
+          122.863,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          254,
+          243,
+          199
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Manual Review",
+        "confidence": 0.99982,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          692,
+          493,
+          836,
+          546
+        ],
+        "screenCenter": [
+          764.0,
+          519.5
+        ],
+        "documentCenter": [
+          449.501,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          237,
+          213
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Intake",
+        "confidence": 0.99975,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          995,
+          493,
+          1139,
+          546
+        ],
+        "screenCenter": [
+          1067.0,
+          519.5
+        ],
+        "documentCenter": [
+          752.164,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          243,
+          232,
+          255
+        ],
+        "wideHeaderGeometry": false
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "f14571a48e715a09cb68459ca038261d82d2f98695c1b705c864c05913555251",
+    "actualObservationMs": 74.9301,
+    "actualFreshPixelRecognition": true,
+    "actualCaptureMs": 79.301,
+    "actualCaptureStartedNs": 190041405422300,
+    "actualReceiptNs": 190041484723200,
+    "actualObservationReadyNs": 190041559675900
+  },
+  "actualWorkWallMs": 92086.542,
+  "actualFirstInputFromTrialMs": null,
+  "actualFirstInputFromAfterSetupMs": null,
+  "actualNativeArtifact": {
+    "saved": true,
+    "bytes": 2334,
+    "sha256": "34cd7028076d7cb4294a12cd9368f7b1398ffa149c5549cbeda8988a948e12a9",
+    "ordinaryUiSave": true
+  },
+  "artifactSaveMs": 857.046,
+  "externalPageNetworkBlockedRequests": 0,
+  "actualTotalWallMs": 92943.624,
+  "actualApiCalls": 1
+}

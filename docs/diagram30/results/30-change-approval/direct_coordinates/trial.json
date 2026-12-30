@@ -1,0 +1,731 @@
+{
+  "taskId": "30-change-approval",
+  "mode": "direct_coordinates",
+  "starterSha256": "d5c077aed7bf15d014df3aa73562c56227429b3aee71719725ffe053b0b0681a",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "modelCalls": [
+    {
+      "requestMode": "direct_coordinates",
+      "goalVersion": 1,
+      "actualStartedNs": 189699571508100,
+      "actualCompletedNs": 189789605571200,
+      "actualObservationSha256": "7edbe598b5af50d5ac8d73e14061482327a5905cf417ee9ec1e207ffea53cd3f",
+      "actualInputVisibleSummary": {
+        "initialUserRequest": "Triage the three unplaced invoices: start with Cloud Credit, the already-approved recurring bill, and move it under Ready to Pay before doing anything else. Then put the advance Print Deposit on hold and the completed, signed-off Studio Fee under Ready to Pay. Office Rent and New Supplier are already correct and must stay fixed.",
+        "currentUserRequest": "Triage the three unplaced invoices: start with Cloud Credit, the already-approved recurring bill, and move it under Ready to Pay before doing anything else. Then put the advance Print Deposit on hold and the completed, signed-off Studio Fee under Ready to Pay. Office Rent and New Supplier are already correct and must stay fixed.",
+        "currentGoalVersion": 1,
+        "explicitOnlyVisibleLabel": null,
+        "alreadyVerifiedEdits": [],
+        "lastGuardFailure": null,
+        "observation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "Ready to Pay",
+              "confidence": 0.99997,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                390,
+                133,
+                669,
+                178
+              ],
+              "screenCenter": [
+                529.5,
+                155.5
+              ],
+              "documentCenter": [
+                215.261,
+                54.303
+              ],
+              "documentSize": [
+                278.69,
+                44.84
+              ],
+              "visibleFillMedian": [
+                220,
+                252,
+                231
+              ],
+              "wideHeaderGeometry": true
+            },
+            {
+              "label": "Hold Payment",
+              "confidence": 0.99769,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                860,
+                133,
+                1139,
+                178
+              ],
+              "screenCenter": [
+                999.5,
+                155.5
+              ],
+              "documentCenter": [
+                684.739,
+                54.303
+              ],
+              "documentSize": [
+                278.69,
+                44.84
+              ],
+              "visibleFillMedian": [
+                252,
+                231,
+                243
+              ],
+              "wideHeaderGeometry": true
+            },
+            {
+              "label": "Office Rent",
+              "confidence": 0.99985,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                383,
+                248,
+                527,
+                301
+              ],
+              "screenCenter": [
+                455.0,
+                274.5
+              ],
+              "documentCenter": [
+                140.844,
+                172.871
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                254,
+                243,
+                199
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "New Supplier",
+              "confidence": 0.96782,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                910,
+                248,
+                1054,
+                301
+              ],
+              "screenCenter": [
+                982.0,
+                274.5
+              ],
+              "documentCenter": [
+                667.259,
+                172.871
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                219,
+                234,
+                254
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "Cloud Credit",
+              "confidence": 0.99972,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                385,
+                493,
+                529,
+                546
+              ],
+              "screenCenter": [
+                457.0,
+                519.5
+              ],
+              "documentCenter": [
+                142.841,
+                416.984
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                243,
+                232,
+                255
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "Print Deposit",
+              "confidence": 0.99994,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                693,
+                493,
+                837,
+                546
+              ],
+              "screenCenter": [
+                765.0,
+                519.5
+              ],
+              "documentCenter": [
+                450.499,
+                416.984
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                255,
+                237,
+                213
+              ],
+              "wideHeaderGeometry": false
+            },
+            {
+              "label": "Studio Fee",
+              "confidence": 0.99924,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                1001,
+                493,
+                1145,
+                546
+              ],
+              "screenCenter": [
+                1073.0,
+                519.5
+              ],
+              "documentCenter": [
+                758.158,
+                416.984
+              ],
+              "documentSize": [
+                143.84,
+                52.81
+              ],
+              "visibleFillMedian": [
+                220,
+                252,
+                231
+              ],
+              "wideHeaderGeometry": false
+            }
+          ],
+          "allVisibleLabelsUniqueReadable": true
+        }
+      },
+      "response": {
+        "raw": "",
+        "finish": "transport_error",
+        "elapsedMs": 90033.82,
+        "inputTokens": null,
+        "outputTokens": null,
+        "usage": {},
+        "errorType": "TimeoutError",
+        "httpStatus": null,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      }
+    }
+  ],
+  "actualEventReceiptAndRevocations": [],
+  "edits": [],
+  "status": "completed_trial",
+  "actualNativeSharedDesktopInput": 0,
+  "actualInitialApiCallCount": 4,
+  "rubricOpened": false,
+  "modelInputOnlyCurrentVisiblePixelsSummary": true,
+  "initial": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Ready to Pay",
+        "confidence": 0.99997,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          390,
+          133,
+          669,
+          178
+        ],
+        "screenCenter": [
+          529.5,
+          155.5
+        ],
+        "documentCenter": [
+          215.261,
+          54.303
+        ],
+        "documentSize": [
+          278.69,
+          44.84
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": true
+      },
+      {
+        "label": "Hold Payment",
+        "confidence": 0.99769,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          860,
+          133,
+          1139,
+          178
+        ],
+        "screenCenter": [
+          999.5,
+          155.5
+        ],
+        "documentCenter": [
+          684.739,
+          54.303
+        ],
+        "documentSize": [
+          278.69,
+          44.84
+        ],
+        "visibleFillMedian": [
+          252,
+          231,
+          243
+        ],
+        "wideHeaderGeometry": true
+      },
+      {
+        "label": "Office Rent",
+        "confidence": 0.99985,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          383,
+          248,
+          527,
+          301
+        ],
+        "screenCenter": [
+          455.0,
+          274.5
+        ],
+        "documentCenter": [
+          140.844,
+          172.871
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          254,
+          243,
+          199
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "New Supplier",
+        "confidence": 0.96782,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          910,
+          248,
+          1054,
+          301
+        ],
+        "screenCenter": [
+          982.0,
+          274.5
+        ],
+        "documentCenter": [
+          667.259,
+          172.871
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          219,
+          234,
+          254
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Cloud Credit",
+        "confidence": 0.99972,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          385,
+          493,
+          529,
+          546
+        ],
+        "screenCenter": [
+          457.0,
+          519.5
+        ],
+        "documentCenter": [
+          142.841,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          243,
+          232,
+          255
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Print Deposit",
+        "confidence": 0.99994,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          693,
+          493,
+          837,
+          546
+        ],
+        "screenCenter": [
+          765.0,
+          519.5
+        ],
+        "documentCenter": [
+          450.499,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          237,
+          213
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Studio Fee",
+        "confidence": 0.99924,
+        "exactFreshCropCacheHit": false,
+        "box": [
+          1001,
+          493,
+          1145,
+          546
+        ],
+        "screenCenter": [
+          1073.0,
+          519.5
+        ],
+        "documentCenter": [
+          758.158,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": false
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "7edbe598b5af50d5ac8d73e14061482327a5905cf417ee9ec1e207ffea53cd3f",
+    "actualObservationMs": 345.7234,
+    "actualFreshPixelRecognition": true,
+    "actualCaptureMs": 692.67,
+    "actualCaptureStartedNs": 189698189456800,
+    "actualReceiptNs": 189698882126800,
+    "actualObservationReadyNs": 189699227935400
+  },
+  "setupWallMs": 3356.47,
+  "reason": "real_model_transport_error",
+  "apiBudgetUsed": 1,
+  "actualPointerDrags": 0,
+  "actualUndoKeys": 0,
+  "verifiedEdits": 0,
+  "revokedAtFinish": false,
+  "final": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Ready to Pay",
+        "confidence": 0.99997,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          390,
+          133,
+          669,
+          178
+        ],
+        "screenCenter": [
+          529.5,
+          155.5
+        ],
+        "documentCenter": [
+          215.261,
+          54.303
+        ],
+        "documentSize": [
+          278.69,
+          44.84
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": true
+      },
+      {
+        "label": "Hold Payment",
+        "confidence": 0.99769,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          860,
+          133,
+          1139,
+          178
+        ],
+        "screenCenter": [
+          999.5,
+          155.5
+        ],
+        "documentCenter": [
+          684.739,
+          54.303
+        ],
+        "documentSize": [
+          278.69,
+          44.84
+        ],
+        "visibleFillMedian": [
+          252,
+          231,
+          243
+        ],
+        "wideHeaderGeometry": true
+      },
+      {
+        "label": "Office Rent",
+        "confidence": 0.99985,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          383,
+          248,
+          527,
+          301
+        ],
+        "screenCenter": [
+          455.0,
+          274.5
+        ],
+        "documentCenter": [
+          140.844,
+          172.871
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          254,
+          243,
+          199
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "New Supplier",
+        "confidence": 0.96782,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          910,
+          248,
+          1054,
+          301
+        ],
+        "screenCenter": [
+          982.0,
+          274.5
+        ],
+        "documentCenter": [
+          667.259,
+          172.871
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          219,
+          234,
+          254
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Cloud Credit",
+        "confidence": 0.99972,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          385,
+          493,
+          529,
+          546
+        ],
+        "screenCenter": [
+          457.0,
+          519.5
+        ],
+        "documentCenter": [
+          142.841,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          243,
+          232,
+          255
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Print Deposit",
+        "confidence": 0.99994,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          693,
+          493,
+          837,
+          546
+        ],
+        "screenCenter": [
+          765.0,
+          519.5
+        ],
+        "documentCenter": [
+          450.499,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          255,
+          237,
+          213
+        ],
+        "wideHeaderGeometry": false
+      },
+      {
+        "label": "Studio Fee",
+        "confidence": 0.99924,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          1001,
+          493,
+          1145,
+          546
+        ],
+        "screenCenter": [
+          1073.0,
+          519.5
+        ],
+        "documentCenter": [
+          758.158,
+          416.984
+        ],
+        "documentSize": [
+          143.84,
+          52.81
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": false
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "a8d1871490e03a855b6366e4e8c6ed55e96ecf56a4558df48165db97ab5e8d3b",
+    "actualObservationMs": 60.3524,
+    "actualFreshPixelRecognition": true,
+    "actualCaptureMs": 75.29,
+    "actualCaptureStartedNs": 189789605615900,
+    "actualReceiptNs": 189789680906100,
+    "actualObservationReadyNs": 189789741286700
+  },
+  "actualWorkWallMs": 93840.665,
+  "actualFirstInputFromTrialMs": null,
+  "actualFirstInputFromAfterSetupMs": null,
+  "actualNativeArtifact": {
+    "saved": true,
+    "bytes": 2673,
+    "sha256": "2d72b7d0ce4aeb1f481c895fa79ce2a272c68207ef9a471b7282f59f38cba962",
+    "ordinaryUiSave": true
+  },
+  "artifactSaveMs": 743.237,
+  "externalPageNetworkBlockedRequests": 0,
+  "actualTotalWallMs": 94583.966,
+  "actualApiCalls": 1
+}
