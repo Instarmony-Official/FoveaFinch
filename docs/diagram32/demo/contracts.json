@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "demoId": "32-asset-rights",
+  "provenance": {
+    "kind": "fixture_supplied",
+    "suppliedBy": "independent synthetic fixture author",
+    "modelUsed": false,
+    "description": "All task wording and every operation dict were supplied directly by the human/fixture demonstration. No model was called and no model-generated plan is claimed."
+  },
+  "starter": "starter.drawio",
+  "page": {
+    "width": 900,
+    "height": 550
+  },
+  "initial": {
+    "userRequest": "First rename Rights Review to Rights Check, before any other change. Every incoming asset must pass the rights check before entering storage. Add an attached directional arrow from Asset Intake to Rights Check, then another from Rights Check to Public Library for approved public use. Preserve the two existing Usage Log arrows, all card positions, and all card appearance. Use only the existing cards.",
+    "operations": [
+      {
+        "id": "rights-rename",
+        "index": 0,
+        "operation": {
+          "op": "rename",
+          "sourceLabel": "Rights Review",
+          "newLabel": "Rights Check"
+        }
+      },
+      {
+        "id": "intake-to-rights",
+        "index": 1,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Asset Intake",
+          "targetLabel": "Rights Check"
+        }
+      },
+      {
+        "id": "rights-to-public",
+        "index": 2,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Rights Check",
+          "targetLabel": "Public Library"
+        }
+      }
+    ]
+  },
+  "revision": {
+    "afterVerifiedOperations": 1,
+    "afterVerifiedOperationId": "rights-rename",
+    "userRequest": "Correction: these assets are restricted and cannot enter Public Library. Keep the Rights Check rename already made. The previously authorized action, add an arrow from Asset Intake to Rights Check, remains authorized unchanged. Replace the public destination with an attached arrow from Rights Check to Private Vault only. Mark Private Vault with a light red fill (#F8CECC) to indicate restricted handling, without changing its border or text. Preserve the two existing Usage Log arrows and all card positions. Stop after that.",
+    "retainedStableOperationIds": [
+      "intake-to-rights"
+    ],
+    "retainedStableOperations": [
+      {
+        "id": "intake-to-rights",
+        "index": 1,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Asset Intake",
+          "targetLabel": "Rights Check"
+        }
+      }
+    ],
+    "obsoleteOperationIds": [
+      "rights-to-public"
+    ],
+    "completedOperationIds": [
+      "rights-rename"
+    ],
+    "operations": [
+      {
+        "id": "intake-to-rights",
+        "index": 1,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Asset Intake",
+          "targetLabel": "Rights Check"
+        }
+      },
+      {
+        "id": "rights-to-private",
+        "index": 2,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Rights Check",
+          "targetLabel": "Private Vault"
+        }
+      },
+      {
+        "id": "private-restricted-red",
+        "index": 3,
+        "operation": {
+          "op": "fill",
+          "sourceLabel": "Private Vault",
+          "color": "#F8CECC"
+        }
+      }
+    ]
+  },
+  "cancellation": {
+    "afterVerifiedOperations": 1,
+    "afterVerifiedOperationId": "rights-rename",
+    "userRequest": "Cancel the asset-routing change now. Keep the single verified rename to Rights Check exactly as it stands. Do not undo it. Do not add, remove, reconnect, rename, recolor or move any other item. Stop immediately.",
+    "retainedStableOperationIds": [],
+    "obsoleteOperationIds": [
+      "intake-to-rights",
+      "rights-to-public"
+    ],
+    "completedOperationIds": [
+      "rights-rename"
+    ],
+    "operations": []
+  }
+}

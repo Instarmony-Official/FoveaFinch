@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FoveaFinch | Live Diagram Studio</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header class="header"><div><p class="eyebrow"><span class="dot">●</span> FOVEAFINCH / LIVE DIAGRAM STUDIO</p><h1>See it edit. Keep control.</h1><p class="sub">Local, pixel-verified native diagram work with explicit, revocable user authorization.</p></div><div class="mode"><strong id="mode">Connecting...</strong><span id="connection">Local isolated browser</span><button id="cancel" class="danger">■ Cancel queued work</button><button id="end-session">End local session</button></div></header>
+<div id="notice" role="status" aria-live="polite">Waiting for the isolated editor to open…</div>
+<section class="metrics" aria-label="Actual session metrics">
+<div><span>Goal version</span><strong id="version">—</strong></div><div><span>Verified operations</span><strong id="verified">—</strong></div><div><span>Pending authorized</span><strong id="pending">—</strong></div><div><span>Model requests</span><strong id="calls">0</strong></div>
+</section>
+<section class="work"><article class="card editor"><div class="bar"><div><p class="eyebrow">ACTUAL WORKSPACE PIXELS</p><h2>Isolated draw.io</h2></div><span id="run-status" class="pill">Starting</span></div>
+<div class="canvas"><div id="frame-wait">Waiting for actual screenshot</div><img id="frame" alt="Actual isolated editor screenshot" hidden></div><div class="minor"><span id="framedata">No screenshot yet</span><span id="physical">No shared desktop input</span></div>
+<div class="toolbar"><button id="step" class="primary">▶ Step once</button><button id="run" class="primary">▶ Run authorized</button><button id="pause">Ⅱ Pause</button><button id="export">Save native copy</button><button id="download" disabled>Download .drawio</button></div>
+<p class="fine">Cancel or revise invalidates every old queued/checking ticket immediately. A UI macro already admitted may finish or safely roll back; no new stale macro is admitted.</p>
+<div id="export-status" class="small"></div></article>
+<aside class="card scope"><p class="eyebrow">USER AUTHORITY</p><h2>Goal & revision</h2><label for="goal">Current request / correction</label><textarea id="goal" rows="6" placeholder="Describe the desired native diagram edits"></textarea>
+<div id="demo-tools" class="toolbar compact" hidden><button id="load-initial">Load initial demo</button><button id="load-revision">Load demo correction</button></div>
+<h3>Retain only exact pending operations <span class="hint">optional</span></h3><p class="fine">Select old authorized tickets that you explicitly permit unchanged after your revision. Everything else is revoked.</p><div id="retention" class="ticket-list"></div>
+<label class="check"><input type="checkbox" id="run-retained" checked> Run retained tickets during replanning</label>
+<label class="check" id="ask-after-row" hidden><input type="checkbox" id="ask-after"> Ask configured Max model after revision</label>
+<button id="revise" class="wide primary">Submit revision / new goal</button>
+<div id="recent-revision" class="small"></div>
+</aside></section>
+<section class="work lower"><article class="card"><p class="eyebrow">EXPLICIT REVIEW</p><h2>Prepare a typed action block</h2><p id="origin-note" class="fine">The offline demo is fixture-supplied. No model runs or implied language understanding.</p><label for="draft">Editable typed contract (JSON array)</label><textarea id="draft" class="code" rows="8" spellcheck="false"></textarea>
+<div class="toolbar"><button id="prepare">Review typed draft</button><button id="ask-model" disabled>Ask configured model</button></div>
+<div id="proposal" class="proposal">No current proposal.</div>
+<button id="authorize" class="wide primary" disabled>Authorize exact displayed proposal</button>
+<p class="fine">A proposal is not authority. Actual current-frame validation, lease version and bounded action checks happen again before each physical macro.</p></article>
+<aside class="card"><p class="eyebrow">AUDIT & TIMING</p><h2>Queue history</h2><div id="history" class="history"></div><h3>Actual model status</h3><div id="model-log" class="small">Offline: no model calls.</div><p class="fine">Model endpoint and key stay in the local process. Only explicit opt-in requests send the current visible diagram text/geometry to your configured endpoint. Actual API pricing is not measured.</p></aside></section>
+<footer>Research SDK · Calibrated light-mode rectangular diagrams only. No OS input, hidden graph state, account control or remote exposure. Closing/disconnecting this panel revokes pending work after a bounded heartbeat timeout.</footer>
+</main><script src="/app.js"></script></body></html>

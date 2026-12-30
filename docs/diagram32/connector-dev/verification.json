@@ -1,0 +1,531 @@
+[
+  {
+    "name": "actual first edge",
+    "expectedOk": true,
+    "verifier": {
+      "ok": true,
+      "reason": "unique post-drop attached handles and additive selected-path ink",
+      "sourceGreenPixels": 216,
+      "targetBluePixels": 1557,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            759,
+            217,
+            769,
+            227
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            763.5,
+            221.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 51,
+          "box": [
+            758,
+            526,
+            770,
+            538
+          ],
+          "width": 12,
+          "height": 12,
+          "pixels": 108,
+          "center": [
+            763.5,
+            531.5
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ],
+      "removedPriorInkPixels": 0,
+      "selectedStrokePixels": 230,
+      "remoteSelectedStrokePixels": 0,
+      "newDarkPixels": 337,
+      "unsupportedNewDarkPixels": 0,
+      "selectedStrokeNewInkPixels": 220,
+      "selectedStrokeNewInkFraction": 0.9565,
+      "unsupportedChangedPagePixels": 0
+    },
+    "pass": true
+  },
+  {
+    "name": "actual four-card crossing",
+    "expectedOk": true,
+    "verifier": {
+      "ok": true,
+      "reason": "unique post-drop attached handles and additive selected-path ink",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            519,
+            367,
+            529,
+            377
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            523.5,
+            371.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            996,
+            366,
+            1010,
+            378
+          ],
+          "width": 14,
+          "height": 12,
+          "pixels": 110,
+          "center": [
+            1003.3727272727273,
+            371.56363636363636
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ],
+      "removedPriorInkPixels": 0,
+      "selectedStrokePixels": 350,
+      "remoteSelectedStrokePixels": 0,
+      "newDarkPixels": 506,
+      "unsupportedNewDarkPixels": 0,
+      "selectedStrokeNewInkPixels": 332,
+      "selectedStrokeNewInkFraction": 0.9486,
+      "unsupportedChangedPagePixels": 0
+    },
+    "pass": true
+  },
+  {
+    "name": "zero pre-drop source evidence",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "missing live attachment evidence"
+    },
+    "pass": true
+  },
+  {
+    "name": "zero pre-drop target evidence",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "missing live attachment evidence"
+    },
+    "pass": true
+  },
+  {
+    "name": "actual deselected frame instead of selected",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "post-drop endpoint markers not unique",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [],
+      "targetMarkerCandidates": []
+    },
+    "pass": true
+  },
+  {
+    "name": "wrong named destination",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "selected endpoint markers disagree with exact named cards",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            519,
+            367,
+            529,
+            377
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            523.5,
+            371.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            996,
+            366,
+            1010,
+            378
+          ],
+          "width": 14,
+          "height": 12,
+          "pixels": 110,
+          "center": [
+            1003.3727272727273,
+            371.56363636363636
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "name": "wrong named source",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "selected endpoint markers disagree with exact named cards",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            519,
+            367,
+            529,
+            377
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            523.5,
+            371.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            996,
+            366,
+            1010,
+            378
+          ],
+          "width": 14,
+          "height": 12,
+          "pixels": 110,
+          "center": [
+            1003.3727272727273,
+            371.56363636363636
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "name": "actual previously existing edge selected",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "selected endpoint markers disagree with exact named cards",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            759,
+            217,
+            769,
+            227
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            763.5,
+            221.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 51,
+          "box": [
+            758,
+            526,
+            770,
+            538
+          ],
+          "width": 12,
+          "height": 12,
+          "pixels": 108,
+          "center": [
+            763.5,
+            531.5
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "name": "actual two edges selected",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "post-drop endpoint markers not unique",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            759,
+            217,
+            769,
+            227
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            763.5,
+            221.5
+          ]
+        },
+        {
+          "label": 2,
+          "box": [
+            519,
+            367,
+            529,
+            377
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            523.5,
+            371.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 24,
+          "box": [
+            996,
+            366,
+            1010,
+            378
+          ],
+          "width": 14,
+          "height": 12,
+          "pixels": 110,
+          "center": [
+            1003.3727272727273,
+            371.56363636363636
+          ],
+          "enclosedRingGapPixels": 16
+        },
+        {
+          "label": 127,
+          "box": [
+            758,
+            526,
+            770,
+            538
+          ],
+          "width": 12,
+          "height": 12,
+          "pixels": 108,
+          "center": [
+            763.5,
+            531.5
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ]
+    },
+    "pass": true
+  },
+  {
+    "name": "actual prior ink deletion",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "prior page ink lost",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            519,
+            367,
+            529,
+            377
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            523.5,
+            371.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            996,
+            366,
+            1010,
+            378
+          ],
+          "width": 14,
+          "height": 12,
+          "pixels": 110,
+          "center": [
+            1003.3727272727273,
+            371.56363636363636
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ],
+      "removedPriorInkPixels": 336
+    },
+    "pass": true
+  },
+  {
+    "name": "no new ink despite correct selection",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "added ink not uniquely attributable to selected path",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            519,
+            367,
+            529,
+            377
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            523.5,
+            371.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            996,
+            366,
+            1010,
+            378
+          ],
+          "width": 14,
+          "height": 12,
+          "pixels": 110,
+          "center": [
+            1003.3727272727273,
+            371.56363636363636
+          ],
+          "enclosedRingGapPixels": 16
+        }
+      ],
+      "removedPriorInkPixels": 0,
+      "selectedStrokePixels": 350,
+      "remoteSelectedStrokePixels": 0,
+      "newDarkPixels": 0,
+      "unsupportedNewDarkPixels": 0,
+      "selectedStrokeNewInkPixels": 0,
+      "selectedStrokeNewInkFraction": 0.0
+    },
+    "pass": true
+  },
+  {
+    "name": "actual detached edge and missing blue",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "missing live attachment evidence"
+    },
+    "pass": true
+  },
+  {
+    "name": "actual detached edge even if live counts incorrectly passed",
+    "expectedOk": false,
+    "verifier": {
+      "ok": false,
+      "reason": "selected target marker is not an attached cyan ring",
+      "sourceGreenPixels": 212,
+      "targetBluePixels": 1559,
+      "sourceMarkerCandidates": [
+        {
+          "label": 1,
+          "box": [
+            519,
+            367,
+            529,
+            377
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 76,
+          "center": [
+            523.5,
+            371.5
+          ]
+        }
+      ],
+      "targetMarkerCandidates": [
+        {
+          "label": 84,
+          "box": [
+            919,
+            467,
+            929,
+            477
+          ],
+          "width": 10,
+          "height": 10,
+          "pixels": 88,
+          "center": [
+            923.5,
+            471.5
+          ],
+          "enclosedRingGapPixels": 0
+        }
+      ]
+    },
+    "pass": true
+  }
+]
