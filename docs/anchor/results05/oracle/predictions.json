@@ -1,0 +1,1486 @@
+{
+  "schema": "foveafinch-point-geometry-v1",
+  "mode": "oracle_point_diagnostic",
+  "inputSha256": "b3a18b1fca6bece538c0bf1436f1c494b8d9a43e22331e64b79e79a4693f70bb",
+  "oraclePointsSha256": "8c46a5b53ed73fb5e99aa62bab676bdf2797252735cd8a7459facc8db25f257e",
+  "heldBackLabelsSha256": "3daec19c4bc757f5df427ea14185ba543851697b92433f672fe074760752888d",
+  "paramsGeometry": {
+    "radius_fraction": 0.23,
+    "radius_max_px": 170,
+    "radius_min_px": 48,
+    "min_side_px": 4,
+    "max_roi_box_fraction": 0.58,
+    "color_thresholds": [
+      9.0,
+      16.0,
+      26.0,
+      40.0
+    ],
+    "edge_thresholds": [
+      [
+        18,
+        45
+      ],
+      [
+        35,
+        85
+      ],
+      [
+        55,
+        130
+      ]
+    ],
+    "min_score": 0.34,
+    "ambiguous_margin": 0.036,
+    "ambiguous_iou": 0.2,
+    "nested_score_window": 0.065,
+    "nested_max_area_ratio": 4.2,
+    "nested_extent_bonus": 0.08
+  },
+  "actualGameInputs": 0,
+  "actualModelCalls": 0,
+  "rows": [
+    {
+      "id": "p01-mole",
+      "imageSha256": "b7abb48d81097164dad17f4e8054896281f4b68b59b320c34914b209b83f0b28",
+      "goalMode": "same_instance",
+      "point": [
+        384,
+        266
+      ],
+      "geometry": {
+        "box": [
+          364.0,
+          231.0,
+          404.0,
+          298.0
+        ],
+        "maskShape": [
+          67,
+          40
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAACgAAABDCAAAAADLphgoAAABAUlEQVRIDY3Bh5HbAAAEMWz/RZ8VPlCep0QgDyNv5Waeci7Mt5yK+ZUzMQc5kTnKicxRTjQvciJzlBOZo5yIOcrfYo4asrwK8yvmIS/C/Mg85D9hnprmS17lZnmaX3mRoznIUX7Niyw/8mNeZORbvszf8pSnOZOHPMy53OVhzuUud/NObnIz74UwH4Qwn0TMRxHzWWI+S+aKMleUuaLmkpprmmuaa5prmmuaa5prmmuaa5prmmuaa5prMpdkLslcUeaKMlcUc0ExnyXms4T5JMJ8ErmZ90Lu5p3c5G7eyU0e5lzu8jRn8pAv87c85dv8JV/ya/6XHzmaoxzkP/OUV/8A3PBMNeZTHEcAAAAASUVORK5CYII=",
+        "maskSha256": "db8a0851e1ee9c5aa9acb344c0b328d25ab9f15ba51501a583e5cfdb5fd468da",
+        "maskPixelCount": 1882,
+        "score": 0.967885,
+        "source": "closed_local_edge",
+        "candidateCount": 17,
+        "runnerUp": 0.871671,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 0.94167,
+          "centrality": 0.96978,
+          "fill": 0.70224,
+          "candidateBoxes": [
+            {
+              "box": [
+                364,
+                231,
+                404,
+                298
+              ],
+              "score": 0.967885,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                364,
+                232,
+                404,
+                298
+              ],
+              "score": 0.965052,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                364,
+                244,
+                404,
+                298
+              ],
+              "score": 0.95493,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                364,
+                248,
+                404,
+                298
+              ],
+              "score": 0.954521,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                364,
+                249,
+                404,
+                297
+              ],
+              "score": 0.953251,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                364,
+                249,
+                404,
+                298
+              ],
+              "score": 0.952381,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                364,
+                250,
+                404,
+                298
+              ],
+              "score": 0.950157,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                350,
+                244,
+                417,
+                298
+              ],
+              "score": 0.939156,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 105.827,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p02-mole",
+      "imageSha256": "e1d3da3b53ade354f564332811ac1becad3ed0f20b5fd565601a110094dad209",
+      "goalMode": "same_instance",
+      "point": [
+        768,
+        566
+      ],
+      "geometry": {
+        "box": [
+          689.0,
+          554.0,
+          847.0,
+          629.0
+        ],
+        "maskShape": [
+          75,
+          158
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAJ4AAABLCAAAAACkHWE7AAABiklEQVRoBc3BCaKiQBQEwcz7H7oGtz+gSANC8yLkEJFTyBECcgb5UYxEIieQH8VIjJxBfhQjkQ0Cso78JiySGQFZR/YJm8hIQNaRjcJvhIBApElWC8cRiDTJGuFoQpAWWRKEcBZpkSXhdLJEvgtdyHfyVehH5sms0JnMkhnhCvJJ3oTryDuZCNeSKRkLl5MxGQklyB95CWXIizyFSuRBHkItcid3oRwZyE2oRwYyCBUJCISaBIFQlAihKhFCWUqoSwl1KaEuDZUZKjNUZqhMQmES6lJCXUqoSyFUJUIoShAINQkyCBUJyE2oRwZyF6qRG3kItcidPIVC5En+hCrkRUZCBfKfTISryZhMhWvJhHwIV5F3MiNcQT7JrNCZzJJvQkcyTxaEHuQ7aQnnkQZpCyeRFlkpHEkGkRbZIBxAXoI0yHZhH5mINMkuMQJhBZkXaZJdYmRRpCHSJLvESAeyS4x0INsFMNKBbBeBSAeyWWQQ6UB2inQg20WI9CDbBYz0IHvESA+yS5Ae/gFuN2xHOs04IQAAAABJRU5ErkJggg==",
+        "maskSha256": "ea0c4a87e990b9146c211784b3429dd58c736e73f40a6f5e5cebb6d3a82779ee",
+        "maskPixelCount": 7429,
+        "score": 0.774093,
+        "source": "closed_local_edge",
+        "candidateCount": 15,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 0.60815,
+          "boundaryColorContrast": 0.35901,
+          "centrality": 0.541,
+          "fill": 0.62692,
+          "candidateBoxes": [
+            {
+              "box": [
+                694,
+                560,
+                842,
+                612
+              ],
+              "score": 0.804872,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                694,
+                559,
+                842,
+                612
+              ],
+              "score": 0.804799,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                694,
+                559,
+                843,
+                612
+              ],
+              "score": 0.804782,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                694,
+                560,
+                843,
+                613
+              ],
+              "score": 0.803947,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                693,
+                559,
+                843,
+                612
+              ],
+              "score": 0.802965,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                689,
+                559,
+                847,
+                629
+              ],
+              "score": 0.776248,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                689,
+                559,
+                846,
+                619
+              ],
+              "score": 0.774564,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                689,
+                554,
+                847,
+                629
+              ],
+              "score": 0.774093,
+              "source": "closed_local_edge"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 20.949,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p03-mole",
+      "imageSha256": "1e1be664a2fa2f77e6ac67d38a7691574c5e11671cb28e75f58f251a315db024",
+      "goalMode": "same_instance",
+      "point": null,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p04-notes",
+      "imageSha256": "c0091adc6f9fa9f8d0453ea8441a176c6fc7d9c7871b5b5c44a1b140514669b7",
+      "goalMode": "same_instance",
+      "point": [
+        424,
+        563
+      ],
+      "geometry": {
+        "box": [
+          377.0,
+          549.0,
+          471.0,
+          575.0
+        ],
+        "maskShape": [
+          26,
+          94
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAF4AAAAaCAAAAAAbcLTIAAAAjklEQVRIDbXBSWKEQBADMPn/j3YaGJbMMSmkGNX4JR5qQtziVjPiEpeaEqcosdScWEpSS6hJoZYoQk0KRaKW1LAUiXpPQr0lgnpHCOodIZZ6QxCbmhdLbGpeLLGpebHEpsbFJnY1LTZxqFmxi0PNil181KQ4xKnmxEdcakqc4qEmxC2e6v/iIb7V36TElx8ltSMaHBFaFwAAAABJRU5ErkJggg==",
+        "maskSha256": "cb4d1a156d3e3c4e8c7b2e44536d592508a0616ea3a6a87e963a510a0107f767",
+        "maskPixelCount": 2009,
+        "score": 0.972771,
+        "source": "closed_local_edge",
+        "candidateCount": 15,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.94808,
+          "fill": 0.82201,
+          "candidateBoxes": [
+            {
+              "box": [
+                380,
+                550,
+                467,
+                575
+              ],
+              "score": 0.97422,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                381,
+                551,
+                466,
+                574
+              ],
+              "score": 0.972894,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                377,
+                549,
+                471,
+                575
+              ],
+              "score": 0.972771,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                379,
+                549,
+                469,
+                575
+              ],
+              "score": 0.972334,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                378,
+                550,
+                470,
+                574
+              ],
+              "score": 0.950377,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                378,
+                550,
+                469,
+                574
+              ],
+              "score": 0.938298,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                385,
+                550,
+                470,
+                574
+              ],
+              "score": 0.932016,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                385,
+                550,
+                466,
+                574
+              ],
+              "score": 0.887031,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 19.756,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p05-notes",
+      "imageSha256": "4a212c3def52bee01b17de1dd0c838bcdffb721a4bada31c823067128ff20604",
+      "goalMode": "same_instance",
+      "point": [
+        424,
+        602
+      ],
+      "geometry": {
+        "box": [
+          391.0,
+          582.0,
+          457.0,
+          624.0
+        ],
+        "maskShape": [
+          42,
+          66
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAEIAAAAqCAAAAAAimNIDAAAAfUlEQVRIDaXBAWHDAAwEMR1/0L+0RbBYyte8kY885q0Q5r2IuUjMSZmbMjdlbsrclLmpuWquMkeZmzJHmZsyN2VuyhxljjI3ZW7K3JS5KXNT5qbMTZmbMjdlbsrclLkpc1PmpsxNmZsyN8VcJMx7kce8FfIx7+SRn/m/fP0Bt3AqJdSQJxUAAAAASUVORK5CYII=",
+        "maskSha256": "022197aa820a22f8f3da85507197d5b1997f824e880ac07acce501faa8b1a4a3",
+        "maskPixelCount": 2641,
+        "score": 0.9775,
+        "source": "closed_local_edge",
+        "candidateCount": 6,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.96786,
+          "fill": 0.95274,
+          "candidateBoxes": [
+            {
+              "box": [
+                391,
+                582,
+                457,
+                624
+              ],
+              "score": 0.9775,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                417,
+                591,
+                431,
+                612
+              ],
+              "score": 0.952461,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                418,
+                591,
+                431,
+                611
+              ],
+              "score": 0.942779,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                418,
+                591,
+                427,
+                610
+              ],
+              "score": 0.925231,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                392,
+                582,
+                457,
+                624
+              ],
+              "score": 0.913563,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                419,
+                591,
+                430,
+                610
+              ],
+              "score": 0.82841,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 14.569,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p06-notes",
+      "imageSha256": "8a796cf13dd2fe6865601d8938692defed4300a19e48d70557dd83809deaec46",
+      "goalMode": "same_instance",
+      "point": null,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p07-road",
+      "imageSha256": "49146fdb3ed09bdb10cc20ec57af4b1cfb1f8e93be6ca45b7dbfddec790e18cb",
+      "goalMode": "same_instance",
+      "point": [
+        46,
+        144
+      ],
+      "geometry": {
+        "box": [
+          13.0,
+          129.0,
+          81.0,
+          160.0
+        ],
+        "maskShape": [
+          31,
+          68
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAEQAAAAfCAAAAAB7MTRaAAAAiElEQVRIDaXBQVIjQRAAMeX/H124DTbsHiBmSsrvxpG3kf/lX9P4WyPf8tO4IC95G5flKZ/GLTlyjPsiD2MjYewUYyvGVoytjK0ytmpspbGSh8ZGjsZGjsZGjoyFHDEW8hBjI8RYiRg7CWOnMHbKw9hIjnFf5Gka94S8jBty5GVcl6e8jYvy5QOOSSMdH3RLXQAAAABJRU5ErkJggg==",
+        "maskSha256": "9cd984bef85518349ac96c4174ed8637eb82791f043b657d743852f914c11860",
+        "maskPixelCount": 1801,
+        "score": 0.976274,
+        "source": "closed_local_edge",
+        "candidateCount": 12,
+        "runnerUp": 0.896529,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.97053,
+          "fill": 0.85436,
+          "candidateBoxes": [
+            {
+              "box": [
+                13,
+                129,
+                81,
+                160
+              ],
+              "score": 0.976274,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                25,
+                137,
+                71,
+                151
+              ],
+              "score": 0.960751,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                13,
+                129,
+                82,
+                161
+              ],
+              "score": 0.958047,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                26,
+                137,
+                71,
+                150
+              ],
+              "score": 0.956177,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                13,
+                129,
+                81,
+                161
+              ],
+              "score": 0.955506,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                26,
+                137,
+                70,
+                150
+              ],
+              "score": 0.934804,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                13,
+                129,
+                85,
+                161
+              ],
+              "score": 0.932545,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                12,
+                129,
+                85,
+                161
+              ],
+              "score": 0.92214,
+              "source": "closed_local_edge"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 14.957,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p08-road",
+      "imageSha256": "95fbcd808d102223933ef0b999012c68327f3bcad377cc22379814183c56e03c",
+      "goalMode": "same_instance",
+      "point": [
+        201,
+        554
+      ],
+      "geometry": {
+        "box": [
+          147.0,
+          530.0,
+          253.0,
+          580.0
+        ],
+        "maskShape": [
+          50,
+          106
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAyCAAAAACRlxHRAAABTUlEQVRYCbXBAXLcMAwEwZn/P3pj6GKHSAmyi/R1y5dwRx6EB9LJSxjJJHxDFnIJD2QQviVfpIQnMgjfk09SwhOZhB+QFynhiUzCT8hFSngio4BAeCIXKWGPfAozuUgJm2QRBlKkhF3ShDtSpIRd0oQ7UuRD2CZNuCNFIByQVbgjRQgnZBUmIuGIrMJIwxlZhZGGM7IKM8MZWYWZ4Yg0YWY4Ik2YGY5IE2aGI9KEmeGINGFmOCJNmBmOSBNmhiPShJnhiDRhZjgiTZgZjkgTZoYj0oSZhBPShJmEE9KEmYQT0oSZhBPShJESTkgTRgrhgDRhIgJhnzThlnyQEnZJE+5IkRJ2SRPuSJESdskq3JGLlLBNFuGOXKSEbfJXmMhFStgmEB7JRUrYJoRncpES3kkuUsIbyYtcwrvIJ3kJbyH/yD/hl8lKFuH3yP/+AAQNXyKjX9eoAAAAAElFTkSuQmCC",
+        "maskSha256": "3439e3eb686a6af80dffbf1808ab64d9ea0e317f6d5dc297ab890d573796ba0e",
+        "maskPixelCount": 4200,
+        "score": 0.958609,
+        "source": "closed_local_edge",
+        "candidateCount": 9,
+        "runnerUp": 0.614165,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 0.79927,
+          "centrality": 0.97015,
+          "fill": 0.79245,
+          "candidateBoxes": [
+            {
+              "box": [
+                147,
+                530,
+                253,
+                580
+              ],
+              "score": 0.958609,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                147,
+                529,
+                253,
+                580
+              ],
+              "score": 0.956924,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                148,
+                531,
+                252,
+                579
+              ],
+              "score": 0.929645,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                147,
+                530,
+                211,
+                580
+              ],
+              "score": 0.885561,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                148,
+                531,
+                210,
+                579
+              ],
+              "score": 0.796764,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                148,
+                531,
+                252,
+                578
+              ],
+              "score": 0.793735,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                179,
+                538,
+                210,
+                571
+              ],
+              "score": 0.614165,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                180,
+                543,
+                210,
+                565
+              ],
+              "score": 0.568985,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 18.621,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p09-road",
+      "imageSha256": "bd969bef7e9c4f8927539542a129c23fe10de9663b5d905aea1e70a8d0ff5f51",
+      "goalMode": "same_instance",
+      "point": null,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p10-fish",
+      "imageSha256": "46ba20e8f4ad5f61e52c0af66ea9761c196477eb4320f5e1bd40d6a73e592288",
+      "goalMode": "same_instance",
+      "point": [
+        187,
+        223
+      ],
+      "geometry": {
+        "box": [
+          150.0,
+          187.0,
+          241.0,
+          248.0
+        ],
+        "maskShape": [
+          61,
+          91
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAFsAAAA9CAAAAADn8EoCAAABVElEQVRYCbXBh2HCAAADMPn/o90MZiGBDKRYV8Q+sa6IfWJVjWKXWFWT2CPW1Cz2iBV1E9vFirqLzWJFPYitYlk9iY1iUf0T28SSehGbxJJ6L74Vb9Wa+Eq8qs/is/ivvhQfxJPaIlbFg9oqVsRN7RGL4qr2iSVxUXvFO42Y1QHxoiQmdUg8q1GM6qB4VKPEqI6Ku5okBnVcXNQsgjpBTOoqQp0hRnUToU4R6i6E+oEg6heCqF8IUr8Qg9QvxCD1AzFK/UCMUueLSep8MUmdLyap88Uk6nQxiTpdTKJOF5NQp4tRqNPFKNTpYhTU6WIQ1HGh7mIQgzosqJsYxKgOilHdBDGpQ2JWV0HM6oC4qqsQF7Vb3NVFiKvaKR7VLMRd7RHPahbxqDaL/2oS8aS2iMarmiT+qa/FgholXtVnsaZG8U6tiw9qEIvqrfhGEevqJjYo+QOp51Y6k/pI3AAAAABJRU5ErkJggg==",
+        "maskSha256": "f61e57f07e3198ef50cb4a02ea1f1ba4d67919b5cbb432cacb5a85c655d1cbfe",
+        "maskPixelCount": 3478,
+        "score": 0.925205,
+        "source": "closed_local_edge",
+        "candidateCount": 17,
+        "runnerUp": 0.524645,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 0.95611,
+          "boundaryColorContrast": 0.76702,
+          "centrality": 0.82474,
+          "fill": 0.62655,
+          "candidateBoxes": [
+            {
+              "box": [
+                150,
+                197,
+                240,
+                248
+              ],
+              "score": 0.937902,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                197,
+                225,
+                248
+              ],
+              "score": 0.92571,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                198,
+                225,
+                248
+              ],
+              "score": 0.925418,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                187,
+                241,
+                248
+              ],
+              "score": 0.925205,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                153,
+                197,
+                225,
+                247
+              ],
+              "score": 0.84149,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                187,
+                242,
+                323
+              ],
+              "score": 0.825262,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                150,
+                178,
+                242,
+                323
+              ],
+              "score": 0.817048,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                155,
+                199,
+                235,
+                246
+              ],
+              "score": 0.699635,
+              "source": "closed_edge_seed_flood"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 22.878,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p11-fish",
+      "imageSha256": "d28945099c2b20bf5eb8bb90cea8bb23a3f4df114e901b688a7b779d2f479fc1",
+      "goalMode": "same_instance",
+      "point": [
+        19,
+        562
+      ],
+      "geometry": {
+        "box": [
+          8.0,
+          556.0,
+          33.0,
+          570.0
+        ],
+        "maskShape": [
+          14,
+          25
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAABkAAAAOCAAAAAD/UeicAAAARklEQVQYGXXBAQ6AIBDEwPb/j16BnCjxnJESBnnIEm5SZAovsgiEkxGQ0BFDT8MPw2D4MPSU0BEhfAkC4SCLTGGTIiVMsl00ihAN8yrpYgAAAABJRU5ErkJggg==",
+        "maskSha256": "6c87f9108a366d5571f3fcce8e8ec2a8f2324fe9cc1e02dbb2db0a134768640c",
+        "maskPixelCount": 238,
+        "score": 0.862646,
+        "source": "closed_local_edge",
+        "candidateCount": 15,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 0.70731,
+          "boundaryColorContrast": 0.84387,
+          "centrality": 0.87407,
+          "fill": 0.68,
+          "candidateBoxes": [
+            {
+              "box": [
+                11,
+                556,
+                25,
+                568
+              ],
+              "score": 0.919392,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                13,
+                556,
+                24,
+                566
+              ],
+              "score": 0.915367,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                13,
+                556,
+                24,
+                565
+              ],
+              "score": 0.907481,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                11,
+                556,
+                24,
+                568
+              ],
+              "score": 0.901469,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                12,
+                557,
+                23,
+                565
+              ],
+              "score": 0.887197,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                10,
+                555,
+                28,
+                567
+              ],
+              "score": 0.883936,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                13,
+                556,
+                24,
+                563
+              ],
+              "score": 0.882495,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                8,
+                556,
+                33,
+                570
+              ],
+              "score": 0.862646,
+              "source": "closed_local_edge"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 12.627,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p12-fish",
+      "imageSha256": "41413541d6578ea8cdb7d2b30fad06e80bfe093ad314d2fbdc2a25984639cf8f",
+      "goalMode": "same_instance",
+      "point": null,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p13-tennis",
+      "imageSha256": "93e309143bfdcb4742d95bee832eeae963f30ff01216c9063eb9eb0b1cfc60e9",
+      "goalMode": "same_instance",
+      "point": [
+        45,
+        383
+      ],
+      "geometry": {
+        "box": [
+          36.0,
+          334.0,
+          54.0,
+          432.0
+        ],
+        "maskShape": [
+          98,
+          18
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAABIAAABiCAAAAAB4h9xKAAAAtUlEQVQ4EV3BiRHDQACEMOi/aHL5xvZK8hGHfMgRP3IIxEUQ4k4kHkTiSWNoDI1lLGMZy1jGMpaxjGUsYxnLWMYylrGMZSxjGctYxjKWsYxlLGMZy1jGMpaxjGUsYxnLWMYylrGMZSxjGctYxjKWsYxlLGMZy1jGMpaxjGUsYxnLWMYylrGMZSxjGctYxjKWsYxlLGMZy1jGMpaxjGUsYxlDiSclHkSIOxGIiyBH/AnIW3zJ8QLcDWIQyNrkngAAAABJRU5ErkJggg==",
+        "maskSha256": "1173ef3dcba8e47617b638d0abc33b1eb19108f576f177926a63940ec85fac1a",
+        "maskPixelCount": 1691,
+        "score": 0.977415,
+        "source": "closed_local_edge",
+        "candidateCount": 8,
+        "runnerUp": 0.375938,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 1.0,
+          "fill": 0.95862,
+          "candidateBoxes": [
+            {
+              "box": [
+                36,
+                334,
+                54,
+                432
+              ],
+              "score": 0.977415,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                38,
+                334,
+                54,
+                432
+              ],
+              "score": 0.912155,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                37,
+                335,
+                53,
+                431
+              ],
+              "score": 0.900951,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                39,
+                335,
+                53,
+                431
+              ],
+              "score": 0.848148,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                36,
+                335,
+                53,
+                431
+              ],
+              "score": 0.807583,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                43,
+                352,
+                53,
+                419
+              ],
+              "score": 0.520418,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                44,
+                364,
+                52,
+                407
+              ],
+              "score": 0.375938,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                44,
+                365,
+                52,
+                406
+              ],
+              "score": 0.373257,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 12.519,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p14-tennis",
+      "imageSha256": "68b8c7b6ff564b1784a13bd589edeac6022b80ad73ac753fd4e43b5d98492d23",
+      "goalMode": "same_instance",
+      "point": [
+        568,
+        195
+      ],
+      "geometry": {
+        "box": [
+          564.0,
+          166.0,
+          604.0,
+          225.0
+        ],
+        "maskShape": [
+          59,
+          40
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAACgAAAA7CAAAAAAs15eEAAAAyUlEQVRIDY3BAWKbQBDAQOn/j1YwxA6tgdsZuZB8kX/FHzmRk/ifvMlHXJBf8haX5CCHuCM7OcQ92cguHshGXuKRgGzimYBsYkEQiBVBIJZEiDURYk2EGFBiQokJJUYkRiRGjBljxpgxZowZY8aYMWaMGWPGmDFmjBljxpgxZowZY8YYUWJCiQklJpSYUIg1EWJNhFgSBGJFEIgFAdnEMwHZxCPZyEs8kY3s4p68yC5uyU4OcUMO8hYX5E0+4ot8yFmcyJlcSL78ADALOydOkABeAAAAAElFTkSuQmCC",
+        "maskSha256": "0d83ae6df772b799a99c8e7fca6113ca4c8a7214b8494e3f8cbc300a5fe80ce4",
+        "maskPixelCount": 1937,
+        "score": 0.875358,
+        "source": "local_point_color_component",
+        "candidateCount": 4,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 0.87124,
+          "boundaryColorContrast": 0.8953,
+          "centrality": 0.45988,
+          "fill": 0.82076,
+          "candidateBoxes": [
+            {
+              "box": [
+                564,
+                166,
+                604,
+                225
+              ],
+              "score": 0.875358,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                564,
+                166,
+                605,
+                225
+              ],
+              "score": 0.863477,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                563,
+                166,
+                605,
+                225
+              ],
+              "score": 0.854437,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                564,
+                167,
+                604,
+                224
+              ],
+              "score": 0.833519,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 18.866,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p15-tennis",
+      "imageSha256": "8077b15f243901300c305ea195f622a5c8896a50239152037894e565fb8734a2",
+      "goalMode": "same_instance",
+      "point": null,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p16-tower",
+      "imageSha256": "424898ea8272e37641e9be7257ee29f005e02740a12b89a1252601db0e6d8b0c",
+      "goalMode": "same_instance",
+      "point": [
+        760,
+        257
+      ],
+      "geometry": {
+        "box": [
+          638.0,
+          194.0,
+          877.0,
+          319.0
+        ],
+        "maskShape": [
+          125,
+          239
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAO8AAAB9CAAAAABvtWstAAACtElEQVR4Ad3BCYLiMBAEwcz/P7qWG7Nz2SBLLUfIcYUzWZKDCjeyJEcUnmRJjie8kAU5mPA/WZAjCd+RJzmM8AN5koMIP5InOYLwK3mQ6YW/yIPMLawgDzKzsI7cybTCanIncwpbyJ1MKGwlNzKdsJ3cyFzCe+RKJhLeJlcyi/AJuZI5hA/JhUwgfE4upLrQhFxIbaEVOZPCQkNyJlWFxuRESgrtyYkUFPYgJ1JN2IuAlBJ2JCB1hH0JSBVhd4KUEHoQZLzQiSCDhY5EhgpdiYwTehMZJIygDBHGUPoL40hnYSjpKYwm/YTxpJNQgvQQqpDdhTJEdhaqkBPZUyhDLmQ3oQy5k32EMmRB9hCqkFfSXChD/idthTLkG9JQKEO+J82EMuQn0kYoQ34hDYQy5HfysVCF/Ek+E6qQNeQDoQxZR94VypDV5D2hCtlC3hCqkI1kq1CGbCabhDLkHbJBqELeJGuFMuRtslIoQj4hK4UK5EOyUhhOPid/CEVIC/KLUIU0Ij8JVUg78r1QhDQl3whVSGPyVahB2pMvQgWyC3kKCGE82YvchDMJw8l+5CzcGAaTXQnhQcJIsjfDk4RxpAPDk2EY6cLwIGEM6cXwIGEE6cdwJ6E76UvCjaE36U3CjaErGUDCCDKGELqTUYTQlwwkEPqRsQRCJzKcQOhCCpCTsDupQU7CvqQMOQk7kkrkLOxFapGzsAspR85Ce1KRXIS2pCi5CC1JWXIVWpHK5Co0IcXJVWhAypOb8CGZgdyETQxLMgm5CVtIeJB5yF3YwHAnM5G7sJ6EC5mM3IX1JIDMRx7CWjIteQjryMTkKawhM5OnsIJMTZ7Cn2RyshB+JfOThfAzOQRZCEtyFk7kKGQpvJKjkaXwSo5GlsIrORp5EZ7kgORFuJFjklfhTI5KXgXkwP4BSByOeKGnhdwAAAAASUVORK5CYII=",
+        "maskSha256": "6137dba3093b1cc142cc07f18f3cfe850a7fcd23cf5b472b12c1e91427c70e6f",
+        "maskPixelCount": 11317,
+        "score": 0.96496,
+        "source": "closed_edge_seed_flood",
+        "candidateCount": 17,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.98488,
+          "fill": 0.37881,
+          "candidateBoxes": [
+            {
+              "box": [
+                638,
+                194,
+                877,
+                319
+              ],
+              "score": 0.96496,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                638,
+                194,
+                877,
+                312
+              ],
+              "score": 0.962711,
+              "source": "closed_edge_seed_flood"
+            },
+            {
+              "box": [
+                677,
+                193,
+                878,
+                305
+              ],
+              "score": 0.954397,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                672,
+                192,
+                879,
+                306
+              ],
+              "score": 0.954093,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                672,
+                192,
+                879,
+                307
+              ],
+              "score": 0.952965,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                673,
+                192,
+                878,
+                307
+              ],
+              "score": 0.952862,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                673,
+                192,
+                878,
+                306
+              ],
+              "score": 0.946976,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                672,
+                184,
+                889,
+                307
+              ],
+              "score": 0.94203,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 23.907,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p17-tower",
+      "imageSha256": "51ff69376e1eb961d7aad1b3a021714e889bdafca10a1ff7c77836b458175686",
+      "goalMode": "class_any",
+      "point": [
+        581,
+        386
+      ],
+      "geometry": {
+        "box": [
+          563.0,
+          378.0,
+          608.0,
+          410.0
+        ],
+        "maskShape": [
+          32,
+          45
+        ],
+        "maskPngBase64": "iVBORw0KGgoAAAANSUhEUgAAAC0AAAAgCAAAAACj766YAAAArUlEQVQ4EY3BgXGDMAAEMP3+Q38x0CsmJkUKKt5JzeKLGOpTzEpiVx9iUpvY1VqcapPY1ZMYahOxqxcihnohRL0UgnojiF39K4hf9V0QV/UsiKt6FsRVPQtiUqf4U0MQkzrFRW2CmNQproogZnWIqyKIWR3iqghiVoeYlCBmdYhZBTGrQ6zErA6xErM6xErc1C5W4qZ2sRJ3NcRK3NUQK3FXQ6zEXQ2xEh9qEys/KO8rIBYJBr0AAAAASUVORK5CYII=",
+        "maskSha256": "93bf9a657f1092e9079d4c6f383ee1b248c59d44c4446c70468571930061ec21",
+        "maskPixelCount": 583,
+        "score": 0.901903,
+        "source": "local_point_color_component",
+        "candidateCount": 8,
+        "runnerUp": null,
+        "evidence": {
+          "edgeFraction": 1.0,
+          "edgeStrength": 1.0,
+          "boundaryColorContrast": 1.0,
+          "centrality": 0.6365,
+          "fill": 0.40486,
+          "candidateBoxes": [
+            {
+              "box": [
+                565,
+                378,
+                608,
+                393
+              ],
+              "score": 0.944098,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                565,
+                363,
+                608,
+                393
+              ],
+              "score": 0.90439,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                563,
+                378,
+                608,
+                410
+              ],
+              "score": 0.901903,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                557,
+                362,
+                618,
+                425
+              ],
+              "score": 0.898245,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                575,
+                384,
+                596,
+                390
+              ],
+              "score": 0.840563,
+              "source": "closed_local_edge"
+            },
+            {
+              "box": [
+                567,
+                380,
+                604,
+                410
+              ],
+              "score": 0.81268,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                572,
+                384,
+                595,
+                389
+              ],
+              "score": 0.779366,
+              "source": "local_point_color_component"
+            },
+            {
+              "box": [
+                567,
+                381,
+                601,
+                408
+              ],
+              "score": 0.74409,
+              "source": "local_point_color_component"
+            }
+          ]
+        }
+      },
+      "geometryReason": "bounded_current_point_geometry",
+      "actualGeometryMs": 18.001,
+      "actualGameInputs": 0
+    },
+    {
+      "id": "p18-tower",
+      "imageSha256": "2afa29179343322de22b37f2a07f5f821dbf5f0ac994ccd5b2a536a5c0bdef2d",
+      "goalMode": "same_instance",
+      "point": null,
+      "geometry": null,
+      "geometryReason": "explicit_no_point_hold",
+      "actualGeometryMs": 0.0,
+      "actualGameInputs": 0
+    }
+  ],
+  "totalWallSeconds": 0.346,
+  "status": "predictions_locked"
+}
