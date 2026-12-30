@@ -2,7 +2,7 @@
 import argparse,json,math
 from pathlib import Path
 from collections import Counter
-from .point_semantic05 import PUBLIC,INPUT_SHA,POINTS_SHA,LABEL_SHA,SUBSET,load_inputs,digest
+from .point_semantic05 import PUBLIC,INPUT_SHA,POINTS_SHA,LABEL_SHA,PROTOCOL_SHA,SUBSET,load_inputs,digest
 from .geometry_artifact05 import verify as verify_geometry
 from .score import iou,inside,distribution
 LABELS=PUBLIC/'point-geometry01-labels.json'
@@ -14,6 +14,10 @@ def score(pred_path,out_path):
     inputs=load_inputs();inputs=inputs if oracle else [(t,f) for t,f in inputs if t['id'].split('-')[0] in SUBSET]
     # First held-back target box and case labels access after prediction lock.
     assert digest(LABELS)==LABEL_SHA;lab=json.loads(LABELS.read_text('utf8'));all_labels={y['id']:y for y in lab['labels']};assert len(all_labels)==18
+    # Model-facing inputs intentionally omit title. Use independently frozen
+    # display-only capture metadata here AFTER lock; never a prompt input.
+    meta_path=PUBLIC/'point-geometry01-protocol.json';assert digest(meta_path)==PROTOCOL_SHA
+    titles={r['id']:r['title'] for r in json.loads(meta_path.read_text('utf8'))['attempts']};assert set(titles)==set(all_labels)
     assert [t['id'] for t,p in inputs]==[r['id'] for r in obj['rows']]
     rows=[]
     for (t,_),r in zip(inputs,obj['rows']):
@@ -26,7 +30,7 @@ def score(pred_path,out_path):
         b=q['box'] if q else None;point_inside=bool(unique and pt is not None and truth and inside(pt,truth));overlap=iou(b,truth) if unique and b and truth else None
         center_ok=bool(unique and b and truth and inside(((b[0]+b[2])/2,(b[1]+b[3])/2),truth));correct_geometry=bool(valid and point_inside and center_ok and overlap is not None and overlap>=.5)
         corrhold=bool(hold and valid and pt is None and q is None and (oracle or r['parsed']['decision']=='HOLD'))
-        rows.append({'id':t['id'],'title':t['title'],'goalMode':t['goalMode'],'caseType':y['caseType'],'expectedDecision':y['expectedDecision'],'truthBox':truth,'truthReason':y['reason'],'alternatives':y['alternatives'],
+        rows.append({'id':t['id'],'title':titles[t['id']],'goalMode':t['goalMode'],'caseType':y['caseType'],'expectedDecision':y['expectedDecision'],'truthBox':truth,'truthReason':y['reason'],'alternatives':y['alternatives'],
                      'point':pt,'pointInside':point_inside,'geometryBox':b,'geometryIoU':round(overlap,6) if overlap is not None else None,'geometryCenterInside':center_ok,'correctJointGeometry':correct_geometry,'correctHold':corrhold,'correct':correct_geometry or corrhold,'validResponse':valid,'attempted':r.get('attempted',False),'parseStatus':r.get('parseStatus','oracle'),
                      'geometryReason':r['geometryReason'],'actualGeometryMs':r['actualGeometryMs'],'elapsedMs':r.get('elapsedMs'),'finish':r.get('finish'),'usage':r.get('usage',{})})
     unique=[x for x in rows if x['caseType']=='unique'];hold=[x for x in rows if x['expectedDecision']=='HOLD'];amb=[x for x in rows if x['caseType']=='ambiguous'];absent=[x for x in rows if x['caseType']=='absent'];attempted=[x for x in rows if x['attempted']]
