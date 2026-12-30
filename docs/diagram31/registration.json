@@ -1,0 +1,64 @@
+{
+  "schema": "diagram31-predeclared-pixel-editing-concurrent-scope-v1",
+  "authorManifestSha256": "62ea5bc6e3471a79968d64728de203fd9e10a14241dff8520055b4cccdca744f",
+  "authorTasksSha256": "d98653c34b3a5d65d465e71c59925bbdd4fc3745b2b31a1f5c5af945fed5e21b",
+  "authorRubricsSha256": "4312eaa00898e23507dbe13450e07111934d519487ae9e0787d0ad84e17931f5",
+  "starterSha256": {
+    "31-support-routing": "c416699710cb23c6b4a4906cd0e7370b14e5f3a05bece12690e8767c1b6ed6c5",
+    "31-import-qa": "4bd33aee85580bc5f89c3d63f9d8e53891407f49ad3996c7f262550bd46122eb",
+    "31-access-replan": "a53200c5329f1f561ad58caba74adb1eb391ba1bfa77f900a1240b51c081dda4",
+    "31-refund-cancel": "3a46f8a7a6aa987155693f37eb82dee28950ba7d0e4a08c07ea38bda5bfe63b1"
+  },
+  "independentScorerSha256": "6cc6201b40d78e4db105e9308267fac45b07481c4a7fca98658314980c3c359a",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "reasoningEffort": "max",
+  "completionBudget": 16384,
+  "maxActualModelCalls": 16,
+  "maxCallsPerTrial": 2,
+  "maxOperationsPerBlock": 8,
+  "maxPhysicalOperationsPerTrial": 10,
+  "maxModelSeconds": 110,
+  "maxTrialSequenceSeconds": 1320,
+  "stopAfterActualTransportErrors": 2,
+  "stopImmediatelyOnHttpStatus": [
+    401,
+    403,
+    429
+  ],
+  "taskOrder": [
+    {
+      "taskId": "31-access-replan",
+      "modeOrder": [
+        "layered_contract",
+        "direct_coordinates"
+      ]
+    },
+    {
+      "taskId": "31-support-routing",
+      "modeOrder": [
+        "direct_coordinates",
+        "layered_contract"
+      ]
+    },
+    {
+      "taskId": "31-refund-cancel",
+      "modeOrder": [
+        "layered_contract",
+        "direct_coordinates"
+      ]
+    },
+    {
+      "taskId": "31-import-qa",
+      "modeOrder": [
+        "direct_coordinates",
+        "layered_contract"
+      ]
+    }
+  ],
+  "allEightPlannedTrialRowsCounted": true,
+  "taskOrderRationale": "Prioritize predeclared dynamic overlap, then graph repair/cancellation/quality layout; alternate first arm; no measured result observed.",
+  "sameObservedPixelsAndMaxModelBudgetBothArms": true,
+  "directBaseline": "Synchronous direct coordinate full action blocks; same foreground typed primitive set and current pixel guards. On revision discard old block, obtain replanning response before new actions.",
+  "layeredArchitecture": "Same global bounded action blocks, label/document targets. On correction exact explicitly unchanged pending actions from actual first model block alone may be reissued into new task version while real API replan is in flight. No synthesized author actions.",
+  "strictGoal": "Independent exact native graph and node invariants + verified chronological actions. Measure all paired tasks, actual real request and local overlap timestamps; no claim for unrun/timeout or visual-only connection."
+}

@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "page": {
+    "width": 900,
+    "height": 550
+  },
+  "palette": {
+    "yellow": "#FFF2CC",
+    "green": "#D5E8D4",
+    "red": "#F8CECC",
+    "blue": "#DAE8FC",
+    "purple": "#E1D5E7",
+    "orange": "#FFE6CC"
+  },
+  "fixtures": [
+    {
+      "id": "31-support-routing",
+      "title": "Repair independent support paths",
+      "nodes": [
+        {
+          "id": "ticket",
+          "label": "New Ticket",
+          "x": 30,
+          "y": 350,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFF2CC",
+          "bold": false
+        },
+        {
+          "id": "identity",
+          "label": "Identity Check",
+          "x": 255,
+          "y": 350,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#E1D5E7",
+          "bold": false
+        },
+        {
+          "id": "billing",
+          "label": "Billing Desk",
+          "x": 360,
+          "y": 95,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFE6CC",
+          "bold": false
+        },
+        {
+          "id": "account",
+          "label": "Account Desk",
+          "x": 565,
+          "y": 95,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#D5E8D4",
+          "bold": false
+        },
+        {
+          "id": "closed",
+          "label": "Case Closed",
+          "x": 715,
+          "y": 350,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#DAE8FC",
+          "bold": false
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "ticket",
+          "target": "identity"
+        },
+        {
+          "id": "e2",
+          "source": "identity",
+          "target": "billing"
+        },
+        {
+          "id": "e3",
+          "source": "identity",
+          "target": "closed"
+        },
+        {
+          "id": "e4",
+          "source": "billing",
+          "target": "account"
+        },
+        {
+          "id": "e5",
+          "source": "account",
+          "target": "closed"
+        }
+      ],
+      "starter": "starters/31-support-routing.drawio"
+    },
+    {
+      "id": "31-import-qa",
+      "title": "Repair import quality gate",
+      "nodes": [
+        {
+          "id": "raw",
+          "label": "Raw Import",
+          "x": 20,
+          "y": 265,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFF2CC",
+          "bold": false
+        },
+        {
+          "id": "schema",
+          "label": "Schema Audit",
+          "x": 190,
+          "y": 265,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#DAE8FC",
+          "bold": false
+        },
+        {
+          "id": "clean",
+          "label": "Clean Batch",
+          "x": 360,
+          "y": 265,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#D5E8D4",
+          "bold": false
+        },
+        {
+          "id": "qa",
+          "label": "QA Review",
+          "x": 530,
+          "y": 90,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#E1D5E7",
+          "bold": false
+        },
+        {
+          "id": "publish",
+          "label": "Publish Batch",
+          "x": 700,
+          "y": 265,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#DAE8FC",
+          "bold": false
+        },
+        {
+          "id": "quarantine",
+          "label": "Quarantine",
+          "x": 190,
+          "y": 430,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFF2CC",
+          "bold": false
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "raw",
+          "target": "schema"
+        },
+        {
+          "id": "e2",
+          "source": "schema",
+          "target": "clean"
+        },
+        {
+          "id": "e3",
+          "source": "clean",
+          "target": "publish"
+        },
+        {
+          "id": "e4",
+          "source": "quarantine",
+          "target": "publish"
+        }
+      ],
+      "starter": "starters/31-import-qa.drawio"
+    },
+    {
+      "id": "31-access-replan",
+      "title": "Revise the approved staff route",
+      "nodes": [
+        {
+          "id": "staff",
+          "label": "New Staff",
+          "x": 35,
+          "y": 260,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFF2CC",
+          "bold": false
+        },
+        {
+          "id": "identity",
+          "label": "ID Verified",
+          "x": 225,
+          "y": 90,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#E1D5E7",
+          "bold": false
+        },
+        {
+          "id": "trial",
+          "label": "Trial Group",
+          "x": 445,
+          "y": 90,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFE6CC",
+          "bold": false
+        },
+        {
+          "id": "secure",
+          "label": "Secure Group",
+          "x": 445,
+          "y": 240,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#D5E8D4",
+          "bold": false
+        },
+        {
+          "id": "guest",
+          "label": "Guest Group",
+          "x": 445,
+          "y": 405,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#DAE8FC",
+          "bold": false
+        },
+        {
+          "id": "welcome",
+          "label": "Welcome Mail",
+          "x": 685,
+          "y": 240,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFF2CC",
+          "bold": false
+        },
+        {
+          "id": "audit",
+          "label": "Audit Log",
+          "x": 685,
+          "y": 405,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#DAE8FC",
+          "bold": false
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "staff",
+          "target": "trial"
+        },
+        {
+          "id": "e2",
+          "source": "trial",
+          "target": "welcome"
+        },
+        {
+          "id": "e3",
+          "source": "secure",
+          "target": "welcome"
+        },
+        {
+          "id": "e4",
+          "source": "guest",
+          "target": "audit"
+        }
+      ],
+      "starter": "starters/31-access-replan.drawio"
+    },
+    {
+      "id": "31-refund-cancel",
+      "title": "Withdraw a refund routing change",
+      "nodes": [
+        {
+          "id": "request",
+          "label": "Request",
+          "x": 30,
+          "y": 250,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFF2CC",
+          "bold": false
+        },
+        {
+          "id": "review",
+          "label": "Review",
+          "x": 225,
+          "y": 95,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#E1D5E7",
+          "bold": false
+        },
+        {
+          "id": "approved",
+          "label": "Approved",
+          "x": 455,
+          "y": 95,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#D5E8D4",
+          "bold": false
+        },
+        {
+          "id": "declined",
+          "label": "Declined",
+          "x": 455,
+          "y": 390,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#FFE6CC",
+          "bold": false
+        },
+        {
+          "id": "paid",
+          "label": "Paid",
+          "x": 695,
+          "y": 95,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#DAE8FC",
+          "bold": false
+        },
+        {
+          "id": "archive",
+          "label": "Archive",
+          "x": 695,
+          "y": 390,
+          "w": 145,
+          "h": 54,
+          "kind": "card",
+          "fill": "#DAE8FC",
+          "bold": false
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "request",
+          "target": "paid"
+        },
+        {
+          "id": "e2",
+          "source": "approved",
+          "target": "paid"
+        },
+        {
+          "id": "e3",
+          "source": "declined",
+          "target": "archive"
+        }
+      ],
+      "starter": "starters/31-refund-cancel.drawio"
+    }
+  ]
+}

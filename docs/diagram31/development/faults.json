@@ -1,0 +1,108 @@
+{
+  "realDevelopmentSourceImage": "X_done.png",
+  "actualUiInputs": 0,
+  "cases": [
+    {
+      "case": "unknown_source",
+      "blocked": true,
+      "reason": "Exact current editable label unavailable"
+    },
+    {
+      "case": "duplicate_label",
+      "blocked": true,
+      "reason": "Invalid or duplicate visible new label"
+    },
+    {
+      "case": "control_string",
+      "blocked": true,
+      "reason": "Invalid or duplicate visible new label"
+    },
+    {
+      "case": "extraneous_fields",
+      "blocked": true,
+      "reason": "Invalid operation fields"
+    },
+    {
+      "case": "self_loop",
+      "blocked": true,
+      "reason": "Target ambiguous, invalid or self-loop"
+    },
+    {
+      "case": "duplicate_edge",
+      "blocked": true,
+      "reason": "Visible edge already exists; no duplicate"
+    },
+    {
+      "case": "wrong_direction_delete",
+      "blocked": true,
+      "reason": "No unique visible directed edge for removal"
+    },
+    {
+      "case": "nonexistent_edge",
+      "blocked": true,
+      "reason": "No unique visible directed edge for removal"
+    },
+    {
+      "case": "bad_color",
+      "blocked": true,
+      "reason": "Require one explicit six-digit fill color"
+    },
+    {
+      "case": "invisible_fill",
+      "blocked": true,
+      "reason": "Fill must remain a detectable light colored node and actually change"
+    },
+    {
+      "case": "same_fill",
+      "blocked": true,
+      "reason": "Fill must remain a detectable light colored node and actually change"
+    },
+    {
+      "case": "bold_unset",
+      "blocked": true,
+      "reason": "Only verified set-bold action supported"
+    },
+    {
+      "case": "offpage",
+      "blocked": true,
+      "reason": "Exact destination outside page"
+    },
+    {
+      "case": "overlap",
+      "blocked": true,
+      "reason": "Exact destination overlaps another card"
+    },
+    {
+      "case": "nan",
+      "blocked": true,
+      "reason": "Invalid finite point"
+    },
+    {
+      "case": "wrong_direct_card",
+      "blocked": true,
+      "reason": "Direct source not on exact visible node"
+    },
+    {
+      "case": "wrong_direct_target",
+      "blocked": true,
+      "reason": "Direct target not on exact visible node"
+    },
+    {
+      "case": "wrong_direct_edge_hit",
+      "blocked": true,
+      "reason": "Requested edge hit not on unique isolated visible ink"
+    },
+    {
+      "case": "point_on_node",
+      "blocked": true,
+      "reason": "Requested edge hit not on unique isolated visible ink"
+    },
+    {
+      "case": "delete_node",
+      "blocked": true,
+      "reason": "Unsupported typed operation"
+    }
+  ],
+  "passed": 20,
+  "total": 20
+}

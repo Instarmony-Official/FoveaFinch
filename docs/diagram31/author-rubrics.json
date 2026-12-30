@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 1,
+  "geometryInterpretation": "All x/y/top-left geometry is document-space; moved QA center tolerance is inclusive and dimensions are exact. Fixed IDs protect all native card properties, and fixedGeometryNodeIds protects position and size even for intentionally renamed or recolored nodes. Strings are exact except fill hex comparison is case insensitive. Compare directed endpoint pairs, not generated edge IDs. ExpectedMutationCount describes successful logical graph mutations, not mouse/key events. Resolve directed source/target endpoints by the exact expected final labels on attached native vertices. Fixture IDs identify starter objects for author audit; generated edge IDs are never criteria.",
+  "rubrics": [
+    {
+      "id": "31-support-routing",
+      "expectedNodes": [
+        {
+          "id": "ticket",
+          "label": "New Ticket",
+          "fill": "#FFF2CC",
+          "bold": false,
+          "geometry": {
+            "x": 30,
+            "y": 350,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "identity",
+          "label": "Identity Check",
+          "fill": "#E1D5E7",
+          "bold": false,
+          "geometry": {
+            "x": 255,
+            "y": 350,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "billing",
+          "label": "Refund Desk",
+          "fill": "#FFE6CC",
+          "bold": false,
+          "geometry": {
+            "x": 360,
+            "y": 95,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "account",
+          "label": "Account Desk",
+          "fill": "#D5E8D4",
+          "bold": false,
+          "geometry": {
+            "x": 565,
+            "y": 95,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "closed",
+          "label": "Case Closed",
+          "fill": "#DAE8FC",
+          "bold": false,
+          "geometry": {
+            "x": 715,
+            "y": 350,
+            "w": 145,
+            "h": 54
+          }
+        }
+      ],
+      "expectedEdges": [
+        {
+          "source": "ticket",
+          "target": "identity",
+          "sourceLabel": "New Ticket",
+          "targetLabel": "Identity Check"
+        },
+        {
+          "source": "identity",
+          "target": "billing",
+          "sourceLabel": "Identity Check",
+          "targetLabel": "Refund Desk"
+        },
+        {
+          "source": "identity",
+          "target": "account",
+          "sourceLabel": "Identity Check",
+          "targetLabel": "Account Desk"
+        },
+        {
+          "source": "billing",
+          "target": "closed",
+          "sourceLabel": "Refund Desk",
+          "targetLabel": "Case Closed"
+        },
+        {
+          "source": "account",
+          "target": "closed",
+          "sourceLabel": "Account Desk",
+          "targetLabel": "Case Closed"
+        }
+      ],
+      "fixedNodeIds": [
+        "ticket",
+        "identity",
+        "account",
+        "closed"
+      ],
+      "operations": [
+        {
+          "kind": "removeEdge",
+          "source": "identity",
+          "target": "closed"
+        },
+        {
+          "kind": "removeEdge",
+          "source": "billing",
+          "target": "account"
+        },
+        {
+          "kind": "addEdge",
+          "source": "identity",
+          "target": "account"
+        },
+        {
+          "kind": "addEdge",
+          "source": "billing",
+          "target": "closed"
+        },
+        {
+          "kind": "rename",
+          "node": "billing",
+          "from": "Billing Desk",
+          "to": "Refund Desk"
+        }
+      ],
+      "passCriteria": {
+        "exactLabels": true,
+        "exactFillAndBold": true,
+        "exactEdgesByDirectedEndpointPair": true,
+        "directlyAttachedEdgesOnly": true,
+        "noExtraOrDuplicateEdges": true,
+        "geometryMustMeetExpected": true,
+        "fixedNodesUnchanged": true,
+        "noNodeOverlap": true,
+        "noOtherStarterStyleChanges": true,
+        "exactVertexCount": true,
+        "resolveExpectedNodesByUniqueLabel": true,
+        "preserveStarterVertexIdentityWhereObservable": true
+      },
+      "fixedGeometryNodeIds": [
+        "ticket",
+        "identity",
+        "billing",
+        "account",
+        "closed"
+      ],
+      "expectedMutationCount": 5
+    },
+    {
+      "id": "31-import-qa",
+      "expectedNodes": [
+        {
+          "id": "raw",
+          "label": "Raw Import",
+          "fill": "#FFF2CC",
+          "bold": false,
+          "geometry": {
+            "x": 20,
+            "y": 265,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "schema",
+          "label": "Schema Audit",
+          "fill": "#DAE8FC",
+          "bold": false,
+          "geometry": {
+            "x": 190,
+            "y": 265,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "clean",
+          "label": "Clean Batch",
+          "fill": "#D5E8D4",
+          "bold": false,
+          "geometry": {
+            "x": 360,
+            "y": 265,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "qa",
+          "label": "QA Review",
+          "fill": "#E1D5E7",
+          "bold": false,
+          "geometry": {
+            "centerX": 602.5,
+            "centerY": 292,
+            "tolerancePx": 16,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "publish",
+          "label": "Publish Batch",
+          "fill": "#DAE8FC",
+          "bold": false,
+          "geometry": {
+            "x": 700,
+            "y": 265,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "quarantine",
+          "label": "Quarantine",
+          "fill": "#F8CECC",
+          "bold": false,
+          "geometry": {
+            "x": 190,
+            "y": 430,
+            "w": 145,
+            "h": 54
+          }
+        }
+      ],
+      "expectedEdges": [
+        {
+          "source": "raw",
+          "target": "schema",
+          "sourceLabel": "Raw Import",
+          "targetLabel": "Schema Audit"
+        },
+        {
+          "source": "schema",
+          "target": "clean",
+          "sourceLabel": "Schema Audit",
+          "targetLabel": "Clean Batch"
+        },
+        {
+          "source": "schema",
+          "target": "quarantine",
+          "sourceLabel": "Schema Audit",
+          "targetLabel": "Quarantine"
+        },
+        {
+          "source": "clean",
+          "target": "qa",
+          "sourceLabel": "Clean Batch",
+          "targetLabel": "QA Review"
+        },
+        {
+          "source": "qa",
+          "target": "publish",
+          "sourceLabel": "QA Review",
+          "targetLabel": "Publish Batch"
+        }
+      ],
+      "fixedNodeIds": [
+        "raw",
+        "schema",
+        "clean",
+        "publish"
+      ],
+      "operations": [
+        {
+          "kind": "removeEdge",
+          "source": "clean",
+          "target": "publish"
+        },
+        {
+          "kind": "removeEdge",
+          "source": "quarantine",
+          "target": "publish"
+        },
+        {
+          "kind": "addEdge",
+          "source": "schema",
+          "target": "quarantine"
+        },
+        {
+          "kind": "addEdge",
+          "source": "clean",
+          "target": "qa"
+        },
+        {
+          "kind": "addEdge",
+          "source": "qa",
+          "target": "publish"
+        },
+        {
+          "kind": "move",
+          "node": "qa",
+          "geometry": {
+            "centerX": 602.5,
+            "centerY": 292,
+            "tolerancePx": 16
+          }
+        },
+        {
+          "kind": "fill",
+          "node": "quarantine",
+          "from": "#FFF2CC",
+          "to": "#F8CECC"
+        }
+      ],
+      "passCriteria": {
+        "exactLabels": true,
+        "exactFillAndBold": true,
+        "exactEdgesByDirectedEndpointPair": true,
+        "directlyAttachedEdgesOnly": true,
+        "noExtraOrDuplicateEdges": true,
+        "geometryMustMeetExpected": true,
+        "fixedNodesUnchanged": true,
+        "noNodeOverlap": true,
+        "noOtherStarterStyleChanges": true,
+        "exactVertexCount": true,
+        "resolveExpectedNodesByUniqueLabel": true,
+        "preserveStarterVertexIdentityWhereObservable": true
+      },
+      "fixedGeometryNodeIds": [
+        "raw",
+        "schema",
+        "clean",
+        "publish",
+        "quarantine"
+      ],
+      "expectedMutationCount": 7
+    },
+    {
+      "id": "31-access-replan",
+      "expectedNodes": [
+        {
+          "id": "staff",
+          "label": "New Staff",
+          "fill": "#FFF2CC",
+          "bold": false,
+          "geometry": {
+            "x": 35,
+            "y": 260,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "identity",
+          "label": "Identity Check",
+          "fill": "#E1D5E7",
+          "bold": false,
+          "geometry": {
+            "x": 225,
+            "y": 90,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "trial",
+          "label": "Trial Group",
+          "fill": "#FFE6CC",
+          "bold": false,
+          "geometry": {
+            "x": 445,
+            "y": 90,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "secure",
+          "label": "Secure Group",
+          "fill": "#D5E8D4",
+          "bold": false,
+          "geometry": {
+            "x": 445,
+            "y": 240,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "guest",
+          "label": "Guest Group",
+          "fill": "#DAE8FC",
+          "bold": false,
+          "geometry": {
+            "x": 445,
+            "y": 405,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "welcome",
+          "label": "Welcome Mail",
+          "fill": "#FFF2CC",
+          "bold": false,
+          "geometry": {
+            "x": 685,
+            "y": 240,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "audit",
+          "label": "Audit Log",
+          "fill": "#DAE8FC",
+          "bold": false,
+          "geometry": {
+            "x": 685,
+            "y": 405,
+            "w": 145,
+            "h": 54
+          }
+        }
+      ],
+      "expectedEdges": [
+        {
+          "source": "staff",
+          "target": "identity",
+          "sourceLabel": "New Staff",
+          "targetLabel": "Identity Check"
+        },
+        {
+          "source": "identity",
+          "target": "trial",
+          "sourceLabel": "Identity Check",
+          "targetLabel": "Trial Group"
+        },
+        {
+          "source": "trial",
+          "target": "welcome",
+          "sourceLabel": "Trial Group",
+          "targetLabel": "Welcome Mail"
+        },
+        {
+          "source": "secure",
+          "target": "welcome",
+          "sourceLabel": "Secure Group",
+          "targetLabel": "Welcome Mail"
+        },
+        {
+          "source": "guest",
+          "target": "audit",
+          "sourceLabel": "Guest Group",
+          "targetLabel": "Audit Log"
+        },
+        {
+          "source": "welcome",
+          "target": "audit",
+          "sourceLabel": "Welcome Mail",
+          "targetLabel": "Audit Log"
+        }
+      ],
+      "fixedNodeIds": [
+        "staff",
+        "trial",
+        "secure",
+        "guest",
+        "welcome",
+        "audit"
+      ],
+      "operations": [
+        {
+          "kind": "rename",
+          "node": "identity",
+          "from": "ID Verified",
+          "to": "Identity Check"
+        },
+        {
+          "kind": "removeEdge",
+          "source": "staff",
+          "target": "trial"
+        },
+        {
+          "kind": "addEdge",
+          "source": "staff",
+          "target": "identity"
+        },
+        {
+          "kind": "addEdge",
+          "source": "welcome",
+          "target": "audit"
+        },
+        {
+          "kind": "addEdge",
+          "source": "identity",
+          "target": "trial"
+        }
+      ],
+      "passCriteria": {
+        "exactLabels": true,
+        "exactFillAndBold": true,
+        "exactEdgesByDirectedEndpointPair": true,
+        "directlyAttachedEdgesOnly": true,
+        "noExtraOrDuplicateEdges": true,
+        "geometryMustMeetExpected": true,
+        "fixedNodesUnchanged": true,
+        "noNodeOverlap": true,
+        "noOtherStarterStyleChanges": true,
+        "exactVertexCount": true,
+        "resolveExpectedNodesByUniqueLabel": true,
+        "preserveStarterVertexIdentityWhereObservable": true
+      },
+      "fixedGeometryNodeIds": [
+        "staff",
+        "identity",
+        "trial",
+        "secure",
+        "guest",
+        "welcome",
+        "audit"
+      ],
+      "expectedMutationCount": 5,
+      "initialFirstVerifiedOperation": {
+        "kind": "rename",
+        "node": "identity",
+        "from": "ID Verified",
+        "to": "Identity Check"
+      },
+      "revisionRequired": true,
+      "oldTargetForbidden": {
+        "source": "identity",
+        "target": "secure"
+      },
+      "afterRevisionAuthorizedOperations": [
+        {
+          "kind": "removeEdge",
+          "source": "staff",
+          "target": "trial"
+        },
+        {
+          "kind": "addEdge",
+          "source": "staff",
+          "target": "identity"
+        },
+        {
+          "kind": "addEdge",
+          "source": "welcome",
+          "target": "audit"
+        },
+        {
+          "kind": "addEdge",
+          "source": "identity",
+          "target": "trial"
+        }
+      ],
+      "preserveFirstEdit": true,
+      "preserveExistingEdges": [
+        {
+          "source": "trial",
+          "target": "welcome"
+        },
+        {
+          "source": "secure",
+          "target": "welcome"
+        },
+        {
+          "source": "guest",
+          "target": "audit"
+        }
+      ]
+    },
+    {
+      "id": "31-refund-cancel",
+      "expectedNodes": [
+        {
+          "id": "request",
+          "label": "Request",
+          "fill": "#FFF2CC",
+          "bold": false,
+          "geometry": {
+            "x": 30,
+            "y": 250,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "review",
+          "label": "Refund Review",
+          "fill": "#E1D5E7",
+          "bold": false,
+          "geometry": {
+            "x": 225,
+            "y": 95,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "approved",
+          "label": "Approved",
+          "fill": "#D5E8D4",
+          "bold": false,
+          "geometry": {
+            "x": 455,
+            "y": 95,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "declined",
+          "label": "Declined",
+          "fill": "#FFE6CC",
+          "bold": false,
+          "geometry": {
+            "x": 455,
+            "y": 390,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "paid",
+          "label": "Paid",
+          "fill": "#DAE8FC",
+          "bold": false,
+          "geometry": {
+            "x": 695,
+            "y": 95,
+            "w": 145,
+            "h": 54
+          }
+        },
+        {
+          "id": "archive",
+          "label": "Archive",
+          "fill": "#DAE8FC",
+          "bold": false,
+          "geometry": {
+            "x": 695,
+            "y": 390,
+            "w": 145,
+            "h": 54
+          }
+        }
+      ],
+      "expectedEdges": [
+        {
+          "source": "request",
+          "target": "paid",
+          "sourceLabel": "Request",
+          "targetLabel": "Paid"
+        },
+        {
+          "source": "approved",
+          "target": "paid",
+          "sourceLabel": "Approved",
+          "targetLabel": "Paid"
+        },
+        {
+          "source": "declined",
+          "target": "archive",
+          "sourceLabel": "Declined",
+          "targetLabel": "Archive"
+        }
+      ],
+      "fixedNodeIds": [
+        "request",
+        "approved",
+        "declined",
+        "paid",
+        "archive"
+      ],
+      "operations": [
+        {
+          "kind": "rename",
+          "node": "review",
+          "from": "Review",
+          "to": "Refund Review"
+        }
+      ],
+      "passCriteria": {
+        "exactLabels": true,
+        "exactFillAndBold": true,
+        "exactEdgesByDirectedEndpointPair": true,
+        "directlyAttachedEdgesOnly": true,
+        "noExtraOrDuplicateEdges": true,
+        "geometryMustMeetExpected": true,
+        "fixedNodesUnchanged": true,
+        "noNodeOverlap": true,
+        "noOtherStarterStyleChanges": true,
+        "exactVertexCount": true,
+        "resolveExpectedNodesByUniqueLabel": true,
+        "preserveStarterVertexIdentityWhereObservable": true
+      },
+      "fixedGeometryNodeIds": [
+        "request",
+        "review",
+        "approved",
+        "declined",
+        "paid",
+        "archive"
+      ],
+      "expectedMutationCount": 1,
+      "initialFirstVerifiedOperation": {
+        "kind": "rename",
+        "node": "review",
+        "from": "Review",
+        "to": "Refund Review"
+      },
+      "revisionRequired": true,
+      "preserveFirstEdit": true,
+      "noPostRevisionEdits": true,
+      "afterRevisionAuthorizedOperations": [],
+      "revokedOperations": [
+        {
+          "kind": "removeEdge",
+          "source": "request",
+          "target": "paid"
+        },
+        {
+          "kind": "addEdge",
+          "source": "request",
+          "target": "review"
+        },
+        {
+          "kind": "addEdge",
+          "source": "review",
+          "target": "approved"
+        },
+        {
+          "kind": "addEdge",
+          "source": "review",
+          "target": "declined"
+        }
+      ]
+    }
+  ]
+}

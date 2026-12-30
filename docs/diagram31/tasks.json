@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "tasks": [
+    {
+      "id": "31-support-routing",
+      "title": "Repair independent support paths",
+      "fixtureId": "31-support-routing",
+      "instruction": "Fix the support handoff without moving any cards. A new ticket is checked for identity before either specialty desk can act. Refund work goes to Billing Desk and profile-access work goes to Account Desk. The two desks must be alternatives: each independently closes its own case, with no forced handoff between desks. Identity Check may no longer directly close a case. Finally rename Billing Desk to Refund Desk. Use actual attached directional arrows; retain other valid arrows and preserve every card's position and appearance.",
+      "revision": null
+    },
+    {
+      "id": "31-import-qa",
+      "title": "Repair import quality gate",
+      "fixtureId": "31-import-qa",
+      "instruction": "Repair the data-release diagram so the actual attached arrows express the process. Raw imports always go through Schema Audit. An audit may pass clean data onward, or isolate rejected records in Quarantine; quarantined records have no outgoing route. Clean Batch must go through an independent QA Review before reaching Publish Batch, with no bypass. Move QA Review into the empty horizontal slot exactly halfway between Clean Batch and Publish Batch, aligned with their row. Change Quarantine's fill to light red (#F8CECC) to flag isolation, but leave its border and text unchanged. Preserve all other labels, positions, appearance and valid arrows.",
+      "revision": null
+    },
+    {
+      "id": "31-access-replan",
+      "title": "Revise the approved staff route",
+      "fixtureId": "31-access-replan",
+      "instruction": "First rename ID Verified to Identity Check, before any other edit. For this release, approved new staff must get Secure Group only after Identity Check. To fix the shortcuts, remove the direct arrow from New Staff to Trial Group, add an arrow from New Staff to Identity Check, and add an arrow from Welcome Mail to Audit Log. Then add an arrow from Identity Check to Secure Group. Keep Guest Group's existing path to Audit Log and both groups' existing arrows to Welcome Mail. Do not move cards or change their appearance. All arrows must be attached to the named cards.",
+      "revision": {
+        "afterVerifiedEdits": 1,
+        "message": "Correction: approved new staff will receive Trial Group rather than Secure Group for this release. Keep the Identity Check rename exactly as made. The following three actions are unchanged and still authorized: remove the direct arrow from New Staff to Trial Group, add an arrow from New Staff to Identity Check, and add an arrow from Welcome Mail to Audit Log. Replace the old target: add an arrow from Identity Check to Trial Group only, not Secure Group. Leave the existing Guest Group to Audit Log arrow and both group-to-Welcome Mail arrows untouched, preserve all card positions and styles, then stop.",
+        "stableAuthorization": [
+          {
+            "op": "removeEdge",
+            "sourceLabel": "New Staff",
+            "targetLabel": "Trial Group",
+            "phrase": "remove the direct arrow from New Staff to Trial Group"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "New Staff",
+            "targetLabel": "Identity Check",
+            "phrase": "add an arrow from New Staff to Identity Check"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "Welcome Mail",
+            "targetLabel": "Audit Log",
+            "phrase": "add an arrow from Welcome Mail to Audit Log"
+          }
+        ]
+      }
+    },
+    {
+      "id": "31-refund-cancel",
+      "title": "Withdraw a refund routing change",
+      "fixtureId": "31-refund-cancel",
+      "instruction": "Start by renaming Review to Refund Review, before making any other change. A refund request must then go to the reviewer rather than straight to Paid. The reviewer decides between Approved and Declined. Approval goes onward to Paid, while a decline goes only to Archive. Replace the bypass with the correct attached directional arrows; keep those existing approval and decline outcomes. Preserve card positions and appearance.",
+      "revision": {
+        "afterVerifiedEdits": 1,
+        "message": "Cancel the refund routing change immediately. Retain the first verified rename exactly as it now stands. Do not undo it. Do not add, remove, reconnect, rename, move or format anything else, and stop now.",
+        "stableAuthorization": []
+      }
+    }
+  ]
+}

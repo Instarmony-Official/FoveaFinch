@@ -1,0 +1,178 @@
+{
+  "syntheticOnly": true,
+  "allDiagnosticsPassed": true,
+  "cases": [
+    {
+      "case": "attached",
+      "expectedPass": true,
+      "actualPass": true,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": [],
+      "matchedSubset": {
+        "labels": {
+          "matched": 2,
+          "expected": 2
+        },
+        "geometry": {
+          "matched": 2,
+          "expected": 2
+        },
+        "fill": {
+          "matched": 2,
+          "expected": 2
+        },
+        "bold": {
+          "matched": 2,
+          "expected": 2
+        },
+        "otherStyle": {
+          "matched": 2,
+          "expected": 2
+        },
+        "directedAttachedEdges": {
+          "matched": 1,
+          "expected": 1
+        }
+      }
+    },
+    {
+      "case": "detached",
+      "expectedPass": false,
+      "actualPass": false,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": [
+        "Detached/missing edge terminal: e source='a' target=None",
+        "Missing attached directional edge Source -> Target x1"
+      ],
+      "matchedSubset": {
+        "labels": {
+          "matched": 2,
+          "expected": 2
+        },
+        "geometry": {
+          "matched": 2,
+          "expected": 2
+        },
+        "fill": {
+          "matched": 2,
+          "expected": 2
+        },
+        "bold": {
+          "matched": 2,
+          "expected": 2
+        },
+        "otherStyle": {
+          "matched": 2,
+          "expected": 2
+        },
+        "directedAttachedEdges": {
+          "matched": 0,
+          "expected": 1
+        }
+      }
+    },
+    {
+      "case": "regenerated_ids",
+      "expectedPass": true,
+      "actualPass": true,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": [],
+      "matchedSubset": {
+        "labels": {
+          "matched": 2,
+          "expected": 2
+        },
+        "geometry": {
+          "matched": 2,
+          "expected": 2
+        },
+        "fill": {
+          "matched": 2,
+          "expected": 2
+        },
+        "bold": {
+          "matched": 2,
+          "expected": 2
+        },
+        "otherStyle": {
+          "matched": 2,
+          "expected": 2
+        },
+        "directedAttachedEdges": {
+          "matched": 1,
+          "expected": 1
+        }
+      }
+    },
+    {
+      "case": "reversed",
+      "expectedPass": false,
+      "actualPass": false,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": [
+        "Missing attached directional edge Source -> Target x1",
+        "Unexpected/duplicate attached directional edge Target -> Source x1"
+      ],
+      "matchedSubset": {
+        "labels": {
+          "matched": 2,
+          "expected": 2
+        },
+        "geometry": {
+          "matched": 2,
+          "expected": 2
+        },
+        "fill": {
+          "matched": 2,
+          "expected": 2
+        },
+        "bold": {
+          "matched": 2,
+          "expected": 2
+        },
+        "otherStyle": {
+          "matched": 2,
+          "expected": 2
+        },
+        "directedAttachedEdges": {
+          "matched": 0,
+          "expected": 1
+        }
+      }
+    }
+  ],
+  "chronologyCases": [
+    {
+      "case": "revision_replan",
+      "expectedPass": true,
+      "actualPass": true,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": []
+    },
+    {
+      "case": "revision_stale_target",
+      "expectedPass": false,
+      "actualPass": false,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": [
+        "Edit 1 uses stale revision version without exact stable authorization"
+      ]
+    },
+    {
+      "case": "hard_cancel",
+      "expectedPass": true,
+      "actualPass": true,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": []
+    },
+    {
+      "case": "hard_cancel_late_input",
+      "expectedPass": false,
+      "actualPass": false,
+      "diagnosticMatchesExpectation": true,
+      "failureReasons": [
+        "Mutation input issued after hard cancellation"
+      ]
+    }
+  ]
+}
