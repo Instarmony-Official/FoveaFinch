@@ -1,0 +1,6393 @@
+{
+  "schema": "runtime27-official-actual-baseline-v1",
+  "sourceSha256": "c20f9f03869be18f485c745c511b4ee61eac95f147c5001fe8e07b6f7cb3f9eb",
+  "protocolSha256": "a3842662a6818c1b335849b6bfe73631958f8a3b732a95a1cb73e6725f3148c4",
+  "model": {
+    "model": "om-ai-lab/omdet-turbo-swin-tiny-hf",
+    "revision": "e6da9e53bea06e035ce8864ab6a8953c5eb5bf25",
+    "officialWeightSha256": "439d1575d7e237ad565ed6969ea2a2dfcedf2086155e9ca3ac96cd6180a48cfd",
+    "license": "Apache-2.0 (official card and upstream implementation)",
+    "mode": "fp32",
+    "nativeTransformers": "5.8.1",
+    "torch": "2.10.0+cu130",
+    "timm": "1.0.24",
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "actualPixelInput": [
+      640,
+      640
+    ],
+    "nativeFloat32Weights": true,
+    "nativeDeformableKernelsDisabled": true,
+    "actualModelParams": 115406806,
+    "actualLoadedAllocatedBytes": 471823872,
+    "actualModelLoadMs": 628.5671,
+    "processorLoadMs": 1814.7397,
+    "gpuFreeBeforeBytes": 11578376192,
+    "gpuTotalBytes": 12792365056,
+    "trustRemoteCode": false,
+    "actualTextGeneration": false,
+    "torchvisionPostprocess": "official CPU NMS on detached actual output tensors"
+  },
+  "actualWarmups": [
+    {
+      "sampleId": "fruit-slicer-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 12571.9636,
+      "relativeFinishMs": 15144.8269,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0109,
+        "jpegReadHashMs": 0.2476,
+        "jpegDecodeMs": 2.2227,
+        "cpuPreprocessMs": 12.7934,
+        "h2dWallMs": 2.566,
+        "h2dCudaEventMs": 0.9208959937095642,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 2553.3203,
+        "forwardCudaEventMs": 2553.0986328125,
+        "logitReadbackWallMs": 0.2177,
+        "logitReadbackCudaEventMs": 0.18454399704933167,
+        "cpuOfficialNmsMs": 1.4446,
+        "staticCandidateSelectionMs": 0.0224,
+        "totalActualCurrentMs": 2572.8633,
+        "peakAllocatedBytes": 610830336,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.6963396668434143,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.42787402868270874,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "sliced fruit",
+          "labelIndex": 2,
+          "score": 0.3784537613391876,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 15145.2544,
+      "relativeFinishMs": 15213.5819,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0047,
+        "jpegReadHashMs": 0.4148,
+        "jpegDecodeMs": 2.5112,
+        "cpuPreprocessMs": 19.0203,
+        "h2dWallMs": 1.2552,
+        "h2dCudaEventMs": 1.0359679460525513,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 43.9803,
+        "forwardCudaEventMs": 43.9081916809082,
+        "logitReadbackWallMs": 0.1845,
+        "logitReadbackCudaEventMs": 0.16463999450206757,
+        "cpuOfficialNmsMs": 0.916,
+        "staticCandidateSelectionMs": 0.0251,
+        "totalActualCurrentMs": 68.3275,
+        "peakAllocatedBytes": 610890240,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4248293936252594,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.3996087610721588,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            508.19091796875,
+            360.0552520751953,
+            651.3480834960938,
+            460.27105712890625
+          ],
+          "point": [
+            579.7695007324219,
+            410.1631546020508
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.3566437065601349,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 15214.1053,
+      "relativeFinishMs": 15279.6955,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0036,
+        "jpegReadHashMs": 0.2717,
+        "jpegDecodeMs": 2.6119,
+        "cpuPreprocessMs": 17.8605,
+        "h2dWallMs": 1.1424,
+        "h2dCudaEventMs": 0.9752960205078125,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 42.6921,
+        "forwardCudaEventMs": 42.61334228515625,
+        "logitReadbackWallMs": 0.187,
+        "logitReadbackCudaEventMs": 0.16467200219631195,
+        "cpuOfficialNmsMs": 0.7935,
+        "staticCandidateSelectionMs": 0.0152,
+        "totalActualCurrentMs": 65.5902,
+        "peakAllocatedBytes": 610935296,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1786804199219,
+            328.127685546875,
+            500.25640869140625,
+            367.45086669921875
+          ],
+          "point": [
+            480.21754455566406,
+            347.7892761230469
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.40394139289855957,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.8943176269531,
+            547.2172546386719,
+            642.6879272460938,
+            595.4267272949219
+          ],
+          "point": [
+            479.79112243652344,
+            571.3219909667969
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3776637315750122,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0
+    },
+    {
+      "sampleId": "table-tennis-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 15280.1067,
+      "relativeFinishMs": 15341.8063,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.2938,
+        "jpegDecodeMs": 2.3888,
+        "cpuPreprocessMs": 16.617,
+        "h2dWallMs": 0.9276,
+        "h2dCudaEventMs": 0.7572159767150879,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 40.479,
+        "forwardCudaEventMs": 40.421695709228516,
+        "logitReadbackWallMs": 0.165,
+        "logitReadbackCudaEventMs": 0.15059199929237366,
+        "cpuOfficialNmsMs": 0.8056,
+        "staticCandidateSelectionMs": 0.0111,
+        "totalActualCurrentMs": 61.6996,
+        "peakAllocatedBytes": 610964992,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9772644042969,
+            372.8929748535156,
+            491.2123107910156,
+            394.1724548339844
+          ],
+          "point": [
+            480.09478759765625,
+            383.53271484375
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5355988144874573,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0
+    }
+  ],
+  "cachePreparation": [
+    {
+      "title": "fruit-slicer",
+      "exactCpuAndGpuTokenShapes": {
+        "tasks_input_ids": [
+          1,
+          77
+        ],
+        "tasks_attention_mask": [
+          1,
+          77
+        ],
+        "classes_input_ids": [
+          4,
+          77
+        ],
+        "classes_attention_mask": [
+          4,
+          77
+        ],
+        "classes_structure": [
+          1
+        ]
+      },
+      "preparationActualMs": 22.2713,
+      "staticTokenCacheBytes": 6168
+    },
+    {
+      "title": "mole-patrol",
+      "exactCpuAndGpuTokenShapes": {
+        "tasks_input_ids": [
+          1,
+          77
+        ],
+        "tasks_attention_mask": [
+          1,
+          77
+        ],
+        "classes_input_ids": [
+          4,
+          77
+        ],
+        "classes_attention_mask": [
+          4,
+          77
+        ],
+        "classes_structure": [
+          1
+        ]
+      },
+      "preparationActualMs": 15.1103,
+      "staticTokenCacheBytes": 6168
+    },
+    {
+      "title": "sky-hopper",
+      "exactCpuAndGpuTokenShapes": {
+        "tasks_input_ids": [
+          1,
+          77
+        ],
+        "tasks_attention_mask": [
+          1,
+          77
+        ],
+        "classes_input_ids": [
+          3,
+          77
+        ],
+        "classes_attention_mask": [
+          3,
+          77
+        ],
+        "classes_structure": [
+          1
+        ]
+      },
+      "preparationActualMs": 13.589,
+      "staticTokenCacheBytes": 4936
+    },
+    {
+      "title": "table-tennis",
+      "exactCpuAndGpuTokenShapes": {
+        "tasks_input_ids": [
+          1,
+          77
+        ],
+        "tasks_attention_mask": [
+          1,
+          77
+        ],
+        "classes_input_ids": [
+          3,
+          77
+        ],
+        "classes_attention_mask": [
+          3,
+          77
+        ],
+        "classes_structure": [
+          1
+        ]
+      },
+      "preparationActualMs": 13.9407,
+      "staticTokenCacheBytes": 4936
+    }
+  ],
+  "rows": [
+    {
+      "sampleId": "fruit-slicer-ref03-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 15342.2369,
+      "relativeFinishMs": 15390.9747,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0041,
+        "jpegReadHashMs": 0.3382,
+        "jpegDecodeMs": 2.5356,
+        "cpuPreprocessMs": 15.2454,
+        "h2dWallMs": 0.9873,
+        "h2dCudaEventMs": 0.8125119805335999,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 28.4124,
+        "forwardCudaEventMs": 28.372032165527344,
+        "logitReadbackWallMs": 0.2134,
+        "logitReadbackCudaEventMs": 0.18940800428390503,
+        "cpuOfficialNmsMs": 0.9731,
+        "staticCandidateSelectionMs": 0.0181,
+        "totalActualCurrentMs": 48.7378,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            476.93341064453125,
+            547.5966186523438,
+            552.1378173828125,
+            620.8192138671875
+          ],
+          "point": [
+            514.5356140136719,
+            584.2079162597656
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5159705281257629,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            418.206787109375,
+            237.6968231201172,
+            493.4374694824219,
+            312.85984802246094
+          ],
+          "point": [
+            455.82212829589844,
+            275.27833557128906
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3835543394088745,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            532.2052001953125,
+            326.0977325439453,
+            588.9046020507812,
+            380.5950012207031
+          ],
+          "point": [
+            560.5549011230469,
+            353.3463668823242
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.37332993745803833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 3,
+          "box": [
+            785.0357666015625,
+            587.1006164550781,
+            840.873779296875,
+            631.0
+          ],
+          "point": [
+            812.9547729492188,
+            609.0503082275391
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.34277260303497314,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 3,
+          "reason": "incomplete_or_outside_visible_arena"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 2,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref02-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 15391.4647,
+      "relativeFinishMs": 15440.0453,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0032,
+        "jpegReadHashMs": 0.364,
+        "jpegDecodeMs": 2.8722,
+        "cpuPreprocessMs": 13.5165,
+        "h2dWallMs": 0.9782,
+        "h2dCudaEventMs": 0.801472008228302,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.6846,
+        "forwardCudaEventMs": 29.62041664123535,
+        "logitReadbackWallMs": 0.184,
+        "logitReadbackCudaEventMs": 0.16022400557994843,
+        "cpuOfficialNmsMs": 0.9491,
+        "staticCandidateSelectionMs": 0.0174,
+        "totalActualCurrentMs": 48.5806,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.8476257324219,
+            416.69793701171875,
+            500.352783203125,
+            456.5615234375
+          ],
+          "point": [
+            480.10020446777344,
+            436.6297302246094
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.46638938784599304,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7842102050781,
+            547.1098327636719,
+            642.776611328125,
+            595.5951843261719
+          ],
+          "point": [
+            479.78041076660156,
+            571.3525085449219
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3801468014717102,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 9,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-supp-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 15440.62,
+      "relativeFinishMs": 15492.9253,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0049,
+        "jpegReadHashMs": 0.3926,
+        "jpegDecodeMs": 2.6841,
+        "cpuPreprocessMs": 17.1381,
+        "h2dWallMs": 1.0299,
+        "h2dCudaEventMs": 0.8398079872131348,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.2007,
+        "forwardCudaEventMs": 30.126911163330078,
+        "logitReadbackWallMs": 0.1883,
+        "logitReadbackCudaEventMs": 0.16847999393939972,
+        "cpuOfficialNmsMs": 0.6398,
+        "staticCandidateSelectionMs": 0.016,
+        "totalActualCurrentMs": 52.3053,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            491.2287902832031,
+            239.94190979003906,
+            547.07177734375,
+            296.19236755371094
+          ],
+          "point": [
+            519.1502838134766,
+            268.067138671875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.47558167576789856,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            525.2548828125,
+            504.7279357910156,
+            584.5993041992188,
+            571.2015075683594
+          ],
+          "point": [
+            554.9270935058594,
+            537.9647216796875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3609869182109833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            523.1741333007812,
+            291.9554138183594,
+            581.0419921875,
+            344.1614990234375
+          ],
+          "point": [
+            552.1080627441406,
+            318.05845642089844
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.335786908864975,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 3,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref03-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 15493.3528,
+      "relativeFinishMs": 15539.5694,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0028,
+        "jpegReadHashMs": 0.3156,
+        "jpegDecodeMs": 2.2096,
+        "cpuPreprocessMs": 11.7545,
+        "h2dWallMs": 0.9969,
+        "h2dCudaEventMs": 0.8449599742889404,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8956,
+        "forwardCudaEventMs": 29.815488815307617,
+        "logitReadbackWallMs": 0.2009,
+        "logitReadbackCudaEventMs": 0.1746560037136078,
+        "cpuOfficialNmsMs": 0.8145,
+        "staticCandidateSelectionMs": 0.0145,
+        "totalActualCurrentMs": 46.2166,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.98626708984375,
+            372.88539123535156,
+            491.1898193359375,
+            394.2232666015625
+          ],
+          "point": [
+            480.0880432128906,
+            383.55432891845703
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48009324073791504,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 14,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 15540.1096,
+      "relativeFinishMs": 15591.9647,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0032,
+        "jpegReadHashMs": 0.3295,
+        "jpegDecodeMs": 2.5768,
+        "cpuPreprocessMs": 17.1485,
+        "h2dWallMs": 1.0492,
+        "h2dCudaEventMs": 0.8155199885368347,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.9302,
+        "forwardCudaEventMs": 29.880863189697266,
+        "logitReadbackWallMs": 0.171,
+        "logitReadbackCudaEventMs": 0.15638400614261627,
+        "cpuOfficialNmsMs": 0.6251,
+        "staticCandidateSelectionMs": 0.0123,
+        "totalActualCurrentMs": 51.8551,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9772644042969,
+            372.8929748535156,
+            491.2123107910156,
+            394.1724548339844
+          ],
+          "point": [
+            480.09478759765625,
+            383.53271484375
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5355988144874573,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 12,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 15592.3726,
+      "relativeFinishMs": 15644.8165,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0025,
+        "jpegReadHashMs": 0.2879,
+        "jpegDecodeMs": 2.4368,
+        "cpuPreprocessMs": 14.6972,
+        "h2dWallMs": 1.0443,
+        "h2dCudaEventMs": 0.8623039722442627,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 32.6618,
+        "forwardCudaEventMs": 32.60131072998047,
+        "logitReadbackWallMs": 0.2221,
+        "logitReadbackCudaEventMs": 0.19881600141525269,
+        "cpuOfficialNmsMs": 1.0568,
+        "staticCandidateSelectionMs": 0.0235,
+        "totalActualCurrentMs": 52.4439,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.6963396668434143,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.42787402868270874,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "sliced fruit",
+          "labelIndex": 2,
+          "score": 0.3784537613391876,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 0,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-supp-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 15645.5025,
+      "relativeFinishMs": 15703.8602,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.4293,
+        "jpegDecodeMs": 3.0155,
+        "cpuPreprocessMs": 19.7923,
+        "h2dWallMs": 0.9073,
+        "h2dCudaEventMs": 0.7694399952888489,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 33.0638,
+        "forwardCudaEventMs": 32.99657440185547,
+        "logitReadbackWallMs": 0.1978,
+        "logitReadbackCudaEventMs": 0.1714559942483902,
+        "cpuOfficialNmsMs": 0.9185,
+        "staticCandidateSelectionMs": 0.0201,
+        "totalActualCurrentMs": 58.3577,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1436767578125,
+            373.87110900878906,
+            500.0165710449219,
+            413.19317626953125
+          ],
+          "point": [
+            480.0801239013672,
+            393.53214263916016
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.4265819489955902,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7884826660156,
+            547.2518920898438,
+            642.7682495117188,
+            595.6264038085938
+          ],
+          "point": [
+            479.7783660888672,
+            571.4391479492188
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3883179724216461,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 11,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref02-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 15704.4183,
+      "relativeFinishMs": 15752.5809,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0039,
+        "jpegReadHashMs": 0.3981,
+        "jpegDecodeMs": 3.0042,
+        "cpuPreprocessMs": 14.4974,
+        "h2dWallMs": 0.9957,
+        "h2dCudaEventMs": 0.8014079928398132,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 28.5775,
+        "forwardCudaEventMs": 28.522079467773438,
+        "logitReadbackWallMs": 0.1852,
+        "logitReadbackCudaEventMs": 0.17056000232696533,
+        "cpuOfficialNmsMs": 0.4846,
+        "staticCandidateSelectionMs": 0.0035,
+        "totalActualCurrentMs": 48.1626,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 5,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref03-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 15752.998,
+      "relativeFinishMs": 15800.8907,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0035,
+        "jpegReadHashMs": 0.3181,
+        "jpegDecodeMs": 2.7666,
+        "cpuPreprocessMs": 13.2762,
+        "h2dWallMs": 1.0281,
+        "h2dCudaEventMs": 0.8751040101051331,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.4697,
+        "forwardCudaEventMs": 29.419519424438477,
+        "logitReadbackWallMs": 0.2058,
+        "logitReadbackCudaEventMs": 0.18726399540901184,
+        "cpuOfficialNmsMs": 0.7975,
+        "staticCandidateSelectionMs": 0.0167,
+        "totalActualCurrentMs": 47.8927,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "red hat",
+          "labelIndex": 2,
+          "score": 0.5226815342903137,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            534.3567504882812,
+            495.0100402832031,
+            619.855224609375,
+            602.6689147949219
+          ],
+          "point": [
+            577.1059875488281,
+            548.8394775390625
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4807141423225403,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.41386327147483826,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [],
+      "dispositions": [
+        {
+          "candidateId": 1,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 6,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 15801.3399,
+      "relativeFinishMs": 15853.6941,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0029,
+        "jpegReadHashMs": 0.3535,
+        "jpegDecodeMs": 2.8623,
+        "cpuPreprocessMs": 17.0961,
+        "h2dWallMs": 1.1327,
+        "h2dCudaEventMs": 0.9456319808959961,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8829,
+        "forwardCudaEventMs": 29.822847366333008,
+        "logitReadbackWallMs": 0.1866,
+        "logitReadbackCudaEventMs": 0.16396799683570862,
+        "cpuOfficialNmsMs": 0.8029,
+        "staticCandidateSelectionMs": 0.0218,
+        "totalActualCurrentMs": 52.3542,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4248293936252594,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.3996087610721588,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            508.19091796875,
+            360.0552520751953,
+            651.3480834960938,
+            460.27105712890625
+          ],
+          "point": [
+            579.7695007324219,
+            410.1631546020508
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.3566437065601349,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 4,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref02-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 15854.1692,
+      "relativeFinishMs": 15908.0939,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.3761,
+        "jpegDecodeMs": 2.6439,
+        "cpuPreprocessMs": 16.5274,
+        "h2dWallMs": 0.9635,
+        "h2dCudaEventMs": 0.7871040105819702,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 31.177,
+        "forwardCudaEventMs": 31.10041618347168,
+        "logitReadbackWallMs": 0.1915,
+        "logitReadbackCudaEventMs": 0.15014399588108063,
+        "cpuOfficialNmsMs": 2.013,
+        "staticCandidateSelectionMs": 0.02,
+        "totalActualCurrentMs": 53.9247,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5770394802093506,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            342.24334716796875,
+            278.2179412841797,
+            417.9017028808594,
+            353.4341583251953
+          ],
+          "point": [
+            380.07252502441406,
+            315.8260498046875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5131167769432068,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.3145509958267212,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 1,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref02-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 15908.6838,
+      "relativeFinishMs": 15957.6396,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0053,
+        "jpegReadHashMs": 0.3445,
+        "jpegDecodeMs": 2.4563,
+        "cpuPreprocessMs": 13.597,
+        "h2dWallMs": 0.8078,
+        "h2dCudaEventMs": 0.664031982421875,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.9252,
+        "forwardCudaEventMs": 30.865568161010742,
+        "logitReadbackWallMs": 0.1963,
+        "logitReadbackCudaEventMs": 0.1812800019979477,
+        "cpuOfficialNmsMs": 0.6037,
+        "staticCandidateSelectionMs": 0.0116,
+        "totalActualCurrentMs": 48.9558,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9787902832031,
+            372.7581481933594,
+            491.2239074707031,
+            394.4178161621094
+          ],
+          "point": [
+            480.1013488769531,
+            383.5879821777344
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48921141028404236,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 13,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 15958.1042,
+      "relativeFinishMs": 16007.8104,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0039,
+        "jpegReadHashMs": 0.3297,
+        "jpegDecodeMs": 2.4225,
+        "cpuPreprocessMs": 14.7712,
+        "h2dWallMs": 1.1856,
+        "h2dCudaEventMs": 0.9848960041999817,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.0124,
+        "forwardCudaEventMs": 29.883487701416016,
+        "logitReadbackWallMs": 0.1785,
+        "logitReadbackCudaEventMs": 0.15452800691127777,
+        "cpuOfficialNmsMs": 0.7754,
+        "staticCandidateSelectionMs": 0.0163,
+        "totalActualCurrentMs": 49.7062,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1786804199219,
+            328.127685546875,
+            500.25640869140625,
+            367.45086669921875
+          ],
+          "point": [
+            480.21754455566406,
+            347.7892761230469
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.40394139289855957,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.8943176269531,
+            547.2172546386719,
+            642.6879272460938,
+            595.4267272949219
+          ],
+          "point": [
+            479.79112243652344,
+            571.3219909667969
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3776637315750122,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 8,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-supp-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 16008.3111,
+      "relativeFinishMs": 16058.6747,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.2756,
+        "jpegDecodeMs": 2.5165,
+        "cpuPreprocessMs": 16.4509,
+        "h2dWallMs": 0.9496,
+        "h2dCudaEventMs": 0.8111039996147156,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.1512,
+        "forwardCudaEventMs": 29.107040405273438,
+        "logitReadbackWallMs": 0.193,
+        "logitReadbackCudaEventMs": 0.16582399606704712,
+        "cpuOfficialNmsMs": 0.7987,
+        "staticCandidateSelectionMs": 0.0169,
+        "totalActualCurrentMs": 50.3636,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5877692103385925,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis paddle",
+          "labelIndex": 1,
+          "score": 0.40594950318336487,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 15,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref03-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 16059.1752,
+      "relativeFinishMs": 16114.0206,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0032,
+        "jpegReadHashMs": 0.3812,
+        "jpegDecodeMs": 2.8514,
+        "cpuPreprocessMs": 17.7216,
+        "h2dWallMs": 1.3343,
+        "h2dCudaEventMs": 1.1042239665985107,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 31.453,
+        "forwardCudaEventMs": 31.39776039123535,
+        "logitReadbackWallMs": 0.1947,
+        "logitReadbackCudaEventMs": 0.16816000640392303,
+        "cpuOfficialNmsMs": 0.877,
+        "staticCandidateSelectionMs": 0.0173,
+        "totalActualCurrentMs": 54.8454,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.9002380371094,
+            345.60191345214844,
+            500.5819396972656,
+            385.2694091796875
+          ],
+          "point": [
+            480.2410888671875,
+            365.43566131591797
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.49779921770095825,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.86907958984375,
+            547.2242431640625,
+            642.7027587890625,
+            595.5016479492188
+          ],
+          "point": [
+            479.7859191894531,
+            571.3629455566406
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.39480409026145935,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 10,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-supp-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 16114.586,
+      "relativeFinishMs": 16168.6263,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0037,
+        "jpegReadHashMs": 0.3963,
+        "jpegDecodeMs": 3.0074,
+        "cpuPreprocessMs": 16.9999,
+        "h2dWallMs": 0.9593,
+        "h2dCudaEventMs": 0.7757760286331177,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 31.7641,
+        "forwardCudaEventMs": 31.70355224609375,
+        "logitReadbackWallMs": 0.1839,
+        "logitReadbackCudaEventMs": 0.1597760021686554,
+        "cpuOfficialNmsMs": 0.7127,
+        "staticCandidateSelectionMs": 0.0036,
+        "totalActualCurrentMs": 54.0403,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 0,
+      "sampleIndex": 7,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref03-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 16169.2914,
+      "relativeFinishMs": 16222.2731,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.2789,
+        "jpegDecodeMs": 3.2406,
+        "cpuPreprocessMs": 17.9592,
+        "h2dWallMs": 1.2336,
+        "h2dCudaEventMs": 1.0120320320129395,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.2051,
+        "forwardCudaEventMs": 29.12201690673828,
+        "logitReadbackWallMs": 0.2759,
+        "logitReadbackCudaEventMs": 0.24223999679088593,
+        "cpuOfficialNmsMs": 0.7492,
+        "staticCandidateSelectionMs": 0.0223,
+        "totalActualCurrentMs": 52.9817,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            476.93341064453125,
+            547.5966186523438,
+            552.1378173828125,
+            620.8192138671875
+          ],
+          "point": [
+            514.5356140136719,
+            584.2079162597656
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5159705281257629,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            418.206787109375,
+            237.6968231201172,
+            493.4374694824219,
+            312.85984802246094
+          ],
+          "point": [
+            455.82212829589844,
+            275.27833557128906
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3835543394088745,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            532.2052001953125,
+            326.0977325439453,
+            588.9046020507812,
+            380.5950012207031
+          ],
+          "point": [
+            560.5549011230469,
+            353.3463668823242
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.37332993745803833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 3,
+          "box": [
+            785.0357666015625,
+            587.1006164550781,
+            840.873779296875,
+            631.0
+          ],
+          "point": [
+            812.9547729492188,
+            609.0503082275391
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.34277260303497314,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 3,
+          "reason": "incomplete_or_outside_visible_arena"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 2,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref02-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 16223.5926,
+      "relativeFinishMs": 16282.0368,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0037,
+        "jpegReadHashMs": 0.4479,
+        "jpegDecodeMs": 3.6659,
+        "cpuPreprocessMs": 15.7632,
+        "h2dWallMs": 1.1375,
+        "h2dCudaEventMs": 0.9705920219421387,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 36.3919,
+        "forwardCudaEventMs": 36.3458251953125,
+        "logitReadbackWallMs": 0.1935,
+        "logitReadbackCudaEventMs": 0.1645440012216568,
+        "cpuOfficialNmsMs": 0.8039,
+        "staticCandidateSelectionMs": 0.0196,
+        "totalActualCurrentMs": 58.4442,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5770394802093506,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            342.24334716796875,
+            278.2179412841797,
+            417.9017028808594,
+            353.4341583251953
+          ],
+          "point": [
+            380.07252502441406,
+            315.8260498046875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5131167769432068,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.3145509958267212,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 1,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 16282.5221,
+      "relativeFinishMs": 16333.5005,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0038,
+        "jpegReadHashMs": 0.3238,
+        "jpegDecodeMs": 2.8015,
+        "cpuPreprocessMs": 17.8314,
+        "h2dWallMs": 1.0302,
+        "h2dCudaEventMs": 0.8478080034255981,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 28.0718,
+        "forwardCudaEventMs": 28.014911651611328,
+        "logitReadbackWallMs": 0.1914,
+        "logitReadbackCudaEventMs": 0.1584320068359375,
+        "cpuOfficialNmsMs": 0.7003,
+        "staticCandidateSelectionMs": 0.0139,
+        "totalActualCurrentMs": 50.9784,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.6963396668434143,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.42787402868270874,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "sliced fruit",
+          "labelIndex": 2,
+          "score": 0.3784537613391876,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 0,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref03-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 16334.0181,
+      "relativeFinishMs": 16380.9287,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0042,
+        "jpegReadHashMs": 0.3268,
+        "jpegDecodeMs": 2.3627,
+        "cpuPreprocessMs": 12.9471,
+        "h2dWallMs": 0.9084,
+        "h2dCudaEventMs": 0.7326400279998779,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.3934,
+        "forwardCudaEventMs": 29.334688186645508,
+        "logitReadbackWallMs": 0.1748,
+        "logitReadbackCudaEventMs": 0.15702399611473083,
+        "cpuOfficialNmsMs": 0.7695,
+        "staticCandidateSelectionMs": 0.015,
+        "totalActualCurrentMs": 46.9106,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.9002380371094,
+            345.60191345214844,
+            500.5819396972656,
+            385.2694091796875
+          ],
+          "point": [
+            480.2410888671875,
+            365.43566131591797
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.49779921770095825,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.86907958984375,
+            547.2242431640625,
+            642.7027587890625,
+            595.5016479492188
+          ],
+          "point": [
+            479.7859191894531,
+            571.3629455566406
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.39480409026145935,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 10,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-supp-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 16381.4091,
+      "relativeFinishMs": 16432.1302,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0029,
+        "jpegReadHashMs": 0.3154,
+        "jpegDecodeMs": 2.5335,
+        "cpuPreprocessMs": 15.9233,
+        "h2dWallMs": 1.1182,
+        "h2dCudaEventMs": 0.9759680032730103,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8757,
+        "forwardCudaEventMs": 29.828447341918945,
+        "logitReadbackWallMs": 0.1788,
+        "logitReadbackCudaEventMs": 0.15622399747371674,
+        "cpuOfficialNmsMs": 0.7485,
+        "staticCandidateSelectionMs": 0.0156,
+        "totalActualCurrentMs": 50.7211,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1436767578125,
+            373.87110900878906,
+            500.0165710449219,
+            413.19317626953125
+          ],
+          "point": [
+            480.0801239013672,
+            393.53214263916016
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.4265819489955902,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7884826660156,
+            547.2518920898438,
+            642.7682495117188,
+            595.6264038085938
+          ],
+          "point": [
+            479.7783660888672,
+            571.4391479492188
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3883179724216461,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 11,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref03-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 16432.6384,
+      "relativeFinishMs": 16482.6023,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.3431,
+        "jpegDecodeMs": 2.4608,
+        "cpuPreprocessMs": 16.0043,
+        "h2dWallMs": 0.9133,
+        "h2dCudaEventMs": 0.7556800246238708,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.2624,
+        "forwardCudaEventMs": 29.215744018554688,
+        "logitReadbackWallMs": 0.1847,
+        "logitReadbackCudaEventMs": 0.15865600109100342,
+        "cpuOfficialNmsMs": 0.7695,
+        "staticCandidateSelectionMs": 0.0144,
+        "totalActualCurrentMs": 49.9639,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.98626708984375,
+            372.88539123535156,
+            491.1898193359375,
+            394.2232666015625
+          ],
+          "point": [
+            480.0880432128906,
+            383.55432891845703
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48009324073791504,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 14,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-supp-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 16483.0943,
+      "relativeFinishMs": 16534.6213,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.3394,
+        "jpegDecodeMs": 2.5634,
+        "cpuPreprocessMs": 16.9869,
+        "h2dWallMs": 0.8672,
+        "h2dCudaEventMs": 0.7023040056228638,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.6259,
+        "forwardCudaEventMs": 29.57040023803711,
+        "logitReadbackWallMs": 0.2027,
+        "logitReadbackCudaEventMs": 0.18556800484657288,
+        "cpuOfficialNmsMs": 0.913,
+        "staticCandidateSelectionMs": 0.0149,
+        "totalActualCurrentMs": 51.527,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5877692103385925,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis paddle",
+          "labelIndex": 1,
+          "score": 0.40594950318336487,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 15,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 16535.0449,
+      "relativeFinishMs": 16582.4905,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.2799,
+        "jpegDecodeMs": 2.3092,
+        "cpuPreprocessMs": 13.7181,
+        "h2dWallMs": 0.9747,
+        "h2dCudaEventMs": 0.8193280100822449,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.2213,
+        "forwardCudaEventMs": 29.161535263061523,
+        "logitReadbackWallMs": 0.1899,
+        "logitReadbackCudaEventMs": 0.16543999314308167,
+        "cpuOfficialNmsMs": 0.7227,
+        "staticCandidateSelectionMs": 0.0137,
+        "totalActualCurrentMs": 47.4456,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9772644042969,
+            372.8929748535156,
+            491.2123107910156,
+            394.1724548339844
+          ],
+          "point": [
+            480.09478759765625,
+            383.53271484375
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5355988144874573,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 12,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref02-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 16582.9278,
+      "relativeFinishMs": 16633.7902,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0029,
+        "jpegReadHashMs": 0.294,
+        "jpegDecodeMs": 2.4276,
+        "cpuPreprocessMs": 16.1095,
+        "h2dWallMs": 1.2089,
+        "h2dCudaEventMs": 0.981440007686615,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.7516,
+        "forwardCudaEventMs": 29.666175842285156,
+        "logitReadbackWallMs": 0.1964,
+        "logitReadbackCudaEventMs": 0.1780479997396469,
+        "cpuOfficialNmsMs": 0.8489,
+        "staticCandidateSelectionMs": 0.0136,
+        "totalActualCurrentMs": 50.8624,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9787902832031,
+            372.7581481933594,
+            491.2239074707031,
+            394.4178161621094
+          ],
+          "point": [
+            480.1013488769531,
+            383.5879821777344
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48921141028404236,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 13,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref02-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 16634.9324,
+      "relativeFinishMs": 16687.3731,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0032,
+        "jpegReadHashMs": 0.3606,
+        "jpegDecodeMs": 2.604,
+        "cpuPreprocessMs": 16.7185,
+        "h2dWallMs": 1.0375,
+        "h2dCudaEventMs": 0.8846719861030579,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.2819,
+        "forwardCudaEventMs": 30.213695526123047,
+        "logitReadbackWallMs": 0.3668,
+        "logitReadbackCudaEventMs": 0.30796799063682556,
+        "cpuOfficialNmsMs": 1.0372,
+        "staticCandidateSelectionMs": 0.0219,
+        "totalActualCurrentMs": 52.4407,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.8476257324219,
+            416.69793701171875,
+            500.352783203125,
+            456.5615234375
+          ],
+          "point": [
+            480.10020446777344,
+            436.6297302246094
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.46638938784599304,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7842102050781,
+            547.1098327636719,
+            642.776611328125,
+            595.5951843261719
+          ],
+          "point": [
+            479.78041076660156,
+            571.3525085449219
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3801468014717102,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 9,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-supp-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 16687.9897,
+      "relativeFinishMs": 16742.8694,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0052,
+        "jpegReadHashMs": 0.4003,
+        "jpegDecodeMs": 3.043,
+        "cpuPreprocessMs": 15.9402,
+        "h2dWallMs": 1.0507,
+        "h2dCudaEventMs": 0.8152639865875244,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 33.262,
+        "forwardCudaEventMs": 33.196414947509766,
+        "logitReadbackWallMs": 0.2015,
+        "logitReadbackCudaEventMs": 0.1759680062532425,
+        "cpuOfficialNmsMs": 0.9449,
+        "staticCandidateSelectionMs": 0.02,
+        "totalActualCurrentMs": 54.8797,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            491.2287902832031,
+            239.94190979003906,
+            547.07177734375,
+            296.19236755371094
+          ],
+          "point": [
+            519.1502838134766,
+            268.067138671875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.47558167576789856,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            525.2548828125,
+            504.7279357910156,
+            584.5993041992188,
+            571.2015075683594
+          ],
+          "point": [
+            554.9270935058594,
+            537.9647216796875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3609869182109833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            523.1741333007812,
+            291.9554138183594,
+            581.0419921875,
+            344.1614990234375
+          ],
+          "point": [
+            552.1080627441406,
+            318.05845642089844
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.335786908864975,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 3,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 16743.4235,
+      "relativeFinishMs": 16801.275,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0036,
+        "jpegReadHashMs": 0.2955,
+        "jpegDecodeMs": 3.1429,
+        "cpuPreprocessMs": 17.8049,
+        "h2dWallMs": 1.2176,
+        "h2dCudaEventMs": 0.9184319972991943,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 34.0999,
+        "forwardCudaEventMs": 34.02076721191406,
+        "logitReadbackWallMs": 0.2212,
+        "logitReadbackCudaEventMs": 0.19574399292469025,
+        "cpuOfficialNmsMs": 1.026,
+        "staticCandidateSelectionMs": 0.027,
+        "totalActualCurrentMs": 57.8515,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4248293936252594,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.3996087610721588,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            508.19091796875,
+            360.0552520751953,
+            651.3480834960938,
+            460.27105712890625
+          ],
+          "point": [
+            579.7695007324219,
+            410.1631546020508
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.3566437065601349,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 4,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref02-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 16802.0079,
+      "relativeFinishMs": 16856.257,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0094,
+        "jpegReadHashMs": 0.4764,
+        "jpegDecodeMs": 4.0138,
+        "cpuPreprocessMs": 17.2717,
+        "h2dWallMs": 0.9825,
+        "h2dCudaEventMs": 0.7985919713973999,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.3144,
+        "forwardCudaEventMs": 30.225631713867188,
+        "logitReadbackWallMs": 0.2881,
+        "logitReadbackCudaEventMs": 0.23942400515079498,
+        "cpuOfficialNmsMs": 0.8767,
+        "staticCandidateSelectionMs": 0.0044,
+        "totalActualCurrentMs": 54.2491,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 5,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref03-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 16856.9043,
+      "relativeFinishMs": 16921.9938,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0042,
+        "jpegReadHashMs": 0.4418,
+        "jpegDecodeMs": 3.1831,
+        "cpuPreprocessMs": 19.3836,
+        "h2dWallMs": 1.6945,
+        "h2dCudaEventMs": 1.389631986618042,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 39.3424,
+        "forwardCudaEventMs": 39.257633209228516,
+        "logitReadbackWallMs": 0.2063,
+        "logitReadbackCudaEventMs": 0.1815679967403412,
+        "cpuOfficialNmsMs": 0.7978,
+        "staticCandidateSelectionMs": 0.0171,
+        "totalActualCurrentMs": 65.0895,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "red hat",
+          "labelIndex": 2,
+          "score": 0.5226815342903137,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            534.3567504882812,
+            495.0100402832031,
+            619.855224609375,
+            602.6689147949219
+          ],
+          "point": [
+            577.1059875488281,
+            548.8394775390625
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4807141423225403,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.41386327147483826,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [],
+      "dispositions": [
+        {
+          "candidateId": 1,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 6,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-supp-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 16922.6068,
+      "relativeFinishMs": 16986.8702,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.004,
+        "jpegReadHashMs": 0.3805,
+        "jpegDecodeMs": 2.9872,
+        "cpuPreprocessMs": 18.9508,
+        "h2dWallMs": 1.4639,
+        "h2dCudaEventMs": 1.2511039972305298,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 39.543,
+        "forwardCudaEventMs": 39.46441650390625,
+        "logitReadbackWallMs": 0.1849,
+        "logitReadbackCudaEventMs": 0.16307200491428375,
+        "cpuOfficialNmsMs": 0.7297,
+        "staticCandidateSelectionMs": 0.0057,
+        "totalActualCurrentMs": 64.2634,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 7,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 16987.4688,
+      "relativeFinishMs": 17046.2907,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0036,
+        "jpegReadHashMs": 0.3786,
+        "jpegDecodeMs": 3.3085,
+        "cpuPreprocessMs": 19.4895,
+        "h2dWallMs": 1.1223,
+        "h2dCudaEventMs": 0.930400013923645,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 33.4889,
+        "forwardCudaEventMs": 33.42758560180664,
+        "logitReadbackWallMs": 0.1805,
+        "logitReadbackCudaEventMs": 0.16038399934768677,
+        "cpuOfficialNmsMs": 0.8185,
+        "staticCandidateSelectionMs": 0.0159,
+        "totalActualCurrentMs": 58.8219,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1786804199219,
+            328.127685546875,
+            500.25640869140625,
+            367.45086669921875
+          ],
+          "point": [
+            480.21754455566406,
+            347.7892761230469
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.40394139289855957,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.8943176269531,
+            547.2172546386719,
+            642.6879272460938,
+            595.4267272949219
+          ],
+          "point": [
+            479.79112243652344,
+            571.3219909667969
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3776637315750122,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 1,
+      "sampleIndex": 8,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-supp-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 17046.8091,
+      "relativeFinishMs": 17101.2832,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0043,
+        "jpegReadHashMs": 0.2634,
+        "jpegDecodeMs": 2.9846,
+        "cpuPreprocessMs": 17.7181,
+        "h2dWallMs": 1.276,
+        "h2dCudaEventMs": 1.0959680080413818,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 31.2813,
+        "forwardCudaEventMs": 31.203712463378906,
+        "logitReadbackWallMs": 0.1969,
+        "logitReadbackCudaEventMs": 0.17238399386405945,
+        "cpuOfficialNmsMs": 0.7222,
+        "staticCandidateSelectionMs": 0.0154,
+        "totalActualCurrentMs": 54.4741,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            491.2287902832031,
+            239.94190979003906,
+            547.07177734375,
+            296.19236755371094
+          ],
+          "point": [
+            519.1502838134766,
+            268.067138671875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.47558167576789856,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            525.2548828125,
+            504.7279357910156,
+            584.5993041992188,
+            571.2015075683594
+          ],
+          "point": [
+            554.9270935058594,
+            537.9647216796875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3609869182109833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            523.1741333007812,
+            291.9554138183594,
+            581.0419921875,
+            344.1614990234375
+          ],
+          "point": [
+            552.1080627441406,
+            318.05845642089844
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.335786908864975,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 3,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 17101.7372,
+      "relativeFinishMs": 17152.1115,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.2884,
+        "jpegDecodeMs": 2.8688,
+        "cpuPreprocessMs": 15.2805,
+        "h2dWallMs": 1.0339,
+        "h2dCudaEventMs": 0.8022720217704773,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8612,
+        "forwardCudaEventMs": 29.807071685791016,
+        "logitReadbackWallMs": 0.1807,
+        "logitReadbackCudaEventMs": 0.1558080017566681,
+        "cpuOfficialNmsMs": 0.8312,
+        "staticCandidateSelectionMs": 0.0137,
+        "totalActualCurrentMs": 50.3743,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9772644042969,
+            372.8929748535156,
+            491.2123107910156,
+            394.1724548339844
+          ],
+          "point": [
+            480.09478759765625,
+            383.53271484375
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5355988144874573,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 12,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-supp-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 17152.6446,
+      "relativeFinishMs": 17204.8628,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0032,
+        "jpegReadHashMs": 0.3021,
+        "jpegDecodeMs": 2.9337,
+        "cpuPreprocessMs": 17.2815,
+        "h2dWallMs": 0.978,
+        "h2dCudaEventMs": 0.7880319952964783,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8396,
+        "forwardCudaEventMs": 29.77948760986328,
+        "logitReadbackWallMs": 0.1971,
+        "logitReadbackCudaEventMs": 0.17766399681568146,
+        "cpuOfficialNmsMs": 0.6703,
+        "staticCandidateSelectionMs": 0.0035,
+        "totalActualCurrentMs": 52.2182,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 7,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref03-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 17205.3709,
+      "relativeFinishMs": 17257.2109,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0029,
+        "jpegReadHashMs": 0.3146,
+        "jpegDecodeMs": 2.9588,
+        "cpuPreprocessMs": 16.9351,
+        "h2dWallMs": 0.8041,
+        "h2dCudaEventMs": 0.6552640199661255,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8903,
+        "forwardCudaEventMs": 29.82111930847168,
+        "logitReadbackWallMs": 0.194,
+        "logitReadbackCudaEventMs": 0.17452800273895264,
+        "cpuOfficialNmsMs": 0.7168,
+        "staticCandidateSelectionMs": 0.0139,
+        "totalActualCurrentMs": 51.84,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "red hat",
+          "labelIndex": 2,
+          "score": 0.5226815342903137,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            534.3567504882812,
+            495.0100402832031,
+            619.855224609375,
+            602.6689147949219
+          ],
+          "point": [
+            577.1059875488281,
+            548.8394775390625
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4807141423225403,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.41386327147483826,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [],
+      "dispositions": [
+        {
+          "candidateId": 1,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 6,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref03-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 17257.6427,
+      "relativeFinishMs": 17308.1265,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0026,
+        "jpegReadHashMs": 0.2901,
+        "jpegDecodeMs": 2.9125,
+        "cpuPreprocessMs": 15.3914,
+        "h2dWallMs": 0.9642,
+        "h2dCudaEventMs": 0.8287039995193481,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.0091,
+        "forwardCudaEventMs": 29.940736770629883,
+        "logitReadbackWallMs": 0.2054,
+        "logitReadbackCudaEventMs": 0.18592000007629395,
+        "cpuOfficialNmsMs": 0.6838,
+        "staticCandidateSelectionMs": 0.0135,
+        "totalActualCurrentMs": 50.4838,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.9002380371094,
+            345.60191345214844,
+            500.5819396972656,
+            385.2694091796875
+          ],
+          "point": [
+            480.2410888671875,
+            365.43566131591797
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.49779921770095825,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.86907958984375,
+            547.2242431640625,
+            642.7027587890625,
+            595.5016479492188
+          ],
+          "point": [
+            479.7859191894531,
+            571.3629455566406
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.39480409026145935,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 10,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 17308.5738,
+      "relativeFinishMs": 17359.1885,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.2364,
+        "jpegDecodeMs": 2.7974,
+        "cpuPreprocessMs": 16.6087,
+        "h2dWallMs": 0.9493,
+        "h2dCudaEventMs": 0.7824959754943848,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.0096,
+        "forwardCudaEventMs": 28.964672088623047,
+        "logitReadbackWallMs": 0.186,
+        "logitReadbackCudaEventMs": 0.1669120043516159,
+        "cpuOfficialNmsMs": 0.7934,
+        "staticCandidateSelectionMs": 0.0196,
+        "totalActualCurrentMs": 50.6147,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4248293936252594,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.3996087610721588,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            508.19091796875,
+            360.0552520751953,
+            651.3480834960938,
+            460.27105712890625
+          ],
+          "point": [
+            579.7695007324219,
+            410.1631546020508
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.3566437065601349,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 4,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref02-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 17359.6866,
+      "relativeFinishMs": 17409.5334,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.003,
+        "jpegReadHashMs": 0.3038,
+        "jpegDecodeMs": 2.8885,
+        "cpuPreprocessMs": 16.214,
+        "h2dWallMs": 0.8101,
+        "h2dCudaEventMs": 0.6697919964790344,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 28.8471,
+        "forwardCudaEventMs": 28.782175064086914,
+        "logitReadbackWallMs": 0.2282,
+        "logitReadbackCudaEventMs": 0.20604799687862396,
+        "cpuOfficialNmsMs": 0.5396,
+        "staticCandidateSelectionMs": 0.0041,
+        "totalActualCurrentMs": 49.8468,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 5,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-supp-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 17409.9405,
+      "relativeFinishMs": 17456.9869,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0039,
+        "jpegReadHashMs": 0.2581,
+        "jpegDecodeMs": 2.2346,
+        "cpuPreprocessMs": 12.5081,
+        "h2dWallMs": 0.8622,
+        "h2dCudaEventMs": 0.7137920260429382,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.1645,
+        "forwardCudaEventMs": 30.10211181640625,
+        "logitReadbackWallMs": 0.1854,
+        "logitReadbackCudaEventMs": 0.16627199947834015,
+        "cpuOfficialNmsMs": 0.8044,
+        "staticCandidateSelectionMs": 0.016,
+        "totalActualCurrentMs": 47.0464,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1436767578125,
+            373.87110900878906,
+            500.0165710449219,
+            413.19317626953125
+          ],
+          "point": [
+            480.0801239013672,
+            393.53214263916016
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.4265819489955902,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7884826660156,
+            547.2518920898438,
+            642.7682495117188,
+            595.6264038085938
+          ],
+          "point": [
+            479.7783660888672,
+            571.4391479492188
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3883179724216461,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 11,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref02-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 17459.7964,
+      "relativeFinishMs": 17511.1023,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.3218,
+        "jpegDecodeMs": 2.611,
+        "cpuPreprocessMs": 16.6755,
+        "h2dWallMs": 1.0064,
+        "h2dCudaEventMs": 0.8557119965553284,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.7105,
+        "forwardCudaEventMs": 29.6562557220459,
+        "logitReadbackWallMs": 0.1998,
+        "logitReadbackCudaEventMs": 0.1735360026359558,
+        "cpuOfficialNmsMs": 0.7468,
+        "staticCandidateSelectionMs": 0.0191,
+        "totalActualCurrentMs": 51.3059,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5770394802093506,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            342.24334716796875,
+            278.2179412841797,
+            417.9017028808594,
+            353.4341583251953
+          ],
+          "point": [
+            380.07252502441406,
+            315.8260498046875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5131167769432068,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.3145509958267212,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 1,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 17511.514,
+      "relativeFinishMs": 17561.1583,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0029,
+        "jpegReadHashMs": 0.2799,
+        "jpegDecodeMs": 2.6162,
+        "cpuPreprocessMs": 16.4864,
+        "h2dWallMs": 0.9606,
+        "h2dCudaEventMs": 0.815392017364502,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 28.3478,
+        "forwardCudaEventMs": 28.30499267578125,
+        "logitReadbackWallMs": 0.1594,
+        "logitReadbackCudaEventMs": 0.14361600577831268,
+        "cpuOfficialNmsMs": 0.7625,
+        "staticCandidateSelectionMs": 0.0203,
+        "totalActualCurrentMs": 49.6443,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.6963396668434143,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.42787402868270874,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "sliced fruit",
+          "labelIndex": 2,
+          "score": 0.3784537613391876,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 0,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref02-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 17561.5606,
+      "relativeFinishMs": 17610.6191,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0032,
+        "jpegReadHashMs": 0.2581,
+        "jpegDecodeMs": 2.4083,
+        "cpuPreprocessMs": 14.9337,
+        "h2dWallMs": 0.9231,
+        "h2dCudaEventMs": 0.7642560005187988,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.5461,
+        "forwardCudaEventMs": 29.503904342651367,
+        "logitReadbackWallMs": 0.1791,
+        "logitReadbackCudaEventMs": 0.16176000237464905,
+        "cpuOfficialNmsMs": 0.7835,
+        "staticCandidateSelectionMs": 0.0149,
+        "totalActualCurrentMs": 49.0585,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.8476257324219,
+            416.69793701171875,
+            500.352783203125,
+            456.5615234375
+          ],
+          "point": [
+            480.10020446777344,
+            436.6297302246094
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.46638938784599304,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7842102050781,
+            547.1098327636719,
+            642.776611328125,
+            595.5951843261719
+          ],
+          "point": [
+            479.78041076660156,
+            571.3525085449219
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3801468014717102,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 9,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref03-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 17611.1196,
+      "relativeFinishMs": 17668.5009,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0027,
+        "jpegReadHashMs": 0.3013,
+        "jpegDecodeMs": 2.6596,
+        "cpuPreprocessMs": 16.3282,
+        "h2dWallMs": 0.9067,
+        "h2dCudaEventMs": 0.7903680205345154,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 35.9586,
+        "forwardCudaEventMs": 35.91151809692383,
+        "logitReadbackWallMs": 0.2529,
+        "logitReadbackCudaEventMs": 0.22303999960422516,
+        "cpuOfficialNmsMs": 0.9489,
+        "staticCandidateSelectionMs": 0.0134,
+        "totalActualCurrentMs": 57.3813,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.98626708984375,
+            372.88539123535156,
+            491.1898193359375,
+            394.2232666015625
+          ],
+          "point": [
+            480.0880432128906,
+            383.55432891845703
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48009324073791504,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 14,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref02-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 17669.045,
+      "relativeFinishMs": 17719.5102,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.003,
+        "jpegReadHashMs": 0.3374,
+        "jpegDecodeMs": 3.0293,
+        "cpuPreprocessMs": 14.5387,
+        "h2dWallMs": 0.9963,
+        "h2dCudaEventMs": 0.8169919848442078,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.5363,
+        "forwardCudaEventMs": 30.472671508789062,
+        "logitReadbackWallMs": 0.2008,
+        "logitReadbackCudaEventMs": 0.17580799758434296,
+        "cpuOfficialNmsMs": 0.8013,
+        "staticCandidateSelectionMs": 0.0126,
+        "totalActualCurrentMs": 50.4652,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9787902832031,
+            372.7581481933594,
+            491.2239074707031,
+            394.4178161621094
+          ],
+          "point": [
+            480.1013488769531,
+            383.5879821777344
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48921141028404236,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 13,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-supp-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 17720.0594,
+      "relativeFinishMs": 17776.1025,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0033,
+        "jpegReadHashMs": 0.3432,
+        "jpegDecodeMs": 2.833,
+        "cpuPreprocessMs": 17.5809,
+        "h2dWallMs": 1.2605,
+        "h2dCudaEventMs": 1.0641920566558838,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 32.871,
+        "forwardCudaEventMs": 32.79606246948242,
+        "logitReadbackWallMs": 0.2237,
+        "logitReadbackCudaEventMs": 0.19203199446201324,
+        "cpuOfficialNmsMs": 0.8974,
+        "staticCandidateSelectionMs": 0.0165,
+        "totalActualCurrentMs": 56.0431,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5877692103385925,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis paddle",
+          "labelIndex": 1,
+          "score": 0.40594950318336487,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 15,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref03-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 17776.6792,
+      "relativeFinishMs": 17828.6741,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0047,
+        "jpegReadHashMs": 0.3466,
+        "jpegDecodeMs": 3.014,
+        "cpuPreprocessMs": 14.419,
+        "h2dWallMs": 1.3886,
+        "h2dCudaEventMs": 1.1509759426116943,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 31.6765,
+        "forwardCudaEventMs": 31.615711212158203,
+        "logitReadbackWallMs": 0.1966,
+        "logitReadbackCudaEventMs": 0.16752000153064728,
+        "cpuOfficialNmsMs": 0.9116,
+        "staticCandidateSelectionMs": 0.0237,
+        "totalActualCurrentMs": 51.9949,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            476.93341064453125,
+            547.5966186523438,
+            552.1378173828125,
+            620.8192138671875
+          ],
+          "point": [
+            514.5356140136719,
+            584.2079162597656
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5159705281257629,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            418.206787109375,
+            237.6968231201172,
+            493.4374694824219,
+            312.85984802246094
+          ],
+          "point": [
+            455.82212829589844,
+            275.27833557128906
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3835543394088745,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            532.2052001953125,
+            326.0977325439453,
+            588.9046020507812,
+            380.5950012207031
+          ],
+          "point": [
+            560.5549011230469,
+            353.3463668823242
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.37332993745803833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 3,
+          "box": [
+            785.0357666015625,
+            587.1006164550781,
+            840.873779296875,
+            631.0
+          ],
+          "point": [
+            812.9547729492188,
+            609.0503082275391
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.34277260303497314,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 3,
+          "reason": "incomplete_or_outside_visible_arena"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 2,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 17829.2603,
+      "relativeFinishMs": 17887.8792,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.3231,
+        "jpegDecodeMs": 3.0295,
+        "cpuPreprocessMs": 18.4506,
+        "h2dWallMs": 1.0648,
+        "h2dCudaEventMs": 0.8119999766349792,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 34.4472,
+        "forwardCudaEventMs": 34.368446350097656,
+        "logitReadbackWallMs": 0.2507,
+        "logitReadbackCudaEventMs": 0.21452799439430237,
+        "cpuOfficialNmsMs": 1.0165,
+        "staticCandidateSelectionMs": 0.0231,
+        "totalActualCurrentMs": 58.6189,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1786804199219,
+            328.127685546875,
+            500.25640869140625,
+            367.45086669921875
+          ],
+          "point": [
+            480.21754455566406,
+            347.7892761230469
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.40394139289855957,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.8943176269531,
+            547.2172546386719,
+            642.6879272460938,
+            595.4267272949219
+          ],
+          "point": [
+            479.79112243652344,
+            571.3219909667969
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3776637315750122,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 2,
+      "sampleIndex": 8,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref03-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 17888.5648,
+      "relativeFinishMs": 17949.3178,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0051,
+        "jpegReadHashMs": 0.3582,
+        "jpegDecodeMs": 3.1357,
+        "cpuPreprocessMs": 19.1286,
+        "h2dWallMs": 1.9387,
+        "h2dCudaEventMs": 1.7193280458450317,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 35.0031,
+        "forwardCudaEventMs": 34.93376159667969,
+        "logitReadbackWallMs": 0.1892,
+        "logitReadbackCudaEventMs": 0.16937600076198578,
+        "cpuOfficialNmsMs": 0.9556,
+        "staticCandidateSelectionMs": 0.0229,
+        "totalActualCurrentMs": 60.753,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "red hat",
+          "labelIndex": 2,
+          "score": 0.5226815342903137,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            534.3567504882812,
+            495.0100402832031,
+            619.855224609375,
+            602.6689147949219
+          ],
+          "point": [
+            577.1059875488281,
+            548.8394775390625
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4807141423225403,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            539.4752197265625,
+            494.8055114746094,
+            613.9654541015625,
+            533.9844055175781
+          ],
+          "point": [
+            576.7203369140625,
+            514.3949584960938
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.41386327147483826,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [],
+      "dispositions": [
+        {
+          "candidateId": 1,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 6,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref02-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 17949.9709,
+      "relativeFinishMs": 18003.654,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0039,
+        "jpegReadHashMs": 0.377,
+        "jpegDecodeMs": 3.0071,
+        "cpuPreprocessMs": 16.9017,
+        "h2dWallMs": 0.9197,
+        "h2dCudaEventMs": 0.7290239930152893,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 31.3762,
+        "forwardCudaEventMs": 31.303455352783203,
+        "logitReadbackWallMs": 0.1977,
+        "logitReadbackCudaEventMs": 0.1732800006866455,
+        "cpuOfficialNmsMs": 0.8672,
+        "staticCandidateSelectionMs": 0.0186,
+        "totalActualCurrentMs": 53.6831,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.8476257324219,
+            416.69793701171875,
+            500.352783203125,
+            456.5615234375
+          ],
+          "point": [
+            480.10020446777344,
+            436.6297302246094
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.46638938784599304,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7842102050781,
+            547.1098327636719,
+            642.776611328125,
+            595.5951843261719
+          ],
+          "point": [
+            479.78041076660156,
+            571.3525085449219
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3801468014717102,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 9,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-supp-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 18004.296,
+      "relativeFinishMs": 18059.6609,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0041,
+        "jpegReadHashMs": 0.4004,
+        "jpegDecodeMs": 2.6715,
+        "cpuPreprocessMs": 17.5265,
+        "h2dWallMs": 0.969,
+        "h2dCudaEventMs": 0.7716479897499084,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 32.561,
+        "forwardCudaEventMs": 32.47721481323242,
+        "logitReadbackWallMs": 0.2034,
+        "logitReadbackCudaEventMs": 0.17827199399471283,
+        "cpuOfficialNmsMs": 0.996,
+        "staticCandidateSelectionMs": 0.0208,
+        "totalActualCurrentMs": 55.3649,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5877692103385925,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            758.12646484375,
+            264.84197998046875,
+            779.9801025390625,
+            286.6319274902344
+          ],
+          "point": [
+            769.0532836914062,
+            275.73695373535156
+          ],
+          "classLabel": "table tennis paddle",
+          "labelIndex": 1,
+          "score": 0.40594950318336487,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 15,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref03-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 18060.1622,
+      "relativeFinishMs": 18109.0754,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0039,
+        "jpegReadHashMs": 0.334,
+        "jpegDecodeMs": 2.4913,
+        "cpuPreprocessMs": 14.7233,
+        "h2dWallMs": 1.1924,
+        "h2dCudaEventMs": 0.9664000272750854,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 28.9725,
+        "forwardCudaEventMs": 28.89084815979004,
+        "logitReadbackWallMs": 0.3026,
+        "logitReadbackCudaEventMs": 0.2742080092430115,
+        "cpuOfficialNmsMs": 0.8686,
+        "staticCandidateSelectionMs": 0.0119,
+        "totalActualCurrentMs": 48.9132,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.98626708984375,
+            372.88539123535156,
+            491.1898193359375,
+            394.2232666015625
+          ],
+          "point": [
+            480.0880432128906,
+            383.55432891845703
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48009324073791504,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 14,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-supp-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 18109.5198,
+      "relativeFinishMs": 18160.2662,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.3471,
+        "jpegDecodeMs": 2.9118,
+        "cpuPreprocessMs": 14.2561,
+        "h2dWallMs": 1.099,
+        "h2dCudaEventMs": 0.8909440040588379,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 31.1519,
+        "forwardCudaEventMs": 31.08153533935547,
+        "logitReadbackWallMs": 0.1754,
+        "logitReadbackCudaEventMs": 0.1573760062456131,
+        "cpuOfficialNmsMs": 0.7878,
+        "staticCandidateSelectionMs": 0.0045,
+        "totalActualCurrentMs": 50.7464,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 7,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref02-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 18160.7438,
+      "relativeFinishMs": 18217.2221,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0031,
+        "jpegReadHashMs": 0.5175,
+        "jpegDecodeMs": 2.7688,
+        "cpuPreprocessMs": 15.6708,
+        "h2dWallMs": 1.1661,
+        "h2dCudaEventMs": 0.9720640182495117,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 35.134,
+        "forwardCudaEventMs": 35.0530891418457,
+        "logitReadbackWallMs": 0.2088,
+        "logitReadbackCudaEventMs": 0.18192000687122345,
+        "cpuOfficialNmsMs": 0.9742,
+        "staticCandidateSelectionMs": 0.016,
+        "totalActualCurrentMs": 56.4783,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9787902832031,
+            372.7581481933594,
+            491.2239074707031,
+            394.4178161621094
+          ],
+          "point": [
+            480.1013488769531,
+            383.5879821777344
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.48921141028404236,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 13,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref02-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 18217.7668,
+      "relativeFinishMs": 18277.2437,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0032,
+        "jpegReadHashMs": 0.3229,
+        "jpegDecodeMs": 3.1178,
+        "cpuPreprocessMs": 18.3633,
+        "h2dWallMs": 1.4207,
+        "h2dCudaEventMs": 1.2333120107650757,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 35.329,
+        "forwardCudaEventMs": 35.22991943359375,
+        "logitReadbackWallMs": 0.1946,
+        "logitReadbackCudaEventMs": 0.16988800466060638,
+        "cpuOfficialNmsMs": 0.701,
+        "staticCandidateSelectionMs": 0.0041,
+        "totalActualCurrentMs": 59.4769,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [],
+      "selectedIds": [],
+      "dispositions": [],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 5,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref02-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 18277.7452,
+      "relativeFinishMs": 18333.7775,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0039,
+        "jpegReadHashMs": 0.2893,
+        "jpegDecodeMs": 3.2005,
+        "cpuPreprocessMs": 17.9557,
+        "h2dWallMs": 1.2634,
+        "h2dCudaEventMs": 1.0712319612503052,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 32.2864,
+        "forwardCudaEventMs": 32.22480010986328,
+        "logitReadbackWallMs": 0.1995,
+        "logitReadbackCudaEventMs": 0.17664000391960144,
+        "cpuOfficialNmsMs": 0.8022,
+        "staticCandidateSelectionMs": 0.0199,
+        "totalActualCurrentMs": 56.0323,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5770394802093506,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            342.24334716796875,
+            278.2179412841797,
+            417.9017028808594,
+            353.4341583251953
+          ],
+          "point": [
+            380.07252502441406,
+            315.8260498046875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5131167769432068,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            536.1065063476562,
+            247.71484375,
+            591.34033203125,
+            303.4865417480469
+          ],
+          "point": [
+            563.7234191894531,
+            275.60069274902344
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.3145509958267212,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 1,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "mole-patrol-ref01-cp00",
+      "title": "mole-patrol",
+      "arm": "official",
+      "relativeStartMs": 18334.3013,
+      "relativeFinishMs": 18385.1762,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.003,
+        "jpegReadHashMs": 0.3399,
+        "jpegDecodeMs": 2.7865,
+        "cpuPreprocessMs": 16.4742,
+        "h2dWallMs": 0.8227,
+        "h2dCudaEventMs": 0.6959360241889954,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.4405,
+        "forwardCudaEventMs": 29.38275146484375,
+        "logitReadbackWallMs": 0.1823,
+        "logitReadbackCudaEventMs": 0.16396799683570862,
+        "cpuOfficialNmsMs": 0.789,
+        "staticCandidateSelectionMs": 0.028,
+        "totalActualCurrentMs": 50.8749,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.4248293936252594,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            539.3338623046875,
+            361.2608642578125,
+            615.105224609375,
+            451.67230224609375
+          ],
+          "point": [
+            577.2195434570312,
+            406.4665832519531
+          ],
+          "classLabel": "mole wearing a red hat",
+          "labelIndex": 1,
+          "score": 0.3996087610721588,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            508.19091796875,
+            360.0552520751953,
+            651.3480834960938,
+            460.27105712890625
+          ],
+          "point": [
+            579.7695007324219,
+            410.1631546020508
+          ],
+          "classLabel": "mole",
+          "labelIndex": 0,
+          "score": 0.3566437065601349,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "negative_class_overlaps_equal_or_higher_score"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 4,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 18385.6253,
+      "relativeFinishMs": 18436.6658,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0029,
+        "jpegReadHashMs": 0.3217,
+        "jpegDecodeMs": 2.5256,
+        "cpuPreprocessMs": 16.3629,
+        "h2dWallMs": 0.9789,
+        "h2dCudaEventMs": 0.8134080171585083,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8057,
+        "forwardCudaEventMs": 29.759424209594727,
+        "logitReadbackWallMs": 0.2049,
+        "logitReadbackCudaEventMs": 0.1870719939470291,
+        "cpuOfficialNmsMs": 0.8117,
+        "staticCandidateSelectionMs": 0.0164,
+        "totalActualCurrentMs": 51.0405,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.6963396668434143,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "partially visible fruit",
+          "labelIndex": 3,
+          "score": 0.42787402868270874,
+          "rawClassActive": false,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            585.6831665039062,
+            465.7532958984375,
+            641.2550659179688,
+            521.740478515625
+          ],
+          "point": [
+            613.4691162109375,
+            493.74688720703125
+          ],
+          "classLabel": "sliced fruit",
+          "labelIndex": 2,
+          "score": 0.3784537613391876,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 0,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-ref03-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 18437.1711,
+      "relativeFinishMs": 18489.8217,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.3443,
+        "jpegDecodeMs": 2.8109,
+        "cpuPreprocessMs": 17.4223,
+        "h2dWallMs": 1.0283,
+        "h2dCudaEventMs": 0.837984025478363,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.0863,
+        "forwardCudaEventMs": 30.044767379760742,
+        "logitReadbackWallMs": 0.1819,
+        "logitReadbackCudaEventMs": 0.15971200168132782,
+        "cpuOfficialNmsMs": 0.7492,
+        "staticCandidateSelectionMs": 0.0162,
+        "totalActualCurrentMs": 52.6506,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            476.93341064453125,
+            547.5966186523438,
+            552.1378173828125,
+            620.8192138671875
+          ],
+          "point": [
+            514.5356140136719,
+            584.2079162597656
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.5159705281257629,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            418.206787109375,
+            237.6968231201172,
+            493.4374694824219,
+            312.85984802246094
+          ],
+          "point": [
+            455.82212829589844,
+            275.27833557128906
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3835543394088745,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            532.2052001953125,
+            326.0977325439453,
+            588.9046020507812,
+            380.5950012207031
+          ],
+          "point": [
+            560.5549011230469,
+            353.3463668823242
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.37332993745803833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 3,
+          "box": [
+            785.0357666015625,
+            587.1006164550781,
+            840.873779296875,
+            631.0
+          ],
+          "point": [
+            812.9547729492188,
+            609.0503082275391
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.34277260303497314,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 3,
+          "reason": "incomplete_or_outside_visible_arena"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 2,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "table-tennis-ref01-cp00",
+      "title": "table-tennis",
+      "arm": "official",
+      "relativeStartMs": 18490.3446,
+      "relativeFinishMs": 18541.0971,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0035,
+        "jpegReadHashMs": 0.3602,
+        "jpegDecodeMs": 2.3352,
+        "cpuPreprocessMs": 16.3651,
+        "h2dWallMs": 1.0354,
+        "h2dCudaEventMs": 0.8636159896850586,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.7124,
+        "forwardCudaEventMs": 29.64124870300293,
+        "logitReadbackWallMs": 0.1716,
+        "logitReadbackCudaEventMs": 0.1475519984960556,
+        "cpuOfficialNmsMs": 0.7476,
+        "staticCandidateSelectionMs": 0.0119,
+        "totalActualCurrentMs": 50.7525,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            468.9772644042969,
+            372.8929748535156,
+            491.2123107910156,
+            394.1724548339844
+          ],
+          "point": [
+            480.09478759765625,
+            383.53271484375
+          ],
+          "classLabel": "table tennis ball",
+          "labelIndex": 0,
+          "score": 0.5355988144874573,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 12,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "fruit-slicer-supp-ref01-cp00",
+      "title": "fruit-slicer",
+      "arm": "official",
+      "relativeStartMs": 18541.5696,
+      "relativeFinishMs": 18592.8102,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0034,
+        "jpegReadHashMs": 0.3093,
+        "jpegDecodeMs": 2.5986,
+        "cpuPreprocessMs": 16.5993,
+        "h2dWallMs": 0.8373,
+        "h2dCudaEventMs": 0.6754559874534607,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 29.8227,
+        "forwardCudaEventMs": 29.760000228881836,
+        "logitReadbackWallMs": 0.1963,
+        "logitReadbackCudaEventMs": 0.17033599317073822,
+        "cpuOfficialNmsMs": 0.8454,
+        "staticCandidateSelectionMs": 0.0204,
+        "totalActualCurrentMs": 51.2406,
+        "peakAllocatedBytes": 611003904,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            491.2287902832031,
+            239.94190979003906,
+            547.07177734375,
+            296.19236755371094
+          ],
+          "point": [
+            519.1502838134766,
+            268.067138671875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.47558167576789856,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            525.2548828125,
+            504.7279357910156,
+            584.5993041992188,
+            571.2015075683594
+          ],
+          "point": [
+            554.9270935058594,
+            537.9647216796875
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.3609869182109833,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 2,
+          "box": [
+            523.1741333007812,
+            291.9554138183594,
+            581.0419921875,
+            344.1614990234375
+          ],
+          "point": [
+            552.1080627441406,
+            318.05845642089844
+          ],
+          "classLabel": "whole fruit",
+          "labelIndex": 0,
+          "score": 0.335786908864975,
+          "rawClassActive": true,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0,
+        1,
+        2
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 1,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        },
+        {
+          "candidateId": 2,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 3,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-supp-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 18593.2913,
+      "relativeFinishMs": 18643.9117,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0035,
+        "jpegReadHashMs": 0.4093,
+        "jpegDecodeMs": 2.5769,
+        "cpuPreprocessMs": 15.0193,
+        "h2dWallMs": 0.9961,
+        "h2dCudaEventMs": 0.8223040103912354,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 30.5276,
+        "forwardCudaEventMs": 30.453407287597656,
+        "logitReadbackWallMs": 0.203,
+        "logitReadbackCudaEventMs": 0.1828799992799759,
+        "cpuOfficialNmsMs": 0.8527,
+        "staticCandidateSelectionMs": 0.0166,
+        "totalActualCurrentMs": 50.6204,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1436767578125,
+            373.87110900878906,
+            500.0165710449219,
+            413.19317626953125
+          ],
+          "point": [
+            480.0801239013672,
+            393.53214263916016
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.4265819489955902,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.7884826660156,
+            547.2518920898438,
+            642.7682495117188,
+            595.6264038085938
+          ],
+          "point": [
+            479.7783660888672,
+            571.4391479492188
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3883179724216461,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 11,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref03-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 18644.4391,
+      "relativeFinishMs": 18699.5207,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0035,
+        "jpegReadHashMs": 0.3543,
+        "jpegDecodeMs": 2.4964,
+        "cpuPreprocessMs": 17.9856,
+        "h2dWallMs": 0.9843,
+        "h2dCudaEventMs": 0.7625280022621155,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 32.4225,
+        "forwardCudaEventMs": 32.37241744995117,
+        "logitReadbackWallMs": 0.1509,
+        "logitReadbackCudaEventMs": 0.13519999384880066,
+        "cpuOfficialNmsMs": 0.6607,
+        "staticCandidateSelectionMs": 0.0144,
+        "totalActualCurrentMs": 55.0816,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            459.9002380371094,
+            345.60191345214844,
+            500.5819396972656,
+            385.2694091796875
+          ],
+          "point": [
+            480.2410888671875,
+            365.43566131591797
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.49779921770095825,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.86907958984375,
+            547.2242431640625,
+            642.7027587890625,
+            595.5016479492188
+          ],
+          "point": [
+            479.7859191894531,
+            571.3629455566406
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.39480409026145935,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 10,
+      "armPosition": 0
+    },
+    {
+      "sampleId": "sky-hopper-ref01-cp00",
+      "title": "sky-hopper",
+      "arm": "official",
+      "relativeStartMs": 18699.9853,
+      "relativeFinishMs": 18754.5178,
+      "precision": "highest",
+      "timing": {
+        "settingMs": 0.0033,
+        "jpegReadHashMs": 0.2712,
+        "jpegDecodeMs": 2.642,
+        "cpuPreprocessMs": 14.2198,
+        "h2dWallMs": 1.1776,
+        "h2dCudaEventMs": 0.9826560020446777,
+        "gpuPreprocessWallMs": 0.0,
+        "gpuPreprocessCudaEventMs": 0.0,
+        "forwardSynchronizedWallMs": 34.9602,
+        "forwardCudaEventMs": 34.88556671142578,
+        "logitReadbackWallMs": 0.2486,
+        "logitReadbackCudaEventMs": 0.22473600506782532,
+        "cpuOfficialNmsMs": 0.9796,
+        "staticCandidateSelectionMs": 0.0182,
+        "totalActualCurrentMs": 54.5325,
+        "peakAllocatedBytes": 611002880,
+        "peakReservedBytes": 719323136
+      },
+      "actualDetections": [
+        {
+          "candidateId": 0,
+          "box": [
+            460.1786804199219,
+            328.127685546875,
+            500.25640869140625,
+            367.45086669921875
+          ],
+          "point": [
+            480.21754455566406,
+            347.7892761230469
+          ],
+          "classLabel": "pink ball",
+          "labelIndex": 0,
+          "score": 0.40394139289855957,
+          "rawClassActive": true,
+          "actualInputSent": false
+        },
+        {
+          "candidateId": 1,
+          "box": [
+            316.8943176269531,
+            547.2172546386719,
+            642.6879272460938,
+            595.4267272949219
+          ],
+          "point": [
+            479.79112243652344,
+            571.3219909667969
+          ],
+          "classLabel": "golden platform",
+          "labelIndex": 2,
+          "score": 0.3776637315750122,
+          "rawClassActive": false,
+          "actualInputSent": false
+        }
+      ],
+      "selectedIds": [
+        0
+      ],
+      "dispositions": [
+        {
+          "candidateId": 0,
+          "reason": "static_class_proposal_only_not_input_authorization"
+        }
+      ],
+      "actualForward": true,
+      "actualNativeInputs": 0,
+      "repeat": 3,
+      "sampleIndex": 8,
+      "armPosition": 0
+    }
+  ],
+  "summary": {
+    "settingMs": {
+      "n": 64,
+      "mean": 0.004,
+      "p50": 0.003,
+      "p95": 0.005,
+      "max": 0.009
+    },
+    "jpegReadHashMs": {
+      "n": 64,
+      "mean": 0.34,
+      "p50": 0.336,
+      "p95": 0.44,
+      "max": 0.517
+    },
+    "jpegDecodeMs": {
+      "n": 64,
+      "mean": 2.787,
+      "p50": 2.792,
+      "p95": 3.235,
+      "max": 4.014
+    },
+    "cpuPreprocessMs": {
+      "n": 64,
+      "mean": 16.271,
+      "p50": 16.48,
+      "p95": 19.102,
+      "max": 19.792
+    },
+    "h2dWallMs": {
+      "n": 64,
+      "mean": 1.068,
+      "p50": 1.017,
+      "p95": 1.416,
+      "max": 1.939
+    },
+    "h2dCudaEventMs": {
+      "n": 64,
+      "mean": 0.883,
+      "p50": 0.821,
+      "p95": 1.221,
+      "max": 1.719
+    },
+    "gpuPreprocessWallMs": {
+      "n": 64,
+      "mean": 0.0,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "gpuPreprocessCudaEventMs": {
+      "n": 64,
+      "mean": 0.0,
+      "p50": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "forwardSynchronizedWallMs": {
+      "n": 64,
+      "mean": 31.218,
+      "p50": 30.125,
+      "p95": 35.864,
+      "max": 39.543
+    },
+    "forwardCudaEventMs": {
+      "n": 64,
+      "mean": 31.154,
+      "p50": 30.073,
+      "p95": 35.809,
+      "max": 39.464
+    },
+    "logitReadbackWallMs": {
+      "n": 64,
+      "mean": 0.203,
+      "p50": 0.196,
+      "p95": 0.272,
+      "max": 0.367
+    },
+    "logitReadbackCudaEventMs": {
+      "n": 64,
+      "mean": 0.178,
+      "p50": 0.171,
+      "p95": 0.237,
+      "max": 0.308
+    },
+    "cpuOfficialNmsMs": {
+      "n": 64,
+      "mean": 0.83,
+      "p50": 0.802,
+      "p95": 1.025,
+      "max": 2.013
+    },
+    "staticCandidateSelectionMs": {
+      "n": 64,
+      "mean": 0.016,
+      "p50": 0.016,
+      "p95": 0.023,
+      "max": 0.028
+    },
+    "totalActualCurrentMs": {
+      "n": 64,
+      "mean": 52.747,
+      "p50": 51.848,
+      "p95": 59.379,
+      "max": 65.09
+    },
+    "peakAllocatedBytes": {
+      "n": 64,
+      "mean": 611003392.0,
+      "p50": 611003392.0,
+      "p95": 611003904.0,
+      "max": 611003904.0
+    },
+    "peakReservedBytes": {
+      "n": 64,
+      "mean": 719323136.0,
+      "p50": 719323136.0,
+      "p95": 719323136.0,
+      "max": 719323136.0
+    },
+    "actualWithin100ms": 64,
+    "actualCount": 64
+  },
+  "resourceSamplesAtBaselineEnd": {
+    "actualAggregateSamples": [
+      {
+        "relativeMs": 0.7736,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21305,
+        "aggregateCpuPercent": 0.0,
+        "ownProcessCpuPercent": 0.0,
+        "ownProcessRssBytes": 208273408,
+        "availableHostRamBytes": 7982526464,
+        "samplerOverheadMs": 1.9377
+      },
+      {
+        "relativeMs": 509.9787,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1582,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21167,
+        "aggregateCpuPercent": 20.1,
+        "ownProcessCpuPercent": 98.3,
+        "ownProcessRssBytes": 210272256,
+        "availableHostRamBytes": 7966650368,
+        "samplerOverheadMs": 1.4345
+      },
+      {
+        "relativeMs": 1019.3529,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21092,
+        "aggregateCpuPercent": 12.6,
+        "ownProcessCpuPercent": 101.3,
+        "ownProcessRssBytes": 386646016,
+        "availableHostRamBytes": 7794417664,
+        "samplerOverheadMs": 1.0505
+      },
+      {
+        "relativeMs": 1571.9292,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21033,
+        "aggregateCpuPercent": 18.7,
+        "ownProcessCpuPercent": 98.7,
+        "ownProcessRssBytes": 626204672,
+        "availableHostRamBytes": 7533834240,
+        "samplerOverheadMs": 2.6979
+      },
+      {
+        "relativeMs": 2087.1701,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 20884,
+        "aggregateCpuPercent": 15.3,
+        "ownProcessCpuPercent": 73.1,
+        "ownProcessRssBytes": 654163968,
+        "availableHostRamBytes": 7454814208,
+        "samplerOverheadMs": 0.6999
+      },
+      {
+        "relativeMs": 2598.4433,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21013,
+        "aggregateCpuPercent": 25.0,
+        "ownProcessCpuPercent": 76.3,
+        "ownProcessRssBytes": 663351296,
+        "availableHostRamBytes": 7343185920,
+        "samplerOverheadMs": 1.7039
+      },
+      {
+        "relativeMs": 3108.805,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 20983,
+        "aggregateCpuPercent": 17.5,
+        "ownProcessCpuPercent": 98.1,
+        "ownProcessRssBytes": 679727104,
+        "availableHostRamBytes": 7365988352,
+        "samplerOverheadMs": 0.7133
+      },
+      {
+        "relativeMs": 3614.9524,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21352,
+        "aggregateCpuPercent": 20.7,
+        "ownProcessCpuPercent": 77.1,
+        "ownProcessRssBytes": 705028096,
+        "availableHostRamBytes": 7332331520,
+        "samplerOverheadMs": 1.0434
+      },
+      {
+        "relativeMs": 4127.9111,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 20845,
+        "aggregateCpuPercent": 16.8,
+        "ownProcessCpuPercent": 70.1,
+        "ownProcessRssBytes": 732155904,
+        "availableHostRamBytes": 7231971328,
+        "samplerOverheadMs": 0.9718
+      },
+      {
+        "relativeMs": 4641.6331,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21032,
+        "aggregateCpuPercent": 20.2,
+        "ownProcessCpuPercent": 88.2,
+        "ownProcessRssBytes": 755781632,
+        "availableHostRamBytes": 7190888448,
+        "samplerOverheadMs": 1.0835
+      },
+      {
+        "relativeMs": 5149.2628,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21082,
+        "aggregateCpuPercent": 25.8,
+        "ownProcessCpuPercent": 86.1,
+        "ownProcessRssBytes": 767369216,
+        "availableHostRamBytes": 7172681728,
+        "samplerOverheadMs": 1.4949
+      },
+      {
+        "relativeMs": 5660.8211,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21023,
+        "aggregateCpuPercent": 18.5,
+        "ownProcessCpuPercent": 67.2,
+        "ownProcessRssBytes": 781819904,
+        "availableHostRamBytes": 7142199296,
+        "samplerOverheadMs": 1.0353
+      },
+      {
+        "relativeMs": 6168.7657,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 22268,
+        "aggregateCpuPercent": 25.0,
+        "ownProcessCpuPercent": 73.8,
+        "ownProcessRssBytes": 795443200,
+        "availableHostRamBytes": 7108153344,
+        "samplerOverheadMs": 0.9354
+      },
+      {
+        "relativeMs": 6679.9529,
+        "gpuTemperatureC": 72,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21191,
+        "aggregateCpuPercent": 18.1,
+        "ownProcessCpuPercent": 82.5,
+        "ownProcessRssBytes": 821710848,
+        "availableHostRamBytes": 7053860864,
+        "samplerOverheadMs": 1.2599
+      },
+      {
+        "relativeMs": 7193.5658,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 22125,
+        "aggregateCpuPercent": 12.4,
+        "ownProcessCpuPercent": 100.5,
+        "ownProcessRssBytes": 822095872,
+        "availableHostRamBytes": 7026847744,
+        "samplerOverheadMs": 0.9269
+      },
+      {
+        "relativeMs": 7707.4296,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 23327,
+        "aggregateCpuPercent": 11.2,
+        "ownProcessCpuPercent": 100.3,
+        "ownProcessRssBytes": 821788672,
+        "availableHostRamBytes": 7016009728,
+        "samplerOverheadMs": 0.915
+      },
+      {
+        "relativeMs": 8223.5018,
+        "gpuTemperatureC": 72,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 1,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 22279,
+        "aggregateCpuPercent": 12.8,
+        "ownProcessCpuPercent": 99.9,
+        "ownProcessRssBytes": 823209984,
+        "availableHostRamBytes": 7011946496,
+        "samplerOverheadMs": 1.2199
+      },
+      {
+        "relativeMs": 8737.0527,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 22403,
+        "aggregateCpuPercent": 14.0,
+        "ownProcessCpuPercent": 100.5,
+        "ownProcessRssBytes": 824496128,
+        "availableHostRamBytes": 6986338304,
+        "samplerOverheadMs": 0.6945
+      },
+      {
+        "relativeMs": 9250.4727,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 658677760,
+        "gpuFreeBytes": 12162260992,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 22355,
+        "aggregateCpuPercent": 15.5,
+        "ownProcessCpuPercent": 103.4,
+        "ownProcessRssBytes": 864530432,
+        "availableHostRamBytes": 6946955264,
+        "samplerOverheadMs": 1.193
+      },
+      {
+        "relativeMs": 9762.6487,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 802435072,
+        "gpuFreeBytes": 12018503680,
+        "gpuUtilizationPercent": 2,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1612,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 23051,
+        "aggregateCpuPercent": 16.3,
+        "ownProcessCpuPercent": 112.9,
+        "ownProcessRssBytes": 976515072,
+        "availableHostRamBytes": 6833033216,
+        "samplerOverheadMs": 0.9942
+      },
+      {
+        "relativeMs": 10275.5041,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 802435072,
+        "gpuFreeBytes": 12018503680,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1560,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 22062,
+        "aggregateCpuPercent": 7.3,
+        "ownProcessCpuPercent": 57.9,
+        "ownProcessRssBytes": 978481152,
+        "availableHostRamBytes": 6833766400,
+        "samplerOverheadMs": 0.855
+      },
+      {
+        "relativeMs": 10790.6457,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 802435072,
+        "gpuFreeBytes": 12018503680,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 22176,
+        "aggregateCpuPercent": 4.6,
+        "ownProcessCpuPercent": 0.0,
+        "ownProcessRssBytes": 978481152,
+        "availableHostRamBytes": 6839562240,
+        "samplerOverheadMs": 1.2798
+      },
+      {
+        "relativeMs": 11300.5186,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 802435072,
+        "gpuFreeBytes": 12018503680,
+        "gpuUtilizationPercent": 0,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21220,
+        "aggregateCpuPercent": 16.9,
+        "ownProcessCpuPercent": 0.0,
+        "ownProcessRssBytes": 978886656,
+        "availableHostRamBytes": 6827700224,
+        "samplerOverheadMs": 0.9231
+      },
+      {
+        "relativeMs": 11811.2004,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 802435072,
+        "gpuFreeBytes": 12018503680,
+        "gpuUtilizationPercent": 1,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1567,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 20992,
+        "aggregateCpuPercent": 6.4,
+        "ownProcessCpuPercent": 15.3,
+        "ownProcessRssBytes": 993775616,
+        "availableHostRamBytes": 6823796736,
+        "samplerOverheadMs": 1.0492
+      },
+      {
+        "relativeMs": 12322.0937,
+        "gpuTemperatureC": 72,
+        "gpuUsedBytes": 1137979392,
+        "gpuFreeBytes": 11682959360,
+        "gpuUtilizationPercent": 7,
+        "gpuMemoryUtilizationPercent": 1,
+        "gpuSmClockMHz": 1612,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 25261,
+        "aggregateCpuPercent": 15.9,
+        "ownProcessCpuPercent": 244.7,
+        "ownProcessRssBytes": 1319387136,
+        "availableHostRamBytes": 6581362688,
+        "samplerOverheadMs": 0.9508
+      },
+      {
+        "relativeMs": 12833.5696,
+        "gpuTemperatureC": 72,
+        "gpuUsedBytes": 1374957568,
+        "gpuFreeBytes": 11445981184,
+        "gpuUtilizationPercent": 1,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1590,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 22091,
+        "aggregateCpuPercent": 14.3,
+        "ownProcessCpuPercent": 275.0,
+        "ownProcessRssBytes": 1135783936,
+        "availableHostRamBytes": 6770466816,
+        "samplerOverheadMs": 0.8283
+      },
+      {
+        "relativeMs": 13344.8908,
+        "gpuTemperatureC": 71,
+        "gpuUsedBytes": 1475620864,
+        "gpuFreeBytes": 11345317888,
+        "gpuUtilizationPercent": 1,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1575,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 21700,
+        "aggregateCpuPercent": 19.8,
+        "ownProcessCpuPercent": 88.6,
+        "ownProcessRssBytes": 1358520320,
+        "availableHostRamBytes": 6539153408,
+        "samplerOverheadMs": 0.9402
+      },
+      {
+        "relativeMs": 13854.0124,
+        "gpuTemperatureC": 72,
+        "gpuUsedBytes": 1555312640,
+        "gpuFreeBytes": 11265626112,
+        "gpuUtilizationPercent": 1,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1702,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 24780,
+        "aggregateCpuPercent": 10.0,
+        "ownProcessCpuPercent": 73.6,
+        "ownProcessRssBytes": 1535254528,
+        "availableHostRamBytes": 6355574784,
+        "samplerOverheadMs": 1.3215
+      },
+      {
+        "relativeMs": 14368.0426,
+        "gpuTemperatureC": 72,
+        "gpuUsedBytes": 1563701248,
+        "gpuFreeBytes": 11257237504,
+        "gpuUtilizationPercent": 4,
+        "gpuMemoryUtilizationPercent": 1,
+        "gpuSmClockMHz": 1702,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 27403,
+        "aggregateCpuPercent": 10.8,
+        "ownProcessCpuPercent": 88.2,
+        "ownProcessRssBytes": 1666031616,
+        "availableHostRamBytes": 6217781248,
+        "samplerOverheadMs": 0.8996
+      },
+      {
+        "relativeMs": 14882.1622,
+        "gpuTemperatureC": 72,
+        "gpuUsedBytes": 1563701248,
+        "gpuFreeBytes": 11257237504,
+        "gpuUtilizationPercent": 1,
+        "gpuMemoryUtilizationPercent": 0,
+        "gpuSmClockMHz": 1627,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 22300,
+        "aggregateCpuPercent": 7.2,
+        "ownProcessCpuPercent": 85.1,
+        "ownProcessRssBytes": 1836441600,
+        "availableHostRamBytes": 6077571072,
+        "samplerOverheadMs": 0.9447
+      },
+      {
+        "relativeMs": 15393.7092,
+        "gpuTemperatureC": 77,
+        "gpuUsedBytes": 1572089856,
+        "gpuFreeBytes": 11248848896,
+        "gpuUtilizationPercent": 25,
+        "gpuMemoryUtilizationPercent": 8,
+        "gpuSmClockMHz": 1770,
+        "gpuMemClockMHz": 11051,
+        "gpuPowerMw": 37121,
+        "aggregateCpuPercent": 14.0,
+        "ownProcessCpuPercent": 232.1,
+        "ownProcessRssBytes": 1942736896,
+        "availableHostRamBytes": 5970145280,
+        "samplerOverheadMs": 0.8419
+      },
+      {
+        "relativeMs": 15906.4408,
+        "gpuTemperatureC": 80,
+        "gpuUsedBytes": 1572089856,
+        "gpuFreeBytes": 11248848896,
+        "gpuUtilizationPercent": 39,
+        "gpuMemoryUtilizationPercent": 10,
+        "gpuSmClockMHz": 2205,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 82065,
+        "aggregateCpuPercent": 22.1,
+        "ownProcessCpuPercent": 402.2,
+        "ownProcessRssBytes": 1942384640,
+        "availableHostRamBytes": 5951172608,
+        "samplerOverheadMs": 1.0639
+      },
+      {
+        "relativeMs": 16416.1099,
+        "gpuTemperatureC": 77,
+        "gpuUsedBytes": 1572089856,
+        "gpuFreeBytes": 11248848896,
+        "gpuUtilizationPercent": 39,
+        "gpuMemoryUtilizationPercent": 9,
+        "gpuSmClockMHz": 2115,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 72089,
+        "aggregateCpuPercent": 27.8,
+        "ownProcessCpuPercent": 389.4,
+        "ownProcessRssBytes": 1942716416,
+        "availableHostRamBytes": 5923893248,
+        "samplerOverheadMs": 1.0926
+      },
+      {
+        "relativeMs": 16931.3678,
+        "gpuTemperatureC": 80,
+        "gpuUsedBytes": 1572089856,
+        "gpuFreeBytes": 11248848896,
+        "gpuUtilizationPercent": 45,
+        "gpuMemoryUtilizationPercent": 12,
+        "gpuSmClockMHz": 2122,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 99627,
+        "aggregateCpuPercent": 25.6,
+        "ownProcessCpuPercent": 400.3,
+        "ownProcessRssBytes": 1946263552,
+        "availableHostRamBytes": 5986017280,
+        "samplerOverheadMs": 1.1075
+      },
+      {
+        "relativeMs": 17438.5722,
+        "gpuTemperatureC": 79,
+        "gpuUsedBytes": 1572089856,
+        "gpuFreeBytes": 11248848896,
+        "gpuUtilizationPercent": 44,
+        "gpuMemoryUtilizationPercent": 12,
+        "gpuSmClockMHz": 2205,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 83003,
+        "aggregateCpuPercent": 23.4,
+        "ownProcessCpuPercent": 403.4,
+        "ownProcessRssBytes": 1943035904,
+        "availableHostRamBytes": 5978402816,
+        "samplerOverheadMs": 1.2012
+      },
+      {
+        "relativeMs": 17945.5919,
+        "gpuTemperatureC": 78,
+        "gpuUsedBytes": 1572089856,
+        "gpuFreeBytes": 11248848896,
+        "gpuUtilizationPercent": 38,
+        "gpuMemoryUtilizationPercent": 9,
+        "gpuSmClockMHz": 2152,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 138134,
+        "aggregateCpuPercent": 28.2,
+        "ownProcessCpuPercent": 391.5,
+        "ownProcessRssBytes": 1943212032,
+        "availableHostRamBytes": 5995323392,
+        "samplerOverheadMs": 1.0854
+      },
+      {
+        "relativeMs": 18453.1205,
+        "gpuTemperatureC": 78,
+        "gpuUsedBytes": 1572089856,
+        "gpuFreeBytes": 11248848896,
+        "gpuUtilizationPercent": 42,
+        "gpuMemoryUtilizationPercent": 11,
+        "gpuSmClockMHz": 2160,
+        "gpuMemClockMHz": 14051,
+        "gpuPowerMw": 82166,
+        "aggregateCpuPercent": 23.9,
+        "ownProcessCpuPercent": 406.5,
+        "ownProcessRssBytes": 1946972160,
+        "availableHostRamBytes": 6023798784,
+        "samplerOverheadMs": 0.8947
+      }
+    ],
+    "summary": {
+      "gpuTemperatureC": {
+        "n": 37,
+        "mean": 72.595,
+        "p50": 71.0,
+        "p95": 79.2,
+        "max": 80.0
+      },
+      "gpuUsedBytes": {
+        "n": 37,
+        "mean": 978458236.541,
+        "p50": 658677760.0,
+        "p95": 1572089856.0,
+        "max": 1572089856.0
+      },
+      "gpuFreeBytes": {
+        "n": 37,
+        "mean": 11842480515.459,
+        "p50": 12162260992.0,
+        "p95": 12162260992.0,
+        "max": 12162260992.0
+      },
+      "gpuUtilizationPercent": {
+        "n": 37,
+        "mean": 7.865,
+        "p50": 0.0,
+        "p95": 42.4,
+        "max": 45.0
+      },
+      "gpuSmClockMHz": {
+        "n": 37,
+        "mean": 1683.838,
+        "p50": 1575.0,
+        "p95": 2169.0,
+        "max": 2205.0
+      },
+      "gpuMemClockMHz": {
+        "n": 37,
+        "mean": 12186.135,
+        "p50": 11051.0,
+        "p95": 14051.0,
+        "max": 14051.0
+      },
+      "gpuPowerMw": {
+        "n": 37,
+        "mean": 33945.946,
+        "p50": 22125.0,
+        "p95": 86327.8,
+        "max": 138134.0
+      },
+      "aggregateCpuPercent": {
+        "n": 37,
+        "mean": 16.614,
+        "p50": 16.8,
+        "p95": 26.2,
+        "max": 28.2
+      },
+      "ownProcessCpuPercent": {
+        "n": 37,
+        "mean": 142.219,
+        "p50": 98.1,
+        "p95": 402.44,
+        "max": 406.5
+      },
+      "ownProcessRssBytes": {
+        "n": 37,
+        "mean": 1089431053.838,
+        "p50": 864530432.0,
+        "p95": 1943822336.0,
+        "max": 1946972160.0
+      },
+      "availableHostRamBytes": {
+        "n": 37,
+        "mean": 6842976311.351,
+        "p50": 6946955264.0,
+        "p95": 7828864204.8,
+        "max": 7982526464.0
+      },
+      "samplerOverheadMs": {
+        "n": 37,
+        "mean": 1.116,
+        "p50": 1.043,
+        "p95": 1.751,
+        "max": 2.698
+      }
+    },
+    "samplerError": null,
+    "unsafe": null,
+    "noOtherProcessIdentityRead": true
+  },
+  "actualBaselineWallSeconds": 3.4268501,
+  "actualNativeInputs": 0
+}

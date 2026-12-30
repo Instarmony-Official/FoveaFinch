@@ -1,0 +1,663 @@
+{
+  "summarySha256": "c4fb12c3253c3058f3f82ee395f6e7b2381cf67746bfb79020973a96f58b9fbb",
+  "actualComparisonSha256": "07b7e4032f64a489367d590233f9d2e2beb9740452de1d68fb6199b3b4a59115",
+  "actualBaselineSha256": "4b9d03aecdb896b836b175644639d778ff97821d153d2a53639e3b2c78765e52",
+  "methods": {
+    "official": {
+      "orderedRepeats": {
+        "0": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 75.713,
+            "p50": 64.784,
+            "p95": 116.142,
+            "max": 125.384
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 23.376,
+            "p50": 19.516,
+            "p95": 38.45,
+            "max": 39.103
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 45.862,
+            "p50": 39.879,
+            "p95": 68.228,
+            "max": 75.044
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 45.785,
+            "p50": 39.814,
+            "p95": 68.124,
+            "max": 74.955
+          }
+        },
+        "1": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 157.646,
+            "p50": 116.747,
+            "p95": 447.865,
+            "max": 470.391
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 46.187,
+            "p50": 35.194,
+            "p95": 127.815,
+            "max": 134.117
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 99.182,
+            "p50": 72.447,
+            "p95": 283.708,
+            "max": 307.923
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 99.011,
+            "p50": 72.319,
+            "p95": 283.239,
+            "max": 307.332
+          }
+        },
+        "2": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 200.638,
+            "p50": 151.504,
+            "p95": 408.794,
+            "max": 493.389
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 53.504,
+            "p50": 48.925,
+            "p95": 98.851,
+            "max": 131.121
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 132.328,
+            "p50": 92.516,
+            "p95": 286.438,
+            "max": 324.608
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 132.148,
+            "p50": 92.407,
+            "p95": 286.099,
+            "max": 324.144
+          }
+        }
+      },
+      "nearestResourceSampleStrata": {
+        "within100ms": {
+          "rows": 19,
+          "resourceDistributions": {
+            "gpuTemperatureC": {
+              "n": 19,
+              "mean": 80.158,
+              "p50": 80.0,
+              "p95": 83.0,
+              "max": 83.0
+            },
+            "gpuSmClockMHz": {
+              "n": 19,
+              "mean": 2254.474,
+              "p50": 2242.0,
+              "p95": 2337.0,
+              "max": 2445.0
+            },
+            "gpuPowerMw": {
+              "n": 19,
+              "mean": 67796.105,
+              "p50": 64405.0,
+              "p95": 87266.5,
+              "max": 108826.0
+            },
+            "gpuUtilizationPercent": {
+              "n": 19,
+              "mean": 31.0,
+              "p50": 37.0,
+              "p95": 42.0,
+              "max": 42.0
+            },
+            "aggregateCpuPercent": {
+              "n": 19,
+              "mean": 27.716,
+              "p50": 25.1,
+              "p95": 41.1,
+              "max": 41.1
+            },
+            "ownProcessCpuPercent": {
+              "n": 19,
+              "mean": 394.726,
+              "p50": 398.5,
+              "p95": 402.37,
+              "max": 403.0
+            },
+            "availableHostRamBytes": {
+              "n": 19,
+              "mean": 5934193825.684,
+              "p50": 5942800384.0,
+              "p95": 5950574592.0,
+              "max": 5950574592.0
+            }
+          },
+          "absoluteTimeSampleDistanceMs": {
+            "n": 19,
+            "mean": 111.529,
+            "p50": 93.934,
+            "p95": 243.458,
+            "max": 253.044
+          }
+        },
+        "over100ms": {
+          "rows": 29,
+          "resourceDistributions": {
+            "gpuTemperatureC": {
+              "n": 29,
+              "mean": 77.966,
+              "p50": 78.0,
+              "p95": 80.0,
+              "max": 80.0
+            },
+            "gpuSmClockMHz": {
+              "n": 29,
+              "mean": 2282.552,
+              "p50": 2280.0,
+              "p95": 2506.0,
+              "max": 2692.0
+            },
+            "gpuPowerMw": {
+              "n": 29,
+              "mean": 56988.517,
+              "p50": 56190.0,
+              "p95": 69788.0,
+              "max": 109013.0
+            },
+            "gpuUtilizationPercent": {
+              "n": 29,
+              "mean": 14.552,
+              "p50": 15.0,
+              "p95": 23.0,
+              "max": 23.0
+            },
+            "aggregateCpuPercent": {
+              "n": 29,
+              "mean": 36.972,
+              "p50": 35.2,
+              "p95": 47.16,
+              "max": 54.2
+            },
+            "ownProcessCpuPercent": {
+              "n": 29,
+              "mean": 366.297,
+              "p50": 391.3,
+              "p95": 406.9,
+              "max": 416.2
+            },
+            "availableHostRamBytes": {
+              "n": 29,
+              "mean": 5862395621.517,
+              "p50": 5850578944.0,
+              "p95": 5948470886.4,
+              "max": 5951995904.0
+            }
+          },
+          "absoluteTimeSampleDistanceMs": {
+            "n": 29,
+            "mean": 167.399,
+            "p50": 174.594,
+            "p95": 250.273,
+            "max": 254.506
+          }
+        }
+      }
+    },
+    "cached_cpu": {
+      "orderedRepeats": {
+        "0": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 68.602,
+            "p50": 56.831,
+            "p95": 121.579,
+            "max": 130.858
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 17.847,
+            "p50": 14.877,
+            "p95": 30.769,
+            "max": 36.034
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 44.52,
+            "p50": 36.488,
+            "p95": 80.006,
+            "max": 83.507
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 44.431,
+            "p50": 36.414,
+            "p95": 79.862,
+            "max": 83.337
+          }
+        },
+        "1": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 112.67,
+            "p50": 107.333,
+            "p95": 152.61,
+            "max": 164.829
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 28.02,
+            "p50": 27.248,
+            "p95": 40.168,
+            "max": 46.419
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 75.666,
+            "p50": 73.029,
+            "p95": 104.28,
+            "max": 114.31
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 75.544,
+            "p50": 72.928,
+            "p95": 104.124,
+            "max": 114.151
+          }
+        },
+        "2": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 179.432,
+            "p50": 143.245,
+            "p95": 403.931,
+            "max": 418.427
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 48.914,
+            "p50": 41.358,
+            "p95": 104.88,
+            "max": 109.352
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 116.625,
+            "p50": 88.922,
+            "p95": 290.515,
+            "max": 300.034
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 116.467,
+            "p50": 88.784,
+            "p95": 290.178,
+            "max": 299.804
+          }
+        }
+      },
+      "nearestResourceSampleStrata": {
+        "within100ms": {
+          "rows": 19,
+          "resourceDistributions": {
+            "gpuTemperatureC": {
+              "n": 19,
+              "mean": 80.421,
+              "p50": 80.0,
+              "p95": 83.0,
+              "max": 83.0
+            },
+            "gpuSmClockMHz": {
+              "n": 19,
+              "mean": 2243.789,
+              "p50": 2242.0,
+              "p95": 2325.0,
+              "max": 2325.0
+            },
+            "gpuPowerMw": {
+              "n": 19,
+              "mean": 68989.789,
+              "p50": 64405.0,
+              "p95": 87266.5,
+              "max": 108826.0
+            },
+            "gpuUtilizationPercent": {
+              "n": 19,
+              "mean": 31.737,
+              "p50": 37.0,
+              "p95": 42.0,
+              "max": 42.0
+            },
+            "aggregateCpuPercent": {
+              "n": 19,
+              "mean": 26.984,
+              "p50": 25.1,
+              "p95": 41.1,
+              "max": 41.1
+            },
+            "ownProcessCpuPercent": {
+              "n": 19,
+              "mean": 397.816,
+              "p50": 398.5,
+              "p95": 402.37,
+              "max": 403.0
+            },
+            "availableHostRamBytes": {
+              "n": 19,
+              "mean": 5935321519.158,
+              "p50": 5943336960.0,
+              "p95": 5950574592.0,
+              "max": 5950574592.0
+            }
+          },
+          "absoluteTimeSampleDistanceMs": {
+            "n": 19,
+            "mean": 126.929,
+            "p50": 126.277,
+            "p95": 221.676,
+            "max": 244.238
+          }
+        },
+        "over100ms": {
+          "rows": 29,
+          "resourceDistributions": {
+            "gpuTemperatureC": {
+              "n": 29,
+              "mean": 77.931,
+              "p50": 78.0,
+              "p95": 80.0,
+              "max": 80.0
+            },
+            "gpuSmClockMHz": {
+              "n": 29,
+              "mean": 2272.966,
+              "p50": 2257.0,
+              "p95": 2429.8,
+              "max": 2572.0
+            },
+            "gpuPowerMw": {
+              "n": 29,
+              "mean": 56377.966,
+              "p50": 55641.0,
+              "p95": 78837.8,
+              "max": 109013.0
+            },
+            "gpuUtilizationPercent": {
+              "n": 29,
+              "mean": 14.621,
+              "p50": 15.0,
+              "p95": 29.6,
+              "max": 40.0
+            },
+            "aggregateCpuPercent": {
+              "n": 29,
+              "mean": 37.666,
+              "p50": 35.5,
+              "p95": 50.02,
+              "max": 55.7
+            },
+            "ownProcessCpuPercent": {
+              "n": 29,
+              "mean": 370.166,
+              "p50": 391.3,
+              "p95": 412.48,
+              "max": 416.2
+            },
+            "availableHostRamBytes": {
+              "n": 29,
+              "mean": 5867894713.379,
+              "p50": 5868830720.0,
+              "p95": 5948470886.4,
+              "max": 5951995904.0
+            }
+          },
+          "absoluteTimeSampleDistanceMs": {
+            "n": 29,
+            "mean": 114.891,
+            "p50": 118.141,
+            "p95": 206.45,
+            "max": 243.705
+          }
+        }
+      }
+    },
+    "cached_cpu_tf32": {
+      "orderedRepeats": {
+        "0": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 73.219,
+            "p50": 62.936,
+            "p95": 120.207,
+            "max": 125.389
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 19.476,
+            "p50": 17.196,
+            "p95": 28.316,
+            "max": 29.793
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 47.421,
+            "p50": 40.249,
+            "p95": 81.93,
+            "max": 85.339
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 47.331,
+            "p50": 40.171,
+            "p95": 81.796,
+            "max": 85.19
+          }
+        },
+        "1": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 127.249,
+            "p50": 112.349,
+            "p95": 218.167,
+            "max": 419.185
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 32.665,
+            "p50": 28.781,
+            "p95": 54.225,
+            "max": 82.466
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 85.278,
+            "p50": 71.445,
+            "p95": 156.522,
+            "max": 318.022
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 85.146,
+            "p50": 71.33,
+            "p95": 156.346,
+            "max": 317.691
+          }
+        },
+        "2": {
+          "totalActualCurrentMs": {
+            "n": 16,
+            "mean": 181.41,
+            "p50": 144.336,
+            "p95": 325.193,
+            "max": 493.277
+          },
+          "cpuPreprocessMs": {
+            "n": 16,
+            "mean": 48.747,
+            "p50": 37.285,
+            "p95": 95.353,
+            "max": 112.448
+          },
+          "forwardSynchronizedWallMs": {
+            "n": 16,
+            "mean": 117.825,
+            "p50": 96.159,
+            "p95": 225.204,
+            "max": 347.955
+          },
+          "forwardCudaEventMs": {
+            "n": 16,
+            "mean": 117.651,
+            "p50": 96.015,
+            "p95": 224.897,
+            "max": 347.597
+          }
+        }
+      },
+      "nearestResourceSampleStrata": {
+        "within100ms": {
+          "rows": 19,
+          "resourceDistributions": {
+            "gpuTemperatureC": {
+              "n": 19,
+              "mean": 80.263,
+              "p50": 80.0,
+              "p95": 83.0,
+              "max": 83.0
+            },
+            "gpuSmClockMHz": {
+              "n": 19,
+              "mean": 2255.263,
+              "p50": 2242.0,
+              "p95": 2337.0,
+              "max": 2445.0
+            },
+            "gpuPowerMw": {
+              "n": 19,
+              "mean": 67475.421,
+              "p50": 64405.0,
+              "p95": 87266.5,
+              "max": 108826.0
+            },
+            "gpuUtilizationPercent": {
+              "n": 19,
+              "mean": 30.316,
+              "p50": 37.0,
+              "p95": 42.0,
+              "max": 42.0
+            },
+            "aggregateCpuPercent": {
+              "n": 19,
+              "mean": 26.989,
+              "p50": 25.1,
+              "p95": 38.94,
+              "max": 41.1
+            },
+            "ownProcessCpuPercent": {
+              "n": 19,
+              "mean": 394.158,
+              "p50": 398.5,
+              "p95": 402.37,
+              "max": 403.0
+            },
+            "availableHostRamBytes": {
+              "n": 19,
+              "mean": 5935935703.579,
+              "p50": 5942800384.0,
+              "p95": 5950574592.0,
+              "max": 5950574592.0
+            }
+          },
+          "absoluteTimeSampleDistanceMs": {
+            "n": 19,
+            "mean": 153.223,
+            "p50": 170.38,
+            "p95": 239.63,
+            "max": 255.09
+          }
+        },
+        "over100ms": {
+          "rows": 29,
+          "resourceDistributions": {
+            "gpuTemperatureC": {
+              "n": 29,
+              "mean": 78.241,
+              "p50": 78.0,
+              "p95": 80.0,
+              "max": 80.0
+            },
+            "gpuSmClockMHz": {
+              "n": 29,
+              "mean": 2263.931,
+              "p50": 2272.0,
+              "p95": 2407.0,
+              "max": 2445.0
+            },
+            "gpuPowerMw": {
+              "n": 29,
+              "mean": 58839.586,
+              "p50": 56149.0,
+              "p95": 97517.4,
+              "max": 109013.0
+            },
+            "gpuUtilizationPercent": {
+              "n": 29,
+              "mean": 14.621,
+              "p50": 16.0,
+              "p95": 23.0,
+              "max": 23.0
+            },
+            "aggregateCpuPercent": {
+              "n": 29,
+              "mean": 37.286,
+              "p50": 35.2,
+              "p95": 51.4,
+              "max": 61.9
+            },
+            "ownProcessCpuPercent": {
+              "n": 29,
+              "mean": 372.307,
+              "p50": 391.3,
+              "p95": 406.1,
+              "max": 416.2
+            },
+            "availableHostRamBytes": {
+              "n": 29,
+              "mean": 5865312397.241,
+              "p50": 5860356096.0,
+              "p95": 5948532326.4,
+              "max": 5951995904.0
+            }
+          },
+          "absoluteTimeSampleDistanceMs": {
+            "n": 29,
+            "mean": 101.998,
+            "p50": 100.001,
+            "p95": 219.263,
+            "max": 243.627
+          }
+        }
+      }
+    }
+  },
+  "interpretationLimit": "Nearest 0.5s aggregate samples are correlated observations, not per-inference device event telemetry or evidence of a particular process/cause. GPU stream elapsed includes host dispatch gaps.",
+  "actualNativeInputs": 0
+}
