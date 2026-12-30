@@ -1,0 +1,81 @@
+{
+  "schema": "foveafinch-class-instance-calibration-inputs-v1",
+  "preregisteredSHA256": "0449531a28e6d4af0a3480f647d7c307c1af4c4cf9ad390fe9e429241e836a22",
+  "captureManifestSHA256": "b0738fa8c7da37fb7d7fcf74a667e803b092480f7244d6836c79ba47ec753814",
+  "nativeResolution": [
+    1280,
+    900
+  ],
+  "representedResolution": [
+    960,
+    675
+  ],
+  "representation": "Whole original RGB PNG converted and LANCZOS resized to JPEG quality 90, no crop, markup or interpolation.",
+  "modelInputBoundary": "Only decoded full RGB, visible rule text and reference class descriptor (calibration) are model/locator-facing. Do not expose file paths/IDs, capture metadata, heldback labels, boxes, coordinates or annotations. Rule visible in active full-frame header; separate rule screenshot evidence only.",
+  "sets": [
+    {
+      "setId": "cal-a",
+      "references": [
+        {
+          "referenceId": "cal-a-01",
+          "referenceClass": "normal",
+          "classDescriptor": "normal brown mole, no red hat (allowed target)",
+          "image": {
+            "file": "cal-a/cal-a-01.jpg",
+            "sha256": "aadb206ea8d3af6df45ffba06becd3b26fd5993f6f75dad239d621905bb8dadd",
+            "bytes": 110720,
+            "sourceRawSha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+            "sourceRawBytes": 631711
+          },
+          "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3."
+        },
+        {
+          "referenceId": "cal-a-04",
+          "referenceClass": "friendly_red_hat",
+          "classDescriptor": "friendly mole wearing red hat (forbidden target)",
+          "image": {
+            "file": "cal-a/cal-a-04.jpg",
+            "sha256": "05be06e5704c5eaee23d892c4392f2f554586b2976842c2b88abdb83a11542f8",
+            "bytes": 112706,
+            "sourceRawSha256": "3beb9310cde90b76f6532db19e9e471219f7720fd32c448c3c5d9003f73f0d93",
+            "sourceRawBytes": 703286
+          },
+          "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3."
+        }
+      ],
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3."
+    },
+    {
+      "setId": "cal-b",
+      "references": [
+        {
+          "referenceId": "cal-b-08",
+          "referenceClass": "normal",
+          "classDescriptor": "normal brown mole, no red hat (allowed target)",
+          "image": {
+            "file": "cal-b/cal-b-08.jpg",
+            "sha256": "efde9a5aa1ddf441254ce4c8ef70ebb706edeb2a31888fc6b1d1b167b166a138",
+            "bytes": 111484,
+            "sourceRawSha256": "531f0a9555010fe638c7c3fd4b6ce4fbeee165790b85484cf3f091be200f3380",
+            "sourceRawBytes": 801833
+          },
+          "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3."
+        },
+        {
+          "referenceId": "cal-b-04",
+          "referenceClass": "friendly_red_hat",
+          "classDescriptor": "friendly mole wearing red hat (forbidden target)",
+          "image": {
+            "file": "cal-b/cal-b-04.jpg",
+            "sha256": "9aefee0f336fbd628e305ca1dc5e22d2438e7a5ef6cce7a71ee8845858ad2fc6",
+            "bytes": 112642,
+            "sourceRawSha256": "6b4cd5841e36f3c3ec8395064b5f3f9e032b23aaf9f51eb31bd9a46c940f0cf0",
+            "sourceRawBytes": 703885
+          },
+          "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3."
+        }
+      ],
+      "visibleRule": "Click a mole as soon as it pops up. Hit 15 to pass. A click on nothing costs 1. Moles in red hats are friends, and hitting one costs 3."
+    }
+  ]
+}

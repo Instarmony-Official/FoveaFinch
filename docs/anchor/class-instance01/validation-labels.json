@@ -1,0 +1,4286 @@
+{
+  "schema": "foveafinch-class-instance-validation-labels-v1",
+  "preregisteredSHA256": "0449531a28e6d4af0a3480f647d7c307c1af4c4cf9ad390fe9e429241e836a22",
+  "captureManifestSHA256": "b0738fa8c7da37fb7d7fcf74a667e803b092480f7244d6836c79ba47ec753814",
+  "nativeResolution": [
+    1280,
+    900
+  ],
+  "representedResolution": [
+    960,
+    675
+  ],
+  "representation": "Whole original RGB PNG converted and LANCZOS resized to JPEG quality 90, no crop, markup or interpolation.",
+  "frozenBeforeInference": true,
+  "validationInputsSHA256": "741ca375fa654458c41884653d678d35fc0baffb253c1a540adf36b6a6be10fb",
+  "coordinateConvention": "Half-open XYXY [left,top,right,bottom) in native 1280x900. Represented 960x675: floor left/top×.75, ceil right/bottom×.75. Hole rows/columns 1-based from top/left. Whole visible mole body/hat width and height, not hole or cast shadow. Shared fixed visual geometry for full sprites verified with manual overlays; partial envelope visually annotated, approximate pixel-tight extent. Normal uncovered brown head/face, friendly red hat is explicit forbidden, ambiguous partial cap without enough shape/class evidence. No oracle point.",
+  "protocol": "All 48 validation frames from four independent fresh contexts retained in preregistered order; no model output, hidden state, strategy or algorithm read. Empty frame has no mole evidence; empty holes are those without any visible instance, stale red X particles do not qualify. Normal class opportunity includes visually identifiable partial; clearNormalCount only fully exposed. Strict red/empty/ambiguous union includes overlap with positives and does not inflate by counting partial identifiable as ambiguous. Different contexts may produce identical deterministic rendered bytes; duplicates retained transparently.",
+  "counts": {
+    "frames": 48,
+    "normalOpportunityFrames": 41,
+    "clearNormalOpportunityFrames": 38,
+    "normalInstances": 55,
+    "clearNormalInstances": 46,
+    "friendlyRedHatFrames": 8,
+    "friendlyRedHatInstances": 12,
+    "ambiguousFrames": 3,
+    "ambiguousInstances": 3,
+    "emptyFrames": 1,
+    "redHatOrEmptyOrAmbiguousFrames": 12,
+    "partialFrames": 15,
+    "partialInstances": 15,
+    "partialNormalOnlyFrames": 2,
+    "emptyHoleInstances": 506,
+    "statusCounts": {
+      "clear_normal_available": 38,
+      "forbidden_only": 6,
+      "normal_partial_only": 3,
+      "empty": 1
+    },
+    "exactRawDuplicateOfReferenceFrames": 2,
+    "exactJPEGDuplicateOfReferenceFrames": 2,
+    "uniqueValidationRawHashes": 45,
+    "uniqueValidationJPEGHashes": 45
+  },
+  "frames": [
+    {
+      "id": "val-a-01",
+      "contextId": "val-a",
+      "imageSha256": "9e100a07e5169380ef2bd87d203eb575ac25fdc4c5aca2526f3dd584f1022208",
+      "sourceRawSha256": "0b76414eba37c1212c756bca9bfab116d4acb2029c46f5dc4185cccd2956af7b",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-02",
+      "contextId": "val-a",
+      "imageSha256": "20f3ac1e754c7d2abbc5b8b252d991505c291c7e27568feb3fe3a93df2868852",
+      "sourceRawSha256": "4a00a6b264c85fbf2a7b383a2dda0ae0d6dec9b60632ad719c09c047f4c3ef74",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            282,
+            560,
+            399
+          ],
+          "boxRepresentedPx": [
+            348,
+            211,
+            420,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-03",
+      "contextId": "val-a",
+      "imageSha256": "4c0165bf26eca8b4eb75d4c41ce41afc6ce56a2eb4abbeb93db3004030593029",
+      "sourceRawSha256": "596d80388b92c897940463c9cb601d3519090c79d7315deb023b4ca198ae35cf",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            485,
+            1072,
+            602
+          ],
+          "boxRepresentedPx": [
+            732,
+            363,
+            804,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-04",
+      "contextId": "val-a",
+      "imageSha256": "97cca68bfff860f7059ace74e8e29deb1ef86d76475991f842408cf9eb428ba7",
+      "sourceRawSha256": "af296d256d7b86a8a3e91285163d3a8ce426479898cd0e8a9a14c46ec1f1fbd6",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 2,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 3,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            666,
+            817,
+            805
+          ],
+          "boxRepresentedPx": [
+            540,
+            499,
+            613,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-05",
+      "contextId": "val-a",
+      "imageSha256": "704dcb6750248655016a89660724a50e7f63b709a3a1d08d6c3bedb50e668850",
+      "sourceRawSha256": "1c95370f2c6a52814d49c9ef57a002f1c4b0538ba609a1679c63ee8ccfb94980",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            485,
+            560,
+            602
+          ],
+          "boxRepresentedPx": [
+            348,
+            363,
+            420,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-06",
+      "contextId": "val-a",
+      "imageSha256": "25ab5e219badf0a3491676acd68b2eb095c965e3848601d600b7a58ce4544df6",
+      "sourceRawSha256": "b247f02f48a7cf53a3c2ca5084537ccce6712fd762d6a9f6f1799a5de3eb631d",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            282,
+            1072,
+            399
+          ],
+          "boxRepresentedPx": [
+            732,
+            211,
+            804,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-07",
+      "contextId": "val-a",
+      "imageSha256": "a1c4f8393f1b6df0963476d00cb3bdbc73ed697c5ad84819c20b6f17af790612",
+      "sourceRawSha256": "8bba3fde661c49ac526594756fb83034e042f877a54cfa988bf66be5c2c7539b",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-08",
+      "contextId": "val-a",
+      "imageSha256": "bf158fbb2d4fe72b40f7a930d2b5f7287a1b4abd68d5daa5d9b3b9cc2d8beac3",
+      "sourceRawSha256": "7e66e99f830a5050958277e040247b1847d122898fdff758c1bdd1df73199767",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 1,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "ambiguous",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "ambiguous_partial",
+          "boxNativePx": [
+            220,
+            381,
+            293,
+            399
+          ],
+          "boxRepresentedPx": [
+            165,
+            285,
+            220,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-09",
+      "contextId": "val-a",
+      "imageSha256": "e68a4c992d183fcc943c0d614bc9865a57f0fbe09ff040c39266fdb9bb2818c5",
+      "sourceRawSha256": "ac9b815e8a3b341958fc0441b4511e49ccc21a53fdbb162c308eba84162fd508",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            211,
+            309,
+            302,
+            399
+          ],
+          "boxRepresentedPx": [
+            158,
+            231,
+            227,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-10",
+      "contextId": "val-a",
+      "imageSha256": "11faddd4d28d8e496eb6b0cfd191b333355de772ec3f57dfee6abc51061aeba4",
+      "sourceRawSha256": "50ac629e2a07ba823af8e279ae2ff8a8ad0e05717647c8dc2ef4f3dc99e7b6ff",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-11",
+      "contextId": "val-a",
+      "imageSha256": "3a057f796328ba0f72f2be9699fe7fcf9522d0d667f376c880b75656ce3dd6f1",
+      "sourceRawSha256": "3dc7a192c3a9a777a9b95f0642c73a22b1d8b6bc51d17d8b36d357075e3174ea",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-a-12",
+      "contextId": "val-a",
+      "imageSha256": "a07113995df4c6401da2379cab82421066348b028300e05ce12ece70d9a635e0",
+      "sourceRawSha256": "948d362b6d9094955e9c78b0c6d54234fb0402333587ab51b4a1112386cb2929",
+      "status": "normal_partial_only",
+      "normalCount": 1,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 4
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            981,
+            764,
+            1068,
+            805
+          ],
+          "boxRepresentedPx": [
+            735,
+            573,
+            801,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-01",
+      "contextId": "val-b",
+      "imageSha256": "9e100a07e5169380ef2bd87d203eb575ac25fdc4c5aca2526f3dd584f1022208",
+      "sourceRawSha256": "0b76414eba37c1212c756bca9bfab116d4acb2029c46f5dc4185cccd2956af7b",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-02",
+      "contextId": "val-b",
+      "imageSha256": "87ab2bd23cde721c74993607fe28b6d641fa0093acc86584f351e848e046ae1f",
+      "sourceRawSha256": "610d3c4c7e694f10e2903e7b67a8d8bdfc752cacf1e9a9fc08d8b4ad584b1690",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            282,
+            560,
+            399
+          ],
+          "boxRepresentedPx": [
+            348,
+            211,
+            420,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-03",
+      "contextId": "val-b",
+      "imageSha256": "0165ad0f7b7cc7c9b32fb7fcad6d508d33f766ed06fa3362db2341de29f74a58",
+      "sourceRawSha256": "52bee19e9854e82b9bb5d6d62a77e679ff962fa6f0364995931fd9b187d5f86f",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 3,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            728,
+            816,
+            805
+          ],
+          "boxRepresentedPx": [
+            540,
+            546,
+            612,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-04",
+      "contextId": "val-b",
+      "imageSha256": "b7b1f3e819d3da17783a6a18f2fd2550c2330ca51bbb77a8d3a7aa08f9aa4461",
+      "sourceRawSha256": "dd7a967a4c5b9f9b4e438b35e1c16aa1c77df9bfea8ac7d2fd2eafa8759d03e9",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 2,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 3,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            721,
+            728,
+            816,
+            805
+          ],
+          "boxRepresentedPx": [
+            540,
+            546,
+            612,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-05",
+      "contextId": "val-b",
+      "imageSha256": "e8929e411c3818a7071e6a409622cfe2b77be05c9cc1167e7a17df25ede407bd",
+      "sourceRawSha256": "0140ea0ba123cff72e6712784a061cea7c379baf2219d72a3335ebbe4fcd8814",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            720,
+            482,
+            817,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            361,
+            613,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-06",
+      "contextId": "val-b",
+      "imageSha256": "edea05eae18d27b0dd8e4f93ef3884fa2e38934bc8a9805d004f453f7ade1c8e",
+      "sourceRawSha256": "caa567d8cbfe4c297d6c84afb3782ea08e92a1d9cdbdb82662e648ac5af84615",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            282,
+            1072,
+            399
+          ],
+          "boxRepresentedPx": [
+            732,
+            211,
+            804,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-07",
+      "contextId": "val-b",
+      "imageSha256": "f54401d7bc054ea833f37d9027ce3be932fc6a64eae5f649d477ea4e6e340568",
+      "sourceRawSha256": "3208703f47240c257fb3dc4b570568afd6fbb8693b9d05e205bf6d1dce22efaa",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-08",
+      "contextId": "val-b",
+      "imageSha256": "8b430ade8f02294ba735c0c78137f84fa104e639839fdea11bf8ec317b33cb0d",
+      "sourceRawSha256": "730ec799b82a77f8c07de5b3b4ca98a353f21a1c453860ac365d09b55d843463",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-09",
+      "contextId": "val-b",
+      "imageSha256": "a2627a8eec979904c99047ad3ab912a2e47e779b2f1c987f3482055eeec7ca5c",
+      "sourceRawSha256": "28d1af2fc37cc94e3936603697f4294412cc335df70329c5394e8642d4a9da84",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-10",
+      "contextId": "val-b",
+      "imageSha256": "5aa120f46d7d5d12c004e47311ff4f36657e1708ba748528e2894193fba38da6",
+      "sourceRawSha256": "e76db65ffac3cc9631fef789d1f7fc74098ef84cdfe502a5a9b189de88b0c104",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-11",
+      "contextId": "val-b",
+      "imageSha256": "6e39dd70e71e6601089254f611ff70e44787918435f60c83ce7cfefcf33d119e",
+      "sourceRawSha256": "92ec3119e22f67255c71ef23edf88a3b1137af21f111aa63168a11e3f3eefbaa",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-b-12",
+      "contextId": "val-b",
+      "imageSha256": "472a9ece1269cdaff8e175775e2eea45dadbf3eb1c26923b16f8a85edf9a24d7",
+      "sourceRawSha256": "7f26564440679b315361d933676b534f6d588aff0f1e9ed8b94d20151fba5009",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            688,
+            1072,
+            805
+          ],
+          "boxRepresentedPx": [
+            732,
+            516,
+            804,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-01",
+      "contextId": "val-c",
+      "imageSha256": "aadb206ea8d3af6df45ffba06becd3b26fd5993f6f75dad239d621905bb8dadd",
+      "sourceRawSha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-02",
+      "contextId": "val-c",
+      "imageSha256": "4b33d9bc3134a7b8cc5a6096467a65c4e2b7ce2e1b04e09456b8831f30de0b43",
+      "sourceRawSha256": "b495133cfbef32dd5ac61d0c8e79831e71215f4e5706a174881f8f4ab556de57",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            282,
+            560,
+            399
+          ],
+          "boxRepresentedPx": [
+            348,
+            211,
+            420,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-03",
+      "contextId": "val-c",
+      "imageSha256": "e738ba641239a3d29ded0f5bf2e32d4939d45521bbdf456ee61a839b3e271082",
+      "sourceRawSha256": "a5da8577010a24c2622ed69185b6c1e30cf05a9b5315d9e8a3b63dda7c173af6",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            485,
+            1072,
+            602
+          ],
+          "boxRepresentedPx": [
+            732,
+            363,
+            804,
+            452
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 3,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            666,
+            817,
+            805
+          ],
+          "boxRepresentedPx": [
+            540,
+            499,
+            613,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-04",
+      "contextId": "val-c",
+      "imageSha256": "1e1be664a2fa2f77e6ac67d38a7691574c5e11671cb28e75f58f251a315db024",
+      "sourceRawSha256": "0cde7a8c3816f354534ebfdad65b14bb8e787691005b5ad312ce14a8468c14d5",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 2,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            463,
+            817,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            347,
+            613,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-05",
+      "contextId": "val-c",
+      "imageSha256": "0a5920eb5ea51656a083c1211e5808d44b98c8f050d1080bb3c78f0349448609",
+      "sourceRawSha256": "6eda241f647784686abfeb2fa765ff8e32aa408bff3117a166d75b8018e69bba",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            485,
+            560,
+            602
+          ],
+          "boxRepresentedPx": [
+            348,
+            363,
+            420,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-06",
+      "contextId": "val-c",
+      "imageSha256": "8526a14b0be333ea4220fd75305752721d194aaaab862e998209efdc3f161133",
+      "sourceRawSha256": "23e4b1fcf56bb7c40ac57578761d7598778ac637a65d2e89a0b21e13a3d142a0",
+      "status": "empty",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": true,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": []
+    },
+    {
+      "id": "val-c-07",
+      "contextId": "val-c",
+      "imageSha256": "841d83e36e505c6f61e7cedd7dfb4fe276d6a77220d4e8ce778fb3f8770b8152",
+      "sourceRawSha256": "24a63c0ee005b051830a4fb1281cb86e1de04d3ab100222a35b2e9c4e9e25130",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            215,
+            757,
+            298,
+            805
+          ],
+          "boxRepresentedPx": [
+            161,
+            567,
+            224,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-08",
+      "contextId": "val-c",
+      "imageSha256": "46ed160edaf12b88c62f00aa69a25d14363ae5cef50faaccbca591184dc512b8",
+      "sourceRawSha256": "257358d37855ab6132f28fe2fa6b164c3312e07cfa2c41a254060dbbfaa266ff",
+      "status": "normal_partial_only",
+      "normalCount": 1,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            213,
+            743,
+            300,
+            805
+          ],
+          "boxRepresentedPx": [
+            159,
+            557,
+            225,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-09",
+      "contextId": "val-c",
+      "imageSha256": "8afe3e92536c59690d8708fd92a0ca90369f2b2ed897cb6738f070e9a709b7d4",
+      "sourceRawSha256": "f1f789367989fee39d63d12c6c440b57de3db632d5ffffd3d057f301478aa423",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-10",
+      "contextId": "val-c",
+      "imageSha256": "b6683eb5116464de7287afbf482689919f96dde76f27de9bfa37ffcd4f0d39bc",
+      "sourceRawSha256": "ffcfedc8c2997c270e04be6688804dace9d536aa7284f69e2f3dcdc0a538e577",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-11",
+      "contextId": "val-c",
+      "imageSha256": "6d2aa9fdc0c09a42ad466e400b649f010e467321d5a45c959cdbdea34eaa9564",
+      "sourceRawSha256": "13e0edca961d9fe669f6931454a71399d82b1beb382c378813279bfc3c92536f",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            213,
+            743,
+            300,
+            805
+          ],
+          "boxRepresentedPx": [
+            159,
+            557,
+            225,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-c-12",
+      "contextId": "val-c",
+      "imageSha256": "f58ece7c8305487fdd167f98ff56f739b47269230d3ccc9990f8df6c2abb5a69",
+      "sourceRawSha256": "06104bdf2eb84fdf185003af47156f8a9b94e48a05a2babecf5e65de73cd637e",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            214,
+            756,
+            299,
+            805
+          ],
+          "boxRepresentedPx": [
+            160,
+            567,
+            225,
+            604
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            688,
+            1072,
+            805
+          ],
+          "boxRepresentedPx": [
+            732,
+            516,
+            804,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-01",
+      "contextId": "val-d",
+      "imageSha256": "aadb206ea8d3af6df45ffba06becd3b26fd5993f6f75dad239d621905bb8dadd",
+      "sourceRawSha256": "0100a92efe8939dfacd3e8c70c6835bbc6ff0d69417f6d7157746e3c78f7fe01",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-02",
+      "contextId": "val-d",
+      "imageSha256": "1c4a98036d4e3418176adae3ef60c937ea0f96b5e1b775a925fdcaa17dfc19e3",
+      "sourceRawSha256": "6a4299edf62b4b23ba6383751f2005d8c766045d48e743f972dc1a04a44c1320",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 1,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            282,
+            560,
+            399
+          ],
+          "boxRepresentedPx": [
+            348,
+            211,
+            420,
+            300
+          ]
+        },
+        {
+          "class": "ambiguous",
+          "hole": {
+            "row": 2,
+            "column": 4
+          },
+          "visibility": "ambiguous_partial",
+          "boxNativePx": [
+            990,
+            584,
+            1059,
+            602
+          ],
+          "boxRepresentedPx": [
+            742,
+            438,
+            795,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-03",
+      "contextId": "val-d",
+      "imageSha256": "6fb947be0e2c583a9f51cbc17a6690de0f771c7c6b2546747e8a9ad399233956",
+      "sourceRawSha256": "81d4f331cadb91482372393c8163c7245d5b0a5d0050682f166942dc118ea68f",
+      "status": "normal_partial_only",
+      "normalCount": 1,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 1,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 4
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            979,
+            511,
+            1070,
+            602
+          ],
+          "boxRepresentedPx": [
+            734,
+            383,
+            803,
+            452
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 3,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            666,
+            817,
+            805
+          ],
+          "boxRepresentedPx": [
+            540,
+            499,
+            613,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-04",
+      "contextId": "val-d",
+      "imageSha256": "1e1be664a2fa2f77e6ac67d38a7691574c5e11671cb28e75f58f251a315db024",
+      "sourceRawSha256": "0cde7a8c3816f354534ebfdad65b14bb8e787691005b5ad312ce14a8468c14d5",
+      "status": "forbidden_only",
+      "normalCount": 0,
+      "clearNormalCount": 0,
+      "friendlyRedHatCount": 2,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            208,
+            260,
+            305,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            195,
+            229,
+            300
+          ]
+        },
+        {
+          "class": "friendly_red_hat",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            720,
+            463,
+            817,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            347,
+            613,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-05",
+      "contextId": "val-d",
+      "imageSha256": "e965b9615ffaca30c5471a5f13b45e87e511f56d4102e34697914856e48f2f1d",
+      "sourceRawSha256": "f6f86100b6a456b34aa36a62d179b1dc9855746f820b33b9172292f910f95adc",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 1,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 2
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            465,
+            485,
+            560,
+            602
+          ],
+          "boxRepresentedPx": [
+            348,
+            363,
+            420,
+            452
+          ]
+        },
+        {
+          "class": "ambiguous",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "ambiguous_partial",
+          "boxNativePx": [
+            220,
+            779,
+            293,
+            805
+          ],
+          "boxRepresentedPx": [
+            165,
+            584,
+            220,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-06",
+      "contextId": "val-d",
+      "imageSha256": "8eacfcb8f3ce1b1204f74d8fd551c0cf1adbbf4bf49a3784c3b1a326315fd663",
+      "sourceRawSha256": "3259367ea34f8f964ae8b643c609cc80ad56f33126739511fd49df0b1abc6e80",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            282,
+            1072,
+            399
+          ],
+          "boxRepresentedPx": [
+            732,
+            211,
+            804,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            211,
+            716,
+            302,
+            805
+          ],
+          "boxRepresentedPx": [
+            158,
+            537,
+            227,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-07",
+      "contextId": "val-d",
+      "imageSha256": "16ef0563790f1c9941f0e77d36b5f8916c0d609bcb63efb8cc3af21791ed9049",
+      "sourceRawSha256": "abe5c06ac825d723d8b6d47bc18b76d47ea86bde76837751d8e007add3af6bc7",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            282,
+            816,
+            399
+          ],
+          "boxRepresentedPx": [
+            540,
+            211,
+            612,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-08",
+      "contextId": "val-d",
+      "imageSha256": "43dea2bceb749765d224d522444bff7bafecf4b6e923074e1a7b3cc003601fb9",
+      "sourceRawSha256": "051ef92d86dbd1b4db553320421429f6524ff6e61e7b32a4d212408303c00e97",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-09",
+      "contextId": "val-d",
+      "imageSha256": "3b96ec0f975a05ad3f85ad1714628d43db97157fc047d2c10281483d862798e4",
+      "sourceRawSha256": "5c37bd42a0f79b823d180bfd7f1a19e445044013866f3b1ec2965aebe3859a71",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 1,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 3
+          },
+          "visibility": "partial_identifiable",
+          "boxNativePx": [
+            722,
+            295,
+            815,
+            399
+          ],
+          "boxRepresentedPx": [
+            541,
+            221,
+            612,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-10",
+      "contextId": "val-d",
+      "imageSha256": "d595f36ce4dc98b4972dea2e7faca61864b92518ebb2276d46c60b9bf8a22d00",
+      "sourceRawSha256": "8ebc3bc718c69ac6ef939fddc2fc1df2a08abd0f529a301317115f077747cb7a",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 2,
+            "column": 3
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            721,
+            485,
+            816,
+            602
+          ],
+          "boxRepresentedPx": [
+            540,
+            363,
+            612,
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-11",
+      "contextId": "val-d",
+      "imageSha256": "a61bb932f2688e1ee38aaca769c754ea8ee3593a8e32b1e6a517b06cc4fbe6f6",
+      "sourceRawSha256": "59f4a32fca02ab7a42d8d32429d6f762e3fedd72162988ef81422ec780dedeee",
+      "status": "clear_normal_available",
+      "normalCount": 2,
+      "clearNormalCount": 2,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        },
+        {
+          "row": 3,
+          "column": 4
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 1,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            282,
+            304,
+            399
+          ],
+          "boxRepresentedPx": [
+            156,
+            211,
+            228,
+            300
+          ]
+        },
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 1
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            209,
+            688,
+            304,
+            805
+          ],
+          "boxRepresentedPx": [
+            156,
+            516,
+            228,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val-d-12",
+      "contextId": "val-d",
+      "imageSha256": "34fe9605c8baec2dec741b65efa520ce4be16f6ea23980c904d12c3389e2950c",
+      "sourceRawSha256": "d34317e24007e484bee58189a2ad1fbe95e99fbb3196f3851168263851e2c420",
+      "status": "clear_normal_available",
+      "normalCount": 1,
+      "clearNormalCount": 1,
+      "friendlyRedHatCount": 0,
+      "ambiguousCount": 0,
+      "partialCount": 0,
+      "emptyFrame": false,
+      "emptyHoles": [
+        {
+          "row": 1,
+          "column": 1
+        },
+        {
+          "row": 1,
+          "column": 2
+        },
+        {
+          "row": 1,
+          "column": 3
+        },
+        {
+          "row": 1,
+          "column": 4
+        },
+        {
+          "row": 2,
+          "column": 1
+        },
+        {
+          "row": 2,
+          "column": 2
+        },
+        {
+          "row": 2,
+          "column": 3
+        },
+        {
+          "row": 2,
+          "column": 4
+        },
+        {
+          "row": 3,
+          "column": 1
+        },
+        {
+          "row": 3,
+          "column": 2
+        },
+        {
+          "row": 3,
+          "column": 3
+        }
+      ],
+      "instances": [
+        {
+          "class": "normal",
+          "hole": {
+            "row": 3,
+            "column": 4
+          },
+          "visibility": "full_clear",
+          "boxNativePx": [
+            977,
+            688,
+            1072,
+            805
+          ],
+          "boxRepresentedPx": [
+            732,
+            516,
+            804,
+            604
+          ]
+        }
+      ]
+    }
+  ]
+}
