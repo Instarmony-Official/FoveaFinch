@@ -1,0 +1,79 @@
+{
+  "pass": true,
+  "native": {
+    "pass": true,
+    "failureReasons": [],
+    "matchedSubset": {
+      "labels": {
+        "matched": 5,
+        "expected": 5
+      },
+      "geometry": {
+        "matched": 5,
+        "expected": 5
+      },
+      "fill": {
+        "matched": 5,
+        "expected": 5
+      },
+      "bold": {
+        "matched": 5,
+        "expected": 5
+      },
+      "otherStyle": {
+        "matched": 5,
+        "expected": 5
+      },
+      "directedAttachedEdges": {
+        "matched": 4,
+        "expected": 4
+      }
+    },
+    "actualVertexCount": 5,
+    "actualEdgeCount": 4,
+    "actualAttachedLabelEdges": [
+      {
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Catalog Log"
+      },
+      {
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Rights Desk"
+      },
+      {
+        "sourceLabel": "Scan Batch",
+        "targetLabel": "Quality Check"
+      },
+      {
+        "sourceLabel": "Rights Desk",
+        "targetLabel": "Publish Queue"
+      }
+    ],
+    "expectedAttachedLabelEdges": [
+      {
+        "sourceLabel": "Scan Batch",
+        "targetLabel": "Quality Check"
+      },
+      {
+        "sourceLabel": "Rights Desk",
+        "targetLabel": "Publish Queue"
+      },
+      {
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Catalog Log"
+      },
+      {
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Rights Desk"
+      }
+    ]
+  },
+  "chronology": {
+    "pass": true,
+    "failureReasons": [],
+    "physicalMutationCount": 5,
+    "revisionReceiptCount": 1
+  },
+  "actualNativeSha256": "7f0c3c4bee309f13483495734dcee9b982a056ab745f5ab3b1d532b44ced4249",
+  "runLockSha256": "7d747321a5b72396ad0cfbfb55cc587e813d0d9879c15a33e5b9b9193dd9b8ba"
+}

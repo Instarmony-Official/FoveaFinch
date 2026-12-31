@@ -1,0 +1,327 @@
+{
+  "schema": "text36-actual-run-v1",
+  "rubricOpened": false,
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "actualExactModelIdentification": {
+    "listedExactRequestedModel": true,
+    "listAvailable": true,
+    "elapsedMs": 202.44950000051176
+  },
+  "confirmedManifestSha256": "490f300b87f86fdda7d241b37ea64fdf81a6d9b12bb58143118d524ac6607f68",
+  "plannedArms": 3,
+  "arms": [
+    {
+      "mode": "layered_async",
+      "status": "completed_controller",
+      "reason": "all_actual_model_proposed_operations_verified",
+      "trialSha256": "6aec330eeda00f01f4cc896df1a4d81e617940766517d3ef6ad25dec847b65b8",
+      "lockSha256": "9d80b921b822a185ce403a7356f82b1c1b15fe2990c2e1e4e51d8a52d1280417"
+    },
+    {
+      "mode": "direct_blocking",
+      "status": "completed_controller",
+      "reason": "all_actual_model_proposed_operations_verified",
+      "trialSha256": "270189067525ae66ea956b6d743ea277c7ed980c2665a24f05c9d79387d1ed45",
+      "lockSha256": "7d747321a5b72396ad0cfbfb55cc587e813d0d9879c15a33e5b9b9193dd9b8ba"
+    },
+    {
+      "mode": "direct_async",
+      "status": "completed_controller",
+      "reason": "all_actual_model_proposed_operations_verified",
+      "trialSha256": "1c876dbfeb7c4b43254c9646c5e7371a20fc6950c5312c802b15d8377bc9d3d5",
+      "lockSha256": "e40254db78eff41ce6139fbc027dbe5b44f49736da653d4440e99e9741f07e28"
+    }
+  ],
+  "actualCalls": 4,
+  "sharedCompile": {
+    "actualStartedNs": 28817983148600,
+    "actualCompletedNs": 28852206665500,
+    "inputVisibleSummary": {
+      "initialUserRequest": "We are revising the workflow for publishing digitized museum collections. First rename Scan Review to Quality Check and finish that edit before touching anything else. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Rename Publish Queue to Fast Publish. Add a directed arrow from Quality Check to Fast Publish so reviewed scans can enter publication right away. Keep both existing arrows, all card positions and sizes, and everything else as-is. Stop when these six changes are complete.",
+      "currentUserRequest": "We are revising the workflow for publishing digitized museum collections. First rename Scan Review to Quality Check and finish that edit before touching anything else. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Rename Publish Queue to Fast Publish. Add a directed arrow from Quality Check to Fast Publish so reviewed scans can enter publication right away. Keep both existing arrows, all card positions and sizes, and everything else as-is. Stop when these six changes are complete.",
+      "currentGoalVersion": 1,
+      "alreadyVerifiedOperations": [],
+      "pendingStableOperations": [],
+      "actualVisibleObservation": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Scan Review",
+            "confidence": 0.99983,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 288
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.98231,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 304
+          }
+        ],
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Scan Review",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "allVisibleLabelsUniqueReadable": true,
+        "visibleGraphFullyResolved": true
+      }
+    },
+    "response": {
+      "finish": "stop",
+      "elapsedMs": 34223.36,
+      "inputTokens": 5168,
+      "outputTokens": 411,
+      "usage": {
+        "prompt_tokens": 5168,
+        "completion_tokens": 411,
+        "total_tokens": 5579,
+        "reasoning_tokens": 299,
+        "completion_tokens_details": {
+          "reasoning_tokens": 299
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "reasoningReturned": true,
+      "reasoningCharCount": 1406,
+      "requestedEffort": "max",
+      "requestedMaxCompletion": 16384,
+      "publicModel": "deepseek-v4.1-flash-1214 max"
+    },
+    "actualResponseContentSha256": "2e62fef9dddd252ece38b6ebb5b5c993a1419b50f56e606a76534a3c79b6e24f",
+    "parsedOperations": [
+      {
+        "op": "rename",
+        "sourceLabel": "Scan Review",
+        "newLabel": "Quality Check"
+      },
+      {
+        "op": "bold",
+        "sourceLabel": "Quality Check",
+        "bold": true
+      },
+      {
+        "op": "fill",
+        "sourceLabel": "Catalog Log",
+        "color": "#F8CECC"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Catalog Log"
+      },
+      {
+        "op": "rename",
+        "sourceLabel": "Publish Queue",
+        "newLabel": "Fast Publish"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Fast Publish"
+      }
+    ],
+    "setupMs": 2357.656,
+    "error": null,
+    "recording": {
+      "file": "actual-browser.webm",
+      "bytes": 1082064,
+      "sha256": "12c5428f029cd3c257ea371482009133cb24da752b8d1ea9be87a8975d0c727d",
+      "actualUncutBrowserRecording": true,
+      "recordedViewport": [
+        1152,
+        750
+      ],
+      "browserPageLoadStartNs": 28816175070400,
+      "contextClosedNs": 28854673249200,
+      "actualContextWallMs": 38498.179
+    }
+  }
+}

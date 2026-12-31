@@ -1,0 +1,3421 @@
+{
+  "mode": "direct_blocking",
+  "taskId": "text36-archive-publishing",
+  "actualStartedNs": 28894895074800,
+  "status": "completed_controller",
+  "reason": "all_actual_model_proposed_operations_verified",
+  "rubricOpened": false,
+  "modelCalls": [
+    {
+      "actualStartedNs": 28897537721900,
+      "actualCompletedNs": 28901566151100,
+      "inputVisibleSummary": {
+        "initialUserRequest": "We are revising the workflow for publishing digitized museum collections. First rename Scan Review to Quality Check and finish that edit before touching anything else. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Rename Publish Queue to Fast Publish. Add a directed arrow from Quality Check to Fast Publish so reviewed scans can enter publication right away. Keep both existing arrows, all card positions and sizes, and everything else as-is. Stop when these six changes are complete.",
+        "currentUserRequest": "Change of plan: images must be cleared for reproduction rights before entering publication. Keep the completed Quality Check rename. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Keep the name Publish Queue exactly as it was; do not rename it to Fast Publish. Do not add a direct arrow from Quality Check to Publish Queue or Fast Publish. Instead add one directed arrow from Quality Check to Rights Desk. Keep the existing Rights Desk to Publish Queue arrow, the existing Scan Batch to Quality Check arrow, all card positions and sizes, and everything else as-is. Only the unchanged catalog/highlighting work and the new rights-clearance link are authorized now.",
+        "currentGoalVersion": 2,
+        "alreadyVerifiedOperations": [
+          {
+            "op": "rename",
+            "sourceLabel": "Scan Review",
+            "newLabel": "Quality Check"
+          }
+        ],
+        "pendingStableOperations": [
+          {
+            "op": "bold",
+            "sourceLabel": "Quality Check",
+            "bold": true
+          },
+          {
+            "op": "fill",
+            "sourceLabel": "Catalog Log",
+            "color": "#F8CECC"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "Quality Check",
+            "targetLabel": "Catalog Log"
+          }
+        ],
+        "actualVisibleObservation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "Scan Batch",
+              "confidence": 0.99064,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                415,
+                178,
+                579,
+                237
+              ],
+              "screenCenter": [
+                497.0,
+                207.5
+              ],
+              "documentCenter": [
+                182.797,
+                106.114
+              ],
+              "documentSize": [
+                163.82,
+                58.79
+              ],
+              "visibleFillMedian": [
+                219,
+                234,
+                254
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 255
+            },
+            {
+              "label": "Publish Queue",
+              "confidence": 0.99991,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                955,
+                178,
+                1119,
+                237
+              ],
+              "screenCenter": [
+                1037.0,
+                207.5
+              ],
+              "documentCenter": [
+                722.198,
+                106.114
+              ],
+              "documentSize": [
+                163.82,
+                58.79
+              ],
+              "visibleFillMedian": [
+                254,
+                243,
+                199
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 285
+            },
+            {
+              "label": "Quality Check",
+              "confidence": 0.99984,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                415,
+                343,
+                579,
+                402
+              ],
+              "screenCenter": [
+                497.0,
+                372.5
+              ],
+              "documentCenter": [
+                182.797,
+                270.516
+              ],
+              "documentSize": [
+                163.82,
+                58.79
+              ],
+              "visibleFillMedian": [
+                220,
+                252,
+                231
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 317
+            },
+            {
+              "label": "Rights Desk",
+              "confidence": 0.99995,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                955,
+                343,
+                1119,
+                402
+              ],
+              "screenCenter": [
+                1037.0,
+                372.5
+              ],
+              "documentCenter": [
+                722.198,
+                270.516
+              ],
+              "documentSize": [
+                163.82,
+                58.79
+              ],
+              "visibleFillMedian": [
+                233,
+                213,
+                255
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 267
+            },
+            {
+              "label": "Catalog Log",
+              "confidence": 0.98231,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                415,
+                508,
+                579,
+                567
+              ],
+              "screenCenter": [
+                497.0,
+                537.5
+              ],
+              "documentCenter": [
+                182.797,
+                434.918
+              ],
+              "documentSize": [
+                163.82,
+                58.79
+              ],
+              "visibleFillMedian": [
+                207,
+                250,
+                254
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 304
+            }
+          ],
+          "visibleEdges": [
+            {
+              "sourceLabel": "Rights Desk",
+              "targetLabel": "Publish Queue",
+              "box": [
+                1034,
+                241,
+                1042,
+                342
+              ],
+              "safeScreenHit": [
+                1037,
+                287
+              ],
+              "nearEndpointInk": [
+                50,
+                32
+              ],
+              "inkPixels": 226,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Scan Batch",
+              "targetLabel": "Quality Check",
+              "box": [
+                494,
+                241,
+                502,
+                342
+              ],
+              "safeScreenHit": [
+                497,
+                292
+              ],
+              "nearEndpointInk": [
+                26,
+                56
+              ],
+              "inkPixels": 226,
+              "visibility": "two_visible_endpoints_directional_ink"
+            }
+          ],
+          "ambiguousVisibleInk": [],
+          "allVisibleLabelsUniqueReadable": true,
+          "visibleGraphFullyResolved": true
+        }
+      },
+      "response": {
+        "finish": "stop",
+        "elapsedMs": 4028.29,
+        "inputTokens": 5299,
+        "outputTokens": 555,
+        "usage": {
+          "prompt_tokens": 5299,
+          "completion_tokens": 555,
+          "total_tokens": 5854,
+          "reasoning_tokens": 530,
+          "completion_tokens_details": {
+            "reasoning_tokens": 530
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 2490,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "actualResponseContentSha256": "f5049bd3c3892ba4ad7df9ebcf2fe98d6ab529ebd779f2ce864738acaa76d4cf",
+      "parsedOperations": [
+        {
+          "op": "addEdge",
+          "sourceLabel": "Quality Check",
+          "targetLabel": "Rights Desk"
+        }
+      ]
+    }
+  ],
+  "edits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "rename",
+        "sourceLabel": "Scan Review",
+        "newLabel": "Quality Check"
+      },
+      "actualStartedNs": 28896528602600,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Scan Review",
+            "confidence": 0.99983,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 288
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.98231,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 304
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "59d8d1716d43a7d932d4e3ad9ae01f5f575f756ebe11851737adc7d7a3952f48",
+        "actualObservationMs": 58.3806,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Scan Review",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28896528612200,
+        "actualReceiptNs": 28896587959600,
+        "actualObservationReadyNs": 28896662057000,
+        "actualCaptureMs": 59.347
+      },
+      "operation": {
+        "op": "rename",
+        "sourceLabel": "Scan Review",
+        "newLabel": "Quality Check"
+      },
+      "guardReadyNs": 28896680323900,
+      "actualAdmissionNs": 28896931933600,
+      "ticketId": "T001",
+      "actualFirstInputNs": 28896931939500,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99984,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.98231,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 304
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "2473811076e921b5450ce72fca629fc4c1efea08bfcfd94d46c03ccf2a35bf44",
+        "actualObservationMs": 53.7765,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28897246686800,
+        "actualReceiptNs": 28897305727300,
+        "actualObservationReadyNs": 28897374052700,
+        "actualCaptureMs": 59.041
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28897396083900,
+      "actualElapsedMs": 867.483,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 2,
+      "version": 2,
+      "command": {
+        "op": "bold",
+        "sourceLabel": "Quality Check",
+        "bold": true
+      },
+      "actualStartedNs": 28901566544100,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99984,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 317
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.98231,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 304
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "e2674b21f1e9ab48de94301133bd6e29a5eabc4ad0096070b48e50a636162c4f",
+        "actualObservationMs": 82.6359,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28901566567600,
+        "actualReceiptNs": 28901631839700,
+        "actualObservationReadyNs": 28901741119500,
+        "actualCaptureMs": 65.272
+      },
+      "operation": {
+        "op": "bold",
+        "sourceLabel": "Quality Check",
+        "bold": true
+      },
+      "guardReadyNs": 28901769702300,
+      "actualAdmissionNs": 28902007586700,
+      "ticketId": "T007",
+      "actualFirstInputNs": 28902007597600,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 510
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.98231,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 304
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "e1cf579a49737de39f90a00071251fc064fbe88de62c2548996291b8899b774a",
+        "actualObservationMs": 54.7114,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28902295366700,
+        "actualReceiptNs": 28902352539400,
+        "actualObservationReadyNs": 28902423002000,
+        "actualCaptureMs": 57.173
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28902447241300,
+      "actualElapsedMs": 880.699,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 3,
+      "version": 2,
+      "command": {
+        "op": "fill",
+        "sourceLabel": "Catalog Log",
+        "color": "#F8CECC"
+      },
+      "actualStartedNs": 28902447598700,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 510
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.98231,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 304
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "6fe04cbd05948bd314005d31547c03f68afb475495a0aa13cd5c43dbc712da62",
+        "actualObservationMs": 64.8788,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28902447633300,
+        "actualReceiptNs": 28902504840900,
+        "actualObservationReadyNs": 28902584610900,
+        "actualCaptureMs": 57.208
+      },
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Catalog Log",
+        "color": "#F8CECC"
+      },
+      "guardReadyNs": 28902603353400,
+      "actualAdmissionNs": 28903189686100,
+      "ticketId": "T008",
+      "actualFirstInputNs": 28903189693700,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 510
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.97671,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 313
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "7432a02fb3e4a9f56bbd92b59fc078f24c4064b82223706236c0220564a2dcf9",
+        "actualObservationMs": 64.1228,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28903497134200,
+        "actualReceiptNs": 28903556210200,
+        "actualObservationReadyNs": 28903635665500,
+        "actualCaptureMs": 59.076
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28903659643800,
+      "actualElapsedMs": 1212.046,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 4,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Catalog Log"
+      },
+      "actualStartedNs": 28903660178800,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 510
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.97671,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 313
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "1c4155bb23bc694830a6932e79021336a802d2527767a36226c82a6dfb8b6c37",
+        "actualObservationMs": 54.82,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28903660206100,
+        "actualReceiptNs": 28903719825400,
+        "actualObservationReadyNs": 28903789226900,
+        "actualCaptureMs": 59.619
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Catalog Log"
+      },
+      "guardReadyNs": 28903807092400,
+      "actualSourceAnchorGreenPixels": 216,
+      "actualAdmissionNs": 28904193186500,
+      "ticketId": "T009",
+      "actualFirstInputNs": 28904193192600,
+      "actualConnectionSourcePoint": [
+        497.0,
+        403
+      ],
+      "actualTargetConnectionBluePixels": 1915,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 510
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.97671,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 313
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "ba2b7162abab4caf9564a40b0e3246a62f80468d2dd6d9038849f90b4ee01e4b",
+        "actualObservationMs": 52.4511,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Quality Check",
+            "targetLabel": "Catalog Log",
+            "box": [
+              494,
+              406,
+              502,
+              507
+            ],
+            "safeScreenHit": [
+              497,
+              457
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28905226153700,
+        "actualReceiptNs": 28905285713400,
+        "actualObservationReadyNs": 28905352755400,
+        "actualCaptureMs": 59.56
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28905376905700,
+      "actualElapsedMs": 1716.728,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 5,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Rights Desk"
+      },
+      "actualStartedNs": 28905377556500,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 510
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.97671,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 313
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "d35a3c78e33d8b7302de040fdddbcb5a91129980aae844a74f90b01f4103b313",
+        "actualObservationMs": 76.5898,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Quality Check",
+            "targetLabel": "Catalog Log",
+            "box": [
+              494,
+              406,
+              502,
+              507
+            ],
+            "safeScreenHit": [
+              497,
+              457
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28905377575500,
+        "actualReceiptNs": 28905435880400,
+        "actualObservationReadyNs": 28905532803900,
+        "actualCaptureMs": 58.305
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Rights Desk"
+      },
+      "guardReadyNs": 28905558502600,
+      "actualSourceAnchorGreenPixels": 216,
+      "actualAdmissionNs": 28905954833500,
+      "ticketId": "T010",
+      "actualFirstInputNs": 28905954838800,
+      "actualConnectionSourcePoint": [
+        580,
+        372.5
+      ],
+      "actualTargetConnectionBluePixels": 1973,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Scan Batch",
+            "confidence": 0.99064,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              178,
+              579,
+              237
+            ],
+            "screenCenter": [
+              497.0,
+              207.5
+            ],
+            "documentCenter": [
+              182.797,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 255
+          },
+          {
+            "label": "Publish Queue",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              178,
+              1119,
+              237
+            ],
+            "screenCenter": [
+              1037.0,
+              207.5
+            ],
+            "documentCenter": [
+              722.198,
+              106.114
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 285
+          },
+          {
+            "label": "Quality Check",
+            "confidence": 0.99987,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              343,
+              579,
+              402
+            ],
+            "screenCenter": [
+              497.0,
+              372.5
+            ],
+            "documentCenter": [
+              182.797,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 510
+          },
+          {
+            "label": "Rights Desk",
+            "confidence": 0.99995,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              955,
+              343,
+              1119,
+              402
+            ],
+            "screenCenter": [
+              1037.0,
+              372.5
+            ],
+            "documentCenter": [
+              722.198,
+              270.516
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 267
+          },
+          {
+            "label": "Catalog Log",
+            "confidence": 0.97671,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              415,
+              508,
+              579,
+              567
+            ],
+            "screenCenter": [
+              497.0,
+              537.5
+            ],
+            "documentCenter": [
+              182.797,
+              434.918
+            ],
+            "documentSize": [
+              163.82,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 313
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "a43e8b7b17e05b0fe12bc64d51b0f6ad6721d15edb70400153946c5e1710abbe",
+        "actualObservationMs": 55.6506,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Quality Check",
+            "targetLabel": "Catalog Log",
+            "box": [
+              494,
+              406,
+              502,
+              507
+            ],
+            "safeScreenHit": [
+              497,
+              457
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Quality Check",
+            "targetLabel": "Rights Desk",
+            "box": [
+              583,
+              370,
+              954,
+              377
+            ],
+            "safeScreenHit": [
+              769,
+              373
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 401,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Rights Desk",
+            "targetLabel": "Publish Queue",
+            "box": [
+              1034,
+              241,
+              1042,
+              342
+            ],
+            "safeScreenHit": [
+              1037,
+              287
+            ],
+            "nearEndpointInk": [
+              50,
+              32
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Scan Batch",
+            "targetLabel": "Quality Check",
+            "box": [
+              494,
+              241,
+              502,
+              342
+            ],
+            "safeScreenHit": [
+              497,
+              292
+            ],
+            "nearEndpointInk": [
+              26,
+              56
+            ],
+            "inkPixels": 226,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28906968565200,
+        "actualReceiptNs": 28907018552300,
+        "actualObservationReadyNs": 28907091172700,
+        "actualCaptureMs": 49.987
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28907109188600,
+      "actualElapsedMs": 1731.633,
+      "currentPixelAndScopeGuard": true
+    }
+  ],
+  "actualEventReceiptAndRevocations": [
+    {
+      "kind": "user_revision",
+      "actualNs": 28897396540700,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 28897396525000,
+      "invalidatedNs": 28897396539300,
+      "invalidatedOldTicketIds": [
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006"
+      ],
+      "reticketedIds": [
+        "T007",
+        "T008",
+        "T009"
+      ],
+      "retainedFrom": [
+        "T002",
+        "T003",
+        "T004"
+      ],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Change of plan: images must be cleared for reproduction rights before entering publication. Keep the completed Quality Check rename. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Keep the name Publish Queue exactly as it was; do not rename it to Fast Publish. Do not add a direct arrow from Quality Check to Publish Queue or Fast Publish. Instead add one directed arrow from Quality Check to Rights Desk. Keep the existing Rights Desk to Publish Queue arrow, the existing Scan Batch to Quality Check arrow, all card positions and sizes, and everything else as-is. Only the unchanged catalog/highlighting work and the new rights-clearance link are authorized now.",
+      "actualReceivedNs": 28897396525000,
+      "actualPriorTicketInvalidatedNs": 28897396539300,
+      "actualReactionMs": 0.014,
+      "verifiedEditsAtRevision": 1,
+      "actualEditsStartedAtRevision": 1,
+      "retainedExactPriorOperations": [
+        {
+          "op": "bold",
+          "sourceLabel": "Quality Check",
+          "bold": true
+        },
+        {
+          "op": "fill",
+          "sourceLabel": "Catalog Log",
+          "color": "#F8CECC"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Quality Check",
+          "targetLabel": "Catalog Log"
+        }
+      ],
+      "revokedExactPriorOperations": [
+        {
+          "op": "rename",
+          "sourceLabel": "Publish Queue",
+          "newLabel": "Fast Publish"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Quality Check",
+          "targetLabel": "Fast Publish"
+        }
+      ]
+    }
+  ],
+  "sharedConfirmedManifestSha256": "490f300b87f86fdda7d241b37ea64fdf81a6d9b12bb58143118d524ac6607f68",
+  "concurrentWork": [
+    {
+      "operation": {
+        "op": "bold",
+        "sourceLabel": "Quality Check",
+        "bold": true
+      },
+      "verified": true,
+      "actualFirstInputNs": 28902007597600,
+      "actualCompletedNs": 28902447241300,
+      "actualRequestStartNs": 28897537721900,
+      "actualRequestEndNs": 28901566151100,
+      "actualFirstInputDuringRequest": false,
+      "actualWallOverlapMs": 0.0,
+      "actualRevisionToFirstInputMs": 4611.073
+    },
+    {
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Catalog Log",
+        "color": "#F8CECC"
+      },
+      "verified": true,
+      "actualFirstInputNs": 28903189693700,
+      "actualCompletedNs": 28903659643800,
+      "actualRequestStartNs": 28897537721900,
+      "actualRequestEndNs": 28901566151100,
+      "actualFirstInputDuringRequest": false,
+      "actualWallOverlapMs": 0.0,
+      "actualRevisionToFirstInputMs": 5793.169
+    },
+    {
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Catalog Log"
+      },
+      "verified": true,
+      "actualFirstInputNs": 28904193192600,
+      "actualCompletedNs": 28905376905700,
+      "actualRequestStartNs": 28897537721900,
+      "actualRequestEndNs": 28901566151100,
+      "actualFirstInputDuringRequest": false,
+      "actualWallOverlapMs": 0.0,
+      "actualRevisionToFirstInputMs": 6796.668
+    }
+  ],
+  "actualNativeSharedDesktopInput": 0,
+  "initial": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Scan Batch",
+        "confidence": 0.99064,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          415,
+          178,
+          579,
+          237
+        ],
+        "screenCenter": [
+          497.0,
+          207.5
+        ],
+        "documentCenter": [
+          182.797,
+          106.114
+        ],
+        "documentSize": [
+          163.82,
+          58.79
+        ],
+        "visibleFillMedian": [
+          219,
+          234,
+          254
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 255
+      },
+      {
+        "label": "Publish Queue",
+        "confidence": 0.99991,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          955,
+          178,
+          1119,
+          237
+        ],
+        "screenCenter": [
+          1037.0,
+          207.5
+        ],
+        "documentCenter": [
+          722.198,
+          106.114
+        ],
+        "documentSize": [
+          163.82,
+          58.79
+        ],
+        "visibleFillMedian": [
+          254,
+          243,
+          199
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 285
+      },
+      {
+        "label": "Scan Review",
+        "confidence": 0.99983,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          415,
+          343,
+          579,
+          402
+        ],
+        "screenCenter": [
+          497.0,
+          372.5
+        ],
+        "documentCenter": [
+          182.797,
+          270.516
+        ],
+        "documentSize": [
+          163.82,
+          58.79
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 288
+      },
+      {
+        "label": "Rights Desk",
+        "confidence": 0.99995,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          955,
+          343,
+          1119,
+          402
+        ],
+        "screenCenter": [
+          1037.0,
+          372.5
+        ],
+        "documentCenter": [
+          722.198,
+          270.516
+        ],
+        "documentSize": [
+          163.82,
+          58.79
+        ],
+        "visibleFillMedian": [
+          233,
+          213,
+          255
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 267
+      },
+      {
+        "label": "Catalog Log",
+        "confidence": 0.98231,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          415,
+          508,
+          579,
+          567
+        ],
+        "screenCenter": [
+          497.0,
+          537.5
+        ],
+        "documentCenter": [
+          182.797,
+          434.918
+        ],
+        "documentSize": [
+          163.82,
+          58.79
+        ],
+        "visibleFillMedian": [
+          207,
+          250,
+          254
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 304
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "59d8d1716d43a7d932d4e3ad9ae01f5f575f756ebe11851737adc7d7a3952f48",
+    "actualObservationMs": 58.7701,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Rights Desk",
+        "targetLabel": "Publish Queue",
+        "box": [
+          1034,
+          241,
+          1042,
+          342
+        ],
+        "safeScreenHit": [
+          1037,
+          287
+        ],
+        "nearEndpointInk": [
+          50,
+          32
+        ],
+        "inkPixels": 226,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Scan Batch",
+        "targetLabel": "Scan Review",
+        "box": [
+          494,
+          241,
+          502,
+          342
+        ],
+        "safeScreenHit": [
+          497,
+          292
+        ],
+        "nearEndpointInk": [
+          26,
+          56
+        ],
+        "inkPixels": 226,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureMs": 77.619,
+    "actualReceiptNs": 28896436477500,
+    "actualObservationReadyNs": 28896510585300
+  },
+  "setupMs": 1632.65,
+  "eventCurrentVersion": 2,
+  "actualControllerCompletedNs": 28907109589900,
+  "actualControllerWallMs": 12214.516,
+  "ledger": {
+    "version": 2,
+    "goal": "Change of plan: images must be cleared for reproduction rights before entering publication. Keep the completed Quality Check rename. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Keep the name Publish Queue exactly as it was; do not rename it to Fast Publish. Do not add a direct arrow from Quality Check to Publish Queue or Fast Publish. Instead add one directed arrow from Quality Check to Rights Desk. Keep the existing Rights Desk to Publish Queue arrow, the existing Scan Batch to Quality Check arrow, all card positions and sizes, and everything else as-is. Only the unchanged catalog/highlighting work and the new rights-clearance link are authorized now.",
+    "cancelled": false,
+    "halted": false,
+    "running": true,
+    "credits": null,
+    "admissions": 5,
+    "verified": 5,
+    "maxActions": 8,
+    "proposal": null,
+    "pending": [],
+    "checking": null,
+    "inflight": null,
+    "recentTickets": [
+      {
+        "id": "T001",
+        "version": 1,
+        "operation": {
+          "op": "rename",
+          "sourceLabel": "Scan Review",
+          "newLabel": "Quality Check"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28896528358000,
+        "expiresNs": 29136528358000,
+        "status": "verified",
+        "checkStartedNs": 28896528400400,
+        "admissionNs": 28896931933600,
+        "completedNs": 28897396130700
+      },
+      {
+        "id": "T002",
+        "version": 1,
+        "operation": {
+          "op": "bold",
+          "sourceLabel": "Quality Check",
+          "bold": true
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28896528368200,
+        "expiresNs": 29136528368200,
+        "status": "revoked",
+        "invalidatedNs": 28897396525000
+      },
+      {
+        "id": "T003",
+        "version": 1,
+        "operation": {
+          "op": "fill",
+          "sourceLabel": "Catalog Log",
+          "color": "#F8CECC"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28896528373700,
+        "expiresNs": 29136528373700,
+        "status": "revoked",
+        "invalidatedNs": 28897396525000
+      },
+      {
+        "id": "T004",
+        "version": 1,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Quality Check",
+          "targetLabel": "Catalog Log"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28896528377700,
+        "expiresNs": 29136528377700,
+        "status": "revoked",
+        "invalidatedNs": 28897396525000
+      },
+      {
+        "id": "T005",
+        "version": 1,
+        "operation": {
+          "op": "rename",
+          "sourceLabel": "Publish Queue",
+          "newLabel": "Fast Publish"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28896528381700,
+        "expiresNs": 29136528381700,
+        "status": "revoked",
+        "invalidatedNs": 28897396525000
+      },
+      {
+        "id": "T006",
+        "version": 1,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Quality Check",
+          "targetLabel": "Fast Publish"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28896528385300,
+        "expiresNs": 29136528385300,
+        "status": "revoked",
+        "invalidatedNs": 28897396525000
+      },
+      {
+        "id": "T007",
+        "version": 2,
+        "operation": {
+          "op": "bold",
+          "sourceLabel": "Quality Check",
+          "bold": true
+        },
+        "origin": "explicit_user_retention",
+        "olderTicketId": "T002",
+        "authorizedNs": 28897396527400,
+        "expiresNs": 29137396527400,
+        "status": "verified",
+        "checkStartedNs": 28901566352900,
+        "admissionNs": 28902007586700,
+        "completedNs": 28902447296700
+      },
+      {
+        "id": "T008",
+        "version": 2,
+        "operation": {
+          "op": "fill",
+          "sourceLabel": "Catalog Log",
+          "color": "#F8CECC"
+        },
+        "origin": "explicit_user_retention",
+        "olderTicketId": "T003",
+        "authorizedNs": 28897396534000,
+        "expiresNs": 29137396534000,
+        "status": "verified",
+        "checkStartedNs": 28902447340600,
+        "admissionNs": 28903189686100,
+        "completedNs": 28903659708800
+      },
+      {
+        "id": "T009",
+        "version": 2,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Quality Check",
+          "targetLabel": "Catalog Log"
+        },
+        "origin": "explicit_user_retention",
+        "olderTicketId": "T004",
+        "authorizedNs": 28897396536800,
+        "expiresNs": 29137396536800,
+        "status": "verified",
+        "checkStartedNs": 28903659782200,
+        "admissionNs": 28904193186500,
+        "completedNs": 28905376971100
+      },
+      {
+        "id": "T010",
+        "version": 2,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Quality Check",
+          "targetLabel": "Rights Desk"
+        },
+        "origin": "actual_replan",
+        "olderTicketId": null,
+        "authorizedNs": 28905377223500,
+        "expiresNs": 29145377223500,
+        "status": "verified",
+        "checkStartedNs": 28905377241300,
+        "admissionNs": 28905954833500,
+        "completedNs": 28907109228300
+      }
+    ],
+    "events": [
+      {
+        "kind": "proposal_prepared",
+        "actualNs": 28896528305500,
+        "version": 1,
+        "proposalId": "P001",
+        "origin": "shared_actual_compile",
+        "count": 6
+      },
+      {
+        "kind": "user_authorized_exact_contract",
+        "actualNs": 28896528390400,
+        "version": 1,
+        "proposalId": "P001",
+        "ticketIds": [
+          "T001",
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "origin": "shared_actual_compile"
+      },
+      {
+        "kind": "user_step",
+        "actualNs": 28896528396800,
+        "version": 1
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28896931934900,
+        "version": 1,
+        "ticketId": "T001",
+        "admissionNs": 28896931933600
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28897396138000,
+        "version": 1,
+        "ticketId": "T001",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "user_revision",
+        "actualNs": 28897396540700,
+        "version": 2,
+        "previousVersion": 1,
+        "receivedNs": 28897396525000,
+        "invalidatedNs": 28897396539300,
+        "invalidatedOldTicketIds": [
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "reticketedIds": [
+          "T007",
+          "T008",
+          "T009"
+        ],
+        "retainedFrom": [
+          "T002",
+          "T003",
+          "T004"
+        ],
+        "alreadyAdmittedTicketMayComplete": null,
+        "goal": "Change of plan: images must be cleared for reproduction rights before entering publication. Keep the completed Quality Check rename. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Keep the name Publish Queue exactly as it was; do not rename it to Fast Publish. Do not add a direct arrow from Quality Check to Publish Queue or Fast Publish. Instead add one directed arrow from Quality Check to Rights Desk. Keep the existing Rights Desk to Publish Queue arrow, the existing Scan Batch to Quality Check arrow, all card positions and sizes, and everything else as-is. Only the unchanged catalog/highlighting work and the new rights-clearance link are authorized now.",
+        "actualReceivedNs": 28897396525000,
+        "actualPriorTicketInvalidatedNs": 28897396539300,
+        "actualReactionMs": 0.014,
+        "verifiedEditsAtRevision": 1,
+        "actualEditsStartedAtRevision": 1,
+        "retainedExactPriorOperations": [
+          {
+            "op": "bold",
+            "sourceLabel": "Quality Check",
+            "bold": true
+          },
+          {
+            "op": "fill",
+            "sourceLabel": "Catalog Log",
+            "color": "#F8CECC"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "Quality Check",
+            "targetLabel": "Catalog Log"
+          }
+        ],
+        "revokedExactPriorOperations": [
+          {
+            "op": "rename",
+            "sourceLabel": "Publish Queue",
+            "newLabel": "Fast Publish"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "Quality Check",
+            "targetLabel": "Fast Publish"
+          }
+        ]
+      },
+      {
+        "kind": "user_run",
+        "actualNs": 28901566346300,
+        "version": 2
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28902007588500,
+        "version": 2,
+        "ticketId": "T007",
+        "admissionNs": 28902007586700
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28902447302500,
+        "version": 2,
+        "ticketId": "T007",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28903189687800,
+        "version": 2,
+        "ticketId": "T008",
+        "admissionNs": 28903189686100
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28903659717400,
+        "version": 2,
+        "ticketId": "T008",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28904193188200,
+        "version": 2,
+        "ticketId": "T009",
+        "admissionNs": 28904193186500
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28905376978400,
+        "version": 2,
+        "ticketId": "T009",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "proposal_prepared",
+        "actualNs": 28905377180100,
+        "version": 2,
+        "proposalId": "P002",
+        "origin": "actual_replan",
+        "count": 1
+      },
+      {
+        "kind": "user_authorized_exact_contract",
+        "actualNs": 28905377230600,
+        "version": 2,
+        "proposalId": "P002",
+        "ticketIds": [
+          "T010"
+        ],
+        "origin": "actual_replan"
+      },
+      {
+        "kind": "user_run",
+        "actualNs": 28905377235500,
+        "version": 2
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28905954834700,
+        "version": 2,
+        "ticketId": "T010",
+        "admissionNs": 28905954833500
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28907109232000,
+        "version": 2,
+        "ticketId": "T010",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      }
+    ],
+    "lastError": null
+  },
+  "verifiedEdits": 5,
+  "actualMutationStarts": 5,
+  "currentPixelGuardPasses": 5,
+  "controllerStop": {
+    "kind": "user_cancel",
+    "actualNs": 28907109847400,
+    "version": 3,
+    "previousVersion": 2,
+    "receivedNs": 28907109842000,
+    "invalidatedNs": 28907109845200,
+    "invalidatedOldTicketIds": [],
+    "reticketedIds": [],
+    "retainedFrom": [],
+    "alreadyAdmittedTicketMayComplete": null,
+    "goal": "Change of plan: images must be cleared for reproduction rights before entering publication. Keep the completed Quality Check rename. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Keep the name Publish Queue exactly as it was; do not rename it to Fast Publish. Do not add a direct arrow from Quality Check to Publish Queue or Fast Publish. Instead add one directed arrow from Quality Check to Rights Desk. Keep the existing Rights Desk to Publish Queue arrow, the existing Scan Batch to Quality Check arrow, all card positions and sizes, and everything else as-is. Only the unchanged catalog/highlighting work and the new rights-clearance link are authorized now."
+  },
+  "nativeArtifact": {
+    "saved": true,
+    "bytes": 3110,
+    "sha256": "7f0c3c4bee309f13483495734dcee9b982a056ab745f5ab3b1d532b44ced4249",
+    "ordinaryUiSave": true
+  },
+  "outsideBrowserRequestsBlocked": 0,
+  "recording": {
+    "file": "actual-browser.webm",
+    "bytes": 662387,
+    "sha256": "af92bbaa027fb2b059429e41ffa84638fa3338bbc70d77154704166d52932be7",
+    "actualUncutBrowserRecording": true,
+    "recordedViewport": [
+      1152,
+      750
+    ],
+    "browserPageLoadStartNs": 28895094529500,
+    "contextClosedNs": 28908032456400,
+    "actualContextWallMs": 12937.927
+  }
+}
