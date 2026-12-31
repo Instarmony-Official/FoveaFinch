@@ -335,6 +335,18 @@
     try {await action("revise",{goal,retainIds:retainedIds(),version:state?.version,runRetained:$("run-retained").checked,askModel:$("ask-on-revise").checked},{success:"Goal revision submitted. Review the new version and retained work."});goalDirty=false;retained.clear();pendingSignature="";} catch {}
   });
   for (const name of ["run","step","pause","cancel"]) $(name).addEventListener("click", () => fire(name,{version:state?.version}));
+  $("download-frame").addEventListener("click", async () => {
+    try {
+      if(!displayed || !state || state.running || state.checking || state.inflight || !same(displayed.frameId,state.frameId)) throw Error("Wait for the current verified native view.");
+      const expected={frameId:displayed.frameId,version:state.version};
+      const res=await fetch("/api/frame",{headers:headers(),credentials:"same-origin",cache:"no-store"});
+      if(!res.ok || !same(res.headers.get("X-FF-Frame-Id"),expected.frameId))throw Error("Native frame changed. Review the latest view before downloading.");
+      const bytes=await res.blob(),current=await api("/api/state");
+      if(!same(current.frameId,expected.frameId)||!same(current.version,expected.version)||current.running||current.checking||current.inflight)throw Error("Native state changed. Download the newly reviewed frame instead.");
+      const url=URL.createObjectURL(bytes),a=node("a");a.href=url;a.download="native-frame-v"+expected.version+"-f"+expected.frameId+".png";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
+      toast("Actual current native PNG downloaded, not an edited illustration.");
+    }catch(e){toast(safeError(e),true);}
+  });
   $("export").addEventListener("click", async () => {
     try {
       await action("export",{version:state?.version},{quiet:true});
@@ -369,6 +381,7 @@
     $("cancel").disabled=blocked||Boolean(state?.cancelled);
     $("revise").disabled=blocked||!$("goal").value.trim();
     $("retain-all").disabled=blocked||!arr(state?.pending).length;
+    $("download-frame").disabled=blocked||!displayed||!same(displayed?.frameId,state?.frameId)||Boolean(state?.running)||Boolean(state?.checking)||Boolean(state?.inflight);
     $("export").disabled=blocked||Boolean(state?.running)||Boolean(state?.checking);
     $("close").disabled=blocked;
   }

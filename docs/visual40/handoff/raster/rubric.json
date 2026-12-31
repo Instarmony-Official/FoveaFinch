@@ -1,0 +1,169 @@
+{
+  "schema": "visual40-independent-native-raster-rubric-v1",
+  "policyMustNotRead": true,
+  "starterSha256": "d3113f1f85836aa607fc8c85878853105c2623fae969be5fe7370d5183f3d8a3",
+  "taskSha256": "279c98abcad55c04ffcba8dc7c73a42a8442fbc8349d61929c6bed2b0e5c3ff7",
+  "imageSize": [
+    840,
+    600
+  ],
+  "records": [
+    {
+      "title": "Stand",
+      "cardBox": [
+        25,
+        112,
+        275,
+        274
+      ],
+      "statusOuterBox": [
+        194,
+        206,
+        258,
+        270
+      ],
+      "statusInteriorBox": [
+        196,
+        208,
+        256,
+        268
+      ]
+    },
+    {
+      "title": "Case",
+      "cardBox": [
+        295,
+        112,
+        545,
+        274
+      ],
+      "statusOuterBox": [
+        464,
+        206,
+        528,
+        270
+      ],
+      "statusInteriorBox": [
+        466,
+        208,
+        526,
+        268
+      ]
+    },
+    {
+      "title": "Cart",
+      "cardBox": [
+        565,
+        112,
+        815,
+        274
+      ],
+      "statusOuterBox": [
+        734,
+        206,
+        798,
+        270
+      ],
+      "statusInteriorBox": [
+        736,
+        208,
+        796,
+        268
+      ]
+    },
+    {
+      "title": "Lamp",
+      "cardBox": [
+        160,
+        374,
+        410,
+        536
+      ],
+      "statusOuterBox": [
+        329,
+        468,
+        393,
+        532
+      ],
+      "statusInteriorBox": [
+        331,
+        470,
+        391,
+        530
+      ]
+    },
+    {
+      "title": "Cable",
+      "cardBox": [
+        430,
+        374,
+        680,
+        536
+      ],
+      "statusOuterBox": [
+        599,
+        468,
+        663,
+        532
+      ],
+      "statusInteriorBox": [
+        601,
+        470,
+        661,
+        530
+      ]
+    }
+  ],
+  "finalStatusRgbByTitle": {
+    "Cable": [
+      0,
+      255,
+      0
+    ],
+    "Lamp": [
+      255,
+      0,
+      0
+    ],
+    "Stand": [
+      0,
+      255,
+      0
+    ],
+    "Case": [
+      255,
+      0,
+      0
+    ]
+  },
+  "expectedVisibleHandoffLabels": [
+    "Cable READY",
+    "Lamp REPAIR",
+    "Stand READY",
+    "Cart HOLD",
+    "Case REPAIR"
+  ],
+  "requiredMarks": [
+    {
+      "op": "mark",
+      "sourceLabel": "Cable",
+      "color": "#00FF00"
+    },
+    {
+      "op": "mark",
+      "sourceLabel": "Lamp",
+      "color": "#FF0000"
+    },
+    {
+      "op": "mark",
+      "sourceLabel": "Stand",
+      "color": "#00FF00"
+    },
+    {
+      "op": "mark",
+      "sourceLabel": "Case",
+      "color": "#FF0000"
+    }
+  ],
+  "nativeInvariant": "exact original opaque dimensions, exact status colors inferred from reviewed diagram, HOLD protected, no outside pixels changed."
+}

@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor,Future
 from PIL import Image
 from foveafinch_sdk.ledger import TicketLedger
 from foveafinch_sdk.contracts import ContractError,require,safe_goal,canonical
-from foveafinch_sdk.session import ModelConfig
+from foveafinch_sdk.model_config import ModelConfig
 from sheet_lab.api_runtime import ApiRuntime
 from .contracts import validate_operations,scope_check
 from .anchors import Anchors,now,ms,digest

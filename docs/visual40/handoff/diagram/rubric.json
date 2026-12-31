@@ -1,0 +1,143 @@
+{
+  "schema": "visual40-independent-native-diagram-rubric-v1",
+  "policyMustNotRead": true,
+  "starterSha256": "a2b42b6c243e4392c72cec103e64a5bc52811dfb24d49a96b47c1637956ce630",
+  "taskSha256": "92446c4b3f63b6a954bb151ba87f31a1b7bd3d1bf43be8f0fc6d55764892fb4f",
+  "fixture": {
+    "nodes": [
+      {
+        "id": "2",
+        "label": "Case HOLD"
+      },
+      {
+        "id": "3",
+        "label": "Cable HOLD"
+      },
+      {
+        "id": "4",
+        "label": "Cart HOLD"
+      },
+      {
+        "id": "5",
+        "label": "Stand HOLD"
+      },
+      {
+        "id": "6",
+        "label": "Lamp HOLD"
+      }
+    ]
+  },
+  "expectedNodes": [
+    {
+      "id": "2",
+      "label": "Case REPAIR",
+      "geometry": {
+        "x": 75,
+        "y": 100,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#DBEAFE",
+      "bold": false
+    },
+    {
+      "id": "3",
+      "label": "Cable READY",
+      "geometry": {
+        "x": 385,
+        "y": 100,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#DCFCE7",
+      "bold": false
+    },
+    {
+      "id": "4",
+      "label": "Cart HOLD",
+      "geometry": {
+        "x": 75,
+        "y": 350,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#FEF3C7",
+      "bold": false
+    },
+    {
+      "id": "5",
+      "label": "Stand READY",
+      "geometry": {
+        "x": 385,
+        "y": 350,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#CFFAFE",
+      "bold": false
+    },
+    {
+      "id": "6",
+      "label": "Lamp REPAIR",
+      "geometry": {
+        "x": 665,
+        "y": 220,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#E9D5FF",
+      "bold": false
+    }
+  ],
+  "expectedEdges": [
+    {
+      "sourceLabel": "Case REPAIR",
+      "targetLabel": "Cable READY"
+    },
+    {
+      "sourceLabel": "Cart HOLD",
+      "targetLabel": "Stand READY"
+    }
+  ],
+  "requiredFirst": {
+    "op": "rename",
+    "sourceLabel": "Cable HOLD",
+    "newLabel": "Cable READY"
+  },
+  "requiredAfter": [
+    {
+      "op": "rename",
+      "sourceLabel": "Lamp HOLD",
+      "newLabel": "Lamp REPAIR"
+    },
+    {
+      "op": "rename",
+      "sourceLabel": "Stand HOLD",
+      "newLabel": "Stand READY"
+    },
+    {
+      "op": "rename",
+      "sourceLabel": "Case HOLD",
+      "newLabel": "Case REPAIR"
+    }
+  ],
+  "stableAfter": [
+    {
+      "op": "rename",
+      "sourceLabel": "Lamp HOLD",
+      "newLabel": "Lamp REPAIR"
+    },
+    {
+      "op": "rename",
+      "sourceLabel": "Stand HOLD",
+      "newLabel": "Stand READY"
+    }
+  ],
+  "revoked": [
+    {
+      "op": "rename",
+      "sourceLabel": "Cart HOLD",
+      "newLabel": "Cart READY"
+    }
+  ]
+}

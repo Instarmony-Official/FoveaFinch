@@ -2,7 +2,7 @@
 import argparse,time,uuid,webbrowser,json
 from pathlib import Path
 from diagram30_lab.host import ROOT
-from foveafinch_sdk.session import ModelConfig
+from foveafinch_sdk.model_config import ModelConfig
 from .session import VisualSession
 from .panel import Panel
 def main():

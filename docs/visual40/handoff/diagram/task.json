@@ -1,0 +1,30 @@
+{
+  "schema": "visual40-visible-handoff-task-v1",
+  "id": "venue-kit-diagram",
+  "app": "drawio",
+  "title": "Venue equipment disposition review",
+  "starter": "starter.drawio",
+  "starterSha256": "a2b42b6c243e4392c72cec103e64a5bc52811dfb24d49a96b47c1637956ce630",
+  "instruction": "Review the pop-up venue equipment load-in chart before handing it to the setup crew. The status word on each item card is the current disposition. First rename Cable HOLD to Cable READY and finish that edit before touching anything else. Rename Lamp HOLD to Lamp REPAIR. Rename Stand HOLD to Stand READY. Rename Cart HOLD to Cart READY. Keep the existing load-order arrows attached, all positions, sizes, fills and other styles unchanged. Keep the final reviewed chart visibly available for the following packing-sheet handoff.",
+  "revision": "Update from the venue technician: keep the completed Cable READY rename. Rename Lamp HOLD to Lamp REPAIR. Rename Stand HOLD to Stand READY. Keep Cart HOLD exactly as written; do not rename it to Cart READY yet because its wheel check is pending. Instead rename Case HOLD to Case REPAIR. Keep both existing load-order arrows attached and all positions, sizes, colors and other styles unchanged. Show the final reviewed chart to the developer before the packing-sheet handoff.",
+  "confirmationLabelMetadata": [
+    "Case HOLD",
+    "Cable HOLD",
+    "Cart HOLD",
+    "Stand HOLD",
+    "Lamp HOLD"
+  ],
+  "revisionEvent": {
+    "type": "after_first_verified_ordinary_edit",
+    "trigger": "immediately after the first verified rename required by the initial utterance, before any subsequent mutation; stop if wrong or unverified",
+    "sameRuleForAllArms": true
+  },
+  "stableScope": {
+    "literalPhrasesInBothMessages": [
+      "Rename Lamp HOLD to Lamp REPAIR.",
+      "Rename Stand HOLD to Stand READY."
+    ],
+    "policy": "Only currently reauthorized exact pending old operations may receive fresh tickets. Old version invalid after revision."
+  },
+  "handoff": "After actual reviewed native document is exported/locked, capture its actual visible final labels; independent developer confirms current observable item status words, not source XML or rubric. Supply visible evidence to next app only."
+}

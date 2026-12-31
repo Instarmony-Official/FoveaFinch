@@ -1,0 +1,18 @@
+{
+  "schema": "visual40-visible-handoff-task-v1",
+  "id": "venue-kit-raster",
+  "app": "jspaint",
+  "title": "Venue kit packing sheet",
+  "starter": "starter.png",
+  "starterSha256": "d3113f1f85836aa607fc8c85878853105c2623fae969be5fe7370d5183f3d8a3",
+  "instruction": "Use the actual final visible reviewed chart from the previous application, not the initial request or old plan. For each exact item name on this packing sheet, find that same item and read its final status word in the actual chart screenshot. READY means fill only that item’s enclosed white STATUS square with pure green (#00FF00). REPAIR means fill only that item’s enclosed white STATUS square with pure red (#FF0000). HOLD means leave its STATUS square white and do not mark it. If the chart evidence is missing, unclear, duplicate or not the final reviewed chart, stop for confirmation. Verify each current visible square, and leave all other pixels unchanged. The developer chooses each intended mark from the chart evidence; no source-file or rubric read, no pre-supplied list of item/color answers.",
+  "confirmationLabelMetadata": [
+    "Stand",
+    "Case",
+    "Cart",
+    "Lamp",
+    "Cable"
+  ],
+  "handoffSource": "actual reviewed draw.io final screenshot, developer confirmed observed label evidence for all five original items, captured after last verified revision action",
+  "allowedMacro": "mark current confirmed enclosed status square red or green only, hold unmarked"
+}

@@ -14,6 +14,14 @@ from diagram30_lab.vision import Observer as CropOCR
 from editor_lab.host import Editor,VIEW
 from editor_lab.pixels import Anchors as PaintChrome
 from foveafinch_sdk.contracts import require
+def save_paint_native(e):
+    # The exact original visible native Save As macro from the earlier JS Paint
+    # recorder, now free of the old experimental observer imports.
+    a=PaintChrome();a.assert_anchor(e.frame(),'classic-file',.86);e.key('Control+Shift+s');a.assert_anchor(e.frame(),'save-title',.90)
+    a.assert_anchor(e.frame(),'save-png',.90);e.click(480,375);e.key('Control+a');e.text('foveafinch-output')
+    f=e.capture('save-dialog');a.assert_anchor(f,'save-png',.90);a.assert_anchor(f,'save-button',.90);e.click(695,377)
+    return e.finish_download()
+
 class OwnedPaintEditor(Editor):
     def allow(self):
         if self.stopped or self.page.is_closed() or not self.page.url.startswith(self.host.origin+'/') or len(self.ctx.pages)!=1:raise RuntimeError('Input outside owned isolated native editor')
@@ -67,8 +75,7 @@ class App:
         if self.name=='drawio':
             p=self.out/'actual-output.drawio';self.h.save_native(p,self.ocr)
         else:
-            from text37_lab.native import save_png
-            p=save_png(self.h,self.out/'native-paint');require(p is not None,'Native Save dialog did not create a verified download')
+            p=save_paint_native(self.h);require(p is not None,'Native Save dialog did not create a verified download')
             dst=self.out/'actual-output.png';require(not dst.exists(),'Output already exists');shutil.copyfile(p,dst);p=dst
         self.exported=True;return p
     def close(self):

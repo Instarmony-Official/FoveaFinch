@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 import json,sys,copy,time,re,hashlib
 from foveafinch_visual.ui_rehearsal import UI,sha,dump
 from foveafinch_visual.anchors import now,ms
-from foveafinch_sdk.session import ModelConfig
+from foveafinch_sdk.model_config import ModelConfig
 from diagram30_lab.host import ROOT
 D=ROOT/'docs/visual39';A=D/'author-tasks';M=D/'author-confirmed-targets.json'
 PUB='deepseek-v4.1-flash-1214 max'
