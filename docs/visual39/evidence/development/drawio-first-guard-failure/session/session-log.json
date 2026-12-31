@@ -1,0 +1,343 @@
+{
+  "schema": "foveafinch-visual-session-v1",
+  "app": "drawio",
+  "mode": "layered_async",
+  "starterSha256": "bea5b447de93c6394c0e28a3fd1de82cf6b281a79bee0c4015e159930701a674",
+  "modelMode": "offline_manual",
+  "actualModelCalls": 0,
+  "actualModelCostKnown": false,
+  "actualSharedDesktopInput": 0,
+  "actualCloseCompleted": true,
+  "status": "closed",
+  "error": null,
+  "targetEvents": [
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32259035476500,
+      "confirmationComputeMs": 0.388,
+      "id": "river",
+      "label": "River Input",
+      "box": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "allowed": [
+        "rename",
+        "bold",
+        "drag"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 127,
+      "actualPatchSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05"
+    },
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32260281392200,
+      "confirmationComputeMs": 0.24,
+      "id": "ocean",
+      "label": "Ocean Output",
+      "box": [
+        805,
+        223,
+        954,
+        282
+      ],
+      "allowed": [
+        "rename",
+        "bold"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 110,
+      "actualPatchSha256": "8d3e78a238126bea20ec64fdc1088b8a8c40b6c26b91615ab0279866e64f2230"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "river",
+      "actualNs": 32262245026900,
+      "label": "Water Source",
+      "box": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "patchSha256": "7655d7fa4b8fd83a010eec9cdc286bb8c0539848b6c560486c58b548bbe478a9"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "river",
+      "actualNs": 32262915007900,
+      "label": "Water Source",
+      "box": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "patchSha256": "f2e49fe64a6e87b22c08c3e18e4ab690758672690f8b4bfffe9312d4053ba1c8"
+    }
+  ],
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 32260817359300,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 3
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 32261033804600,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001",
+        "T002",
+        "T003"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_run",
+      "actualNs": 32261102608000,
+      "version": 1
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32261406220200,
+      "version": 1,
+      "ticketId": "T001",
+      "admissionNs": 32261406215700
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32262270411800,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32262356109600,
+      "version": 1,
+      "ticketId": "T002",
+      "admissionNs": 32262356107200
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32262940674300,
+      "version": 1,
+      "ticketId": "T002",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32263036293700,
+      "version": 1,
+      "ticketId": "T003",
+      "admissionNs": 32263036291400
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32263953213300,
+      "version": 1,
+      "ticketId": "T003",
+      "admitted": true,
+      "verified": false,
+      "endStatus": "failed",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_cancel_halted",
+      "actualNs": 32264315923500,
+      "version": 1
+    },
+    {
+      "kind": "user_cancel_halted",
+      "actualNs": 32264316005400,
+      "version": 1
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "river",
+        "newLabel": "Water Source"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32261033780800,
+      "expiresNs": 32501033780800,
+      "status": "verified",
+      "checkStartedNs": 32261102738200,
+      "admissionNs": 32261406215700,
+      "completedNs": 32262270405900
+    },
+    {
+      "id": "T002",
+      "version": 1,
+      "operation": {
+        "op": "bold",
+        "target": "river",
+        "bold": true
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32261033794700,
+      "expiresNs": 32501033794700,
+      "status": "verified",
+      "checkStartedNs": 32262271409200,
+      "admissionNs": 32262356107200,
+      "completedNs": 32262940668800
+    },
+    {
+      "id": "T003",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "ocean",
+        "newLabel": "Output Port"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32261033800500,
+      "expiresNs": 32501033800500,
+      "status": "failed",
+      "checkStartedNs": 32262943203700,
+      "admissionNs": 32263036291400,
+      "completedNs": 32263953187400
+    }
+  ],
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "river",
+        "newLabel": "Water Source"
+      },
+      "command": {
+        "op": "rename",
+        "target": "river",
+        "newLabel": "Water Source"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32261102763100,
+      "physical": true,
+      "actualInputEvents": 5,
+      "actualReceiptNs": 32261175396400,
+      "actualCaptureMs": 71.86,
+      "targetProofSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05",
+      "actualCurrentTargetBox": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "actualBeforeLabel": "River Input",
+      "actualGuardReadyNs": 32261406193300,
+      "actualAdmissionNs": 32261406215700,
+      "actualFirstInputNs": 32261406223300,
+      "actualAfterLabel": "Water Source",
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32262270387000,
+      "actualElapsedMs": 1167.624
+    },
+    {
+      "ticketId": "T002",
+      "version": 1,
+      "operation": {
+        "op": "bold",
+        "target": "river",
+        "bold": true
+      },
+      "command": {
+        "op": "bold",
+        "target": "river",
+        "bold": true
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32262271423400,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 32262333502200,
+      "actualCaptureMs": 61.845,
+      "targetProofSha256": "7655d7fa4b8fd83a010eec9cdc286bb8c0539848b6c560486c58b548bbe478a9",
+      "actualCurrentTargetBox": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "actualBeforeLabel": "Water Source",
+      "actualGuardReadyNs": 32262356086600,
+      "actualAdmissionNs": 32262356107200,
+      "actualFirstInputNs": 32262356113000,
+      "actualDarkPixels": [
+        311,
+        496
+      ],
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32262940652500,
+      "actualElapsedMs": 669.229
+    },
+    {
+      "ticketId": "T003",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "ocean",
+        "newLabel": "Output Port"
+      },
+      "command": {
+        "op": "rename",
+        "target": "ocean",
+        "newLabel": "Output Port"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32262943231800,
+      "physical": true,
+      "actualInputEvents": 5,
+      "actualReceiptNs": 32263000149100,
+      "actualCaptureMs": 56.562,
+      "targetProofSha256": "8d3e78a238126bea20ec64fdc1088b8a8c40b6c26b91615ab0279866e64f2230",
+      "actualCurrentTargetBox": [
+        805,
+        223,
+        954,
+        282
+      ],
+      "actualBeforeLabel": "Ocean Output",
+      "actualGuardReadyNs": 32263036278200,
+      "actualAdmissionNs": 32263036291400,
+      "actualFirstInputNs": 32263036296800,
+      "actualAfterLabel": "Output Port",
+      "ok": false,
+      "reason": "Unrelated confirmed anchor changed; stop for user review",
+      "haltedUnverifiedPhysicalChange": true,
+      "actualCompletedNs": 32263953166600,
+      "actualElapsedMs": 1009.935
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [],
+  "latestNativeExport": null,
+  "outsideBrowserRequestsBlocked": 0
+}

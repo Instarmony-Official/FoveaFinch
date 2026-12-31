@@ -1,0 +1,110 @@
+[
+  {
+    "kind": "actual_panel_ready",
+    "actualNs": 32257976780200,
+    "elapsedMs": 3494.182
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "river",
+    "label": "River Input",
+    "box": [
+      395,
+      223,
+      544,
+      282
+    ],
+    "allowed": [
+      "rename",
+      "bold",
+      "drag"
+    ],
+    "actualStartedNs": 32258092683900,
+    "actualCompletedNs": 32259108380000,
+    "elapsedMs": 1015.696,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "ocean",
+    "label": "Ocean Output",
+    "box": [
+      805,
+      223,
+      954,
+      282
+    ],
+    "allowed": [
+      "rename",
+      "bold"
+    ],
+    "actualStartedNs": 32259482826100,
+    "actualCompletedNs": 32260369440700,
+    "elapsedMs": 886.615,
+    "version": 1
+  },
+  {
+    "kind": "actual_panel_prepare",
+    "elapsedMs": 75.931,
+    "origin": "manual_supplied",
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "rename",
+          "target": "river",
+          "newLabel": "Water Source"
+        },
+        {
+          "op": "bold",
+          "target": "river",
+          "bold": true
+        },
+        {
+          "op": "rename",
+          "target": "ocean",
+          "newLabel": "Output Port"
+        }
+      ],
+      "createdNs": 32260817355900
+    }
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32260819249600,
+    "actualCompletedNs": 32261034261700,
+    "elapsedMs": 215.012,
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "rename",
+          "target": "river",
+          "newLabel": "Water Source"
+        },
+        {
+          "op": "bold",
+          "target": "river",
+          "bold": true
+        },
+        {
+          "op": "rename",
+          "target": "ocean",
+          "newLabel": "Output Port"
+        }
+      ],
+      "createdNs": 32260817355900
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_run",
+    "actualStartedNs": 32261034266600,
+    "elapsedMs": 3049.003,
+    "newEdits": 3
+  }
+]

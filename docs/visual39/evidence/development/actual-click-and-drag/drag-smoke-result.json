@@ -1,0 +1,125 @@
+{
+  "purpose": "separate actual development smoke, not formal",
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "click",
+        "target": "river"
+      },
+      "command": {
+        "op": "click",
+        "target": "river"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32953775483000,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 32953839548800,
+      "actualCaptureMs": 63.68,
+      "targetProofSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05",
+      "actualCurrentTargetBox": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "actualGuardReadyNs": 32953858006900,
+      "actualAdmissionNs": 32953858032000,
+      "actualFirstInputNs": 32953858043900,
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32954422076800,
+      "actualElapsedMs": 646.594
+    },
+    {
+      "ticketId": "T002",
+      "version": 1,
+      "operation": {
+        "op": "drag",
+        "target": "river",
+        "destination": "blank-destination"
+      },
+      "command": {
+        "op": "drag",
+        "target": "river",
+        "destination": "blank-destination"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32954423661100,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 32954476173400,
+      "actualCaptureMs": 52.157,
+      "targetProofSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05",
+      "actualCurrentTargetBox": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "actualApprovedDestination": [
+        580,
+        380,
+        758,
+        464
+      ],
+      "requestedNewBox": [
+        595,
+        393,
+        744,
+        452
+      ],
+      "actualGuardReadyNs": 32954494464100,
+      "actualAdmissionNs": 32954494485800,
+      "actualFirstInputNs": 32954494495200,
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32955388017200,
+      "actualElapsedMs": 964.356
+    }
+  ],
+  "actualVerifiedCount": 2,
+  "actualAnchorStates": [
+    {
+      "id": "river",
+      "label": "River Input",
+      "box": [
+        595,
+        393,
+        744,
+        452
+      ],
+      "allowed": [
+        "drag",
+        "click"
+      ],
+      "confirmedNs": 32951670733500,
+      "frameId": 1,
+      "version": 1,
+      "proofSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05",
+      "proofState": "verified_user_approved_effect",
+      "selectionMs": 117
+    },
+    {
+      "id": "blank-destination",
+      "label": "Explicit empty destination",
+      "box": [
+        580,
+        380,
+        758,
+        464
+      ],
+      "allowed": [
+        "click"
+      ],
+      "confirmedNs": 32952956977200,
+      "frameId": 1,
+      "version": 1,
+      "proofSha256": "4bb0c1b94b599c3044a9dd99cc94455fd4928082c254e349ea6b5a68c6c7db6f",
+      "proofState": "HOLD: destination consumed; reconfirm",
+      "selectionMs": 119
+    }
+  ]
+}

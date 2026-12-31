@@ -1,0 +1,225 @@
+{
+  "schema": "foveafinch-visual-session-v1",
+  "app": "drawio",
+  "mode": "layered_async",
+  "starterSha256": "bea5b447de93c6394c0e28a3fd1de82cf6b281a79bee0c4015e159930701a674",
+  "modelMode": "offline_manual",
+  "actualModelCalls": 0,
+  "actualModelCostKnown": false,
+  "actualSharedDesktopInput": 0,
+  "actualCloseCompleted": true,
+  "status": "closed",
+  "error": "Native export not verified: ContractError",
+  "targetEvents": [
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32989786424600,
+      "confirmationComputeMs": 0.389,
+      "id": "river",
+      "label": "River Input",
+      "box": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "allowed": [
+        "rename",
+        "bold"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 118,
+      "actualPatchSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "river",
+      "actualNs": 32992003348900,
+      "label": "Water Source",
+      "box": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "patchSha256": "509255aa02a0bbc944f4c6806c8a16d2a1e187ffe61fa217da65417ffbe5ae96"
+    }
+  ],
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 32990355145400,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 2
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 32990555202100,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001",
+        "T002"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_step",
+      "actualNs": 32990621948000,
+      "version": 1
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32991007673700,
+      "version": 1,
+      "ticketId": "T001",
+      "admissionNs": 32991007669700
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32992026828900,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32992187115100,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 32992187107300,
+      "invalidatedNs": 32992187112800,
+      "invalidatedOldTicketIds": [
+        "T002"
+      ],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Development only: rename this card, then cancel before approved bold."
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 32992820009700,
+      "version": 2
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 32992820142100,
+      "version": 2
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32994040088100,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 32994040080700,
+      "invalidatedNs": 32994040085700,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Development only: rename this card, then cancel before approved bold."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32994040271900,
+      "version": 4,
+      "previousVersion": 3,
+      "receivedNs": 32994040265700,
+      "invalidatedNs": 32994040268900,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Development only: rename this card, then cancel before approved bold."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "river",
+        "newLabel": "Water Source"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32990555176000,
+      "expiresNs": 33230555176000,
+      "status": "verified",
+      "checkStartedNs": 32990622105000,
+      "admissionNs": 32991007669700,
+      "completedNs": 32992026821600
+    },
+    {
+      "id": "T002",
+      "version": 1,
+      "operation": {
+        "op": "bold",
+        "target": "river",
+        "bold": true
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32990555195200,
+      "expiresNs": 33230555195200,
+      "status": "revoked",
+      "invalidatedNs": 32992187107300
+    }
+  ],
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "river",
+        "newLabel": "Water Source"
+      },
+      "command": {
+        "op": "rename",
+        "target": "river",
+        "newLabel": "Water Source"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32990622131900,
+      "physical": true,
+      "actualInputEvents": 6,
+      "actualReceiptNs": 32991007415800,
+      "actualCaptureMs": 61.744,
+      "targetProofSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05",
+      "actualCurrentTargetBox": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "actualBeforeLabel": "River Input",
+      "actualGuardReadyNs": 32990945650200,
+      "actualAdmissionNs": 32991007669700,
+      "actualFirstInputNs": 32991007678300,
+      "actualAfterLabel": "Water Source",
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32992026800100,
+      "actualElapsedMs": 1404.668
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [],
+  "latestNativeExport": {
+    "file": "actual-output.drawio",
+    "sha256": "f75893e28ea08c2182f1b33d5933031e9feca58c10dced9be983e4b82bfa8aa9",
+    "bytes": 1371,
+    "actualNativeUiSave": true,
+    "actualNs": 32993556450700
+  },
+  "outsideBrowserRequestsBlocked": 0
+}

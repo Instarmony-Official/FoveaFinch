@@ -1,0 +1,24 @@
+======================================================================
+FAIL: test_consumed_destination_cannot_silently_rearm (foveafinch_visual.test_safety.AnchorFaults.test_consumed_destination_cannot_silently_rearm)
+Regression: an explicitly consumed destination must stay unconfirmed even if pixels return.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\work\foveafinch\foveafinch_visual\test_safety.py", line 131, in test_consumed_destination_cannot_silently_rearm
+    with self.assertRaises(ContractError):self.a.prove('Destination',self.im)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_exact_same_pixels_do_not_rearm_after_hold_without_reconfirm (foveafinch_visual.test_safety.AnchorFaults.test_exact_same_pixels_do_not_rearm_after_hold_without_reconfirm)
+Regression: once declared changed/reconfirm, a silent visual return must not restore authority.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\work\foveafinch\foveafinch_visual\test_safety.py", line 126, in test_exact_same_pixels_do_not_rearm_after_hold_without_reconfirm
+    with self.assertRaises(ContractError):self.a.prove('Target',self.im)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: ContractError not raised
+
+----------------------------------------------------------------------
+Ran 91 tests in 0.510s
+
+FAILED (failures=2)

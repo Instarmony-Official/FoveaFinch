@@ -1,0 +1,303 @@
+{
+  "schema": "foveafinch-visual-session-v1",
+  "app": "drawio",
+  "mode": "layered_async",
+  "starterSha256": "bea5b447de93c6394c0e28a3fd1de82cf6b281a79bee0c4015e159930701a674",
+  "modelMode": "offline_manual",
+  "actualModelCalls": 0,
+  "actualModelCostKnown": false,
+  "actualSharedDesktopInput": 0,
+  "actualCloseCompleted": true,
+  "status": "closed",
+  "error": "Native export not verified: ContractError",
+  "targetEvents": [
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32951670776300,
+      "confirmationComputeMs": 0.385,
+      "id": "river",
+      "label": "River Input",
+      "box": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "allowed": [
+        "drag",
+        "click"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 117,
+      "actualPatchSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05"
+    },
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32952957026600,
+      "confirmationComputeMs": 0.283,
+      "id": "blank-destination",
+      "label": "Explicit empty destination",
+      "box": [
+        580,
+        380,
+        758,
+        464
+      ],
+      "allowed": [
+        "click"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 119,
+      "actualPatchSha256": "4bb0c1b94b599c3044a9dd99cc94455fd4928082c254e349ea6b5a68c6c7db6f"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "river",
+      "actualNs": 32954403452100,
+      "label": "River Input",
+      "box": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "patchSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "river",
+      "actualNs": 32955368028600,
+      "label": "River Input",
+      "box": [
+        595,
+        393,
+        744,
+        452
+      ],
+      "patchSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05"
+    }
+  ],
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 32953489329200,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 2
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 32953706609400,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001",
+        "T002"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_run",
+      "actualNs": 32953775355500,
+      "version": 1
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32953858039300,
+      "version": 1,
+      "ticketId": "T001",
+      "admissionNs": 32953858032000
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32954422099700,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32954494489700,
+      "version": 1,
+      "ticketId": "T002",
+      "admissionNs": 32954494485800
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32955388041900,
+      "version": 1,
+      "ticketId": "T002",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 32955722999000,
+      "version": 1
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 32955723124100,
+      "version": 1
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32957324715700,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 32957324707500,
+      "invalidatedNs": 32957324713300,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Development only: explicitly move selected River Input to approved blank region and inspect."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32957324927600,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 32957324912900,
+      "invalidatedNs": 32957324921800,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Development only: explicitly move selected River Input to approved blank region and inspect."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "click",
+        "target": "river"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32953706583600,
+      "expiresNs": 33193706583600,
+      "status": "verified",
+      "checkStartedNs": 32953775462300,
+      "admissionNs": 32953858032000,
+      "completedNs": 32954422094000
+    },
+    {
+      "id": "T002",
+      "version": 1,
+      "operation": {
+        "op": "drag",
+        "target": "river",
+        "destination": "blank-destination"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32953706601900,
+      "expiresNs": 33193706601900,
+      "status": "verified",
+      "checkStartedNs": 32954423631900,
+      "admissionNs": 32954494485800,
+      "completedNs": 32955388036400
+    }
+  ],
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "click",
+        "target": "river"
+      },
+      "command": {
+        "op": "click",
+        "target": "river"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32953775483000,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 32953839548800,
+      "actualCaptureMs": 63.68,
+      "targetProofSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05",
+      "actualCurrentTargetBox": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "actualGuardReadyNs": 32953858006900,
+      "actualAdmissionNs": 32953858032000,
+      "actualFirstInputNs": 32953858043900,
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32954422076800,
+      "actualElapsedMs": 646.594
+    },
+    {
+      "ticketId": "T002",
+      "version": 1,
+      "operation": {
+        "op": "drag",
+        "target": "river",
+        "destination": "blank-destination"
+      },
+      "command": {
+        "op": "drag",
+        "target": "river",
+        "destination": "blank-destination"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32954423661100,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 32954476173400,
+      "actualCaptureMs": 52.157,
+      "targetProofSha256": "4e5a70385d8351926cd4d83b1d65ccaadd87e581c24343bd589258652ee41b05",
+      "actualCurrentTargetBox": [
+        395,
+        223,
+        544,
+        282
+      ],
+      "actualApprovedDestination": [
+        580,
+        380,
+        758,
+        464
+      ],
+      "requestedNewBox": [
+        595,
+        393,
+        744,
+        452
+      ],
+      "actualGuardReadyNs": 32954494464100,
+      "actualAdmissionNs": 32954494485800,
+      "actualFirstInputNs": 32954494495200,
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32955388017200,
+      "actualElapsedMs": 964.356
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [],
+  "latestNativeExport": {
+    "file": "actual-output.drawio",
+    "sha256": "c65d2772213b28255a3e7b174ce5e1dec9c2843ab48a9a6aefb6877dc56d9a97",
+    "bytes": 1371,
+    "actualNativeUiSave": true,
+    "actualNs": 32956717221300
+  },
+  "outsideBrowserRequestsBlocked": 0
+}

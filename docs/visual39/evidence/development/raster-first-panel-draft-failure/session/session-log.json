@@ -1,0 +1,209 @@
+{
+  "schema": "foveafinch-visual-session-v1",
+  "app": "jspaint",
+  "mode": "layered_async",
+  "starterSha256": "6174a09d23014b86ca1e357572f5fcc5171908c5e8c088d6a128527bd643d44c",
+  "modelMode": "offline_manual",
+  "actualModelCalls": 0,
+  "actualModelCostKnown": false,
+  "actualSharedDesktopInput": 0,
+  "actualCloseCompleted": true,
+  "status": "closed",
+  "error": null,
+  "targetEvents": [
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32326526603400,
+      "confirmationComputeMs": 0.377,
+      "id": "vent",
+      "label": "VENT INTAKE",
+      "box": [
+        175,
+        170,
+        229,
+        214
+      ],
+      "allowed": [
+        "mark"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 125,
+      "actualPatchSha256": "9c58dde22b422a120cd50c8aeed09e4e131107c1ac47de595d8d865b9d096716"
+    },
+    {
+      "kind": "target_reconfirmed",
+      "actualNs": 32328376384200,
+      "confirmationComputeMs": 0.416,
+      "id": "vent",
+      "label": "VENT INTAKE",
+      "box": [
+        166,
+        163,
+        238,
+        222
+      ],
+      "allowed": [
+        "mark"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 122,
+      "actualPatchSha256": "f14697e6f9facc358d6f52629ab8e36b34447b56d07ddbcd962cf94a3cbc2e25"
+    },
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32329634324300,
+      "confirmationComputeMs": 0.158,
+      "id": "pressure",
+      "label": "PRESSURE",
+      "box": [
+        421,
+        163,
+        493,
+        222
+      ],
+      "allowed": [
+        "mark"
+      ],
+      "frameId": 1,
+      "version": 2,
+      "selectionMs": 108,
+      "actualPatchSha256": "f14697e6f9facc358d6f52629ab8e36b34447b56d07ddbcd962cf94a3cbc2e25"
+    }
+  ],
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 32327080775100,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 1
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 32327280592700,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_step",
+      "actualNs": 32327348458100,
+      "version": 1
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32327426177100,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": false,
+      "verified": false,
+      "endStatus": "blocked",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_revision",
+      "actualNs": 32328376425100,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 32328376420400,
+      "invalidatedNs": 32328376423300,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Explicit development test; exact visible anchors, no model."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32360278142400,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 32360278135500,
+      "invalidatedNs": 32360278139700,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Explicit development test; exact visible anchors, no model."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32360278294900,
+      "version": 4,
+      "previousVersion": 3,
+      "receivedNs": 32360278287400,
+      "invalidatedNs": 32360278290700,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Explicit development test; exact visible anchors, no model."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "mark",
+        "target": "vent",
+        "color": "red"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32327280578700,
+      "expiresNs": 32567280578700,
+      "status": "blocked",
+      "checkStartedNs": 32327348569200
+    }
+  ],
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "mark",
+        "target": "vent",
+        "color": "red"
+      },
+      "command": {
+        "op": "mark",
+        "target": "vent",
+        "color": "red"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32327348588500,
+      "physical": false,
+      "actualInputEvents": 0,
+      "actualReceiptNs": 32327378707000,
+      "actualCaptureMs": 29.493,
+      "targetProofSha256": "9c58dde22b422a120cd50c8aeed09e4e131107c1ac47de595d8d865b9d096716",
+      "actualCurrentTargetBox": [
+        175,
+        170,
+        229,
+        214
+      ],
+      "ok": false,
+      "reason": "Approved white region not a fully enclosed connected visible interior; select precise status box",
+      "actualCompletedNs": 32327426125600,
+      "actualElapsedMs": 77.537
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [
+    {
+      "kind": "explicit_reconfirmation_invalidated_old_scope",
+      "actualNs": 32328376428900,
+      "version": 2
+    }
+  ],
+  "latestNativeExport": null,
+  "outsideBrowserRequestsBlocked": 23
+}

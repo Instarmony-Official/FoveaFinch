@@ -1,0 +1,105 @@
+[
+  {
+    "kind": "actual_panel_ready",
+    "actualNs": 32325574334600,
+    "elapsedMs": 4974.572
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "vent",
+    "label": "VENT INTAKE",
+    "box": [
+      175,
+      170,
+      229,
+      214
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32325688513700,
+    "actualCompletedNs": 32326629322000,
+    "elapsedMs": 940.809,
+    "version": 1
+  },
+  {
+    "kind": "actual_panel_prepare",
+    "elapsedMs": 80.556,
+    "origin": "manual_supplied",
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "vent",
+          "color": "red"
+        }
+      ],
+      "createdNs": 32327080771800
+    }
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32327081865800,
+    "actualCompletedNs": 32327281177500,
+    "elapsedMs": 199.312,
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "vent",
+          "color": "red"
+        }
+      ],
+      "createdNs": 32327080771800
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_step",
+    "actualStartedNs": 32327281183300,
+    "elapsedMs": 194.087,
+    "newEdits": 1
+  },
+  {
+    "kind": "explicit_panel_reconfirm",
+    "target": "vent",
+    "label": "VENT INTAKE",
+    "box": [
+      166,
+      163,
+      238,
+      222
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32327581680200,
+    "actualCompletedNs": 32328479282000,
+    "elapsedMs": 897.602,
+    "version": 2
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "pressure",
+    "label": "PRESSURE",
+    "box": [
+      421,
+      163,
+      493,
+      222
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32328849826200,
+    "actualCompletedNs": 32329726268800,
+    "elapsedMs": 876.443,
+    "version": 2
+  }
+]

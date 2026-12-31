@@ -1,0 +1,168 @@
+[
+  {
+    "kind": "actual_panel_ready",
+    "actualNs": 32397998335000,
+    "elapsedMs": 4923.666
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "vent",
+    "label": "VENT INTAKE",
+    "box": [
+      175,
+      170,
+      229,
+      214
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32398115015700,
+    "actualCompletedNs": 32399039496800,
+    "elapsedMs": 924.481,
+    "version": 1
+  },
+  {
+    "kind": "actual_panel_prepare",
+    "elapsedMs": 83.228,
+    "origin": "manual_supplied",
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "vent",
+          "color": "red"
+        }
+      ],
+      "createdNs": 32399495199900
+    }
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32399496521500,
+    "actualCompletedNs": 32399712970800,
+    "elapsedMs": 216.45,
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "vent",
+          "color": "red"
+        }
+      ],
+      "createdNs": 32399495199900
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_step",
+    "actualStartedNs": 32399712975400,
+    "elapsedMs": 196.888,
+    "newEdits": 1
+  },
+  {
+    "kind": "explicit_panel_reconfirm",
+    "target": "vent",
+    "label": "VENT INTAKE",
+    "box": [
+      166,
+      163,
+      238,
+      222
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32400001302700,
+    "actualCompletedNs": 32400898615500,
+    "elapsedMs": 897.313,
+    "version": 2
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "pressure",
+    "label": "PRESSURE",
+    "box": [
+      421,
+      163,
+      493,
+      222
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32401269929100,
+    "actualCompletedNs": 32402166735600,
+    "elapsedMs": 896.807,
+    "version": 2
+  },
+  {
+    "kind": "actual_panel_prepare",
+    "elapsedMs": 42.578,
+    "origin": "manual_supplied",
+    "proposal": {
+      "id": "P002",
+      "version": 2,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "vent",
+          "color": "green"
+        },
+        {
+          "op": "mark",
+          "target": "pressure",
+          "color": "red"
+        }
+      ],
+      "createdNs": 32402577838800
+    }
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32402578889100,
+    "actualCompletedNs": 32402794280500,
+    "elapsedMs": 215.392,
+    "proposal": {
+      "id": "P002",
+      "version": 2,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "vent",
+          "color": "green"
+        },
+        {
+          "op": "mark",
+          "target": "pressure",
+          "color": "red"
+        }
+      ],
+      "createdNs": 32402577838800
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_run",
+    "actualStartedNs": 32402794284400,
+    "elapsedMs": 1212.561,
+    "newEdits": 2
+  },
+  {
+    "kind": "actual_panel_native_export",
+    "actualNs": 32405149927600,
+    "elapsedMs": 1048.924,
+    "file": "panel-download.png",
+    "sha256": "de2765ef226963f224d95ffbdbb22848d33ec4415a8163c070f9bb15ca1b621c",
+    "bytes": 23123,
+    "verifiedNativeUiDownload": true
+  }
+]

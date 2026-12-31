@@ -1,0 +1,411 @@
+{
+  "schema": "foveafinch-visual-session-v1",
+  "app": "jspaint",
+  "mode": "layered_async",
+  "starterSha256": "6174a09d23014b86ca1e357572f5fcc5171908c5e8c088d6a128527bd643d44c",
+  "modelMode": "offline_manual",
+  "actualModelCalls": 0,
+  "actualModelCostKnown": false,
+  "actualSharedDesktopInput": 0,
+  "actualCloseCompleted": true,
+  "status": "closed",
+  "error": null,
+  "targetEvents": [
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32784624018600,
+      "confirmationComputeMs": 0.399,
+      "id": "vent",
+      "label": "VENT INTAKE",
+      "box": [
+        175,
+        170,
+        229,
+        214
+      ],
+      "allowed": [
+        "mark"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 119,
+      "actualPatchSha256": "9c58dde22b422a120cd50c8aeed09e4e131107c1ac47de595d8d865b9d096716"
+    },
+    {
+      "kind": "target_reconfirmed",
+      "actualNs": 32786471179900,
+      "confirmationComputeMs": 0.194,
+      "id": "vent",
+      "label": "VENT INTAKE",
+      "box": [
+        166,
+        163,
+        238,
+        222
+      ],
+      "allowed": [
+        "mark"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 115,
+      "actualPatchSha256": "f14697e6f9facc358d6f52629ab8e36b34447b56d07ddbcd962cf94a3cbc2e25"
+    },
+    {
+      "kind": "target_confirmed",
+      "actualNs": 32787730751400,
+      "confirmationComputeMs": 0.176,
+      "id": "pressure",
+      "label": "PRESSURE",
+      "box": [
+        421,
+        163,
+        493,
+        222
+      ],
+      "allowed": [
+        "mark"
+      ],
+      "frameId": 1,
+      "version": 2,
+      "selectionMs": 112,
+      "actualPatchSha256": "f14697e6f9facc358d6f52629ab8e36b34447b56d07ddbcd962cf94a3cbc2e25"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "vent",
+      "actualNs": 32789152861800,
+      "label": "VENT INTAKE",
+      "box": [
+        166,
+        163,
+        238,
+        222
+      ],
+      "patchSha256": "1df8b036fed0ff846b9311fbbd496d22a90ad9674626ecb46e7b09901635078c"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "pressure",
+      "actualNs": 32789713073100,
+      "label": "PRESSURE",
+      "box": [
+        421,
+        163,
+        493,
+        222
+      ],
+      "patchSha256": "7873925c3c55f6fb5c3173e208abca26cc324b03e88a026b651f8952bfa6a3b8"
+    }
+  ],
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 32785162902700,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 1
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 32785380104900,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_step",
+      "actualNs": 32785445884600,
+      "version": 1
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32785530541700,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": false,
+      "verified": false,
+      "endStatus": "blocked",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_revision",
+      "actualNs": 32786471235600,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 32786471227600,
+      "invalidatedNs": 32786471232800,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Explicit development test; exact visible anchors, no model."
+    },
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 32788262357300,
+      "version": 2,
+      "proposalId": "P002",
+      "origin": "manual_supplied",
+      "count": 2
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 32788495275000,
+      "version": 2,
+      "proposalId": "P002",
+      "ticketIds": [
+        "T002",
+        "T003"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_run",
+      "actualNs": 32788563070100,
+      "version": 2
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32788634684400,
+      "version": 2,
+      "ticketId": "T002",
+      "admissionNs": 32788634681400
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32789165119400,
+      "version": 2,
+      "ticketId": "T002",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 32789221831900,
+      "version": 2,
+      "ticketId": "T003",
+      "admissionNs": 32789221829200
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 32789725496800,
+      "version": 2,
+      "ticketId": "T003",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 32789961947100,
+      "version": 2
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 32789962156200,
+      "version": 2
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32791295768400,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 32791295760300,
+      "invalidatedNs": 32791295765800,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Explicit development test; exact visible anchors, no model."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 32791295924000,
+      "version": 4,
+      "previousVersion": 3,
+      "receivedNs": 32791295918100,
+      "invalidatedNs": 32791295921000,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Explicit development test; exact visible anchors, no model."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "mark",
+        "target": "vent",
+        "color": "red"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32785380090900,
+      "expiresNs": 33025380090900,
+      "status": "blocked",
+      "checkStartedNs": 32785446004200
+    },
+    {
+      "id": "T002",
+      "version": 2,
+      "operation": {
+        "op": "mark",
+        "target": "vent",
+        "color": "green"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32788495249500,
+      "expiresNs": 33028495249500,
+      "status": "verified",
+      "checkStartedNs": 32788563218000,
+      "admissionNs": 32788634681400,
+      "completedNs": 32789165112800
+    },
+    {
+      "id": "T003",
+      "version": 2,
+      "operation": {
+        "op": "mark",
+        "target": "pressure",
+        "color": "red"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 32788495266700,
+      "expiresNs": 33028495266700,
+      "status": "verified",
+      "checkStartedNs": 32789166238500,
+      "admissionNs": 32789221829200,
+      "completedNs": 32789725490900
+    }
+  ],
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "mark",
+        "target": "vent",
+        "color": "red"
+      },
+      "command": {
+        "op": "mark",
+        "target": "vent",
+        "color": "red"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32785446024800,
+      "physical": false,
+      "actualInputEvents": 0,
+      "actualReceiptNs": 32785479390800,
+      "actualCaptureMs": 32.915,
+      "targetProofSha256": "9c58dde22b422a120cd50c8aeed09e4e131107c1ac47de595d8d865b9d096716",
+      "actualCurrentTargetBox": [
+        175,
+        170,
+        229,
+        214
+      ],
+      "ok": false,
+      "reason": "Approved white region not a fully enclosed connected visible interior; select precise status box",
+      "actualCompletedNs": 32785530510900,
+      "actualElapsedMs": 84.486
+    },
+    {
+      "ticketId": "T002",
+      "version": 2,
+      "operation": {
+        "op": "mark",
+        "target": "vent",
+        "color": "green"
+      },
+      "command": {
+        "op": "mark",
+        "target": "vent",
+        "color": "green"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32788563242400,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 32788611215500,
+      "actualCaptureMs": 41.656,
+      "targetProofSha256": "f14697e6f9facc358d6f52629ab8e36b34447b56d07ddbcd962cf94a3cbc2e25",
+      "actualCurrentTargetBox": [
+        166,
+        163,
+        238,
+        222
+      ],
+      "actualGuardReadyNs": 32788634659600,
+      "actualAdmissionNs": 32788634681400,
+      "actualFirstInputNs": 32788634687700,
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32789165100100,
+      "actualElapsedMs": 601.858
+    },
+    {
+      "ticketId": "T003",
+      "version": 2,
+      "operation": {
+        "op": "mark",
+        "target": "pressure",
+        "color": "red"
+      },
+      "command": {
+        "op": "mark",
+        "target": "pressure",
+        "color": "red"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 32789166253000,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 32789198596400,
+      "actualCaptureMs": 32.101,
+      "targetProofSha256": "f14697e6f9facc358d6f52629ab8e36b34447b56d07ddbcd962cf94a3cbc2e25",
+      "actualCurrentTargetBox": [
+        421,
+        163,
+        493,
+        222
+      ],
+      "actualGuardReadyNs": 32789221801600,
+      "actualAdmissionNs": 32789221829200,
+      "actualFirstInputNs": 32789221836200,
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 32789725472300,
+      "actualElapsedMs": 559.219
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [
+    {
+      "kind": "explicit_reconfirmation_invalidated_old_scope",
+      "actualNs": 32786471243500,
+      "version": 2
+    }
+  ],
+  "latestNativeExport": {
+    "file": "actual-output.png",
+    "sha256": "de2765ef226963f224d95ffbdbb22848d33ec4415a8163c070f9bb15ca1b621c",
+    "bytes": 23123,
+    "actualNativeUiSave": true,
+    "actualNs": 32790748860400
+  },
+  "outsideBrowserRequestsBlocked": 23
+}
