@@ -1,0 +1,390 @@
+{
+  "schema": "arena38-independent-dev-reference-manifest-v1",
+  "viewport": [
+    1280,
+    800
+  ],
+  "boxConvention": "half-open original screenshot pixel coordinates [x0,y0,x1,y1]",
+  "author": "independent developer agent visual review, not hidden ground truth",
+  "sourceScope": "Only disclosed actual development L1/L5 source frame JPEGs and official visible rule screenshots. References are not holdout observations. No native game source/controller/score read; no additional model request, browser or game action.",
+  "sourceRoots": {
+    "1": "proof/arena38-dev-l1-play",
+    "5": "proof/arena38-dev-l5-play"
+  },
+  "rulesScreenshots": {
+    "prep": {
+      "file": "proof/arena38-probe/b3-prep.png",
+      "sha256": "f7053d10d8bfbcb37457ca8e5c584bdb13e9baae8df7ec380b2f42447619641a"
+    },
+    "rules": {
+      "file": "proof/arena38-probe/b3-rules.png",
+      "sha256": "4ca454bbb631c7d049736de3185ed2fd604282dc2fcdd47f9eb830df3a05daca"
+    }
+  },
+  "timingConstraint": "Elapsed/source sequence are provenance for exact frame only; never use as runtime schedule/answer timing. Use current visible Play-now transition and fresh action signature, not Miss feedback or cue bar color/type inference. One input per new event, never repeat for persistent same visual action. Hold ambiguity.",
+  "references": [
+    {
+      "level": 1,
+      "file": "frames/000441.jpg",
+      "sourceSha256": "c5203dbe7db9329239b8e29db07e4e0a5a567fc8d6637edbfffe2198a657ce6b",
+      "sourceRgbSha256": "2552ad921f4d0600804faddc2e5dbcf88f3fab0b962afd49dc97e7fb8b12c537",
+      "sourceSequence": 441,
+      "sourceElapsedMs": 5588.6805,
+      "sourceReceiptNs": 30298330602400,
+      "key": "1",
+      "box": [
+        335,
+        431,
+        516,
+        556
+      ],
+      "patchRgbSha256": "11c9c7477283a454c784bf2e89e74cad14a68305b94cbfdef61b7a821b5428a1",
+      "reason": "Black airborne cat at takeoff with bent rear paw and tucked forepaws; no upright standing legs.",
+      "temporalRole": "first observed Play now following Ready at seq432",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 1,
+      "file": "frames/000450.jpg",
+      "sourceSha256": "7026dde179f40aa03b996fcb227bc10be3249a9108d24da7b4d7bbcf50022a8f",
+      "sourceRgbSha256": "feb1218739497fb79d2c34f747273e2bc1f170e802322a46bbd3b8e120949ab4",
+      "sourceSequence": 450,
+      "sourceElapsedMs": 5692.5572,
+      "sourceReceiptNs": 30298434479100,
+      "key": "1",
+      "box": [
+        335,
+        383,
+        516,
+        507
+      ],
+      "patchRgbSha256": "6f308fe5506b61a559dfcb99b8efb6172ea2cd0270789da2a1fba16a8a1ac9d9",
+      "reason": "Airborne horizontal jumping pose with tucked/angled paws and elevated actor.",
+      "temporalRole": "early same event, 104 ms after seq441 receipt",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/001196.jpg",
+      "sourceSha256": "a2c22074fd43af0909f7ca08e4510142f8e565223551f21b5fcf3aa0f32960e3",
+      "sourceRgbSha256": "9d801bd25fa7f687835a4e2ac4301c5fa8846f8ed93370475dad4749d4110c11",
+      "sourceSequence": 1196,
+      "sourceElapsedMs": 15910.9607,
+      "sourceReceiptNs": 30417158263900,
+      "key": "1",
+      "box": [
+        335,
+        408,
+        517,
+        533
+      ],
+      "patchRgbSha256": "ea36fa697041e42b551b31d954383ac521c1571ecc9c9dc9646c551eb7d40c78",
+      "reason": "Distinct raised horizontal cat jump pose; pot and upper cue are excluded.",
+      "temporalRole": "early Play now, after observed Ready at seq1185",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 1,
+      "file": "frames/001174.jpg",
+      "sourceSha256": "ed4d880a2e7061acfa3fd55f0e15f137e8d130434f668bdbb7020c256727b6cc",
+      "sourceRgbSha256": "b070d2649b09f2569b63ad15f634376be60113e285b415cbdc6c6a3aebab6ee1",
+      "sourceSequence": 1174,
+      "sourceElapsedMs": 14943.3452,
+      "sourceReceiptNs": 30307685267100,
+      "key": "2",
+      "box": [
+        378,
+        499,
+        513,
+        581
+      ],
+      "patchRgbSha256": "6454e88a0598db27aae0a20b79bcb3d876b3da907890fa455e01e133a95cbf92",
+      "reason": "Large pale circular crash dust at cat legs immediately after falling pot reaches ground, distinct from small individual water droplets.",
+      "temporalRole": "first observed new Play now following Ready at seq1166; another cue Ready, not part of patch",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 1,
+      "file": "frames/001833.jpg",
+      "sourceSha256": "e4c3e55e59a3c227e3a80f776a310b27b8ad7d16f6fb237ee226f9e255750e00",
+      "sourceRgbSha256": "bddb310499164b33ba6e7ec1146f5e57fe65a80f39e27137be5d7ad8fedaa69a",
+      "sourceSequence": 1833,
+      "sourceElapsedMs": 23589.3445,
+      "sourceReceiptNs": 30316331266400,
+      "key": "2",
+      "box": [
+        378,
+        498,
+        514,
+        581
+      ],
+      "patchRgbSha256": "c14457573a551e86e4324136a045581a4c1038b3e96382e3d4ac5c6d9fdca884",
+      "reason": "Fresh pale round crash dust behind cat belly/legs after visible falling terracotta pot disappears at impact.",
+      "temporalRole": "first observed Play now after Ready at seq1826",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/002003.jpg",
+      "sourceSha256": "673f44f3a8a4f6a07e7d6c2de18ec42fbf9e47c574f7fbe18ab0e789839c0fcd",
+      "sourceRgbSha256": "285efa449b19b5b70389e14ae6e45bb541564812075a63ddde25647bd0a4d1c5",
+      "sourceSequence": 2003,
+      "sourceElapsedMs": 26920.2966,
+      "sourceReceiptNs": 30428167599800,
+      "key": "2",
+      "box": [
+        380,
+        499,
+        523,
+        581
+      ],
+      "patchRgbSha256": "7c0573922f3282a5d522bd7ab4a7d30da1d7fe9f65943f0ed7d15d8351f654e0",
+      "reason": "Bright large cream impact disk behind legs after falling pot; no water droplet pattern.",
+      "temporalRole": "first observed Play now after Ready at seq1997",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 1,
+      "file": "frames/001841.jpg",
+      "sourceSha256": "4f21f9df20c2220b2d37ffbbf900d954140aecebe843d40c3a7da9880f18e9fa",
+      "sourceRgbSha256": "583f4aa8a9e62aa64820834ecc404f72b641b280441eade3e769d30734ecc50f",
+      "sourceSequence": 1841,
+      "sourceElapsedMs": 23695.7517,
+      "sourceReceiptNs": 30316437673600,
+      "key": "2",
+      "box": [
+        402,
+        552,
+        475,
+        581
+      ],
+      "patchRgbSha256": "e50f3748a9cd102002d98d66ba1f58c3c79fa3f7d19ecd2ff3ebefe392f9ea5d",
+      "reason": "Orange angular terracotta fragments at feet after pot disappears, distinct from white round water drops.",
+      "temporalRole": "late supporting variant, 107 ms after seq1833 receipt; not first onset",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 1,
+      "file": "frames/000830.jpg",
+      "sourceSha256": "d9bed98d83a4719e70f97f76bef24d8355089edb8e0efc2fb60d24bb26a013c3",
+      "sourceRgbSha256": "c9c514192970b4e7eae3ff23bc984f468aa5cb58f43403a0bcd07c8f8996748a",
+      "sourceSequence": 830,
+      "sourceElapsedMs": 10568.4688,
+      "sourceReceiptNs": 30303310390700,
+      "key": "3",
+      "box": [
+        486,
+        477,
+        582,
+        561
+      ],
+      "patchRgbSha256": "d58226dae731fc4086b26f38c1cf86b2a548373e12e01517ae9acdbc21369ffd",
+      "reason": "Open coral mouth and three cream curved outward sound-wave arcs. Ready inhalation has straight rays instead.",
+      "temporalRole": "first observed Play now after Ready at seq823",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 1,
+      "file": "frames/001482.jpg",
+      "sourceSha256": "731a9579c213790abb5fe8b02065741673483032b5c451de094cc3334682fb91",
+      "sourceRgbSha256": "cfae4a555fdaa278fa9c82a2052549cbba6c111f6ffa8c2e431d83947abd011d",
+      "sourceSequence": 1482,
+      "sourceElapsedMs": 19132.8656,
+      "sourceReceiptNs": 30311874787500,
+      "key": "3",
+      "box": [
+        486,
+        477,
+        583,
+        561
+      ],
+      "patchRgbSha256": "a053121a2a8cf07851952e0c5df484e6d3b75102cd02859be5ca104c3baad289",
+      "reason": "Coral mouth open with curved sound waves in a different scene background.",
+      "temporalRole": "first observed Play now after Ready at seq1472",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 1,
+      "file": "frames/001248.jpg",
+      "sourceSha256": "7ea0e73be94b42a153faf05ec80a9888e9cc2953eeedb6866e8eeb63e07c9656",
+      "sourceRgbSha256": "c0b16671ac653a6a745c40b19211b837064577e8a9caae104f0521900b43cfc0",
+      "sourceSequence": 1248,
+      "sourceElapsedMs": 15899.1777,
+      "sourceReceiptNs": 30308641099600,
+      "key": "3",
+      "box": [
+        486,
+        475,
+        583,
+        561
+      ],
+      "patchRgbSha256": "f84bf7d6512c825cde6bcfa69a976ac48d4b626b72693123241d3f48fc01ef21",
+      "reason": "Coral mouth and curved sound waves on second new Play-now event; crop excludes simultaneous crash shards.",
+      "temporalRole": "first observed second Play now after second Ready at seq1240",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/000609.jpg",
+      "sourceSha256": "2cdef63ce858755cc296421e8ea3b0e63a90d1b90f030fd0e9e24bd6405d0c68",
+      "sourceRgbSha256": "7a88c733f447542b4e92b0996777cdb6d4c92f0c845d08741995ffe0af288709",
+      "sourceSequence": 609,
+      "sourceElapsedMs": 7972.7653,
+      "sourceReceiptNs": 30409220068500,
+      "key": "4",
+      "box": [
+        414,
+        395,
+        544,
+        495
+      ],
+      "patchRgbSha256": "be1aea1752c20127d39a8774a6ce966f8fac29b030b17da76f622d4e10005743",
+      "reason": "Three concentric cream bell rings juxtaposed with black bike rider; no wheel-only or cue bar match.",
+      "temporalRole": "first observed Play now after Ready at seq603; another cue still Ready",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/002231.jpg",
+      "sourceSha256": "968356ab1096cddcba0df93f500f6d9be41801c6b54b62b942b14d005b6f4049",
+      "sourceRgbSha256": "c1bd7042aef1c5e838276b982015026f44680745596fa95e52e3d1abd5e1fa20",
+      "sourceSequence": 2231,
+      "sourceElapsedMs": 30110.6474,
+      "sourceReceiptNs": 30431357950600,
+      "key": "4",
+      "box": [
+        423,
+        395,
+        554,
+        494
+      ],
+      "patchRgbSha256": "10faf029bb7f76fd76ebe45b0e51e5b4fe7f5b442777f864194a43996e032a8d",
+      "reason": "Three concentric cream circles and adjacent rider during bike bell event; excludes separate cat sound arcs below/right.",
+      "temporalRole": "first observed newly active second Play now; preceding second cue Ready at seq2225",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/002367.jpg",
+      "sourceSha256": "ff1a5175a6769642493f3e45c53bf06883835a9f6f7eabfca3ecda95bcb57746",
+      "sourceRgbSha256": "d6b31b21efc3a90b4341720f66af932eb97b16bbd72bcc3b9546629cb32cd108",
+      "sourceSequence": 2367,
+      "sourceElapsedMs": 32105.637,
+      "sourceReceiptNs": 30433352940200,
+      "key": "4",
+      "box": [
+        432,
+        395,
+        561,
+        495
+      ],
+      "patchRgbSha256": "e65e31b2594f5d887f116c427d3d3f45d5fd9a67d588354c7ef95eeb855a9b4e",
+      "reason": "Concentric gold bell circles beside the rider at another bike passage.",
+      "temporalRole": "first observed Play now after Ready at seq2362",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/000435.jpg",
+      "sourceSha256": "2a1233086ee26ec9c1e3a61a087d58a1a2d589267eef1682d61f039be3699d24",
+      "sourceRgbSha256": "11aead814df275dd33e1c35cd71da20bc81988287b41743e9853b998a98ed578",
+      "sourceSequence": 435,
+      "sourceElapsedMs": 5599.1943,
+      "sourceReceiptNs": 30406846497500,
+      "key": "5",
+      "box": [
+        409,
+        551,
+        465,
+        581
+      ],
+      "patchRgbSha256": "c11e094e9c5786c4b642f4cc1d39233553fc75dc000c556a2f59b05ba09cf7c1",
+      "reason": "Tiny bright rounded splash droplets emerging between legs with visible cool-blue puddle edge; no broad circular crash cloud.",
+      "temporalRole": "first observed Play now following Ready at seq428",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/000448.jpg",
+      "sourceSha256": "fd57fc0112d289fc69b646469f792932d46a9c54b30199d2da74186874ee3ac1",
+      "sourceRgbSha256": "fd1a8a1a5c5d56250ae163c5f2268f8d28c623cab4a5f5d92f2d78c845f24e5f",
+      "sourceSequence": 448,
+      "sourceElapsedMs": 5755.131,
+      "sourceReceiptNs": 30407002434200,
+      "key": "5",
+      "box": [
+        357,
+        529,
+        478,
+        581
+      ],
+      "patchRgbSha256": "1811966ac196d8032f640036e81c05d88870d3633d4adc1ee4fbd660214815a9",
+      "reason": "Separated bright water droplets at cat flanks and feet above blue puddle edge, not a cream solid disk.",
+      "temporalRole": "early same event, ~156 ms after first observed Play now at seq435",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/000459.jpg",
+      "sourceSha256": "6964a0794c6db3a41eaeeb39fa8f0f88994c29f02f85b5fff2f0fd90d512a93e",
+      "sourceRgbSha256": "e987b7668d89cc001df0e4f0bb54e3a2a30b354ca330f225d3667c495292e915",
+      "sourceSequence": 459,
+      "sourceElapsedMs": 5919.0247,
+      "sourceReceiptNs": 30407166327900,
+      "key": "5",
+      "box": [
+        303,
+        501,
+        507,
+        581
+      ],
+      "patchRgbSha256": "b1e3dc8d82e219392609d20aada6776da8c8df84615304b43e93dbee034b3715",
+      "reason": "Spread round pale water droplets around the cat above a blue water surface.",
+      "temporalRole": "later same event, ~320 ms after first observed Play now, supporting variant",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    },
+    {
+      "level": 5,
+      "file": "frames/001571.jpg",
+      "sourceSha256": "9c9c72fde859a02ec963664e01face8ec300ae17f75bd34e03672e7af5cb7efb",
+      "sourceRgbSha256": "e25aeb7d13f18fa65eb9c850469481b4b7114d844ba87500be0230e04c5a5f92",
+      "sourceSequence": 1571,
+      "sourceElapsedMs": 21028.7897,
+      "sourceReceiptNs": 30422276092900,
+      "key": "5",
+      "box": [
+        409,
+        550,
+        465,
+        581
+      ],
+      "patchRgbSha256": "706ebdee0962341674054566500832d373f10a8708406a4606a1276d07843f3a",
+      "reason": "Early little rounded splash droplets under cat feet in second background; isolated from bird high in scene and cue bar.",
+      "temporalRole": "first observed Play now after Ready at seq1565",
+      "visualOnly": true,
+      "sourceDevelopmentOnly": true
+    }
+  ],
+  "excludedUncertain": [
+    "Plain walking cat/Ready crouch, straight inhalation rays, intact/falling pot (not yet break), rider without concentric rings, puddle without visible water droplets, background birds, feedback badges, timeline/cue/pad graphics.",
+    "Later visual fragments may be persistent prior event and are supporting signature only, not an independent new event signal.",
+    "Jump silhouette-only patch may need current vertical actor position/pose evidence in addition to similarity; idle cat is not jump.",
+    "Splash early droplets small and near legs; hold when silhouette/dust/puddle alone lacks droplet evidence."
+  ]
+}

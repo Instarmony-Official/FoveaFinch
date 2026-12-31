@@ -1,0 +1,11 @@
+{
+  "scope": "Disclosed development only, actual RGB, not heldout.",
+  "initialDevelopmentCueBirthCountsBeforeFix": {"L1": 61, "L5": 18},
+  "reason": "Sample gaps on L1 exceeded the prior 95ms active continuity grace, inflating repeated same-bar births; literal glyph template at central position missed certain subpixel-rendered left/right cue positions. Developer-only fixes used actual disclosed literal Play now references at all visible layouts, longer bounded current-bar continuity, and visible bar evidence for new Ready-to-Play transitions. No hidden time schedule.",
+  "finalFrozenDisclosedCueBirthCounts": {"L1": 6, "L5": 16},
+  "heldoutChangesAfterIndependentLabels": false,
+  "nativeNavigationFailures": [
+    {"attempt": "first L1 prep", "reason": "Start entered original SILENT REEL and required separate visible Play; 30s static no game start", "gameplayKeyInputs":0},
+    {"attempt": "first L2 prep", "reason": "Whole RGB visible title proof rejected changing background before Play despite actual title text; fixed navigation-only visual glyph mask", "gameplayKeyInputs":0}
+  ]
+}
