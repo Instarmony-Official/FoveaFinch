@@ -1,4 +1,4 @@
-# Phase 34 — actual native MiniSkydive Arena admission, formal multimodal timeout
+﻿# Phase 34 — actual native MiniSkydive Arena admission, formal multimodal timeout
 
 **Decision: no valid real-model native task result, no comparison winner.** The original official environment and actual high-frequency visual input are verified locally. The approved Max model passed a real text-only endpoint smoke, but the first formal request that combined an actual game screenshot with the full Max-effort action contract timed out after 110 seconds. Per pre-registration, stop all further formal requests. This is a real high-level availability/latency blocker, not a zero native score or a defeat/win against a competitor.
 
@@ -48,7 +48,7 @@ The actual original uncut local browser recording is 111.4 seconds, VP8 1280×80
 
 ## Reproduce / inspect
 
-The locked formal study may be independently checked without network or inference. See the [whole retained original evidence](formal/STUDY-LOCK.json) and actual scorer output. Independent posthoc scorer: python -m arena34_lab.score_official --study-dir docs/arena34/formal (choose a new output path rather than overwriting evidence). The native official_export.py only acts after explicit controller lock and actual visible terminal/export caption; scorer only reads official downloaded result after whole study lock. Unknown/partial trial yields null, never fabricated 0. Original repo source not redistributed in FoveaFinch; exact revision/setup details in protocol. For future rerun only with explicitly approved private loopback configuration, verified exact model, project-local existing Pytorch/OpenCV/Playwright environment and original licensed assets. The formal model request has already failed; **do not rerun it as a blind smoke**. No provider identity, API key or routing metadata committed.
+The locked formal study may be independently checked without network or inference. See the [whole retained original evidence](formal/STUDY-LOCK.json) and actual scorer output. Independent posthoc scorer: python -m arena34_lab.score_official --study-dir docs/arena34/formal --out proof/arena34-rescore.json (choose a new output path rather than overwriting evidence). The native official_export.py only acts after explicit controller lock and actual visible terminal/export caption; scorer only reads official downloaded result after whole study lock. Unknown/partial trial yields null, never fabricated 0. Original repo source not redistributed in FoveaFinch; exact revision/setup details in protocol. For future rerun only with explicitly approved private loopback configuration, verified exact model, project-local existing Pytorch/OpenCV/Playwright environment and original licensed assets. The formal model request has already failed; **do not rerun it as a blind smoke**. No provider identity, API key or routing metadata committed.
 
 ## Next scientifically useful path
 
