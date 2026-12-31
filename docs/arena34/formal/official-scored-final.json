@@ -1,0 +1,199 @@
+{
+  "schema": "arena34-official-posthoc-score-v1",
+  "createdUtc": "2026-12-31T05:23:28.511564+00:00",
+  "studyLockSha256": "3f5777770330932a47b088356b52d1073c9ca0a35fd2d01c1d968e21f5606d3e",
+  "manifestSha256": "30df480c2f0fbd798f6d754893c8feff17de6e715800bc56b0cb146cd425176d",
+  "sourceRevision": "b7c2c19481b74910b5afabc13981b1d23b92ba17",
+  "protocolSha256": "2f63045b05685498143944862558a9d6780930a53bf2872e50b2b56df16aa6ef",
+  "controllerFreezeCommit": "286dac8b70a99132f4a85addcc71824301b4faf3",
+  "officialScoringProvenance": "Pinned MiniSkydive/Skydive-Arena README.md: original programmatic task score normalized to 1,000 points; A1 10 progressive rounds; A2 continuous ladder. No leaderboard values used as substitute.",
+  "plannedRows": 9,
+  "statusCounts": {
+    "incomplete_or_invalid": 1,
+    "unrun": 8
+  },
+  "stopReason": "real_model_transport_failure",
+  "actualFormalRequestsReserved": 1,
+  "formalRequestBudget": 11,
+  "smokeCallsPreviously": 1,
+  "unknownPrice": true,
+  "rows": [
+    {
+      "task": "A2",
+      "strategy": "direct_blocking",
+      "plannedStatus": "initial_model_transport_failure_no_native_start",
+      "runStatus": "initial_model_transport_failure_no_native_start",
+      "status": "incomplete_or_invalid",
+      "reason": "Initial model transport failure before native start (TimeoutError); no controller lock or native result",
+      "officialScore": null,
+      "controllerMetrics": {
+        "nativeWallSeconds": null,
+        "reportedNativeClockWallSec": null,
+        "modelRequests": 1,
+        "transportErrorCalls": 1,
+        "transportErrorTypes": [
+          "TimeoutError"
+        ],
+        "actualStartButtonClicks": 0,
+        "actualResultExported": false,
+        "requestsWithMeasuredWallInterval": 1,
+        "requestWallP50Ms": 110037.7293,
+        "requestWallP95Ms": 110037.7293,
+        "inputTokens": {
+          "total": null,
+          "knownSubtotal": 0,
+          "knownCalls": 0,
+          "unknownCalls": 1
+        },
+        "outputTokens": {
+          "total": null,
+          "knownSubtotal": 0,
+          "knownCalls": 0,
+          "unknownCalls": 1
+        },
+        "reasoningReturnedCalls": 0,
+        "physicalInputRecords": 0,
+        "actualSuccessfulPhysicalMacros": 0,
+        "physicalMacroFailuresOrUnverified": 0,
+        "successfulMacrosWithRealPendingOverlap": 0,
+        "actualPendingOverlapSerials": [],
+        "physicalMacroPlannerWallOverlapMs": 0.0,
+        "successfulMacrosWithCompletionInclusiveOverlap": 0,
+        "completionInclusiveOverlapSerials": [],
+        "successfulMacrosMarkedPendingAtAdmission": 0,
+        "markedPendingSerials": [],
+        "actualDistinctDecodedFrames": null,
+        "actualConsumedFrames": null,
+        "sourceEvents": null,
+        "actualPolicyComputeP50Ms": null,
+        "actualPolicyComputeP95Ms": null,
+        "actualFirstInputFromNativeStartMs": null,
+        "actualGuardDenials": null,
+        "nativeTerminalCueDetected": null,
+        "evidenceScope": "whole-study-hashed attempted trial, no controller lock; not native scoring evidence"
+      },
+      "seedDigest": null,
+      "trialStatus": "initial_model_transport_failure_no_native_start"
+    },
+    {
+      "task": "A2",
+      "strategy": "layered_async",
+      "plannedStatus": "unrun",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "No attempted run recorded; study stopReason=real_model_transport_failure",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    },
+    {
+      "task": "A2",
+      "strategy": "direct_async",
+      "plannedStatus": "unrun",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "No attempted run recorded; study stopReason=real_model_transport_failure",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    },
+    {
+      "task": "A1",
+      "strategy": "direct_async",
+      "plannedStatus": "unrun",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "No attempted run recorded; study stopReason=real_model_transport_failure",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    },
+    {
+      "task": "A1",
+      "strategy": "direct_blocking",
+      "plannedStatus": "unrun",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "No attempted run recorded; study stopReason=real_model_transport_failure",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    },
+    {
+      "task": "A1",
+      "strategy": "layered_async",
+      "plannedStatus": "unrun",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "No attempted run recorded; study stopReason=real_model_transport_failure",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    },
+    {
+      "task": "C2",
+      "strategy": "direct_blocking",
+      "plannedStatus": "unrun_audio_isolation_not_verified",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "C2 native audio/evaluator not independently admitted",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    },
+    {
+      "task": "C2",
+      "strategy": "direct_async",
+      "plannedStatus": "unrun_audio_isolation_not_verified",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "C2 native audio/evaluator not independently admitted",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    },
+    {
+      "task": "C2",
+      "strategy": "layered_async",
+      "plannedStatus": "unrun_audio_isolation_not_verified",
+      "runStatus": null,
+      "status": "unrun",
+      "reason": "C2 native audio/evaluator not independently admitted",
+      "officialScore": null,
+      "controllerMetrics": null,
+      "seedDigest": null
+    }
+  ],
+  "taskPairings": [
+    {
+      "task": "A1",
+      "allThreeValidComplete": false,
+      "allThreeSeedMatched": false,
+      "validStrategies": [],
+      "scores": {},
+      "pairedDifferences": null
+    },
+    {
+      "task": "A2",
+      "allThreeValidComplete": false,
+      "allThreeSeedMatched": false,
+      "validStrategies": [],
+      "scores": {},
+      "pairedDifferences": null
+    },
+    {
+      "task": "C2",
+      "allThreeValidComplete": false,
+      "allThreeSeedMatched": false,
+      "validStrategies": [],
+      "scores": {},
+      "pairedDifferences": null
+    }
+  ],
+  "fullSuiteScore": null,
+  "limitations": [
+    "Only native explicitly valid complete result scores. No substitute zero, no extrapolation to 13 tasks, no leaderboard ranking.",
+    "Seed digests compare genuine native seed metadata without exposing actual seed values.",
+    "Physical overlap is positive intersection of measured request wall interval with successful macro admission-to-actual-input-return interval. Completion-inclusive overlap separately reported, pending flag alone is not proof."
+  ]
+}

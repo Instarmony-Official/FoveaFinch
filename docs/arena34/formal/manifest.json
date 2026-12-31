@@ -1,0 +1,72 @@
+{
+  "schema": "foveafinch-arena34-v1",
+  "sourceRevision": "b7c2c19481b74910b5afabc13981b1d23b92ba17",
+  "formalStartUtc": "2026-12-31T05:19:50.579246+00:00",
+  "publicModel": "deepseek-v4.1-flash-1214 max",
+  "smokeCallsPreviously": 1,
+  "formalRequestBudget": 11,
+  "stageTotalRequestBudgetIncludingSmoke": 12,
+  "actualFormalRequestsReserved": 1,
+  "unknownPrice": true,
+  "plannedOrder": [
+    {
+      "task": "A2",
+      "strategy": "direct_blocking",
+      "status": "initial_model_transport_failure_no_native_start"
+    },
+    {
+      "task": "A2",
+      "strategy": "layered_async",
+      "status": "unrun"
+    },
+    {
+      "task": "A2",
+      "strategy": "direct_async",
+      "status": "unrun"
+    },
+    {
+      "task": "A1",
+      "strategy": "direct_async",
+      "status": "unrun"
+    },
+    {
+      "task": "A1",
+      "strategy": "direct_blocking",
+      "status": "unrun"
+    },
+    {
+      "task": "A1",
+      "strategy": "layered_async",
+      "status": "unrun"
+    },
+    {
+      "task": "C2",
+      "strategy": "direct_blocking",
+      "status": "unrun_audio_isolation_not_verified"
+    },
+    {
+      "task": "C2",
+      "strategy": "direct_async",
+      "status": "unrun_audio_isolation_not_verified"
+    },
+    {
+      "task": "C2",
+      "strategy": "layered_async",
+      "status": "unrun_audio_isolation_not_verified"
+    }
+  ],
+  "runs": [
+    {
+      "task": "A2",
+      "strategy": "direct_blocking",
+      "status": "initial_model_transport_failure_no_native_start",
+      "modelRequests": 1,
+      "actualNativeSeconds": null,
+      "actualInputCount": 0,
+      "nativeExported": false,
+      "errorType": null
+    }
+  ],
+  "stopReason": "real_model_transport_failure",
+  "formalFinishUtc": "2026-12-31T05:21:56.619919+00:00"
+}
