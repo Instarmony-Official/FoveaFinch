@@ -13,7 +13,7 @@ from foveafinch_sdk.ledger import TicketLedger
 from sheet_lab.api_runtime import ApiRuntime
 from .guard import authorized, validate_block, same_confirmed, update_confirmed, current_ticket
 
-DOC=ROOT/'docs/text36'; TASKDIR=ROOT/'docs/text35/dynamic-task'
+DOC=ROOT/'docs/text36'; TASKDIR=ROOT/'docs/text35/dynamic-task'; CONFIRM_DIR=DOC/'author-confirmation'
 MODES=('direct_blocking','direct_async','layered_async')
 PUBLIC='deepseek-v4.1-flash-1214 max'
 AUTHOR='f374b44cf8faf5184be1cc59d981c6beae6b5ee8208531ca568f27d75d053a2a'
@@ -202,7 +202,7 @@ def re_first(text,op):
 def main(output):
     out=Path(output);out.mkdir(parents=True,exist_ok=False)
     t=read(TASKDIR/'task.json');assert sha(TASKDIR/'AUTHOR_FREEZE.sha256')==AUTHOR and sha(TASKDIR/'starter.drawio')==t['starterSha256']
-    m=read(DOC/'author-confirmation/manifest.json');assert sha(DOC/'author-confirmation/manifest.json')==CONFIRM and sha(DOC/'author-confirmation/initial-screen.png')==m['initialScreenshotSha256']
+    m=read(CONFIRM_DIR/'manifest.json');assert sha(CONFIRM_DIR/'manifest.json')==CONFIRM and sha(CONFIRM_DIR/'initial-screen.png')==m['initialScreenshotSha256']
     assert sha(TASKDIR/'task.json')==m['visibleTaskSha256']
     base=os.environ.get('FOVEA_API_BASE') or getpass.getpass('Authorized loopback base (hidden): ')
     model=os.environ.get('FOVEA_API_MODEL') or getpass.getpass('Exact requested model ID (hidden): ')
@@ -238,4 +238,10 @@ def main(output):
         run['actualCalls']=rt.calls;write(out/'run-lock.json',run);print('Actual locked calls:',rt.calls,'lock sha',sha(out/'run-lock.json'),flush=True)
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--output',required=True);main(p.parse_args().output)
+    p=argparse.ArgumentParser();p.add_argument('--output',required=True);p.add_argument('--condition',choices=['cold-chain','archive'],default='cold-chain');a=p.parse_args()
+    if a.condition=='archive':
+        TASKDIR=DOC/'dynamic-task-2';CONFIRM_DIR=DOC/'author-confirmation-2'
+        AUTHOR='759f94afffabd0d10cb6531de1240c0172b38f07d693b105611e3e8fb1382afc'
+        CONFIRM='490f300b87f86fdda7d241b37ea64fdf81a6d9b12bb58143118d524ac6607f68'
+        MODES=('layered_async','direct_blocking','direct_async')
+    main(a.output)
