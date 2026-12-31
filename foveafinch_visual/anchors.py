@@ -35,6 +35,9 @@ class Anchors:
     def snapshot(self):return [self.public(v) for v in self.rows.values()]
     def prove(self,id,fresh):
         q=self.rows.get(id);require(q is not None,'Unknown user-confirmed target')
+        # Once current visual evidence has failed, returning look-alike pixels
+        # cannot renew authority. Only explicit user replacement/reconfirmation.
+        require(not q['proofState'].startswith('HOLD:'),'Target requires explicit current screenshot reconfirmation; original pixels cannot silently re-arm')
         b=rect(q['box'],fresh.shape);ok=same(q['patch'],crop(fresh,b))
         q['proofState']='current_exact_pixels' if ok else 'HOLD: current pixels changed; reconfirm'
         require(ok,'Current visual target differs from approved screenshot; reselect/reconfirm, no silent rebind')

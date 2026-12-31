@@ -6,7 +6,7 @@ from diagram30_lab.host import ROOT
 from foveafinch_visual.anchors import now,ms
 import json,hashlib,time
 D=ROOT/'docs/visual39/author-tasks';P=ROOT/'proof/visual39-initial-previews';P.mkdir(exist_ok=False,parents=True)
-setups=[('author-diagram','drawio',D/'tool-library-handoff/starter.drawio'),('author-raster','jspaint',D/'donation-intake/starter.png'),('dev-diagram','drawio',ROOT/'proof/diagram31-dev-v2/dev.drawio'),('dev-raster','jspaint',ROOT/'proof/editor-calibration/text37-dev.png')]
+setups=[('author-diagram','drawio',D/'tool-library-handoff/starter.drawio'),('author-raster','jspaint',D/'donation-intake/starter.png'),('dev-diagram','drawio',ROOT/'docs/visual39/dev-fixtures/dev.drawio'),('dev-raster','jspaint',ROOT/'docs/visual39/dev-fixtures/dev.png')]
 with sync_playwright() as sp:
     b=sp.chromium.launch(channel='msedge',headless=True,args=['--mute-audio','--disable-gpu','--disable-extensions','--disable-background-networking'])
     for n,app,fixture in setups:

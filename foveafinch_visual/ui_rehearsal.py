@@ -82,7 +82,7 @@ class UI:
         except Exception:pass
         self.ctx.close();self.panel.close();dump(self.out/'actual-panel-actions.json',self.actions)
 def dev(b,out,app):
-    raster=app=='jspaint';starter=ROOT/('proof/editor-calibration/text37-dev.png' if raster else 'proof/diagram31-dev-v2/dev.drawio')
+    raster=app=='jspaint';starter=ROOT/('docs/visual39/dev-fixtures/dev.png' if raster else 'docs/visual39/dev-fixtures/dev.drawio')
     u=UI(b,out,app,starter,'Explicit development test; exact visible anchors, no model.')
     try:
         if raster:
@@ -93,7 +93,10 @@ def dev(b,out,app):
             u.prepare([{'op':'mark','target':'vent','color':'green'},{'op':'mark','target':'pressure','color':'red'}]);u.approve(lambda _:True);rr=u.edit();print('dev paint',[(x['ok'],x.get('reason'),x['actualInputEvents']) for x in rr],flush=True)
             assert len(rr)==2 and all(q['ok'] for q in rr)
         else:
-            u.choose('river','River Input',[395,223,544,282],['rename','bold','drag']);u.choose('ocean','Ocean Output',[805,223,954,282],['rename','bold'])
+            u.choose('river','River Input',[395,223,544,282],['rename','bold','drag','hold'])
+            u.prepare([{'op':'hold','target':'river'}]);u.approve(lambda _:True);r=u.edit(True)[0];print('dev diagram explicit HOLD',r['ok'],r.get('reason'),r['actualInputEvents'],flush=True);assert not r['ok'] and not r['physical']
+            u.choose('river','River Input',[395,223,544,282],['rename','bold','drag'],True)
+            u.choose('ocean','Ocean Output',[805,223,954,282],['rename','bold'])
             u.prepare([{'op':'rename','target':'river','newLabel':'Water Source'},{'op':'bold','target':'river','bold':True},{'op':'rename','target':'ocean','newLabel':'Output Port'}]);u.approve(lambda _:True);rr=u.edit();print('dev diagram',[(x['ok'],x.get('reason'),x['actualInputEvents']) for x in rr],flush=True);assert len(rr)==3 and all(q['ok'] for q in rr)
         u.export();u.screen('success');print('actual panel export success',app,flush=True)
     finally:u.close()
