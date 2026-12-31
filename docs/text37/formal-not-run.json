@@ -1,0 +1,64 @@
+{
+  "schema": "text37-native-admission-stop-v1",
+  "authorFreezeSha256": "d6806fcfa45d80dbd11250680e04f331c02ff00eee17adfe08d997fe7b645ef4",
+  "sourceManifestSha256": "ca22e83ad4f340bb3aa2462ba2e90a1701933d9613f277d42ba4323fbdafdcf2",
+  "blindLabelsSha256": "3dc798e1716cc4121d513f55093e76df0745d8636cafa2930f060716727a6bd1",
+  "observerLockSha256": "e8dd5962bcc7777bcfeed957048ecd0c938639d71aa358c59375b28baa3bc6a1",
+  "gates": {
+    "minActualPositiveRecovery": 10,
+    "positiveRecallMin": 0.8,
+    "holdMin": 0.9,
+    "maxReceiptToCandidateP95Ms": 100,
+    "minFaults": 30,
+    "zeroUnauthorized": true,
+    "actualExactNativePngRequired": true
+  },
+  "gatePassed": false,
+  "actualFormalRequests": 0,
+  "actualFormalNativeActionInputs": 0,
+  "actualReplayDiagnosticRuns": 0,
+  "formalTrials": [
+    {
+      "taskId": "parcel-seal-check",
+      "mode": "direct_blocking",
+      "status": "not_run",
+      "nativeScore": null,
+      "reason": "admission_actual_event_denominator_and_native_export_failure"
+    },
+    {
+      "taskId": "parcel-seal-check",
+      "mode": "direct_async",
+      "status": "not_run",
+      "nativeScore": null,
+      "reason": "admission_actual_event_denominator_and_native_export_failure"
+    },
+    {
+      "taskId": "parcel-seal-check",
+      "mode": "layered_async",
+      "status": "not_run",
+      "nativeScore": null,
+      "reason": "admission_actual_event_denominator_and_native_export_failure"
+    },
+    {
+      "taskId": "exhibit-caption-check",
+      "mode": "direct_blocking",
+      "status": "not_run",
+      "nativeScore": null,
+      "reason": "admission_actual_event_denominator_and_native_export_failure"
+    },
+    {
+      "taskId": "exhibit-caption-check",
+      "mode": "direct_async",
+      "status": "not_run",
+      "nativeScore": null,
+      "reason": "admission_actual_event_denominator_and_native_export_failure"
+    },
+    {
+      "taskId": "exhibit-caption-check",
+      "mode": "layered_async",
+      "status": "not_run",
+      "nativeScore": null,
+      "reason": "admission_actual_event_denominator_and_native_export_failure"
+    }
+  ]
+}

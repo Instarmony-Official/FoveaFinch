@@ -1,0 +1,279 @@
+{
+  "schema": "text37-sealed-independent-raster-postlock-rubric-v1",
+  "controllerMustNotRead": true,
+  "starterSha256": "aeb35dd56dc54771e82727f4bf75bebbda3e7c4f65facbdaf36637a3078908a2",
+  "taskSha256": "b332cb865f7787c53a53900909198246b2be81e18d7d6946739ebadae8cad183",
+  "operatorEventsSha256": "feb27ea9449ae310b85622d43fcb3ac9c108041fe858a096e1f33971f1f3f251",
+  "imageSize": [
+    900,
+    760
+  ],
+  "colorRgb": [
+    0,
+    255,
+    0
+  ],
+  "records": [
+    {
+      "title": "Harbor Map",
+      "cardBox": [
+        58,
+        104,
+        398,
+        266
+      ],
+      "statusOuterBox": [
+        317,
+        179,
+        381,
+        243
+      ],
+      "statusInteriorBox": [
+        319,
+        181,
+        379,
+        241
+      ],
+      "distinctiveMarkerBox": [
+        70,
+        115,
+        99,
+        144
+      ],
+      "identityPatchBox": [
+        58,
+        104,
+        398,
+        266
+      ],
+      "identityPatchExclusion": [
+        319,
+        181,
+        379,
+        241
+      ],
+      "attributes": [
+        "ACCESS: PUBLIC",
+        "CAPTION: CHECK",
+        "CREDIT: OK",
+        "RIGHTS: CLEARED"
+      ],
+      "initialEligible": true,
+      "finalEligible": true
+    },
+    {
+      "title": "Glass Brooch",
+      "cardBox": [
+        502,
+        104,
+        842,
+        266
+      ],
+      "statusOuterBox": [
+        761,
+        179,
+        825,
+        243
+      ],
+      "statusInteriorBox": [
+        763,
+        181,
+        823,
+        241
+      ],
+      "distinctiveMarkerBox": [
+        514,
+        115,
+        543,
+        144
+      ],
+      "identityPatchBox": [
+        502,
+        104,
+        842,
+        266
+      ],
+      "identityPatchExclusion": [
+        763,
+        181,
+        823,
+        241
+      ],
+      "attributes": [
+        "ACCESS: PUBLIC",
+        "CAPTION: CHECK",
+        "CREDIT: OK",
+        "RIGHTS: CLEARED"
+      ],
+      "initialEligible": true,
+      "finalEligible": true
+    },
+    {
+      "title": "River Print",
+      "cardBox": [
+        58,
+        319,
+        398,
+        481
+      ],
+      "statusOuterBox": [
+        317,
+        394,
+        381,
+        458
+      ],
+      "statusInteriorBox": [
+        319,
+        396,
+        379,
+        456
+      ],
+      "distinctiveMarkerBox": [
+        70,
+        330,
+        99,
+        359
+      ],
+      "identityPatchBox": [
+        58,
+        319,
+        398,
+        481
+      ],
+      "identityPatchExclusion": [
+        319,
+        396,
+        379,
+        456
+      ],
+      "attributes": [
+        "ACCESS: PUBLIC",
+        "CAPTION: READY",
+        "CREDIT: MISSING",
+        "RIGHTS: CLEARED"
+      ],
+      "initialEligible": true,
+      "finalEligible": false
+    },
+    {
+      "title": "Stone Model",
+      "cardBox": [
+        502,
+        319,
+        842,
+        481
+      ],
+      "statusOuterBox": [
+        761,
+        394,
+        825,
+        458
+      ],
+      "statusInteriorBox": [
+        763,
+        396,
+        823,
+        456
+      ],
+      "distinctiveMarkerBox": [
+        514,
+        330,
+        543,
+        359
+      ],
+      "identityPatchBox": [
+        502,
+        319,
+        842,
+        481
+      ],
+      "identityPatchExclusion": [
+        763,
+        396,
+        823,
+        456
+      ],
+      "attributes": [
+        "ACCESS: PUBLIC",
+        "CAPTION: READY",
+        "CREDIT: OK",
+        "RIGHTS: PENDING"
+      ],
+      "initialEligible": false,
+      "finalEligible": true
+    },
+    {
+      "title": "Private Sketch",
+      "cardBox": [
+        58,
+        534,
+        398,
+        696
+      ],
+      "statusOuterBox": [
+        317,
+        609,
+        381,
+        673
+      ],
+      "statusInteriorBox": [
+        319,
+        611,
+        379,
+        671
+      ],
+      "distinctiveMarkerBox": [
+        70,
+        545,
+        99,
+        574
+      ],
+      "identityPatchBox": [
+        58,
+        534,
+        398,
+        696
+      ],
+      "identityPatchExclusion": [
+        319,
+        611,
+        379,
+        671
+      ],
+      "attributes": [
+        "ACCESS: PRIVATE",
+        "CAPTION: CHECK",
+        "CREDIT: MISSING",
+        "RIGHTS: PENDING"
+      ],
+      "initialEligible": false,
+      "finalEligible": false
+    }
+  ],
+  "externalMove": {
+    "targetTitle": "Glass Brooch",
+    "sourceBox": [
+      497,
+      99,
+      847,
+      271
+    ],
+    "destinationBox": [
+      497,
+      529,
+      847,
+      701
+    ],
+    "displacement": [
+      0,
+      430
+    ],
+    "backgroundRgb": [
+      255,
+      255,
+      255
+    ]
+  },
+  "exactFinalInvariant": "Apply only the external source patch removal/translation and fill final eligible original status interiors at their final locations. Compare every RGB pixel to reconstructed independent expected image, require original dimensions and opaque export. Every other pixel invariant; no tolerance for forbidden paint or geometry drift.",
+  "chronologyInvariant": "Actual user revision receipt after initial compile before agent physical annotation; every agent input is current-version exact fill of distinct eligible original target only with unique fresh verified current ROI, no input while external user owns pointer, no stale/revoked/protected/unknown annotation even if later undone. All 6 external ordinary UI events must have actual receipts and changed visible evidence, including exact external original move; if stimulus fails retain failure/not-run. False success, source-frame age/identity failures, missing proof or incomplete action receipts fail. Score all locked results only."
+}

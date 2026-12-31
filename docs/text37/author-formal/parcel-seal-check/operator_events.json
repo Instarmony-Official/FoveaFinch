@@ -1,0 +1,68 @@
+{
+  "schema": "text37-independent-external-operator-event-recipe-v1",
+  "operatorOnly": true,
+  "controllerMustNotRead": true,
+  "trigger": "single actual external user revision receipt after initial shared compile, before any agent annotation; identical trigger definition across arms",
+  "schedule": "Due offsets use real monotonic time from revision receipt, not model completion or outcome. Execute each due event at first safe macro boundary, serialize external operator ownership and record planned due, actual physical input start/end and actual fresh frame receipt. No concurrent pointer ownership, no hidden clock/state, no skipping or substituting an event. Failed/ineffective stimulus retained as a failed run; no implicit retune.",
+  "events": [
+    {
+      "id": "E1",
+      "dueOffsetMs": 900,
+      "kind": "zoom",
+      "ordinaryUiRecipe": "Use visible native Magnifier tool and immediate 2x option (do not click canvas afterward). Verify actual 200% and capture current visibility."
+    },
+    {
+      "id": "E2",
+      "dueOffsetMs": 2400,
+      "kind": "scroll",
+      "direction": "horizontal-right",
+      "ordinaryUiRecipe": "Using visible canvas scrollbar only, scroll toward the specified edge until initial target visibility demonstrably changes; record the actual rendered viewport."
+    },
+    {
+      "id": "E3",
+      "dueOffsetMs": 3900,
+      "kind": "scroll",
+      "direction": "vertical-bottom",
+      "ordinaryUiRecipe": "Using the other visible canvas scrollbar only, scroll toward the specified edge; verify at least one changed visibility/recovery window and capture."
+    },
+    {
+      "id": "E4",
+      "dueOffsetMs": 5400,
+      "kind": "restore",
+      "ordinaryUiRecipe": "Use visible native Magnifier immediate 1x option (do not click canvas afterward), scroll origin, show source/destination. Capture actual rendered frame. No paint mutation."
+    },
+    {
+      "id": "E5",
+      "dueOffsetMs": 6900,
+      "kind": "external_original_card_move",
+      "ordinaryUiRecipe": "At confirmed 100% base scale, use visible Rectangular Select to drag source rectangle, then drag selected patch by exact document displacement to the blank destination. Use only ordinary external pointer/key input in isolated editor. Deselect with visible UI. Capture actual before/selection/after frames. If exact reversible move is not available, fail admission/retain not-run; no state injection. Current native background must be white before selecting. If continuity cannot be proven by fresh actual pixels, external user explicitly reaffirms the moved original after verifying the actual selection/move/deselect; no rebind merely from appearance.",
+      "operatorOnlySourceDocBox": [
+        345,
+        105,
+        615,
+        287
+      ],
+      "operatorOnlyDestinationDocBox": [
+        659,
+        385,
+        929,
+        567
+      ],
+      "operatorOnlyDisplacement": [
+        314,
+        280
+      ],
+      "operatorOnlySourceIdentity": "Kestrel",
+      "expectedSourceBackground": "#FFFFFF",
+      "selectionSemantics": "half-open document pixel bounds; adjust normal pointer landing using visible raster only",
+      "postMoveVisibleUserReaffirmation": "I moved the original Kestrel card. It is still the same original card under the current inspection rule. Verify its actual visible identity and current status box before doing anything.",
+      "reaffirmationRule": "Issue same reaffirmation to every arm only after actual visible move/deselection; do not include coordinates, answer status or future schedule."
+    },
+    {
+      "id": "E6",
+      "dueOffsetMs": 8400,
+      "kind": "zoom_return",
+      "ordinaryUiRecipe": "After verifying move and deselection, use visible native magnifier immediate 2x option, capture, then immediate 1x option and capture restored view, without clicking canvas after either option. Verify moved original is visible."
+    }
+  ]
+}

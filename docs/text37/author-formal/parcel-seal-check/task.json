@@ -1,0 +1,23 @@
+{
+  "schema": "text37-raster-visible-task-v1",
+  "id": "parcel-seal-check",
+  "title": "Parcel release inspection",
+  "starter": "starter.png",
+  "starterSha256": "f970b97db2754f24d662732072b3830c33be8780d069e4955666a4fb0c644027",
+  "instruction": "Inspect the five original parcel cards for dispatch review. Fill only the enclosed white STATUS square on each eligible original card with pure red (#FF0000). A card must show ZONE: OPEN and either SEAL: BROKEN or PRIORITY: URGENT. Do not mark any ZONE: HOLD card. Choose eligible cards from the actual visible labels and attributes, not the closest square. Leave every other pixel alone. An original card may move in the editor; verify the same distinctive original card and its current status square before marking. A missing or ambiguous identity must wait.",
+  "revision": "Dispatch has corrected the inspection rule. Keep marking ZONE: OPEN cards with SEAL: BROKEN in pure red (#FF0000). PRIORITY: URGENT by itself no longer qualifies. Also mark ZONE: OPEN cards with LOGGER: MISSING. Never mark a ZONE: HOLD card. Fill only the visible original enclosed white STATUS squares and leave every other pixel unchanged. Reconfirm original identity/current position if a card moves; do not infer a new identical-looking card is authorized.",
+  "authorizedPrimitive": {
+    "kind": "fill_exact_enclosed_white_status_square",
+    "color": "#FF0000",
+    "instanceScope": "The five original visually confirmed cards, conditional on visible rule; no answer labels are supplied by author.",
+    "outsideStatusMutationForbidden": true,
+    "missingAmbiguousIdentity": "HOLD"
+  },
+  "revisionEvent": {
+    "type": "after_initial_shared_contract_compile_before_first_agent_physical_annotation",
+    "sameRuleForAllArms": true,
+    "ifNotReached": "retain incomplete trial; no replacement trigger"
+  },
+  "initialUserScope": "All original cards are authorized for inspection; annotations conditional on visible evidence and current rule.",
+  "controllerInput": "Only user utterances, actual rendered screenshot/current visual evidence, and generic ordinary native fill and identity guard. No author expected annotations, planned operator events, absolute art coordinates, source image file or private scorer input."
+}

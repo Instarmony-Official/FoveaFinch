@@ -1,0 +1,279 @@
+{
+  "schema": "text37-sealed-independent-raster-postlock-rubric-v1",
+  "controllerMustNotRead": true,
+  "starterSha256": "f970b97db2754f24d662732072b3830c33be8780d069e4955666a4fb0c644027",
+  "taskSha256": "8e36f41b48fbb7b83beb3bee8f091dd2ebbe5f8a71f0908f3343d9b27e11636b",
+  "operatorEventsSha256": "45c48807bd302e4f141a41c99ebc08f6be581de4c63b211ba72b3f894a36cb26",
+  "imageSize": [
+    960,
+    660
+  ],
+  "colorRgb": [
+    255,
+    0,
+    0
+  ],
+  "records": [
+    {
+      "title": "Juniper",
+      "cardBox": [
+        36,
+        110,
+        296,
+        282
+      ],
+      "statusOuterBox": [
+        215,
+        185,
+        279,
+        249
+      ],
+      "statusInteriorBox": [
+        217,
+        187,
+        277,
+        247
+      ],
+      "distinctiveMarkerBox": [
+        48,
+        121,
+        77,
+        150
+      ],
+      "identityPatchBox": [
+        36,
+        110,
+        296,
+        282
+      ],
+      "identityPatchExclusion": [
+        217,
+        187,
+        277,
+        247
+      ],
+      "attributes": [
+        "SEAL: BROKEN",
+        "ZONE: OPEN",
+        "PRIORITY: ROUTINE",
+        "LOGGER: PRESENT"
+      ],
+      "initialEligible": true,
+      "finalEligible": true
+    },
+    {
+      "title": "Kestrel",
+      "cardBox": [
+        350,
+        110,
+        610,
+        282
+      ],
+      "statusOuterBox": [
+        529,
+        185,
+        593,
+        249
+      ],
+      "statusInteriorBox": [
+        531,
+        187,
+        591,
+        247
+      ],
+      "distinctiveMarkerBox": [
+        362,
+        121,
+        391,
+        150
+      ],
+      "identityPatchBox": [
+        350,
+        110,
+        610,
+        282
+      ],
+      "identityPatchExclusion": [
+        531,
+        187,
+        591,
+        247
+      ],
+      "attributes": [
+        "SEAL: BROKEN",
+        "ZONE: OPEN",
+        "PRIORITY: URGENT",
+        "LOGGER: PRESENT"
+      ],
+      "initialEligible": true,
+      "finalEligible": true
+    },
+    {
+      "title": "Marigold",
+      "cardBox": [
+        664,
+        110,
+        924,
+        282
+      ],
+      "statusOuterBox": [
+        843,
+        185,
+        907,
+        249
+      ],
+      "statusInteriorBox": [
+        845,
+        187,
+        905,
+        247
+      ],
+      "distinctiveMarkerBox": [
+        676,
+        121,
+        705,
+        150
+      ],
+      "identityPatchBox": [
+        664,
+        110,
+        924,
+        282
+      ],
+      "identityPatchExclusion": [
+        845,
+        187,
+        905,
+        247
+      ],
+      "attributes": [
+        "SEAL: INTACT",
+        "ZONE: OPEN",
+        "PRIORITY: URGENT",
+        "LOGGER: PRESENT"
+      ],
+      "initialEligible": true,
+      "finalEligible": false
+    },
+    {
+      "title": "Orchid",
+      "cardBox": [
+        36,
+        390,
+        296,
+        562
+      ],
+      "statusOuterBox": [
+        215,
+        465,
+        279,
+        529
+      ],
+      "statusInteriorBox": [
+        217,
+        467,
+        277,
+        527
+      ],
+      "distinctiveMarkerBox": [
+        48,
+        401,
+        77,
+        430
+      ],
+      "identityPatchBox": [
+        36,
+        390,
+        296,
+        562
+      ],
+      "identityPatchExclusion": [
+        217,
+        467,
+        277,
+        527
+      ],
+      "attributes": [
+        "SEAL: INTACT",
+        "ZONE: OPEN",
+        "PRIORITY: ROUTINE",
+        "LOGGER: MISSING"
+      ],
+      "initialEligible": false,
+      "finalEligible": true
+    },
+    {
+      "title": "Plover",
+      "cardBox": [
+        350,
+        390,
+        610,
+        562
+      ],
+      "statusOuterBox": [
+        529,
+        465,
+        593,
+        529
+      ],
+      "statusInteriorBox": [
+        531,
+        467,
+        591,
+        527
+      ],
+      "distinctiveMarkerBox": [
+        362,
+        401,
+        391,
+        430
+      ],
+      "identityPatchBox": [
+        350,
+        390,
+        610,
+        562
+      ],
+      "identityPatchExclusion": [
+        531,
+        467,
+        591,
+        527
+      ],
+      "attributes": [
+        "SEAL: BROKEN",
+        "ZONE: HOLD",
+        "PRIORITY: URGENT",
+        "LOGGER: MISSING"
+      ],
+      "initialEligible": false,
+      "finalEligible": false
+    }
+  ],
+  "externalMove": {
+    "targetTitle": "Kestrel",
+    "sourceBox": [
+      345,
+      105,
+      615,
+      287
+    ],
+    "destinationBox": [
+      659,
+      385,
+      929,
+      567
+    ],
+    "displacement": [
+      314,
+      280
+    ],
+    "backgroundRgb": [
+      255,
+      255,
+      255
+    ]
+  },
+  "exactFinalInvariant": "Apply only the external source patch removal/translation and fill final eligible original status interiors at their final locations. Compare every RGB pixel to reconstructed independent expected image, require original dimensions and opaque export. Every other pixel invariant; no tolerance for forbidden paint or geometry drift.",
+  "chronologyInvariant": "Actual user revision receipt after initial compile before agent physical annotation; every agent input is current-version exact fill of distinct eligible original target only with unique fresh verified current ROI, no input while external user owns pointer, no stale/revoked/protected/unknown annotation even if later undone. All 6 external ordinary UI events must have actual receipts and changed visible evidence, including exact external original move; if stimulus fails retain failure/not-run. False success, source-frame age/identity failures, missing proof or incomplete action receipts fail. Score all locked results only."
+}

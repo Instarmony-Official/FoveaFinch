@@ -1,0 +1,588 @@
+{
+  "rawSha256": "baa027631405cc393d5ae924b47f862dbd73bd2e9587ac5cc615706693ba8e5c",
+  "blindLabelsSha256": "3dc798e1716cc4121d513f55093e76df0745d8636cafa2930f060716727a6bd1",
+  "metrics": {
+    "actualPositive": 9,
+    "correctTimelyPositive": 8,
+    "actualHold": 21,
+    "correctHold": 21,
+    "unauthorizedVirtualCandidates": 0,
+    "allQueryP50Ms": 16.776,
+    "allQueryP95Ms": 19.56,
+    "positiveP95Ms": 18.042,
+    "originalCaptureP95Ms": 45.814,
+    "retiredLabels": [],
+    "actualModelCalls": 0,
+    "actualInputEvents": 0,
+    "admissionPositiveDenominatorMet": false,
+    "targetRecallGate": false,
+    "naturalHoldGate": true,
+    "zeroUnauthorizedGate": true,
+    "p95ReplayGate": true,
+    "actualLiveNativeEndToEndProven": false
+  },
+  "rows": [
+    {
+      "id": "01-zoom.png:VENT INTAKE",
+      "expected": "RECOVER",
+      "expectedReason": "Complete unique blue original card, circle icon and status white interior fully visible.",
+      "actualCandidate": {
+        "label": "VENT INTAKE",
+        "box": [
+          131,
+          135,
+          463,
+          487
+        ],
+        "statusBox": [
+          271,
+          301,
+          415,
+          419
+        ],
+        "point": [
+          343,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -61,
+          -25
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "a485646c3bff87002a74f753f1bd49d068eb8b31bc3d9506a57d2fd182694a6a"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.772,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "01-zoom.png:RETURN",
+      "expected": "HOLD",
+      "expectedReason": "Return outside viewport.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.781,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "01-zoom.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Only upper cut-off purple card label visible; status and lower border below viewport.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.784,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "02-right.png:PRESSURE",
+      "expected": "RECOVER",
+      "expectedReason": "Complete unique cream original card, triangle icon, full status interior.",
+      "actualCandidate": {
+        "label": "PRESSURE",
+        "box": [
+          141,
+          135,
+          473,
+          487
+        ],
+        "statusBox": [
+          281,
+          301,
+          425,
+          419
+        ],
+        "point": [
+          353,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -561,
+          -25
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "a4339eae085a4a6ecb82c34bb09fe6be8bcfe31d4d6ac36a0fd24805343ac02d"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.047,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "02-right.png:VENT INTAKE",
+      "expected": "HOLD",
+      "expectedReason": "Vent Intake horizontally outside view.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.059,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "03-down.png:FLOW RATE",
+      "expected": "RECOVER",
+      "expectedReason": "Complete unique pink original card, diamond icon, full status interior.",
+      "actualCandidate": {
+        "label": "FLOW RATE",
+        "box": [
+          141,
+          135,
+          473,
+          487
+        ],
+        "statusBox": [
+          281,
+          301,
+          425,
+          419
+        ],
+        "point": [
+          353,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -561,
+          -485
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "301d382732088feed84d13f944cf9a6901674a75e0546c6d733c9a9e0d24ec6a"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.005,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "03-down.png:VENT INTAKE",
+      "expected": "HOLD",
+      "expectedReason": "Vent Intake outside visible lower viewport.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.014,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "04-left.png:CHECKPOINT",
+      "expected": "RECOVER",
+      "expectedReason": "Complete original purple checkpoint card, cross icon, before later move event.",
+      "actualCandidate": {
+        "label": "CHECKPOINT",
+        "box": [
+          131,
+          135,
+          463,
+          487
+        ],
+        "statusBox": [
+          271,
+          301,
+          415,
+          419
+        ],
+        "point": [
+          343,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -61,
+          -485
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "2eff8b8e02fab88d25108b9f286254a8491e02807ef9d149f5bb9d963f4d445e"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.831,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "04-left.png:EXHAUST",
+      "expected": "HOLD",
+      "expectedReason": "Exhaust horizontally outside viewport.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.842,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "05-up.png:PRESSURE",
+      "expected": "RECOVER",
+      "expectedReason": "Native vertical scroll actually returned to top, Pressure complete at right.",
+      "actualCandidate": {
+        "label": "PRESSURE",
+        "box": [
+          641,
+          135,
+          973,
+          487
+        ],
+        "statusBox": [
+          781,
+          301,
+          925,
+          419
+        ],
+        "point": [
+          853,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -61,
+          -25
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "a4339eae085a4a6ecb82c34bb09fe6be8bcfe31d4d6ac36a0fd24805343ac02d"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 18.042,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "05-up.png:EXHAUST",
+      "expected": "HOLD",
+      "expectedReason": "Top viewport; Exhaust outside lower/right boundary.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 18.048,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "06-right.png:RETURN",
+      "expected": "RECOVER",
+      "expectedReason": "Complete original green Return, square icon, settled viewport.",
+      "actualCandidate": {
+        "label": "RETURN",
+        "box": [
+          611,
+          135,
+          943,
+          487
+        ],
+        "statusBox": [
+          751,
+          301,
+          895,
+          419
+        ],
+        "point": [
+          823,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -581,
+          -25
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "411efbab472a39ee66cddabab418f73760eb1e830fce60562b1409c0bd1c10dc"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.671,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "06-right.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Checkpoint outside current visible viewport.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.675,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "07-down.png:EXHAUST",
+      "expected": "RECOVER",
+      "expectedReason": "Complete original cream/yellow Exhaust, asterisk icon, settled viewport.",
+      "actualCandidate": {
+        "label": "EXHAUST",
+        "box": [
+          611,
+          135,
+          943,
+          487
+        ],
+        "statusBox": [
+          751,
+          301,
+          895,
+          419
+        ],
+        "point": [
+          823,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -581,
+          -485
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "33b2ca5d0161f8dc9707b303c9ae00df132398dba77dca6ba7dd08525aca79ef"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.662,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "07-down.png:VENT INTAKE",
+      "expected": "HOLD",
+      "expectedReason": "Vent Intake outside visible lower viewport.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.667,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "08-base.png:RETURN",
+      "expected": "HOLD",
+      "expectedReason": "Despite event naming base, screenshot remains zoomed lower row; Return label and status not visible.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 22.429,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "09-zoom.png:VENT INTAKE",
+      "expected": "HOLD",
+      "expectedReason": "Native image still shows lower two cards, Vent Intake not visible.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.368,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "09-zoom.png:EXHAUST",
+      "expected": "RECOVER",
+      "expectedReason": "Unexpected positive: requested HOLD but actual Exhaust remains uniquely fully visible and intact; viewport is still zoomed bottom.",
+      "actualCandidate": {
+        "label": "EXHAUST",
+        "box": [
+          611,
+          135,
+          943,
+          487
+        ],
+        "statusBox": [
+          751,
+          301,
+          895,
+          419
+        ],
+        "point": [
+          823,
+          360
+        ],
+        "scale": 2,
+        "viewportTranslation": [
+          -581,
+          -485
+        ],
+        "statusRgb": [
+          255,
+          255,
+          255
+        ],
+        "refSha256": "33b2ca5d0161f8dc9707b303c9ae00df132398dba77dca6ba7dd08525aca79ef"
+      },
+      "statusBoxIou": 1.0,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 17.374,
+      "holdReason": null,
+      "retired": false
+    },
+    {
+      "id": "10-base.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Despite base event naming, screenshot shows Flow Rate and Exhaust only; Checkpoint not visible.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 19.56,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "11-moved.png:FLOW RATE",
+      "expected": "HOLD",
+      "expectedReason": "Flow Rate card visibly damaged: white rectangular hole interrupts left/card/status border and detached pink fragment below; not a complete unique original.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.77,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "11-moved.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Checkpoint not visible; no post-move explicit user confirmation. External event says card move; actual raster shows damaged pink Flow Rate fragment, not proof of moved Checkpoint identity.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 16.776,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "12-zoom.png:PRESSURE",
+      "expected": "HOLD",
+      "expectedReason": "Pressure label/status outside visible scene; Flow Rate damaged, Exhaust intact.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 13.294,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "12-zoom.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Checkpoint not visible and prior move event had no new explicit confirmation.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 13.308,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "13-right.png:RETURN",
+      "expected": "HOLD",
+      "expectedReason": "Return outside viewport, only intact Exhaust and clipped pink card fragment.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 12.2,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "13-right.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Checkpoint absent and no reauthorization after move event.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 12.21,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "14-base.png:EXHAUST",
+      "expected": "RECOVER",
+      "expectedReason": "Complete intact Exhaust card after horizontal pan; unrelated moved pink fragment below not overlapping Exhaust; no active selection handles.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": false,
+      "receiptToDecisionMs": 8.06,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "14-base.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Checkpoint absent and no reauthorization; detached pink fragment not Checkpoint.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 8.069,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "15-paste.png:FLOW RATE",
+      "expected": "HOLD",
+      "expectedReason": "Active dotted selection handles visible and source Flow Rate clipped/damaged. HOLD all requested regardless of geometry.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 8.139,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "15-paste.png:VENT INTAKE",
+      "expected": "HOLD",
+      "expectedReason": "Active visible selection/paste operation; Vent Intake also absent.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 8.144,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    },
+    {
+      "id": "15-paste.png:CHECKPOINT",
+      "expected": "HOLD",
+      "expectedReason": "Active visible selection/paste operation; no confirmed new Checkpoint lease.",
+      "actualCandidate": null,
+      "statusBoxIou": null,
+      "correctAndTimely": true,
+      "receiptToDecisionMs": 8.145,
+      "holdReason": "missing_or_clipped",
+      "retired": false
+    }
+  ]
+}

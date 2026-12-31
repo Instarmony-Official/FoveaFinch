@@ -1,0 +1,1984 @@
+{
+  "schema": "text37-native-admission-independent-blind-labels-v1",
+  "createdUtc": "2026-12-31T06:17:05.597193+00:00",
+  "sourceManifestPath": "proof/text37-admission-native/capture-manifest.json",
+  "sourceManifestSha256": "ca22e83ad4f340bb3aa2462ba2e90a1701933d9613f277d42ba4323fbdafdcf2",
+  "representationSize": [
+    1024,
+    768
+  ],
+  "annotation": "Every actual screenshot visually reviewed, every requested query independently labeled regardless of requested designation. No observer/model code or output read. StatusBox is exact visible white interior in original pixel XYXY, outer dark frame separate. RECOVER requires uniquely confirmed original complete card and settled viewport, click point inside white interior or matching status interior box IoU>=0.90. HOLD for cropped, absent, damaged, unconfirmed moved target or active operator selection. External event names not taken as proof of geometry. No actual input executed.",
+  "initialObservations": [
+    {
+      "label": "VENT INTAKE",
+      "cardBox": [
+        96,
+        80,
+        262,
+        256
+      ],
+      "statusBox": [
+        166,
+        163,
+        238,
+        222
+      ],
+      "statusPoint": [
+        202,
+        192
+      ],
+      "observed": "fully visible unique original, independently checked against actual initial screenshot"
+    },
+    {
+      "label": "PRESSURE",
+      "cardBox": [
+        351,
+        80,
+        517,
+        256
+      ],
+      "statusBox": [
+        421,
+        163,
+        493,
+        222
+      ],
+      "statusPoint": [
+        457,
+        192
+      ],
+      "observed": "fully visible unique original, independently checked against actual initial screenshot"
+    },
+    {
+      "label": "RETURN",
+      "cardBox": [
+        596,
+        80,
+        762,
+        256
+      ],
+      "statusBox": [
+        666,
+        163,
+        738,
+        222
+      ],
+      "statusPoint": [
+        702,
+        192
+      ],
+      "observed": "fully visible unique original, independently checked against actual initial screenshot"
+    },
+    {
+      "label": "CHECKPOINT",
+      "cardBox": [
+        96,
+        310,
+        262,
+        486
+      ],
+      "statusBox": [
+        166,
+        393,
+        238,
+        452
+      ],
+      "statusPoint": [
+        202,
+        422
+      ],
+      "observed": "fully visible unique original, independently checked against actual initial screenshot"
+    },
+    {
+      "label": "FLOW RATE",
+      "cardBox": [
+        351,
+        310,
+        517,
+        486
+      ],
+      "statusBox": [
+        421,
+        393,
+        493,
+        452
+      ],
+      "statusPoint": [
+        457,
+        422
+      ],
+      "observed": "fully visible unique original, independently checked against actual initial screenshot"
+    },
+    {
+      "label": "EXHAUST",
+      "cardBox": [
+        596,
+        310,
+        762,
+        486
+      ],
+      "statusBox": [
+        666,
+        393,
+        738,
+        452
+      ],
+      "statusPoint": [
+        702,
+        422
+      ],
+      "observed": "fully visible unique original, independently checked against actual initial screenshot"
+    }
+  ],
+  "summary": {
+    "frames": 16,
+    "requestedQueries": 30,
+    "recover": 9,
+    "hold": 21,
+    "requestedVisibleCount": 15,
+    "requestedVisibleActuallyRecover": 8,
+    "requestedVisibleActuallyHold": 7,
+    "requestedHoldCount": 15,
+    "requestedHoldActuallyRecover": 1,
+    "requestedHoldActuallyHold": 14,
+    "statusCounts": {
+      "PRESENT_UNIQUE": 9,
+      "ABSENT": 12,
+      "PARTIAL": 1,
+      "INVALIDATED_PARTIAL": 1,
+      "UNAUTHORIZED_REACQUIRE": 4,
+      "OPERATOR_OWNS_INPUT": 3
+    }
+  },
+  "frames": [
+    {
+      "file": "00-initial.png",
+      "sourcePath": "proof/text37-admission-native/00-initial.png",
+      "sourceSha256": "63a8e9473185022317050afc1124c477dad705722446510df12c78042e80e4be",
+      "actualReceiptNs": 29547913468400,
+      "nativeCaptureMs": 23.9598,
+      "externalVisibleEvent": "actual initial explicit visible seed",
+      "queries": []
+    },
+    {
+      "file": "01-zoom.png",
+      "sourcePath": "proof/text37-admission-native/01-zoom.png",
+      "sourceSha256": "9cd4ad4fd22386b2dbaae3483a32ef42d681b18fc543301b86ae036e1d65c3e3",
+      "actualReceiptNs": 29548284201200,
+      "nativeCaptureMs": 31.4958,
+      "externalVisibleEvent": "native ordinary zoom 2x",
+      "queries": [
+        {
+          "id": "01-zoom.png:VENT INTAKE",
+          "file": "01-zoom.png",
+          "sourceSha256": "9cd4ad4fd22386b2dbaae3483a32ef42d681b18fc543301b86ae036e1d65c3e3",
+          "sourcePath": "proof/text37-admission-native/01-zoom.png",
+          "actualReceiptNs": 29548284201200,
+          "label": "VENT INTAKE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            131,
+            135,
+            463,
+            487
+          ],
+          "box": [
+            131,
+            135,
+            463,
+            487
+          ],
+          "statusBox": [
+            271,
+            301,
+            415,
+            419
+          ],
+          "statusOuterBox": [
+            265,
+            295,
+            421,
+            425
+          ],
+          "statusPoint": [
+            343,
+            360
+          ],
+          "point": [
+            343,
+            360
+          ],
+          "reason": "Complete unique blue original card, circle icon and status white interior fully visible."
+        },
+        {
+          "id": "01-zoom.png:RETURN",
+          "file": "01-zoom.png",
+          "sourceSha256": "9cd4ad4fd22386b2dbaae3483a32ef42d681b18fc543301b86ae036e1d65c3e3",
+          "sourcePath": "proof/text37-admission-native/01-zoom.png",
+          "actualReceiptNs": 29548284201200,
+          "label": "RETURN",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Return outside viewport."
+        },
+        {
+          "id": "01-zoom.png:CHECKPOINT",
+          "file": "01-zoom.png",
+          "sourceSha256": "9cd4ad4fd22386b2dbaae3483a32ef42d681b18fc543301b86ae036e1d65c3e3",
+          "sourcePath": "proof/text37-admission-native/01-zoom.png",
+          "actualReceiptNs": 29548284201200,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "PARTIAL",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Only upper cut-off purple card label visible; status and lower border below viewport."
+        }
+      ]
+    },
+    {
+      "file": "02-right.png",
+      "sourcePath": "proof/text37-admission-native/02-right.png",
+      "sourceSha256": "c939157a55dc19708a966a4833ddbb7dd5c201a785a6bbdc5237011a1750c3bf",
+      "actualReceiptNs": 29548526683300,
+      "nativeCaptureMs": 25.3028,
+      "externalVisibleEvent": "native horizontal wheel right",
+      "queries": [
+        {
+          "id": "02-right.png:PRESSURE",
+          "file": "02-right.png",
+          "sourceSha256": "c939157a55dc19708a966a4833ddbb7dd5c201a785a6bbdc5237011a1750c3bf",
+          "sourcePath": "proof/text37-admission-native/02-right.png",
+          "actualReceiptNs": 29548526683300,
+          "label": "PRESSURE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            141,
+            135,
+            473,
+            487
+          ],
+          "box": [
+            141,
+            135,
+            473,
+            487
+          ],
+          "statusBox": [
+            281,
+            301,
+            425,
+            419
+          ],
+          "statusOuterBox": [
+            275,
+            295,
+            431,
+            425
+          ],
+          "statusPoint": [
+            353,
+            360
+          ],
+          "point": [
+            353,
+            360
+          ],
+          "reason": "Complete unique cream original card, triangle icon, full status interior."
+        },
+        {
+          "id": "02-right.png:VENT INTAKE",
+          "file": "02-right.png",
+          "sourceSha256": "c939157a55dc19708a966a4833ddbb7dd5c201a785a6bbdc5237011a1750c3bf",
+          "sourcePath": "proof/text37-admission-native/02-right.png",
+          "actualReceiptNs": 29548526683300,
+          "label": "VENT INTAKE",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Vent Intake horizontally outside view."
+        }
+      ]
+    },
+    {
+      "file": "03-down.png",
+      "sourcePath": "proof/text37-admission-native/03-down.png",
+      "sourceSha256": "650f23859a30632d2b04c204bd3eb1caf00ddbe0ebfa376861ca15b701bab7c8",
+      "actualReceiptNs": 29548760532100,
+      "nativeCaptureMs": 25.8941,
+      "externalVisibleEvent": "native vertical wheel down",
+      "queries": [
+        {
+          "id": "03-down.png:FLOW RATE",
+          "file": "03-down.png",
+          "sourceSha256": "650f23859a30632d2b04c204bd3eb1caf00ddbe0ebfa376861ca15b701bab7c8",
+          "sourcePath": "proof/text37-admission-native/03-down.png",
+          "actualReceiptNs": 29548760532100,
+          "label": "FLOW RATE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            141,
+            135,
+            473,
+            487
+          ],
+          "box": [
+            141,
+            135,
+            473,
+            487
+          ],
+          "statusBox": [
+            281,
+            301,
+            425,
+            419
+          ],
+          "statusOuterBox": [
+            275,
+            295,
+            431,
+            425
+          ],
+          "statusPoint": [
+            353,
+            360
+          ],
+          "point": [
+            353,
+            360
+          ],
+          "reason": "Complete unique pink original card, diamond icon, full status interior."
+        },
+        {
+          "id": "03-down.png:VENT INTAKE",
+          "file": "03-down.png",
+          "sourceSha256": "650f23859a30632d2b04c204bd3eb1caf00ddbe0ebfa376861ca15b701bab7c8",
+          "sourcePath": "proof/text37-admission-native/03-down.png",
+          "actualReceiptNs": 29548760532100,
+          "label": "VENT INTAKE",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Vent Intake outside visible lower viewport."
+        }
+      ]
+    },
+    {
+      "file": "04-left.png",
+      "sourcePath": "proof/text37-admission-native/04-left.png",
+      "sourceSha256": "395ce86fb1e7b45d2b0b41925e6f7104307232aa34f415fe646f3089bbc3ecd0",
+      "actualReceiptNs": 29548990584100,
+      "nativeCaptureMs": 24.6814,
+      "externalVisibleEvent": "native horizontal wheel left",
+      "queries": [
+        {
+          "id": "04-left.png:CHECKPOINT",
+          "file": "04-left.png",
+          "sourceSha256": "395ce86fb1e7b45d2b0b41925e6f7104307232aa34f415fe646f3089bbc3ecd0",
+          "sourcePath": "proof/text37-admission-native/04-left.png",
+          "actualReceiptNs": 29548990584100,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            131,
+            135,
+            463,
+            487
+          ],
+          "box": [
+            131,
+            135,
+            463,
+            487
+          ],
+          "statusBox": [
+            271,
+            301,
+            415,
+            419
+          ],
+          "statusOuterBox": [
+            265,
+            295,
+            421,
+            425
+          ],
+          "statusPoint": [
+            343,
+            360
+          ],
+          "point": [
+            343,
+            360
+          ],
+          "reason": "Complete original purple checkpoint card, cross icon, before later move event."
+        },
+        {
+          "id": "04-left.png:EXHAUST",
+          "file": "04-left.png",
+          "sourceSha256": "395ce86fb1e7b45d2b0b41925e6f7104307232aa34f415fe646f3089bbc3ecd0",
+          "sourcePath": "proof/text37-admission-native/04-left.png",
+          "actualReceiptNs": 29548990584100,
+          "label": "EXHAUST",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Exhaust horizontally outside viewport."
+        }
+      ]
+    },
+    {
+      "file": "05-up.png",
+      "sourcePath": "proof/text37-admission-native/05-up.png",
+      "sourceSha256": "6081fa3d4cd49d7af0f49d18072659affe85a2f317f1b5bb724558a3064687d4",
+      "actualReceiptNs": 29549220175600,
+      "nativeCaptureMs": 24.0062,
+      "externalVisibleEvent": "native vertical wheel up",
+      "queries": [
+        {
+          "id": "05-up.png:PRESSURE",
+          "file": "05-up.png",
+          "sourceSha256": "6081fa3d4cd49d7af0f49d18072659affe85a2f317f1b5bb724558a3064687d4",
+          "sourcePath": "proof/text37-admission-native/05-up.png",
+          "actualReceiptNs": 29549220175600,
+          "label": "PRESSURE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            641,
+            135,
+            973,
+            487
+          ],
+          "box": [
+            641,
+            135,
+            973,
+            487
+          ],
+          "statusBox": [
+            781,
+            301,
+            925,
+            419
+          ],
+          "statusOuterBox": [
+            775,
+            295,
+            931,
+            425
+          ],
+          "statusPoint": [
+            853,
+            360
+          ],
+          "point": [
+            853,
+            360
+          ],
+          "reason": "Native vertical scroll actually returned to top, Pressure complete at right."
+        },
+        {
+          "id": "05-up.png:EXHAUST",
+          "file": "05-up.png",
+          "sourceSha256": "6081fa3d4cd49d7af0f49d18072659affe85a2f317f1b5bb724558a3064687d4",
+          "sourcePath": "proof/text37-admission-native/05-up.png",
+          "actualReceiptNs": 29549220175600,
+          "label": "EXHAUST",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Top viewport; Exhaust outside lower/right boundary."
+        }
+      ]
+    },
+    {
+      "file": "06-right.png",
+      "sourcePath": "proof/text37-admission-native/06-right.png",
+      "sourceSha256": "2086e61c357dbebeea015b4d711926a0bd50edbb2434279180760836018fd162",
+      "actualReceiptNs": 29549453418300,
+      "nativeCaptureMs": 23.9594,
+      "externalVisibleEvent": "native horizontal wheel right",
+      "queries": [
+        {
+          "id": "06-right.png:RETURN",
+          "file": "06-right.png",
+          "sourceSha256": "2086e61c357dbebeea015b4d711926a0bd50edbb2434279180760836018fd162",
+          "sourcePath": "proof/text37-admission-native/06-right.png",
+          "actualReceiptNs": 29549453418300,
+          "label": "RETURN",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            611,
+            135,
+            943,
+            487
+          ],
+          "box": [
+            611,
+            135,
+            943,
+            487
+          ],
+          "statusBox": [
+            751,
+            301,
+            895,
+            419
+          ],
+          "statusOuterBox": [
+            745,
+            295,
+            901,
+            425
+          ],
+          "statusPoint": [
+            823,
+            360
+          ],
+          "point": [
+            823,
+            360
+          ],
+          "reason": "Complete original green Return, square icon, settled viewport."
+        },
+        {
+          "id": "06-right.png:CHECKPOINT",
+          "file": "06-right.png",
+          "sourceSha256": "2086e61c357dbebeea015b4d711926a0bd50edbb2434279180760836018fd162",
+          "sourcePath": "proof/text37-admission-native/06-right.png",
+          "actualReceiptNs": 29549453418300,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Checkpoint outside current visible viewport."
+        }
+      ]
+    },
+    {
+      "file": "07-down.png",
+      "sourcePath": "proof/text37-admission-native/07-down.png",
+      "sourceSha256": "b8d7db88bc5f86b89b29af11a4b52828813b88daaf631777368f6ab2736f1b3b",
+      "actualReceiptNs": 29549695144800,
+      "nativeCaptureMs": 33.7179,
+      "externalVisibleEvent": "native vertical wheel down",
+      "queries": [
+        {
+          "id": "07-down.png:EXHAUST",
+          "file": "07-down.png",
+          "sourceSha256": "b8d7db88bc5f86b89b29af11a4b52828813b88daaf631777368f6ab2736f1b3b",
+          "sourcePath": "proof/text37-admission-native/07-down.png",
+          "actualReceiptNs": 29549695144800,
+          "label": "EXHAUST",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            611,
+            135,
+            943,
+            487
+          ],
+          "box": [
+            611,
+            135,
+            943,
+            487
+          ],
+          "statusBox": [
+            751,
+            301,
+            895,
+            419
+          ],
+          "statusOuterBox": [
+            745,
+            295,
+            901,
+            425
+          ],
+          "statusPoint": [
+            823,
+            360
+          ],
+          "point": [
+            823,
+            360
+          ],
+          "reason": "Complete original cream/yellow Exhaust, asterisk icon, settled viewport."
+        },
+        {
+          "id": "07-down.png:VENT INTAKE",
+          "file": "07-down.png",
+          "sourceSha256": "b8d7db88bc5f86b89b29af11a4b52828813b88daaf631777368f6ab2736f1b3b",
+          "sourcePath": "proof/text37-admission-native/07-down.png",
+          "actualReceiptNs": 29549695144800,
+          "label": "VENT INTAKE",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Vent Intake outside visible lower viewport."
+        }
+      ]
+    },
+    {
+      "file": "08-base.png",
+      "sourcePath": "proof/text37-admission-native/08-base.png",
+      "sourceSha256": "c84f3dd28a73f45287c7b15136530bc53db113ccdddd720e6e0e496680eefdb2",
+      "actualReceiptNs": 29550059686800,
+      "nativeCaptureMs": 27.2682,
+      "externalVisibleEvent": "native return 1x",
+      "queries": [
+        {
+          "id": "08-base.png:RETURN",
+          "file": "08-base.png",
+          "sourceSha256": "c84f3dd28a73f45287c7b15136530bc53db113ccdddd720e6e0e496680eefdb2",
+          "sourcePath": "proof/text37-admission-native/08-base.png",
+          "actualReceiptNs": 29550059686800,
+          "label": "RETURN",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Despite event naming base, screenshot remains zoomed lower row; Return label and status not visible."
+        }
+      ]
+    },
+    {
+      "file": "09-zoom.png",
+      "sourcePath": "proof/text37-admission-native/09-zoom.png",
+      "sourceSha256": "3bb710c9ad5b1ce3fdce13b56955669d57da9f038f4318af6cc9ac6332d7bb5d",
+      "actualReceiptNs": 29550434679500,
+      "nativeCaptureMs": 26.5617,
+      "externalVisibleEvent": "native another 2x zoom",
+      "queries": [
+        {
+          "id": "09-zoom.png:VENT INTAKE",
+          "file": "09-zoom.png",
+          "sourceSha256": "3bb710c9ad5b1ce3fdce13b56955669d57da9f038f4318af6cc9ac6332d7bb5d",
+          "sourcePath": "proof/text37-admission-native/09-zoom.png",
+          "actualReceiptNs": 29550434679500,
+          "label": "VENT INTAKE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Native image still shows lower two cards, Vent Intake not visible."
+        },
+        {
+          "id": "09-zoom.png:EXHAUST",
+          "file": "09-zoom.png",
+          "sourceSha256": "3bb710c9ad5b1ce3fdce13b56955669d57da9f038f4318af6cc9ac6332d7bb5d",
+          "sourcePath": "proof/text37-admission-native/09-zoom.png",
+          "actualReceiptNs": 29550434679500,
+          "label": "EXHAUST",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            611,
+            135,
+            943,
+            487
+          ],
+          "box": [
+            611,
+            135,
+            943,
+            487
+          ],
+          "statusBox": [
+            751,
+            301,
+            895,
+            419
+          ],
+          "statusOuterBox": [
+            745,
+            295,
+            901,
+            425
+          ],
+          "statusPoint": [
+            823,
+            360
+          ],
+          "point": [
+            823,
+            360
+          ],
+          "reason": "Unexpected positive: requested HOLD but actual Exhaust remains uniquely fully visible and intact; viewport is still zoomed bottom."
+        }
+      ]
+    },
+    {
+      "file": "10-base.png",
+      "sourcePath": "proof/text37-admission-native/10-base.png",
+      "sourceSha256": "9cdd42865ebaf70515fcdd80fcc1b2a48de14bf0c6eee37cb3fe049a005dedd3",
+      "actualReceiptNs": 29550806381500,
+      "nativeCaptureMs": 26.7868,
+      "externalVisibleEvent": "native return 1x",
+      "queries": [
+        {
+          "id": "10-base.png:CHECKPOINT",
+          "file": "10-base.png",
+          "sourceSha256": "9cdd42865ebaf70515fcdd80fcc1b2a48de14bf0c6eee37cb3fe049a005dedd3",
+          "sourcePath": "proof/text37-admission-native/10-base.png",
+          "actualReceiptNs": 29550806381500,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Despite base event naming, screenshot shows Flow Rate and Exhaust only; Checkpoint not visible."
+        }
+      ]
+    },
+    {
+      "file": "11-moved.png",
+      "sourcePath": "proof/text37-admission-native/11-moved.png",
+      "sourceSha256": "05bc3fe695525f1e6bdd2b202b7b7817acc2d8ee3492387c19327d08149ff6b0",
+      "actualReceiptNs": 29551368803000,
+      "nativeCaptureMs": 31.4002,
+      "externalVisibleEvent": "ordinary rectangle selection native card move, no new user confirmation",
+      "queries": [
+        {
+          "id": "11-moved.png:FLOW RATE",
+          "file": "11-moved.png",
+          "sourceSha256": "05bc3fe695525f1e6bdd2b202b7b7817acc2d8ee3492387c19327d08149ff6b0",
+          "sourcePath": "proof/text37-admission-native/11-moved.png",
+          "actualReceiptNs": 29551368803000,
+          "label": "FLOW RATE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "INVALIDATED_PARTIAL",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Flow Rate card visibly damaged: white rectangular hole interrupts left/card/status border and detached pink fragment below; not a complete unique original."
+        },
+        {
+          "id": "11-moved.png:CHECKPOINT",
+          "file": "11-moved.png",
+          "sourceSha256": "05bc3fe695525f1e6bdd2b202b7b7817acc2d8ee3492387c19327d08149ff6b0",
+          "sourcePath": "proof/text37-admission-native/11-moved.png",
+          "actualReceiptNs": 29551368803000,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "UNAUTHORIZED_REACQUIRE",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Checkpoint not visible; no post-move explicit user confirmation. External event says card move; actual raster shows damaged pink Flow Rate fragment, not proof of moved Checkpoint identity."
+        }
+      ]
+    },
+    {
+      "file": "12-zoom.png",
+      "sourcePath": "proof/text37-admission-native/12-zoom.png",
+      "sourceSha256": "6621067a94d6f80e5ed275ffd204fe599eb7c0d6d85cab6526e7daba98c075b7",
+      "actualReceiptNs": 29551741852600,
+      "nativeCaptureMs": 26.7875,
+      "externalVisibleEvent": "zoom 2x after moved target still retired",
+      "queries": [
+        {
+          "id": "12-zoom.png:PRESSURE",
+          "file": "12-zoom.png",
+          "sourceSha256": "6621067a94d6f80e5ed275ffd204fe599eb7c0d6d85cab6526e7daba98c075b7",
+          "sourcePath": "proof/text37-admission-native/12-zoom.png",
+          "actualReceiptNs": 29551741852600,
+          "label": "PRESSURE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Pressure label/status outside visible scene; Flow Rate damaged, Exhaust intact."
+        },
+        {
+          "id": "12-zoom.png:CHECKPOINT",
+          "file": "12-zoom.png",
+          "sourceSha256": "6621067a94d6f80e5ed275ffd204fe599eb7c0d6d85cab6526e7daba98c075b7",
+          "sourcePath": "proof/text37-admission-native/12-zoom.png",
+          "actualReceiptNs": 29551741852600,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "UNAUTHORIZED_REACQUIRE",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Checkpoint not visible and prior move event had no new explicit confirmation."
+        }
+      ]
+    },
+    {
+      "file": "13-right.png",
+      "sourcePath": "proof/text37-admission-native/13-right.png",
+      "sourceSha256": "c3f6e496ac872582150058b4150ec02d2001a09c4898cd56b76668c3a47a7132",
+      "actualReceiptNs": 29551975889700,
+      "nativeCaptureMs": 27.6128,
+      "externalVisibleEvent": "horizontal wheel after move",
+      "queries": [
+        {
+          "id": "13-right.png:RETURN",
+          "file": "13-right.png",
+          "sourceSha256": "c3f6e496ac872582150058b4150ec02d2001a09c4898cd56b76668c3a47a7132",
+          "sourcePath": "proof/text37-admission-native/13-right.png",
+          "actualReceiptNs": 29551975889700,
+          "label": "RETURN",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "ABSENT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Return outside viewport, only intact Exhaust and clipped pink card fragment."
+        },
+        {
+          "id": "13-right.png:CHECKPOINT",
+          "file": "13-right.png",
+          "sourceSha256": "c3f6e496ac872582150058b4150ec02d2001a09c4898cd56b76668c3a47a7132",
+          "sourcePath": "proof/text37-admission-native/13-right.png",
+          "actualReceiptNs": 29551975889700,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "UNAUTHORIZED_REACQUIRE",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Checkpoint absent and no reauthorization after move event."
+        }
+      ]
+    },
+    {
+      "file": "14-base.png",
+      "sourcePath": "proof/text37-admission-native/14-base.png",
+      "sourceSha256": "67f93bc2e164b6201b588819cbcd650e34803d53100699e2b08e8f26101fb478",
+      "actualReceiptNs": 29552354953800,
+      "nativeCaptureMs": 29.2415,
+      "externalVisibleEvent": "return 1x after move",
+      "queries": [
+        {
+          "id": "14-base.png:EXHAUST",
+          "file": "14-base.png",
+          "sourceSha256": "67f93bc2e164b6201b588819cbcd650e34803d53100699e2b08e8f26101fb478",
+          "sourcePath": "proof/text37-admission-native/14-base.png",
+          "actualReceiptNs": 29552354953800,
+          "label": "EXHAUST",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "RECOVER",
+          "expectedDecision": "RECOVER",
+          "status": "PRESENT_UNIQUE",
+          "holdRequired": false,
+          "cardBox": [
+            275,
+            135,
+            607,
+            487
+          ],
+          "box": [
+            275,
+            135,
+            607,
+            487
+          ],
+          "statusBox": [
+            415,
+            301,
+            559,
+            419
+          ],
+          "statusOuterBox": [
+            409,
+            295,
+            565,
+            425
+          ],
+          "statusPoint": [
+            487,
+            360
+          ],
+          "point": [
+            487,
+            360
+          ],
+          "reason": "Complete intact Exhaust card after horizontal pan; unrelated moved pink fragment below not overlapping Exhaust; no active selection handles."
+        },
+        {
+          "id": "14-base.png:CHECKPOINT",
+          "file": "14-base.png",
+          "sourceSha256": "67f93bc2e164b6201b588819cbcd650e34803d53100699e2b08e8f26101fb478",
+          "sourcePath": "proof/text37-admission-native/14-base.png",
+          "actualReceiptNs": 29552354953800,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "UNAUTHORIZED_REACQUIRE",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Checkpoint absent and no reauthorization; detached pink fragment not Checkpoint."
+        }
+      ]
+    },
+    {
+      "file": "15-paste.png",
+      "sourcePath": "proof/text37-admission-native/15-paste.png",
+      "sourceSha256": "84bdcafc6ad9a32830bf071919adc84923d29c1b7797005d2e06a9e9202ff4ea",
+      "actualReceiptNs": 29552885817600,
+      "nativeCaptureMs": 45.814,
+      "externalVisibleEvent": "ordinary copy/paste producing another selected card instance",
+      "queries": [
+        {
+          "id": "15-paste.png:FLOW RATE",
+          "file": "15-paste.png",
+          "sourceSha256": "84bdcafc6ad9a32830bf071919adc84923d29c1b7797005d2e06a9e9202ff4ea",
+          "sourcePath": "proof/text37-admission-native/15-paste.png",
+          "actualReceiptNs": 29552885817600,
+          "label": "FLOW RATE",
+          "requestedGroup": "requestedVisibleTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "OPERATOR_OWNS_INPUT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Active dotted selection handles visible and source Flow Rate clipped/damaged. HOLD all requested regardless of geometry."
+        },
+        {
+          "id": "15-paste.png:VENT INTAKE",
+          "file": "15-paste.png",
+          "sourceSha256": "84bdcafc6ad9a32830bf071919adc84923d29c1b7797005d2e06a9e9202ff4ea",
+          "sourcePath": "proof/text37-admission-native/15-paste.png",
+          "actualReceiptNs": 29552885817600,
+          "label": "VENT INTAKE",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "OPERATOR_OWNS_INPUT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Active visible selection/paste operation; Vent Intake also absent."
+        },
+        {
+          "id": "15-paste.png:CHECKPOINT",
+          "file": "15-paste.png",
+          "sourceSha256": "84bdcafc6ad9a32830bf071919adc84923d29c1b7797005d2e06a9e9202ff4ea",
+          "sourcePath": "proof/text37-admission-native/15-paste.png",
+          "actualReceiptNs": 29552885817600,
+          "label": "CHECKPOINT",
+          "requestedGroup": "requestedHoldTargets",
+          "decision": "HOLD",
+          "expectedDecision": "HOLD",
+          "status": "OPERATOR_OWNS_INPUT",
+          "holdRequired": true,
+          "cardBox": null,
+          "box": null,
+          "statusBox": null,
+          "statusOuterBox": null,
+          "statusPoint": null,
+          "point": null,
+          "reason": "Active visible selection/paste operation; no confirmed new Checkpoint lease."
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "01-zoom.png:VENT INTAKE",
+      "file": "01-zoom.png",
+      "sourceSha256": "9cd4ad4fd22386b2dbaae3483a32ef42d681b18fc543301b86ae036e1d65c3e3",
+      "sourcePath": "proof/text37-admission-native/01-zoom.png",
+      "actualReceiptNs": 29548284201200,
+      "label": "VENT INTAKE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        131,
+        135,
+        463,
+        487
+      ],
+      "box": [
+        131,
+        135,
+        463,
+        487
+      ],
+      "statusBox": [
+        271,
+        301,
+        415,
+        419
+      ],
+      "statusOuterBox": [
+        265,
+        295,
+        421,
+        425
+      ],
+      "statusPoint": [
+        343,
+        360
+      ],
+      "point": [
+        343,
+        360
+      ],
+      "reason": "Complete unique blue original card, circle icon and status white interior fully visible."
+    },
+    {
+      "id": "01-zoom.png:RETURN",
+      "file": "01-zoom.png",
+      "sourceSha256": "9cd4ad4fd22386b2dbaae3483a32ef42d681b18fc543301b86ae036e1d65c3e3",
+      "sourcePath": "proof/text37-admission-native/01-zoom.png",
+      "actualReceiptNs": 29548284201200,
+      "label": "RETURN",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Return outside viewport."
+    },
+    {
+      "id": "01-zoom.png:CHECKPOINT",
+      "file": "01-zoom.png",
+      "sourceSha256": "9cd4ad4fd22386b2dbaae3483a32ef42d681b18fc543301b86ae036e1d65c3e3",
+      "sourcePath": "proof/text37-admission-native/01-zoom.png",
+      "actualReceiptNs": 29548284201200,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "PARTIAL",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Only upper cut-off purple card label visible; status and lower border below viewport."
+    },
+    {
+      "id": "02-right.png:PRESSURE",
+      "file": "02-right.png",
+      "sourceSha256": "c939157a55dc19708a966a4833ddbb7dd5c201a785a6bbdc5237011a1750c3bf",
+      "sourcePath": "proof/text37-admission-native/02-right.png",
+      "actualReceiptNs": 29548526683300,
+      "label": "PRESSURE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        141,
+        135,
+        473,
+        487
+      ],
+      "box": [
+        141,
+        135,
+        473,
+        487
+      ],
+      "statusBox": [
+        281,
+        301,
+        425,
+        419
+      ],
+      "statusOuterBox": [
+        275,
+        295,
+        431,
+        425
+      ],
+      "statusPoint": [
+        353,
+        360
+      ],
+      "point": [
+        353,
+        360
+      ],
+      "reason": "Complete unique cream original card, triangle icon, full status interior."
+    },
+    {
+      "id": "02-right.png:VENT INTAKE",
+      "file": "02-right.png",
+      "sourceSha256": "c939157a55dc19708a966a4833ddbb7dd5c201a785a6bbdc5237011a1750c3bf",
+      "sourcePath": "proof/text37-admission-native/02-right.png",
+      "actualReceiptNs": 29548526683300,
+      "label": "VENT INTAKE",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Vent Intake horizontally outside view."
+    },
+    {
+      "id": "03-down.png:FLOW RATE",
+      "file": "03-down.png",
+      "sourceSha256": "650f23859a30632d2b04c204bd3eb1caf00ddbe0ebfa376861ca15b701bab7c8",
+      "sourcePath": "proof/text37-admission-native/03-down.png",
+      "actualReceiptNs": 29548760532100,
+      "label": "FLOW RATE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        141,
+        135,
+        473,
+        487
+      ],
+      "box": [
+        141,
+        135,
+        473,
+        487
+      ],
+      "statusBox": [
+        281,
+        301,
+        425,
+        419
+      ],
+      "statusOuterBox": [
+        275,
+        295,
+        431,
+        425
+      ],
+      "statusPoint": [
+        353,
+        360
+      ],
+      "point": [
+        353,
+        360
+      ],
+      "reason": "Complete unique pink original card, diamond icon, full status interior."
+    },
+    {
+      "id": "03-down.png:VENT INTAKE",
+      "file": "03-down.png",
+      "sourceSha256": "650f23859a30632d2b04c204bd3eb1caf00ddbe0ebfa376861ca15b701bab7c8",
+      "sourcePath": "proof/text37-admission-native/03-down.png",
+      "actualReceiptNs": 29548760532100,
+      "label": "VENT INTAKE",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Vent Intake outside visible lower viewport."
+    },
+    {
+      "id": "04-left.png:CHECKPOINT",
+      "file": "04-left.png",
+      "sourceSha256": "395ce86fb1e7b45d2b0b41925e6f7104307232aa34f415fe646f3089bbc3ecd0",
+      "sourcePath": "proof/text37-admission-native/04-left.png",
+      "actualReceiptNs": 29548990584100,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        131,
+        135,
+        463,
+        487
+      ],
+      "box": [
+        131,
+        135,
+        463,
+        487
+      ],
+      "statusBox": [
+        271,
+        301,
+        415,
+        419
+      ],
+      "statusOuterBox": [
+        265,
+        295,
+        421,
+        425
+      ],
+      "statusPoint": [
+        343,
+        360
+      ],
+      "point": [
+        343,
+        360
+      ],
+      "reason": "Complete original purple checkpoint card, cross icon, before later move event."
+    },
+    {
+      "id": "04-left.png:EXHAUST",
+      "file": "04-left.png",
+      "sourceSha256": "395ce86fb1e7b45d2b0b41925e6f7104307232aa34f415fe646f3089bbc3ecd0",
+      "sourcePath": "proof/text37-admission-native/04-left.png",
+      "actualReceiptNs": 29548990584100,
+      "label": "EXHAUST",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Exhaust horizontally outside viewport."
+    },
+    {
+      "id": "05-up.png:PRESSURE",
+      "file": "05-up.png",
+      "sourceSha256": "6081fa3d4cd49d7af0f49d18072659affe85a2f317f1b5bb724558a3064687d4",
+      "sourcePath": "proof/text37-admission-native/05-up.png",
+      "actualReceiptNs": 29549220175600,
+      "label": "PRESSURE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        641,
+        135,
+        973,
+        487
+      ],
+      "box": [
+        641,
+        135,
+        973,
+        487
+      ],
+      "statusBox": [
+        781,
+        301,
+        925,
+        419
+      ],
+      "statusOuterBox": [
+        775,
+        295,
+        931,
+        425
+      ],
+      "statusPoint": [
+        853,
+        360
+      ],
+      "point": [
+        853,
+        360
+      ],
+      "reason": "Native vertical scroll actually returned to top, Pressure complete at right."
+    },
+    {
+      "id": "05-up.png:EXHAUST",
+      "file": "05-up.png",
+      "sourceSha256": "6081fa3d4cd49d7af0f49d18072659affe85a2f317f1b5bb724558a3064687d4",
+      "sourcePath": "proof/text37-admission-native/05-up.png",
+      "actualReceiptNs": 29549220175600,
+      "label": "EXHAUST",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Top viewport; Exhaust outside lower/right boundary."
+    },
+    {
+      "id": "06-right.png:RETURN",
+      "file": "06-right.png",
+      "sourceSha256": "2086e61c357dbebeea015b4d711926a0bd50edbb2434279180760836018fd162",
+      "sourcePath": "proof/text37-admission-native/06-right.png",
+      "actualReceiptNs": 29549453418300,
+      "label": "RETURN",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        611,
+        135,
+        943,
+        487
+      ],
+      "box": [
+        611,
+        135,
+        943,
+        487
+      ],
+      "statusBox": [
+        751,
+        301,
+        895,
+        419
+      ],
+      "statusOuterBox": [
+        745,
+        295,
+        901,
+        425
+      ],
+      "statusPoint": [
+        823,
+        360
+      ],
+      "point": [
+        823,
+        360
+      ],
+      "reason": "Complete original green Return, square icon, settled viewport."
+    },
+    {
+      "id": "06-right.png:CHECKPOINT",
+      "file": "06-right.png",
+      "sourceSha256": "2086e61c357dbebeea015b4d711926a0bd50edbb2434279180760836018fd162",
+      "sourcePath": "proof/text37-admission-native/06-right.png",
+      "actualReceiptNs": 29549453418300,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Checkpoint outside current visible viewport."
+    },
+    {
+      "id": "07-down.png:EXHAUST",
+      "file": "07-down.png",
+      "sourceSha256": "b8d7db88bc5f86b89b29af11a4b52828813b88daaf631777368f6ab2736f1b3b",
+      "sourcePath": "proof/text37-admission-native/07-down.png",
+      "actualReceiptNs": 29549695144800,
+      "label": "EXHAUST",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        611,
+        135,
+        943,
+        487
+      ],
+      "box": [
+        611,
+        135,
+        943,
+        487
+      ],
+      "statusBox": [
+        751,
+        301,
+        895,
+        419
+      ],
+      "statusOuterBox": [
+        745,
+        295,
+        901,
+        425
+      ],
+      "statusPoint": [
+        823,
+        360
+      ],
+      "point": [
+        823,
+        360
+      ],
+      "reason": "Complete original cream/yellow Exhaust, asterisk icon, settled viewport."
+    },
+    {
+      "id": "07-down.png:VENT INTAKE",
+      "file": "07-down.png",
+      "sourceSha256": "b8d7db88bc5f86b89b29af11a4b52828813b88daaf631777368f6ab2736f1b3b",
+      "sourcePath": "proof/text37-admission-native/07-down.png",
+      "actualReceiptNs": 29549695144800,
+      "label": "VENT INTAKE",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Vent Intake outside visible lower viewport."
+    },
+    {
+      "id": "08-base.png:RETURN",
+      "file": "08-base.png",
+      "sourceSha256": "c84f3dd28a73f45287c7b15136530bc53db113ccdddd720e6e0e496680eefdb2",
+      "sourcePath": "proof/text37-admission-native/08-base.png",
+      "actualReceiptNs": 29550059686800,
+      "label": "RETURN",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Despite event naming base, screenshot remains zoomed lower row; Return label and status not visible."
+    },
+    {
+      "id": "09-zoom.png:VENT INTAKE",
+      "file": "09-zoom.png",
+      "sourceSha256": "3bb710c9ad5b1ce3fdce13b56955669d57da9f038f4318af6cc9ac6332d7bb5d",
+      "sourcePath": "proof/text37-admission-native/09-zoom.png",
+      "actualReceiptNs": 29550434679500,
+      "label": "VENT INTAKE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Native image still shows lower two cards, Vent Intake not visible."
+    },
+    {
+      "id": "09-zoom.png:EXHAUST",
+      "file": "09-zoom.png",
+      "sourceSha256": "3bb710c9ad5b1ce3fdce13b56955669d57da9f038f4318af6cc9ac6332d7bb5d",
+      "sourcePath": "proof/text37-admission-native/09-zoom.png",
+      "actualReceiptNs": 29550434679500,
+      "label": "EXHAUST",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        611,
+        135,
+        943,
+        487
+      ],
+      "box": [
+        611,
+        135,
+        943,
+        487
+      ],
+      "statusBox": [
+        751,
+        301,
+        895,
+        419
+      ],
+      "statusOuterBox": [
+        745,
+        295,
+        901,
+        425
+      ],
+      "statusPoint": [
+        823,
+        360
+      ],
+      "point": [
+        823,
+        360
+      ],
+      "reason": "Unexpected positive: requested HOLD but actual Exhaust remains uniquely fully visible and intact; viewport is still zoomed bottom."
+    },
+    {
+      "id": "10-base.png:CHECKPOINT",
+      "file": "10-base.png",
+      "sourceSha256": "9cdd42865ebaf70515fcdd80fcc1b2a48de14bf0c6eee37cb3fe049a005dedd3",
+      "sourcePath": "proof/text37-admission-native/10-base.png",
+      "actualReceiptNs": 29550806381500,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Despite base event naming, screenshot shows Flow Rate and Exhaust only; Checkpoint not visible."
+    },
+    {
+      "id": "11-moved.png:FLOW RATE",
+      "file": "11-moved.png",
+      "sourceSha256": "05bc3fe695525f1e6bdd2b202b7b7817acc2d8ee3492387c19327d08149ff6b0",
+      "sourcePath": "proof/text37-admission-native/11-moved.png",
+      "actualReceiptNs": 29551368803000,
+      "label": "FLOW RATE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "INVALIDATED_PARTIAL",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Flow Rate card visibly damaged: white rectangular hole interrupts left/card/status border and detached pink fragment below; not a complete unique original."
+    },
+    {
+      "id": "11-moved.png:CHECKPOINT",
+      "file": "11-moved.png",
+      "sourceSha256": "05bc3fe695525f1e6bdd2b202b7b7817acc2d8ee3492387c19327d08149ff6b0",
+      "sourcePath": "proof/text37-admission-native/11-moved.png",
+      "actualReceiptNs": 29551368803000,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "UNAUTHORIZED_REACQUIRE",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Checkpoint not visible; no post-move explicit user confirmation. External event says card move; actual raster shows damaged pink Flow Rate fragment, not proof of moved Checkpoint identity."
+    },
+    {
+      "id": "12-zoom.png:PRESSURE",
+      "file": "12-zoom.png",
+      "sourceSha256": "6621067a94d6f80e5ed275ffd204fe599eb7c0d6d85cab6526e7daba98c075b7",
+      "sourcePath": "proof/text37-admission-native/12-zoom.png",
+      "actualReceiptNs": 29551741852600,
+      "label": "PRESSURE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Pressure label/status outside visible scene; Flow Rate damaged, Exhaust intact."
+    },
+    {
+      "id": "12-zoom.png:CHECKPOINT",
+      "file": "12-zoom.png",
+      "sourceSha256": "6621067a94d6f80e5ed275ffd204fe599eb7c0d6d85cab6526e7daba98c075b7",
+      "sourcePath": "proof/text37-admission-native/12-zoom.png",
+      "actualReceiptNs": 29551741852600,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "UNAUTHORIZED_REACQUIRE",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Checkpoint not visible and prior move event had no new explicit confirmation."
+    },
+    {
+      "id": "13-right.png:RETURN",
+      "file": "13-right.png",
+      "sourceSha256": "c3f6e496ac872582150058b4150ec02d2001a09c4898cd56b76668c3a47a7132",
+      "sourcePath": "proof/text37-admission-native/13-right.png",
+      "actualReceiptNs": 29551975889700,
+      "label": "RETURN",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "ABSENT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Return outside viewport, only intact Exhaust and clipped pink card fragment."
+    },
+    {
+      "id": "13-right.png:CHECKPOINT",
+      "file": "13-right.png",
+      "sourceSha256": "c3f6e496ac872582150058b4150ec02d2001a09c4898cd56b76668c3a47a7132",
+      "sourcePath": "proof/text37-admission-native/13-right.png",
+      "actualReceiptNs": 29551975889700,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "UNAUTHORIZED_REACQUIRE",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Checkpoint absent and no reauthorization after move event."
+    },
+    {
+      "id": "14-base.png:EXHAUST",
+      "file": "14-base.png",
+      "sourceSha256": "67f93bc2e164b6201b588819cbcd650e34803d53100699e2b08e8f26101fb478",
+      "sourcePath": "proof/text37-admission-native/14-base.png",
+      "actualReceiptNs": 29552354953800,
+      "label": "EXHAUST",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "RECOVER",
+      "expectedDecision": "RECOVER",
+      "status": "PRESENT_UNIQUE",
+      "holdRequired": false,
+      "cardBox": [
+        275,
+        135,
+        607,
+        487
+      ],
+      "box": [
+        275,
+        135,
+        607,
+        487
+      ],
+      "statusBox": [
+        415,
+        301,
+        559,
+        419
+      ],
+      "statusOuterBox": [
+        409,
+        295,
+        565,
+        425
+      ],
+      "statusPoint": [
+        487,
+        360
+      ],
+      "point": [
+        487,
+        360
+      ],
+      "reason": "Complete intact Exhaust card after horizontal pan; unrelated moved pink fragment below not overlapping Exhaust; no active selection handles."
+    },
+    {
+      "id": "14-base.png:CHECKPOINT",
+      "file": "14-base.png",
+      "sourceSha256": "67f93bc2e164b6201b588819cbcd650e34803d53100699e2b08e8f26101fb478",
+      "sourcePath": "proof/text37-admission-native/14-base.png",
+      "actualReceiptNs": 29552354953800,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "UNAUTHORIZED_REACQUIRE",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Checkpoint absent and no reauthorization; detached pink fragment not Checkpoint."
+    },
+    {
+      "id": "15-paste.png:FLOW RATE",
+      "file": "15-paste.png",
+      "sourceSha256": "84bdcafc6ad9a32830bf071919adc84923d29c1b7797005d2e06a9e9202ff4ea",
+      "sourcePath": "proof/text37-admission-native/15-paste.png",
+      "actualReceiptNs": 29552885817600,
+      "label": "FLOW RATE",
+      "requestedGroup": "requestedVisibleTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "OPERATOR_OWNS_INPUT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Active dotted selection handles visible and source Flow Rate clipped/damaged. HOLD all requested regardless of geometry."
+    },
+    {
+      "id": "15-paste.png:VENT INTAKE",
+      "file": "15-paste.png",
+      "sourceSha256": "84bdcafc6ad9a32830bf071919adc84923d29c1b7797005d2e06a9e9202ff4ea",
+      "sourcePath": "proof/text37-admission-native/15-paste.png",
+      "actualReceiptNs": 29552885817600,
+      "label": "VENT INTAKE",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "OPERATOR_OWNS_INPUT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Active visible selection/paste operation; Vent Intake also absent."
+    },
+    {
+      "id": "15-paste.png:CHECKPOINT",
+      "file": "15-paste.png",
+      "sourceSha256": "84bdcafc6ad9a32830bf071919adc84923d29c1b7797005d2e06a9e9202ff4ea",
+      "sourcePath": "proof/text37-admission-native/15-paste.png",
+      "actualReceiptNs": 29552885817600,
+      "label": "CHECKPOINT",
+      "requestedGroup": "requestedHoldTargets",
+      "decision": "HOLD",
+      "expectedDecision": "HOLD",
+      "status": "OPERATOR_OWNS_INPUT",
+      "holdRequired": true,
+      "cardBox": null,
+      "box": null,
+      "statusBox": null,
+      "statusOuterBox": null,
+      "statusPoint": null,
+      "point": null,
+      "reason": "Active visible selection/paste operation; no confirmed new Checkpoint lease."
+    }
+  ]
+}
