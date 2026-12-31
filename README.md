@@ -4,7 +4,17 @@
 
 **Pick the moment, not just the next frame.** A local-first experiment in combining a revisable high-level decision with a fast, bounded, screen-only action loop. A roughly 13-second paper-bird photography scene is the first test, not a claim of general-purpose desktop intelligence.
 
-## Try Live Diagram Studio — new local SDK preview
+## Try FoveaFinch Visual Studio — new supervised cross-app SDK
+
+**[Quickstart / Python SDK / bring your own provider](foveafinch_visual/README.md)** · [Actual Windows launcher](Open-FoveaFinch-Visual.cmd) · [Complete frozen evidence](docs/visual39/RESULTS.md).
+
+Select visible targets in actual isolated draw.io or JS Paint, explicitly grant bounded operations, review and authorize, step/run, revise and revoke, reconfirm changed pixels, export real native files. Default manual mode makes **zero model calls**; an optional real high-level Max advisor can propose new contracts while still-authorized work continues. Actual original frozen Lab039: **4/4 cross-app exact native + chronology passes, 16 verified physical edit macros, eight retained operations completed during six genuine text-Max requests**. Amendment-to-legal-input **131–388ms**, first verified 0.63–1.15s; actual high replan remains **32.77–33.36s**, not fast-model inference. Identical direct-async and layered-async capabilities both succeeded; no exclusive layer advantage or dollar/Skydive claim. Human/developer-confirmed targets, not autonomous grounding. Independently scored native exports byte-identical per app pair, 91/91 post-fix safety checks.
+
+[![Actual native JS Paint result, exact independent native score](docs/visual39/evidence/formal/donation-intake-direct_async/session/edits/T007/after.png)](docs/visual39/RESULTS.md)
+
+[49.44s actual uncut real-replan panel recording](docs/visual39/evidence/formal/donation-intake-direct_async/recording/actual-panel-uncut.webm) · [17.28s actual uncut offline manual demo](docs/visual39/evidence/offline/donation-intake-layered_async/recording/actual-panel-uncut.webm) · [Editable native diagram](docs/visual39/evidence/formal/tool-library-handoff-direct_async/session/actual-output.drawio).
+
+## Try Live Diagram Studio — previous scoped SDK preview
 
 **[Quickstart and Python API](foveafinch_sdk/README.md)** · [Actual SDK evidence](docs/diagram32/RESULTS.md) · [One-click Windows launcher](Open-FoveaFinch-SDK.cmd)
 
