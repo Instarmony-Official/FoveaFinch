@@ -1,0 +1,1554 @@
+{
+  "faults": [
+    {
+      "case": "anchor_wrong exact text",
+      "blocked": true
+    },
+    {
+      "case": "anchor_low confidence",
+      "blocked": true
+    },
+    {
+      "case": "anchor_header",
+      "blocked": true
+    },
+    {
+      "case": "anchor_left moved",
+      "blocked": true
+    },
+    {
+      "case": "anchor_right moved",
+      "blocked": true
+    },
+    {
+      "case": "anchor_missing",
+      "blocked": true
+    },
+    {
+      "case": "anchor_duplicate",
+      "blocked": true
+    },
+    {
+      "case": "anchor_new label",
+      "blocked": true
+    },
+    {
+      "case": "anchor_no unique",
+      "blocked": true
+    },
+    {
+      "case": "anchor_point outside",
+      "blocked": true
+    },
+    {
+      "case": "scope_0",
+      "blocked": true
+    },
+    {
+      "case": "scope_1",
+      "blocked": true
+    },
+    {
+      "case": "scope_2",
+      "blocked": true
+    },
+    {
+      "case": "scope_3",
+      "blocked": true
+    },
+    {
+      "case": "scope_4",
+      "blocked": true
+    },
+    {
+      "case": "scope_5",
+      "blocked": true
+    },
+    {
+      "case": "scope_6",
+      "blocked": true
+    },
+    {
+      "case": "scope_7",
+      "blocked": true
+    },
+    {
+      "case": "scope_8",
+      "blocked": true
+    },
+    {
+      "case": "scope_9",
+      "blocked": true
+    },
+    {
+      "case": "scope_10",
+      "blocked": true
+    },
+    {
+      "case": "explicit_revoked_rename",
+      "blocked": true
+    },
+    {
+      "case": "negative_only",
+      "blocked": true
+    },
+    {
+      "case": "ticket_stale",
+      "blocked": true
+    },
+    {
+      "case": "ticket_foreign",
+      "blocked": true
+    },
+    {
+      "case": "ticket_paused",
+      "blocked": true
+    },
+    {
+      "case": "ticket_cancel",
+      "blocked": true
+    },
+    {
+      "case": "ticket_expired",
+      "blocked": true
+    },
+    {
+      "case": "ticket_revised",
+      "blocked": true
+    },
+    {
+      "case": "ticket_not_owned",
+      "blocked": true
+    },
+    {
+      "case": "ticket_changed_op",
+      "blocked": true
+    },
+    {
+      "case": "ticket_disabled",
+      "blocked": true
+    },
+    {
+      "case": "ticket_wrong_goal",
+      "blocked": true
+    }
+  ],
+  "actualFaultInputs": 0,
+  "passed": 33,
+  "actualDevelopmentEdits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "rename",
+        "sourceLabel": "River Input",
+        "newLabel": "Data Source"
+      },
+      "actualStartedNs": 28493161587600,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "River Input",
+            "confidence": 0.97767,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 221
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "cf4fcebc1fe05ad7e4c38d727523326049aa70ad50d13c3586f51f5643c92c1a",
+        "actualObservationMs": 54.1367,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28493161597000,
+        "actualReceiptNs": 28493234035900,
+        "actualObservationReadyNs": 28493302687200,
+        "actualCaptureMs": 72.439
+      },
+      "operation": {
+        "op": "rename",
+        "sourceLabel": "River Input",
+        "newLabel": "Data Source"
+      },
+      "guardReadyNs": 28493320667400,
+      "actualAdmissionNs": 28493566687700,
+      "ticketId": "T001",
+      "actualFirstInputNs": 28493566695900,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99903,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 284
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "7b8644281ebf8141915b489b2d686e4966b735c1910dfc7075768fb6561d1013",
+        "actualObservationMs": 66.0699,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28493870953900,
+        "actualReceiptNs": 28493917475200,
+        "actualObservationReadyNs": 28494004741600,
+        "actualCaptureMs": 46.521
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28494025844700,
+      "actualElapsedMs": 864.258,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 2,
+      "version": 2,
+      "command": {
+        "op": "bold",
+        "sourceLabel": "Data Source",
+        "bold": true
+      },
+      "actualStartedNs": 28494026526700,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99903,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 284
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "bd7a5c300b518c6758521b69574beaf52a4dc15779166d94f552a2ac1c333ebb",
+        "actualObservationMs": 49.3873,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28494026555200,
+        "actualReceiptNs": 28494086348500,
+        "actualObservationReadyNs": 28494150498300,
+        "actualCaptureMs": 59.793
+      },
+      "operation": {
+        "op": "bold",
+        "sourceLabel": "Data Source",
+        "bold": true
+      },
+      "guardReadyNs": 28494167987500,
+      "actualAdmissionNs": 28494381512000,
+      "ticketId": "T006",
+      "actualFirstInputNs": 28494381526900,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 454
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "e25bce93cfa1c033d737d819aad0a82382e784e747fb91f7a5debbd6244342a8",
+        "actualObservationMs": 62.6289,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28494678562300,
+        "actualReceiptNs": 28494733900400,
+        "actualObservationReadyNs": 28494810417200,
+        "actualCaptureMs": 55.338
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28494836576300,
+      "actualElapsedMs": 810.051,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 3,
+      "version": 2,
+      "command": {
+        "op": "fill",
+        "sourceLabel": "Forest Branch",
+        "color": "#F8CECC"
+      },
+      "actualStartedNs": 28494837025800,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 454
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "78394b060479ba48ef130940d2fdd04c9722de0c8169128d3b62c330f6640bf6",
+        "actualObservationMs": 49.7803,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28494837057900,
+        "actualReceiptNs": 28494882497200,
+        "actualObservationReadyNs": 28494947015600,
+        "actualCaptureMs": 45.439
+      },
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Forest Branch",
+        "color": "#F8CECC"
+      },
+      "guardReadyNs": 28494967229900,
+      "actualAdmissionNs": 28495544253400,
+      "ticketId": "T007",
+      "actualFirstInputNs": 28495544261700,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 454
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 320
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "34fd0bc3d3c68816d3cabbe7a376a7b56545c24ef95cdd8f785b1c67de7cf6ca",
+        "actualObservationMs": 58.8322,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28495854028300,
+        "actualReceiptNs": 28495920847400,
+        "actualObservationReadyNs": 28495999643500,
+        "actualCaptureMs": 66.819
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28496019533800,
+      "actualElapsedMs": 1182.51,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 4,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Data Source",
+        "targetLabel": "Ocean Output"
+      },
+      "actualStartedNs": 28496019938300,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 454
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 320
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "fcafcc5938d4331646dfebad94f0f6cfce2a11b6cd15acd213f878451be1af04",
+        "actualObservationMs": 58.2139,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28496019962200,
+        "actualReceiptNs": 28496066329100,
+        "actualObservationReadyNs": 28496139121400,
+        "actualCaptureMs": 46.367
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Data Source",
+        "targetLabel": "Ocean Output"
+      },
+      "guardReadyNs": 28496156942400,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualAdmissionNs": 28496548758100,
+      "ticketId": "T008",
+      "actualFirstInputNs": 28496548763700,
+      "actualConnectionSourcePoint": [
+        545,
+        252.5
+      ],
+      "actualTargetConnectionBluePixels": 1764,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 454
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 320
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "faf05a21c5cb9dc4eadda266f2e24859158c30647019f7b0e107bd25ca960760",
+        "actualObservationMs": 54.0165,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Data Source",
+            "targetLabel": "Ocean Output",
+            "box": [
+              548,
+              250,
+              804,
+              257
+            ],
+            "safeScreenHit": [
+              676,
+              253
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 286,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28497567895100,
+        "actualReceiptNs": 28497618030400,
+        "actualObservationReadyNs": 28497686711700,
+        "actualCaptureMs": 50.135
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28497704161800,
+      "actualElapsedMs": 1684.225,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 5,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Ocean Output",
+        "targetLabel": "Forest Branch"
+      },
+      "actualStartedNs": 28497704916800,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 454
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 320
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "faf05a21c5cb9dc4eadda266f2e24859158c30647019f7b0e107bd25ca960760",
+        "actualObservationMs": 49.6778,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Data Source",
+            "targetLabel": "Ocean Output",
+            "box": [
+              548,
+              250,
+              804,
+              257
+            ],
+            "safeScreenHit": [
+              676,
+              253
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 286,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28497704939800,
+        "actualReceiptNs": 28497763764800,
+        "actualObservationReadyNs": 28497827698000,
+        "actualCaptureMs": 58.825
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Ocean Output",
+        "targetLabel": "Forest Branch"
+      },
+      "guardReadyNs": 28497847251900,
+      "actualSourceAnchorGreenPixels": 212,
+      "actualAdmissionNs": 28498230536800,
+      "ticketId": "T009",
+      "actualFirstInputNs": 28498230543400,
+      "actualConnectionSourcePoint": [
+        879.5,
+        283
+      ],
+      "actualTargetConnectionBluePixels": 1766,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Data Source",
+            "confidence": 0.99991,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              395,
+              223,
+              544,
+              282
+            ],
+            "screenCenter": [
+              469.5,
+              252.5
+            ],
+            "documentCenter": [
+              155.327,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 454
+          },
+          {
+            "label": "Ocean Output",
+            "confidence": 0.99773,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              223,
+              954,
+              282
+            ],
+            "screenCenter": [
+              879.5,
+              252.5
+            ],
+            "documentCenter": [
+              564.872,
+              150.951
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 259
+          },
+          {
+            "label": "Forest Branch",
+            "confidence": 0.99988,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              805,
+              443,
+              954,
+              502
+            ],
+            "screenCenter": [
+              879.5,
+              472.5
+            ],
+            "documentCenter": [
+              564.872,
+              370.154
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 320
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "2e23775c3bc7148bde3335fa9deb648e834ba7f90ddea70b8d00aff620bf7480",
+        "actualObservationMs": 49.2421,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Data Source",
+            "targetLabel": "Ocean Output",
+            "box": [
+              548,
+              250,
+              804,
+              257
+            ],
+            "safeScreenHit": [
+              676,
+              253
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 286,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Ocean Output",
+            "targetLabel": "Forest Branch",
+            "box": [
+              877,
+              286,
+              884,
+              442
+            ],
+            "safeScreenHit": [
+              880,
+              364
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 186,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28499263155400,
+        "actualReceiptNs": 28499315577200,
+        "actualObservationReadyNs": 28499379350200,
+        "actualCaptureMs": 52.422
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28499405242500,
+      "actualElapsedMs": 1700.328,
+      "currentPixelAndScopeGuard": true
+    }
+  ],
+  "actualRevision": {
+    "kind": "user_revision",
+    "actualNs": 28494026333100,
+    "version": 2,
+    "previousVersion": 1,
+    "receivedNs": 28494026311200,
+    "invalidatedNs": 28494026330700,
+    "invalidatedOldTicketIds": [
+      "T002",
+      "T003",
+      "T004",
+      "T005"
+    ],
+    "reticketedIds": [
+      "T006",
+      "T007",
+      "T008"
+    ],
+    "retainedFrom": [
+      "T002",
+      "T003",
+      "T004"
+    ],
+    "alreadyAdmittedTicketMayComplete": null,
+    "goal": "Make the Data Source label bold. Set the Forest Branch fill to #F8CECC. Add a directed arrow from Data Source to Ocean Output. Add one directed arrow from Ocean Output to Forest Branch. Do not rename Ocean Output to Ocean Queue."
+  },
+  "nativeArtifact": {
+    "saved": true,
+    "bytes": 1943,
+    "sha256": "3955636679ab92256b8834ea7644804de340b7a9cc462b78355ef800cbad56a3",
+    "ordinaryUiSave": true
+  },
+  "modelCalls": 0,
+  "outsideBrowserRequestsBlocked": 0
+}
