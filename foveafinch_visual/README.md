@@ -1,5 +1,7 @@
 # FoveaFinch Visual Studio — supervised local SDK
 
+**Current developer alpha:** [download compact pinned source ZIP](../docs/visual40/artifacts/FoveaFinch-Visual-Studio-Developer-Alpha-source.zip), [tested clean install / quickstart](../docs/visual40/ALPHA_QUICKSTART.md), [independent handoff and final export acceptance](../docs/visual40/RESULTS.md). The original Lab039 measured evidence remains below; the new developer release has separately documented limits.
+
 **See the actual editor. Select what matters. Authorize exactly what may change. Revise without replaying obsolete work.**
 
 A bounded visual editing SDK for two existing offline desktop-style applications, draw.io and JS Paint. Select a visible rectangle, label it, choose permitted operations, and confirm actual current pixels. Review, approve, step, run, pause, cancel, or revise a contract. The local worker validates current evidence and authorization before each bounded native mouse/keyboard macro, and exports a real editable diagram or PNG.
@@ -19,22 +21,7 @@ Already set up with previous diagram and raster labs? Double-click Open-FoveaFin
 
 The launcher chooses the existing project Python environment. Keep the terminal open. The local panel opens in your normal browser; all editing is performed in a separate owned headless editor, never other tabs/apps. The ephemeral loopback session capability is private: don't share that URL or expose it on the network.
 
-**Clean checkout:** Windows Python 3.13, installed Edge for draw.io and Chrome for JS Paint, CPU, and pinned app packages. One-time setup in an isolated repository venv:
-
-~~~powershell
-python -m venv .venv
-& .venv/Scripts/python.exe -m pip install -r requirements-diagram-sdk.txt
-# draw.io, if wanted: official Apache-2.0 WAR, verified size and SHA-256.
-& .venv/Scripts/python.exe -m diagram30_lab.prepare_drawio --download
-# JS Paint, if wanted: official MIT v1.1.0 exact commit.
-git clone --depth 1 --branch v1.1.0 https://github.com/1j01/jspaint.git .tools/jspaint-v1.1.0
-git -C .tools/jspaint-v1.1.0 rev-parse HEAD
-# Expect bd7ae78e33405b1b0632a9c6e6aeb5afc96575fa. Stop if it differs.
-& .venv/Scripts/python.exe -m foveafinch_visual --app drawio
-# or --app jspaint
-~~~
-
-Official [draw.io v32.3.0 release](https://github.com/jgraph/drawio/releases/tag/v32.3.0), [Apache-2.0](https://github.com/jgraph/drawio/blob/v32.3.0/LICENSE). Verified WAR 48,556,259 bytes, SHA-256 f554a8d8c897b626779e96959b7a2a617c1ead9817a50e78e0facaca3fdcc044. [JS Paint v1.1.0 exact commit](https://github.com/1j01/jspaint/tree/bd7ae78e33405b1b0632a9c6e6aeb5afc96575fa), MIT. No editor bundle or model weights redistributed. No automatic download, global install or paid service at runtime.
+**Clean checkout:** prefer the [tested compact Developer Alpha](../docs/visual40/ALPHA_QUICKSTART.md). It creates a fresh isolated Windows CPython 3.13 venv from exact pinned official archives, verifies both original editor releases, uses installed Edge/Chrome, and makes no high-level model/API request in default manual mode. Local CPU OCR is available via the pinned RapidOCR dependency. The prior Lab039 manual installation in the legacy full research repository is documented at the exact [original revision](https://github.com/Instarmony-Official/FoveaFinch/blob/c6adad03507a39a0358f39ba576c820a2ceac7ee/foveafinch_visual/README.md); avoid installing two overlapping OpenCV distributions in the fresh alpha.
 
 ### Try a real editing session
 
@@ -43,7 +30,7 @@ Official [draw.io v32.3.0 release](https://github.com/jgraph/drawio/releases/tag
 3. Expand **Manual operations** and use the operation form or type the JSON below. **Prepare**, review the displayed proposal, then **Approve shown proposal**. The natural-language goal is readable scope, not automatically interpreted offline.
 4. **Step** or **Run**. Current visual proof and authority are checked. If the rectangle is too small for a status fill, a visible HOLD prevents input. Re-select correctly and deliberately **Reconfirm existing ID**; old pending authority is invalidated. Unverified physical changes require a new session and human review.
 5. Change the goal, uncheck superseded tickets and select only explicitly unchanged ones, then **Revise with selected retention**. Run retained work optionally while awaiting an advisory replan. Approve new proposals separately. Cancel stops new mutation admission; one already admitted atomic gesture can finish and verify.
-6. **Export native** downloads the actual application's ordinary native Save result; one export per session. **End session** or Ctrl+C closes the isolated app. Artifacts/evidence remain in ignored proof/visual-sessions. Session logs may contain your own document labels and screenshots; review before sharing.
+6. **Export native** runs one ordinary verified native Save per session; **Download saved native** retrieves that same SHA-verified file without another Save. A current-view re-observation failure does not erase the saved bytes. A historically last verified screenshot is labelled as such and new input revoked; never treat it as a newly current frame. **End session** or Ctrl+C closes the isolated app. Artifacts/evidence remain in ignored proof/visual-sessions. Session logs may contain your own document labels and screenshots; review before sharing.
 
 Manual draw.io example after confirming a visible card as card-1 with both capabilities:
 

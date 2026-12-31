@@ -4,7 +4,15 @@
 
 **Pick the moment, not just the next frame.** A local-first experiment in combining a revisable high-level decision with a fast, bounded, screen-only action loop. A roughly 13-second paper-bird photography scene is the first test, not a claim of general-purpose desktop intelligence.
 
-## Try FoveaFinch Visual Studio — new supervised cross-app SDK
+## Download Visual Studio Developer Alpha (Windows)
+
+**[Download the verified compact Developer Alpha source ZIP](docs/visual40/artifacts/FoveaFinch-Visual-Studio-Developer-Alpha-source.zip)** · [Clean setup / Quickstart](docs/visual40/ALPHA_QUICKSTART.md) · [Independent onboarding and final export acceptance](docs/visual40/RESULTS.md).
+
+176,700-byte source package, pinned dependencies and original offline editor releases. Extract fresh, run Setup-FoveaFinch-Visual.cmd, then Open-FoveaFinch-Visual.cmd. Independent developer-agent completed a genuinely fresh online setup and actual two-app visual handoff (both native artifacts exact, frozen strict 1/2 because of the logged item-label convention); the original export warning is publicly retained. Revised exact source package successfully installed in another fresh disconnected directory, verified 28 dependency versions and 6,145 editor file hashes, passed 103 offline tests, and verified actual native Save + two matching browser downloads in each app, including a naturally unavailable draw.io post-Save current frame. Zero high-level model requests for clean install and handoff; local CPU OCR only. Windows x64 CPython 3.13 and installed browsers required. Source archive includes no third-party editor bundles or private provider setup. This is a narrow supervised developer alpha, not a general autonomous OS agent or Skydive win.
+
+[![Actual revised local panel: verified native Save, correctly labeled last verified frame](docs/visual40/evidence/final-acceptance/drawio/post-save-panel.png)](docs/visual40/RESULTS.md)
+
+## Try FoveaFinch Visual Studio — supervised cross-app SDK (Lab039 evidence)
 
 **[Quickstart / Python SDK / bring your own provider](foveafinch_visual/README.md)** · [Actual Windows launcher](Open-FoveaFinch-Visual.cmd) · [Complete frozen evidence](docs/visual39/RESULTS.md).
 
