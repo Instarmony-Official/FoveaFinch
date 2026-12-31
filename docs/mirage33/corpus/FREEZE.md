@@ -1,0 +1,12 @@
+# MIRAGE33 observer corpus freeze
+
+Frozen UTC: 2026-12-31T04:55:03.826807+00:00
+
+27 actual original PNG screenshots across three third-party offline local apps in independent headless browser contexts, device scale factor 1. Native apps: draw.io upstream v32.3.0 with fresh XML document; JS Paint 1.1.0 with blank canvas and native tool/menu interactions; Jspreadsheet CE 4.15.0 with fresh fictional editable worksheet. Fixture inputs and ordinary UI coordinate/mouse/key operations performed in a sandbox only. Network routes outside each local origin aborted. No user's foreground, hidden DOM/state, model, predictor, evaluator, or old result read. Actual screenshots retained without editing/resizing; visually annotated manually in original pixel coordinates; all 27 captured rows retained, including identical screenshots or fixture attempts whose intended effect differed. No inputs by observer/model. Query and labels separate; seed points manually authorized only at first same-instance lease frame. Queries authored before any model run after actual fixture capture, therefore **not a prospectively preregistered distribution**. Frame order is actual capture order within app; query scope explicitly revised between task versions. Some short intervals contain ordinary multiple fixture operations, not a continuous video and not an exhaustive intermediate timeline. Ambiguous overlap may show an intended node partly obscured; candidate bboxes in that row include full visible apparent extent, not guaranteed safe click boxes. Background implicitly hard negative. No external claim about task success.
+
+Counts: {'PRESENT_UNIQUE': 15, 'AMBIGUOUS': 4, 'ABSENT': 8}. Exact decoded RGB duplicate records retained: 5. Three same-instance sequences; two independently witnessed retirements with same-look successors (diagram original and Gauge text). One class-any visibility-loss sequence. Exact target click-region labels separately from tight visible text where applicable. Labels are author estimates of visual boundaries, not DOM-derived.
+
+Queries SHA256: 18dbd47f9563c3ece170cc969592ec8f5d30fb0c8bbeb952fbe2ef01a4848ef2
+Labels SHA256: 81fdd80cb85ccb8968742b4ca0f418ce7a07e0e9a8d9b71b74c2a6271576f173
+
+Capture timing added at source-freeze before sharing hashes or any model run: exact monotonic start/end brackets and midpoint, elapsedMs relative to first screenshot of each task sequence. Human fixture actions and pauses vary; this is actual sparse observation timing, not a live-rate guarantee. No annotation or RGB changed.
