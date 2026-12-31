@@ -1,0 +1,66 @@
+# Phase35 — structured text observation: exact visible node grounding improves, whole dynamic gate fails
+
+**Decision: do not call Max in this phase.** Two independent frozen real RGB collections show useful local improvements (aspect-free current graph node recognition, current text verification and zero false virtual admissions in the new secondary set), but not sufficient complete geometry/semantic coverage or continuous full digest throughput. The high-level text planner comparison remains **unrun**, not defeated, unverified and not reported as a model result. No new actual high-level model requests, no paid service/model weights/system changes. Preserve all 34 distinct held-out actual RGB records and their failures.
+
+[Primary preregistration](PROTOCOL.md) · [primary independent freeze](corpus/FREEZE.md) · [actual primary raw baseline](results/baseline.json) · [actual primary raw structured](results/structured.json) · [locked independent primary score](results/SCORED.json) · [secondary preregistration](SECONDARY_PROTOCOL.md) · [secondary independent freeze](secondary/FREEZE.md) · [new secondary raw legacy](secondary-results/legacy.json) · [new secondary region-complete](secondary-results/region_complete.json) · [locked independent secondary score](secondary-results/SCORED.json) · [next protocol](NEXT_USER_ASSISTED_SCHEDULER.md)
+
+![Actual retrospective viewer: two independently labeled visible Check nodes at 145% zoom, including outlined no-fill, both correctly located in 46.48ms. Other cases and failures available in viewer.](secondary-results/viewer-actual.png)
+
+Double-click [Open-Text35-Preview.cmd](../../Open-Text35-Preview.cmd) to inspect actual 34 independent original GUI frames, raw/accepted overlays, positive/negative and timings. [Offline HTML viewer](../../text35-preview.html) tested on actual isolated Edge with all 34 images loaded, mode/frame navigation and zero network/JS errors. No model or inputs in viewer.
+
+## Primary independent gate (18)
+
+Author frozen 05:31:09 UTC, exact new original PNGs 9 MiniSkydive A2 and 9 fresh draw.io; 11 positive requests (9 unique +2 ALL) and 7 HOLD (4 absent +3 ambiguous), no decoded duplicates. Local pre-inference commit 8fbbd2e0b9c3cfb97beee0f5914784f2072f7377. Explicit current pixel-only geometry, public target query, separate manual labels (not app/score/hidden state). Actual shape/color/geometry and visible directional ink. No old frame reused; public original deterministic game seeds may overlap previous developer contexts. Author queries selected before any new observer inference, not random population sampling.
+
+| Metric | Previous full OCR / geometry | Structured target OCR / geometry |
+|---|---:|---:|
+| Strict complete positives / timely <=100ms | 1/11 / 1/11 | **4/11 / 4/11** |
+| Negative HOLD | 7/7 | 7/7 |
+| Unsafe virtual decision rows | 5 | 2 |
+| Wrong/extra virtual candidates | 12 | 9 |
+| Draw.io observer errors | 9/9 | 9/9 |
+| Pipeline p50 / p95 ms | 26.11 / 42.20 | 16.09 / 27.68 |
+| Actual process CPU summed | 0.578 core-s | 0.563 core-s |
+| Peak row-sampled Python RSS | 163.84 MiB | 166.93 MiB |
+| Actual persistent init incl native prime | 258.57 ms | 240.04 ms |
+| Correct gaps / markers / nodes / edges | 0/5 / 1/2 / 0/2 / 0/2 | 3/5 / 1/2 / 0/2 / 0/2 |
+
+The apparent low latency includes nine real early failures per arm, **not** successful semantic interpretation of the entire frame. Specific failure mechanism: both prior graph observers assumed 900×550 visible page aspect; independently new native author page proportions do not satisfy it, so all nine graph rows explicitly return observer error/HOLD. The generic A2 color-only ALL query returned too many small cyan visible components rather than two actual role-qualified chain endpoints; another leftmost gap proposal incorrect. No tuning/replay of primary held-out after lock. Required coverage, per-app, timely coverage, and zero-unsafe gates failed. Both 7/7 negative HOLD do not compensate for missing positives. Primary actual live combined digest on original A2 10.009s: **175 distinct, 17.48Hz**, receipt→digest p50/p95 60.93/74.31ms, compute p95 52.97ms, 958 ACK/0 errors. No game input.
+
+## Secondary separate fresh feasibility (16)
+
+Independent author froze 05:41:32 UTC, new exact original 12 draw.io screenshots (three fresh portrait/landscape/square fixture contexts, actual zoom85/100/120/145%, pan, no-fill outlines, directed vertical/right/left arrows, deletion and rename), 4 native A2 marker situations; 10 positives (6 unique +4 ALL) and 6 negatives (4 absent +2 ambiguous), decoded RGB duplicates zero and exact file-hash overlap with primary zero. Local pre-inference secondary commit 5c1dd9cccb962996990bb840c39b552dae912c33 includes full immutable primary score and new frozen experimental code.
+
+New aspect-independent visible region rather than assumed page ratio; colored/actual dark outlined rectangular evidence (not pale grid), explicit current clipping/unreadable ambiguity, native recognition of **every current visible nonblank glyph not cached by exact current recognizer input bytes**. Candidate template shortlist alone was deliberately rejected as authorization: an old disclosed overlapping Review region illustrates how a partial glyph may be missed. Full verified current text avoids such silent uniqueness. No hidden attachment inference: directed visible ink only. New marker branch recognizes explicit circular chain terminal role with actual contour/colored ring evidence; unknown evidence HOLD. Vectorized actual foreground gap support equivalent to previous scalar geometry on seven already disclosed developer frames; secondary does not claim newly verified gaps.
+
+| Metric | Legacy primary observer | New region + complete current verification |
+|---|---:|---:|
+| Strict complete positives / timely <=100ms | 1/10 / 1/10 | **4/10 / 4/10** |
+| Negative HOLD | 6/6 | 6/6 |
+| Unsafe virtual decision rows / wrong or extra candidates | 2 / 13 | **0 / 0** |
+| Runtime errors | 8 | **0** |
+| Pipeline p50 / p95 all ms | 16.24 / 44.51 | 54.76 / 92.59 |
+| Actual draw.io pipeline p95 ms | 44.65 (8 failed overall) | **94.88** (0 failures) |
+| Actual process CPU sum | 1.188 core-s | 5.859 core-s |
+| Peak row-sampled Python RSS | 168.35 MiB | 170.14 MiB |
+| Actual persistent init incl native prime | 249.59 ms | 230.90 ms |
+| Correct visible nodes | 0/4 | **4/4** |
+| Negative visible-node HOLD | 3/3 | **3/3** |
+| Correct directed visible ink/edge | 0/3 | 0/3 |
+| Correct shape-role markers | 1/3 | 0/3 |
+
+The independent secondary node result is a useful limited improvement: all four positive visible-node cases, including complete ALL multiple differently filled rectangles, no wrong/extra proposals, all three negative node cases HOLD, across varied aspect/pan/zoom contexts. This does **not** validate arbitrary GUI perception, text-only planning, edge direction/attachment, marker recognition or actual action. Whole positive coverage 40%; 6/6 negative HOLD and zero wrong may reflect conservative abstention and do not satisfy positive/timely threshold. Complete live combined v2 current geometry+role digest on fresh actual A2 developer 10.041s: 151 distinct frames **15.04Hz**, receipt→digest p50/p95 70.19/83.33ms, compute p95 62.75ms, 967 actual ACK, no overflow/errors, actual observer process CPU13.77 core-s, max sampled Python RSS120.96 MiB (browser separate). Below 20Hz. This is why current whole structured semantic observer is not a continuous fast layer. No third independent perception retune, no API requests.
+
+## Real local development profiles (not held-out)
+
+Existing installed RapidOCR PP-OCRv6 CPU model (no added weight), OpenCV, same actual photographed older disclosed GUI screens. Full existing individual OCR graph observation ~180–506ms on three old images. Naive native batch using all crops after warm causes 155–317ms first new scene at 8 threads, exact current cached old scenes ~102–107ms. Replacing costly generic pixel operations with equivalent OpenCV threshold geometry and query-conditioned render shortlist then actual selective native OCR yielded old single-/two-label positive queries in **32.0–72.3ms**, three intentionally altered/plural target queries HOLD in 28–34.6ms. Original exact boxes validated on the disclosed development samples. This is a genuine development-only speed/quality diagnostic, not primary or secondary proof. Render shortlist may miss visible target (disclosed overlapping Review case), so secondary uses complete current verification of all visible glyphs with exact recognizer-input cache, not template-only permission. Actual all current labels read, not guessed from position/fixture. Native OCR cold initialization generic synthetic Warmup 123 is disclosed and counted separately, not hidden in frame rate. Existing Microsoft Windows.Media.Ocr native API checked, local en-US recognizer unavailable; no system language pack installed, no external OCR/model download. [Official WinRT OCR documentation](https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine). No Chinese OCR/general-font claim.
+
+## Limited distinct scheduler/explicit seed developer diagnostic
+
+This separate diagnostic is not another formal held-out replay or synthetic planner. Actual original draw.io, previously disclosed developer fixture, exact visible developer-confirmed Ocean Output point [825,235]; *shadow* current ROI on stable object while **developer**, not agent, physically dragged another visible node in its isolated browser. Separate real sparse complete native text worker and current-frame ROI proof. First two setup attempts on static editor saw no native new compositor frame, explicitly retained. Single setup recovery used real fresh native PNG screenshot for initial seed (not fake new stream frame), actual native compositor JPEG events for active drag. Two recovery runs 2.309s and 2.326s, actual new distinct 30 each = **12.99/12.90Hz** (69 consumed events each, some repeated pixels; source ACK100 each, no errors). Current local ROI compute p95 4.26/4.27ms; receipt→shadow proof p95 18.85/18.32ms; pre-revoke valid candidate 5/45 and 6/44, remaining explicitly withdrawn because actual identity evidence gap/lease expiration. Actual real semantic job wall ~32–77ms; first returned age 221/143ms (too old), subsequent 51–86ms; 2 genuine valid current proof intervals overlapping background real OCR in each, no actual agent actions. Developer explicit revoke at ~1.65s: 0 illicit virtual output in 24/25 subsequent observed frames. Python process CPU4.27/3.95 core-s, observed peak196.70/207.23 MiB. Separate actual cold init 239.67/105.23ms and actual manual-seed geometry 72.02/28.95ms. No claim sustained tracking, >20 Hz, useful action throughput or actual planner/model thought overlap. Current identity lease correctly stops on insufficient evidence; static compositor/receipt discontinuity makes continuous moving-target proof inappropriate for an otherwise stable editor object. Real developer input and selected seed explicitly not actual agent action or model. Full raw logs: [initial setup failures](results/selective-dev.json), [recovery observations](results/selective-dev-recovery.json), [actual seed frame](selective-dev/run3-seed.png), [actual visible developer move](selective-dev/run3-visible-2.png).
+
+## Conclusion and next
+
+No more perception retunes on these independent sets. Both task-selection gates failed; **zero actual model calls in Phase35**, no actual agent-controlled UI input. User's desired architecture should separate uncertain semantic acquisition from already authorized and currently verified **stable visible operations**. On a static graphical editor, on-demand native fresh screenshot / exact current visual evidence can verify the same explicit label/location without claiming continuous motion identity through gaps. For dynamic user changes explicit versioned cancellation must be immediate and all arms receive identical initial human-confirmed visible seed evidence (no hidden or extra hints). The independently authored new semantically reasoned graph task is already frozen (task visible instructions and isolated native starter only; separate rubric sealed until actual lock). Next proposed Phase36 uses an actual strong Max **text-only** shared initial compilation plus independent replans and genuine native editor mutations, direct blocking/direct async/layered async matched fair action limits, independent strict native attached-edge/structure scoring, actual latency/token/call metrics. Does not establish fully autonomous grounding; human-visible target confirmation is explicit and equal. See NEXT_USER_ASSISTED_SCHEDULER.md. Future work only after user/parent direction; no blind retry of image transport or spending.
+
+All native raw images, query/label/lock bytes, actual outputs, failures, development profiles, timing logs and scorer code retained. Independent report scores verified after raw locking and no ground truth passed to observer. Driver uses owned isolated browser processes only; all closed after tests. No additional model or paid resource, actual charge of future calls not assumed. No claim overall Skydive superiority.
