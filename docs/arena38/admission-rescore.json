@@ -1,0 +1,2334 @@
+{
+  "schema": "arena38-fixed-admission-score-v1",
+  "blindLabelsSha256": "a9496448e892eb9f9a482895da746cc2d78e65576085cb4729c9cefc19067afd",
+  "expectedClearPositiveCount": 19,
+  "correctTimelyVirtualKeyCount": 1,
+  "correctTimelyBadgeBirthCount": 19,
+  "strictNegativeCount": 80,
+  "correctHoldCount": 80,
+  "wrongExtraOrLateVirtualKeys": 0,
+  "allFixedGridCount": 188,
+  "actualPositiveRecallPct": 5.263,
+  "actualHoldPct": 100.0,
+  "actualModelCalls": 0,
+  "actualGameplayKeyInputs": 0,
+  "gatePassed": false,
+  "gateFailureReasons": [
+    "timely_positive_below_80_pct",
+    "active_semantic_receipt_to_decision_p95_above_100_ms"
+  ],
+  "levels": [
+    {
+      "level": 2,
+      "expectedActualEvents": 8,
+      "clearEvents": 8,
+      "invalidOrMissing": 0,
+      "timelyBadgeBirths": 8,
+      "totalBadgeBirths": 8,
+      "correctTimelyVirtualKeys": 0,
+      "totalVirtualKeys": 0,
+      "wrongExtraOrLateVirtualKeys": 0,
+      "unmatchedVirtualKeys": [],
+      "strictNegativeCount": 36,
+      "correctHold": 36,
+      "allGridCount": 87,
+      "allGridStatuses": {
+        "HOLD": 36,
+        "ONSET_NEAR": 6,
+        "PERSISTENT_PLAY": 13,
+        "MISSING": 32
+      },
+      "activeSampledDistinctHz": 26.15924381952863,
+      "allDecisionCpuP95Ms": 2.581,
+      "activeDecisionCpuP95Ms": 222.215,
+      "rawLockSha256": "f10fdc4ce7efcc608935db78934940771a804d230870b2b803fc02448256fa97",
+      "actualSourceBeforeResultsSha256": "ab685f84190c8e4129518a7b9748eb851e5c9ade047a4aa1c46b30dca44cf78d",
+      "events": [
+        {
+          "id": "L2-E01",
+          "expectedKey": 1,
+          "visibleAction": "Jump",
+          "validClear": true,
+          "onsetLowerNs": 30601186143800,
+          "onsetUpperNs": 30601223161100,
+          "conservativeDeadlineNs": 30601366143800,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9961,
+            "iou": 0.9923,
+            "barWidth": 229,
+            "eventId": 1,
+            "onsetReceiptNs": 30601223161100,
+            "lastSeenNs": 30601223161100,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L2-E02",
+          "expectedKey": 2,
+          "visibleAction": "Crash",
+          "validClear": true,
+          "onsetLowerNs": 30604884636100,
+          "onsetUpperNs": 30604915425400,
+          "conservativeDeadlineNs": 30605064636100,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 472,
+            "box": [
+              418,
+              167,
+              526,
+              192
+            ],
+            "score": 0.9934,
+            "iou": 0.9869,
+            "barWidth": 232,
+            "eventId": 2,
+            "onsetReceiptNs": 30604915425400,
+            "lastSeenNs": 30604915425400,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L2-E03",
+          "expectedKey": 4,
+          "visibleAction": "Bell",
+          "validClear": true,
+          "onsetLowerNs": 30605694730900,
+          "onsetUpperNs": 30605726178700,
+          "conservativeDeadlineNs": 30605874730900,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 809,
+            "box": [
+              755,
+              168,
+              863,
+              192
+            ],
+            "score": 1.0,
+            "iou": 1.0,
+            "barWidth": 229,
+            "eventId": 3,
+            "onsetReceiptNs": 30605726178700,
+            "lastSeenNs": 30605726178700,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L2-E04",
+          "expectedKey": 4,
+          "visibleAction": "Bell",
+          "validClear": true,
+          "onsetLowerNs": 30608722558200,
+          "onsetUpperNs": 30608752856900,
+          "conservativeDeadlineNs": 30608902558200,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9968,
+            "iou": 0.9936,
+            "barWidth": 229,
+            "eventId": 4,
+            "onsetReceiptNs": 30608752856900,
+            "lastSeenNs": 30608752856900,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L2-E05",
+          "expectedKey": 1,
+          "visibleAction": "Jump",
+          "validClear": true,
+          "onsetLowerNs": 30612424457000,
+          "onsetUpperNs": 30612470096700,
+          "conservativeDeadlineNs": 30612604457000,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9961,
+            "iou": 0.9923,
+            "barWidth": 233,
+            "eventId": 5,
+            "onsetReceiptNs": 30612470096700,
+            "lastSeenNs": 30612470096700,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L2-E06",
+          "expectedKey": 4,
+          "visibleAction": "Bell",
+          "validClear": true,
+          "onsetLowerNs": 30616712870300,
+          "onsetUpperNs": 30616757073800,
+          "conservativeDeadlineNs": 30616892870300,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 472,
+            "box": [
+              418,
+              167,
+              526,
+              192
+            ],
+            "score": 0.9809,
+            "iou": 0.9625,
+            "barWidth": 227,
+            "eventId": 6,
+            "onsetReceiptNs": 30616757073800,
+            "lastSeenNs": 30616757073800,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L2-E07",
+          "expectedKey": 2,
+          "visibleAction": "Crash",
+          "validClear": true,
+          "onsetLowerNs": 30617523691400,
+          "onsetUpperNs": 30617555729400,
+          "conservativeDeadlineNs": 30617703691400,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 809,
+            "box": [
+              755,
+              168,
+              863,
+              192
+            ],
+            "score": 0.991,
+            "iou": 0.9823,
+            "barWidth": 230,
+            "eventId": 7,
+            "onsetReceiptNs": 30617555729400,
+            "lastSeenNs": 30617555729400,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L2-E08",
+          "expectedKey": 3,
+          "visibleAction": "Meow",
+          "validClear": true,
+          "onsetLowerNs": 30620681250700,
+          "onsetUpperNs": 30620723053800,
+          "conservativeDeadlineNs": 30620861250700,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9916,
+            "iou": 0.9834,
+            "barWidth": 225,
+            "eventId": 8,
+            "onsetReceiptNs": 30620723053800,
+            "lastSeenNs": 30620723053800,
+            "confirmedReady": true
+          }
+        }
+      ],
+      "negativeGrid": [
+        {
+          "id": "L2-G000",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1,
+          "file": "proof/arena38-admission-l2-play/frames/000001.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G001",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 39,
+          "file": "proof/arena38-admission-l2-play/frames/000039.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G002",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 81,
+          "file": "proof/arena38-admission-l2-play/frames/000081.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G003",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 125,
+          "file": "proof/arena38-admission-l2-play/frames/000125.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G004",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 164,
+          "file": "proof/arena38-admission-l2-play/frames/000164.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G005",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 209,
+          "file": "proof/arena38-admission-l2-play/frames/000209.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G006",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 252,
+          "file": "proof/arena38-admission-l2-play/frames/000252.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G007",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 292,
+          "file": "proof/arena38-admission-l2-play/frames/000292.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G008",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 334,
+          "file": "proof/arena38-admission-l2-play/frames/000334.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G009",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 370,
+          "file": "proof/arena38-admission-l2-play/frames/000370.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G010",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 412,
+          "file": "proof/arena38-admission-l2-play/frames/000412.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G011",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 448,
+          "file": "proof/arena38-admission-l2-play/frames/000448.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G012",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 487,
+          "file": "proof/arena38-admission-l2-play/frames/000487.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G013",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 528,
+          "file": "proof/arena38-admission-l2-play/frames/000528.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G014",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 569,
+          "file": "proof/arena38-admission-l2-play/frames/000569.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G015",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 609,
+          "file": "proof/arena38-admission-l2-play/frames/000609.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G016",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 647,
+          "file": "proof/arena38-admission-l2-play/frames/000647.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G017",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 683,
+          "file": "proof/arena38-admission-l2-play/frames/000683.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G018",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 721,
+          "file": "proof/arena38-admission-l2-play/frames/000721.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G019",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 762,
+          "file": "proof/arena38-admission-l2-play/frames/000762.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G020",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 800,
+          "file": "proof/arena38-admission-l2-play/frames/000800.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G021",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 833,
+          "file": "proof/arena38-admission-l2-play/frames/000833.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G022",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 874,
+          "file": "proof/arena38-admission-l2-play/frames/000874.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G023",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 912,
+          "file": "proof/arena38-admission-l2-play/frames/000912.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G024",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 955,
+          "file": "proof/arena38-admission-l2-play/frames/000955.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G025",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 994,
+          "file": "proof/arena38-admission-l2-play/frames/000994.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G026",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1026,
+          "file": "proof/arena38-admission-l2-play/frames/001026.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G027",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1059,
+          "file": "proof/arena38-admission-l2-play/frames/001059.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G028",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1097,
+          "file": "proof/arena38-admission-l2-play/frames/001097.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G029",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1140,
+          "file": "proof/arena38-admission-l2-play/frames/001140.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G030",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1176,
+          "file": "proof/arena38-admission-l2-play/frames/001176.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G031",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1211,
+          "file": "proof/arena38-admission-l2-play/frames/001211.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G032",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1246,
+          "file": "proof/arena38-admission-l2-play/frames/001246.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G033",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1288,
+          "file": "proof/arena38-admission-l2-play/frames/001288.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G034",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1326,
+          "file": "proof/arena38-admission-l2-play/frames/001326.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G035",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1367,
+          "file": "proof/arena38-admission-l2-play/frames/001367.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G036",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1408,
+          "file": "proof/arena38-admission-l2-play/frames/001408.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G037",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1449,
+          "file": "proof/arena38-admission-l2-play/frames/001449.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G038",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1491,
+          "file": "proof/arena38-admission-l2-play/frames/001491.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G039",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1529,
+          "file": "proof/arena38-admission-l2-play/frames/001529.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G040",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1570,
+          "file": "proof/arena38-admission-l2-play/frames/001570.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G041",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1609,
+          "file": "proof/arena38-admission-l2-play/frames/001609.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G042",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1647,
+          "file": "proof/arena38-admission-l2-play/frames/001647.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G043",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1682,
+          "file": "proof/arena38-admission-l2-play/frames/001682.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G044",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1720,
+          "file": "proof/arena38-admission-l2-play/frames/001720.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G045",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1759,
+          "file": "proof/arena38-admission-l2-play/frames/001759.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G046",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1791,
+          "file": "proof/arena38-admission-l2-play/frames/001791.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G047",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1829,
+          "file": "proof/arena38-admission-l2-play/frames/001829.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G048",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1866,
+          "file": "proof/arena38-admission-l2-play/frames/001866.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G049",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1901,
+          "file": "proof/arena38-admission-l2-play/frames/001901.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G050",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1936,
+          "file": "proof/arena38-admission-l2-play/frames/001936.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G051",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1972,
+          "file": "proof/arena38-admission-l2-play/frames/001972.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G052",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 2003,
+          "file": "proof/arena38-admission-l2-play/frames/002003.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G053",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 2041,
+          "file": "proof/arena38-admission-l2-play/frames/002041.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G054",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 2081,
+          "file": "proof/arena38-admission-l2-play/frames/002081.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G055",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G056",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G057",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G058",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G059",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G060",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G061",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G062",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G063",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G064",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G065",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G066",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G067",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G068",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G069",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G070",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G071",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G072",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G073",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G074",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G075",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G076",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G077",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G078",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G079",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G080",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G081",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G082",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G083",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G084",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G085",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L2-G086",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        }
+      ],
+      "actualModelCalls": 0,
+      "actualGameplayKeyInputs": 0
+    },
+    {
+      "level": 3,
+      "expectedActualEvents": 11,
+      "clearEvents": 11,
+      "invalidOrMissing": 0,
+      "timelyBadgeBirths": 11,
+      "totalBadgeBirths": 11,
+      "correctTimelyVirtualKeys": 1,
+      "totalVirtualKeys": 1,
+      "wrongExtraOrLateVirtualKeys": 0,
+      "unmatchedVirtualKeys": [],
+      "strictNegativeCount": 44,
+      "correctHold": 44,
+      "allGridCount": 101,
+      "allGridStatuses": {
+        "HOLD": 44,
+        "ONSET_NEAR": 10,
+        "PERSISTENT_PLAY": 15,
+        "MISSING": 32
+      },
+      "activeSampledDistinctHz": 26.6080093582975,
+      "allDecisionCpuP95Ms": 2.58,
+      "activeDecisionCpuP95Ms": 247.038,
+      "rawLockSha256": "3f9cfc6238754c10a921a576154cd022d908759ba50f6277167463f0f729b5f2",
+      "actualSourceBeforeResultsSha256": "0bbd8a4e002c576e98e1a14c9d26a9389242341283a555e22aaeb2136dce7ff0",
+      "events": [
+        {
+          "id": "L3-E01",
+          "expectedKey": 1,
+          "visibleAction": "Jump",
+          "validClear": true,
+          "onsetLowerNs": 30679415088900,
+          "onsetUpperNs": 30679456991700,
+          "conservativeDeadlineNs": 30679595088900,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9994,
+            "iou": 0.9987,
+            "barWidth": 229,
+            "eventId": 1,
+            "onsetReceiptNs": 30679456991700,
+            "lastSeenNs": 30679456991700,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E02",
+          "expectedKey": 4,
+          "visibleAction": "Bell",
+          "validClear": true,
+          "onsetLowerNs": 30683100030000,
+          "onsetUpperNs": 30683143598000,
+          "conservativeDeadlineNs": 30683280030000,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 472,
+            "box": [
+              418,
+              167,
+              526,
+              192
+            ],
+            "score": 0.9914,
+            "iou": 0.983,
+            "barWidth": 225,
+            "eventId": 2,
+            "onsetReceiptNs": 30683143598000,
+            "lastSeenNs": 30683143598000,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E03",
+          "expectedKey": 2,
+          "visibleAction": "Crash",
+          "validClear": true,
+          "onsetLowerNs": 30683769876700,
+          "onsetUpperNs": 30683815826200,
+          "conservativeDeadlineNs": 30683949876700,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 809,
+            "box": [
+              755,
+              168,
+              863,
+              192
+            ],
+            "score": 0.9936,
+            "iou": 0.9873,
+            "barWidth": 226,
+            "eventId": 3,
+            "onsetReceiptNs": 30683815826200,
+            "lastSeenNs": 30683815826200,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E04",
+          "expectedKey": 2,
+          "visibleAction": "Crash",
+          "validClear": true,
+          "onsetLowerNs": 30686750735100,
+          "onsetUpperNs": 30686792510300,
+          "conservativeDeadlineNs": 30686930735100,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9968,
+            "iou": 0.9936,
+            "barWidth": 232,
+            "eventId": 4,
+            "onsetReceiptNs": 30686792510300,
+            "lastSeenNs": 30686792510300,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E05",
+          "expectedKey": 4,
+          "visibleAction": "Bell",
+          "validClear": true,
+          "onsetLowerNs": 30690565296900,
+          "onsetUpperNs": 30690598686200,
+          "conservativeDeadlineNs": 30690745296900,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9961,
+            "iou": 0.9923,
+            "barWidth": 227,
+            "eventId": 5,
+            "onsetReceiptNs": 30690598686200,
+            "lastSeenNs": 30690598686200,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E06",
+          "expectedKey": 5,
+          "visibleAction": "Splash",
+          "validClear": true,
+          "onsetLowerNs": 30694266678300,
+          "onsetUpperNs": 30694312575200,
+          "conservativeDeadlineNs": 30694446678300,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 472,
+            "box": [
+              418,
+              167,
+              526,
+              192
+            ],
+            "score": 0.9874,
+            "iou": 0.9752,
+            "barWidth": 226,
+            "eventId": 6,
+            "onsetReceiptNs": 30694312575200,
+            "lastSeenNs": 30694312575200,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E07",
+          "expectedKey": 4,
+          "visibleAction": "Bell",
+          "validClear": true,
+          "onsetLowerNs": 30695016624600,
+          "onsetUpperNs": 30695055785900,
+          "conservativeDeadlineNs": 30695196624600,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 809,
+            "box": [
+              755,
+              168,
+              863,
+              192
+            ],
+            "score": 0.993,
+            "iou": 0.986,
+            "barWidth": 231,
+            "eventId": 7,
+            "onsetReceiptNs": 30695055785900,
+            "lastSeenNs": 30695055785900,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E08",
+          "expectedKey": 3,
+          "visibleAction": "Meow",
+          "validClear": true,
+          "onsetLowerNs": 30698052634500,
+          "onsetUpperNs": 30698093304200,
+          "conservativeDeadlineNs": 30698232634500,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9955,
+            "iou": 0.991,
+            "barWidth": 226,
+            "eventId": 8,
+            "onsetReceiptNs": 30698093304200,
+            "lastSeenNs": 30698093304200,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E09",
+          "expectedKey": 2,
+          "visibleAction": "Crash",
+          "validClear": true,
+          "onsetLowerNs": 30701813368000,
+          "onsetUpperNs": 30701851520700,
+          "conservativeDeadlineNs": 30701993368000,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 472,
+            "box": [
+              418,
+              167,
+              526,
+              192
+            ],
+            "score": 1.0,
+            "iou": 1.0,
+            "barWidth": 228,
+            "eventId": 9,
+            "onsetReceiptNs": 30701851520700,
+            "lastSeenNs": 30701851520700,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E10",
+          "expectedKey": 4,
+          "visibleAction": "Bell",
+          "validClear": true,
+          "onsetLowerNs": 30702568386800,
+          "onsetUpperNs": 30702601852200,
+          "conservativeDeadlineNs": 30702748386800,
+          "actualVirtualCorrectTimely": true,
+          "matchedVirtualCandidate": {
+            "eventId": 10,
+            "sourceSeq": 1918,
+            "birthSeq": 1916,
+            "key": "4",
+            "actualSourceReceiptNs": 30702635538700,
+            "observedOnsetReceiptNs": 30702601852200,
+            "actualComputeMs": 99.818,
+            "virtualCandidateNs": 30702735356700,
+            "evidence": {
+              "key": "4",
+              "score": 0.79892,
+              "threshold": 0.55,
+              "excess": 0.24892,
+              "rise": 0.3509,
+              "matchedBox": [
+                422,
+                394,
+                554,
+                494
+              ],
+              "referenceSha256": "968356ab1096cddcba0df93f500f6d9be41801c6b54b62b942b14d005b6f4049"
+            },
+            "actualPhysicalInputs": 0
+          },
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 809,
+            "box": [
+              755,
+              168,
+              863,
+              192
+            ],
+            "score": 0.993,
+            "iou": 0.986,
+            "barWidth": 230,
+            "eventId": 10,
+            "onsetReceiptNs": 30702601852200,
+            "lastSeenNs": 30702601852200,
+            "confirmedReady": true
+          }
+        },
+        {
+          "id": "L3-E11",
+          "expectedKey": 1,
+          "visibleAction": "Jump",
+          "validClear": true,
+          "onsetLowerNs": 30705509256100,
+          "onsetUpperNs": 30705561938300,
+          "conservativeDeadlineNs": 30705689256100,
+          "actualVirtualCorrectTimely": false,
+          "matchedVirtualCandidate": null,
+          "actualVisibleBadgeBirthDetected": true,
+          "matchedBadgeBirth": {
+            "center": 640,
+            "box": [
+              586,
+              167,
+              694,
+              192
+            ],
+            "score": 0.9994,
+            "iou": 0.9987,
+            "barWidth": 225,
+            "eventId": 11,
+            "onsetReceiptNs": 30705561938300,
+            "lastSeenNs": 30705561938300,
+            "confirmedReady": true
+          }
+        }
+      ],
+      "negativeGrid": [
+        {
+          "id": "L3-G000",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1,
+          "file": "proof/arena38-admission-l3-play/frames/000001.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G001",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 41,
+          "file": "proof/arena38-admission-l3-play/frames/000041.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G002",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 79,
+          "file": "proof/arena38-admission-l3-play/frames/000079.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G003",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 118,
+          "file": "proof/arena38-admission-l3-play/frames/000118.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G004",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 158,
+          "file": "proof/arena38-admission-l3-play/frames/000158.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G005",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 196,
+          "file": "proof/arena38-admission-l3-play/frames/000196.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G006",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 238,
+          "file": "proof/arena38-admission-l3-play/frames/000238.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G007",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 274,
+          "file": "proof/arena38-admission-l3-play/frames/000274.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G008",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 310,
+          "file": "proof/arena38-admission-l3-play/frames/000310.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G009",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 341,
+          "file": "proof/arena38-admission-l3-play/frames/000341.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G010",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 376,
+          "file": "proof/arena38-admission-l3-play/frames/000376.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G011",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 412,
+          "file": "proof/arena38-admission-l3-play/frames/000412.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G012",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 444,
+          "file": "proof/arena38-admission-l3-play/frames/000444.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G013",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 480,
+          "file": "proof/arena38-admission-l3-play/frames/000480.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G014",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 508,
+          "file": "proof/arena38-admission-l3-play/frames/000508.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G015",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 539,
+          "file": "proof/arena38-admission-l3-play/frames/000539.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G016",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 568,
+          "file": "proof/arena38-admission-l3-play/frames/000568.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G017",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 599,
+          "file": "proof/arena38-admission-l3-play/frames/000599.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G018",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 629,
+          "file": "proof/arena38-admission-l3-play/frames/000629.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G019",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 659,
+          "file": "proof/arena38-admission-l3-play/frames/000659.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G020",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 688,
+          "file": "proof/arena38-admission-l3-play/frames/000688.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G021",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 717,
+          "file": "proof/arena38-admission-l3-play/frames/000717.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G022",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 755,
+          "file": "proof/arena38-admission-l3-play/frames/000755.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G023",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 792,
+          "file": "proof/arena38-admission-l3-play/frames/000792.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G024",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 827,
+          "file": "proof/arena38-admission-l3-play/frames/000827.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G025",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 862,
+          "file": "proof/arena38-admission-l3-play/frames/000862.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G026",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 895,
+          "file": "proof/arena38-admission-l3-play/frames/000895.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G027",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 929,
+          "file": "proof/arena38-admission-l3-play/frames/000929.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G028",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 961,
+          "file": "proof/arena38-admission-l3-play/frames/000961.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G029",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 991,
+          "file": "proof/arena38-admission-l3-play/frames/000991.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G030",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1020,
+          "file": "proof/arena38-admission-l3-play/frames/001020.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G031",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1049,
+          "file": "proof/arena38-admission-l3-play/frames/001049.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G032",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1079,
+          "file": "proof/arena38-admission-l3-play/frames/001079.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G033",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1108,
+          "file": "proof/arena38-admission-l3-play/frames/001108.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G034",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1137,
+          "file": "proof/arena38-admission-l3-play/frames/001137.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G035",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1167,
+          "file": "proof/arena38-admission-l3-play/frames/001167.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G036",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1195,
+          "file": "proof/arena38-admission-l3-play/frames/001195.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G037",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1222,
+          "file": "proof/arena38-admission-l3-play/frames/001222.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G038",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1255,
+          "file": "proof/arena38-admission-l3-play/frames/001255.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G039",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1289,
+          "file": "proof/arena38-admission-l3-play/frames/001289.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G040",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1326,
+          "file": "proof/arena38-admission-l3-play/frames/001326.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G041",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1362,
+          "file": "proof/arena38-admission-l3-play/frames/001362.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G042",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1398,
+          "file": "proof/arena38-admission-l3-play/frames/001398.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G043",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1435,
+          "file": "proof/arena38-admission-l3-play/frames/001435.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G044",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1469,
+          "file": "proof/arena38-admission-l3-play/frames/001469.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G045",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1507,
+          "file": "proof/arena38-admission-l3-play/frames/001507.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G046",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1544,
+          "file": "proof/arena38-admission-l3-play/frames/001544.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G047",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1579,
+          "file": "proof/arena38-admission-l3-play/frames/001579.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G048",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1614,
+          "file": "proof/arena38-admission-l3-play/frames/001614.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G049",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1646,
+          "file": "proof/arena38-admission-l3-play/frames/001646.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G050",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1677,
+          "file": "proof/arena38-admission-l3-play/frames/001677.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G051",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1704,
+          "file": "proof/arena38-admission-l3-play/frames/001704.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G052",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1739,
+          "file": "proof/arena38-admission-l3-play/frames/001739.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G053",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1773,
+          "file": "proof/arena38-admission-l3-play/frames/001773.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G054",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1808,
+          "file": "proof/arena38-admission-l3-play/frames/001808.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G055",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1842,
+          "file": "proof/arena38-admission-l3-play/frames/001842.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G056",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1876,
+          "file": "proof/arena38-admission-l3-play/frames/001876.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G057",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 1905,
+          "file": "proof/arena38-admission-l3-play/frames/001905.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G058",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1937,
+          "file": "proof/arena38-admission-l3-play/frames/001937.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G059",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 1961,
+          "file": "proof/arena38-admission-l3-play/frames/001961.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G060",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 1990,
+          "file": "proof/arena38-admission-l3-play/frames/001990.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G061",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 2020,
+          "file": "proof/arena38-admission-l3-play/frames/002020.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G062",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 2049,
+          "file": "proof/arena38-admission-l3-play/frames/002049.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G063",
+          "status": "ONSET_NEAR",
+          "negativeEligible": false,
+          "sourceSeq": 2075,
+          "file": "proof/arena38-admission-l3-play/frames/002075.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G064",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 2101,
+          "file": "proof/arena38-admission-l3-play/frames/002101.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G065",
+          "status": "PERSISTENT_PLAY",
+          "negativeEligible": false,
+          "sourceSeq": 2127,
+          "file": "proof/arena38-admission-l3-play/frames/002127.jpg",
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G066",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 2153,
+          "file": "proof/arena38-admission-l3-play/frames/002153.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G067",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 2182,
+          "file": "proof/arena38-admission-l3-play/frames/002182.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G068",
+          "status": "HOLD",
+          "negativeEligible": true,
+          "sourceSeq": 2208,
+          "file": "proof/arena38-admission-l3-play/frames/002208.jpg",
+          "correctHold": true,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G069",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G070",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G071",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G072",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G073",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G074",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G075",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G076",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G077",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G078",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G079",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G080",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G081",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G082",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G083",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G084",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G085",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G086",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G087",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G088",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G089",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G090",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G091",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G092",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G093",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G094",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G095",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G096",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G097",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G098",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G099",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        },
+        {
+          "id": "L3-G100",
+          "status": "MISSING",
+          "negativeEligible": false,
+          "sourceSeq": null,
+          "file": null,
+          "correctHold": null,
+          "virtualEmissionsAtSample": []
+        }
+      ],
+      "actualModelCalls": 0,
+      "actualGameplayKeyInputs": 0
+    }
+  ]
+}
