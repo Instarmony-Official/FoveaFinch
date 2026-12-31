@@ -1,0 +1,461 @@
+[
+  {
+    "event": "launch_start",
+    "ns": 34396131858100,
+    "app": "drawio"
+  },
+  {
+    "event": "panel_loaded",
+    "ns": 34397787690700,
+    "app": "drawio"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34403024338600,
+    "name": "diagram-initial"
+  },
+  {
+    "event": "target_review",
+    "ns": 34423252031300,
+    "id": "cable",
+    "label": "Cable HOLD",
+    "box": [
+      454,
+      315,
+      539,
+      343
+    ]
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34423980354100,
+    "id": "cable",
+    "label": "Cable HOLD"
+  },
+  {
+    "event": "target_review",
+    "ns": 34426934372000,
+    "id": "lamp",
+    "label": "Lamp HOLD",
+    "box": [
+      618,
+      385,
+      702,
+      412
+    ],
+    "fine": null
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34427614219000,
+    "id": "lamp",
+    "label": "Lamp HOLD"
+  },
+  {
+    "event": "target_review",
+    "ns": 34427687736800,
+    "id": "stand",
+    "label": "Stand HOLD",
+    "box": [
+      454,
+      461,
+      539,
+      489
+    ],
+    "fine": null
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34428354685200,
+    "id": "stand",
+    "label": "Stand HOLD"
+  },
+  {
+    "event": "target_review",
+    "ns": 34428425645200,
+    "id": "cart",
+    "label": "Cart HOLD",
+    "box": [
+      274,
+      461,
+      359,
+      489
+    ],
+    "fine": null
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34429103725500,
+    "id": "cart",
+    "label": "Cart HOLD"
+  },
+  {
+    "event": "target_review",
+    "ns": 34429175450700,
+    "id": "case",
+    "label": "Case HOLD",
+    "box": [
+      274,
+      315,
+      359,
+      343
+    ],
+    "fine": null
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34429850566600,
+    "id": "case",
+    "label": "Case HOLD"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34430029082500,
+    "name": "diagram-targets"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34477042886400,
+    "name": "diagram-initial-proposal"
+  },
+  {
+    "event": "proposal_reviewed",
+    "ns": 34480598084700,
+    "proposal": "P001",
+    "decision": "Initial instructions: all four correct, Cable first"
+  },
+  {
+    "event": "proposal_approved",
+    "ns": 34480613321400,
+    "proposal": "P001"
+  },
+  {
+    "event": "step_first",
+    "ns": 34480641874000
+  },
+  {
+    "event": "screenshot",
+    "ns": 34483354969900,
+    "name": "diagram-first-step"
+  },
+  {
+    "event": "first_verified_observed",
+    "ns": 34490250471000,
+    "label": "Cable READY",
+    "ticket": "T001"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34531529732200,
+    "name": "diagram-revision-selection"
+  },
+  {
+    "event": "revision_reviewed",
+    "ns": 34531530360100,
+    "retain": [
+      "T002",
+      "T003"
+    ],
+    "revoke": [
+      "T004"
+    ],
+    "decision": "Cart HOLD unchanged; Case REPAIR separately approved"
+  },
+  {
+    "event": "revision_submitted",
+    "ns": 34531548406000
+  },
+  {
+    "event": "screenshot",
+    "ns": 34535262323600,
+    "name": "diagram-retained-run"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34541318254700,
+    "name": "diagram-case-proposal"
+  },
+  {
+    "event": "proposal_reviewed",
+    "ns": 34544349796700,
+    "proposal": "P002",
+    "decision": "New operation Case REPAIR only"
+  },
+  {
+    "event": "proposal_approved",
+    "ns": 34544368142100,
+    "proposal": "P002"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34546370995400,
+    "name": "diagram-final"
+  },
+  {
+    "event": "diagram_verified",
+    "ns": 34554921434200,
+    "verified": 4
+  },
+  {
+    "event": "download",
+    "ns": 34556563478700,
+    "name": "diagram-handoff.png",
+    "sha256": "b34d58c0799582f51207676701011f3b4b3a4633784e3b1696b4520bfd6fb1f9"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34556731468500,
+    "name": "diagram-export"
+  },
+  {
+    "event": "handoff_screenshot_reviewed",
+    "ns": 34572617474100,
+    "source": "proof/diagram-handoff.png",
+    "labels": [
+      "Case REPAIR",
+      "Cable READY",
+      "Lamp REPAIR",
+      "Cart HOLD",
+      "Stand READY"
+    ],
+    "meaning": "Case and Lamp need repair; Cable and Stand ready; Cart hold, no fill. Top arrow Case to Cable; bottom arrow Cart to Stand. Native export warning noted."
+  },
+  {
+    "event": "handoff_visual_confirmation",
+    "ns": 34572618443600,
+    "source": "proof/diagram-handoff.png",
+    "sha256": "b34d58c0799582f51207676701011f3b4b3a4633784e3b1696b4520bfd6fb1f9",
+    "exportWarning": "Native export not verified: ContractError"
+  },
+  {
+    "event": "panel_closing",
+    "ns": 34573238441500
+  },
+  {
+    "event": "launcher_exited",
+    "ns": 34573791989700,
+    "code": 0
+  },
+  {
+    "event": "diagram_native_save_receipt",
+    "ns": 34605699167200,
+    "path": "proof/visual-sessions/session-20261231-153528-fbc277/actual-output.drawio",
+    "sha256": "7c9214def9421e7083ef9562ac76a6977584539601d5d24ad6cda235db48dfd3",
+    "bytes": 2514,
+    "actualNativeUiSave": true,
+    "warning": "Native export not verified: ContractError",
+    "panelExportDownload": "not captured; unverified",
+    "screenshotMatchesLastVerifiedAfter": true
+  },
+  {
+    "event": "launch_start",
+    "ns": 34605699910200,
+    "app": "jspaint"
+  },
+  {
+    "event": "panel_loaded",
+    "ns": 34607192757300,
+    "app": "jspaint"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34616150150000,
+    "name": "raster-initial"
+  },
+  {
+    "event": "download",
+    "ns": 34616263803100,
+    "name": "raster-initial-native.png",
+    "sha256": "b95b1868daba39100a7a784b46167b2d249d32c6314e5d869c55638f20bd3f29"
+  },
+  {
+    "event": "raster_scope_review",
+    "ns": 34635789201000,
+    "source": "proof/diagram-handoff.png",
+    "rule": "READY green, REPAIR red, HOLD white unmarked",
+    "visibleItems": [
+      "Stand",
+      "Case",
+      "Cart",
+      "Lamp",
+      "Cable"
+    ],
+    "decision": {
+      "Stand": "green",
+      "Case": "red",
+      "Cart": "unmarked",
+      "Lamp": "red",
+      "Cable": "green"
+    }
+  },
+  {
+    "event": "target_review",
+    "ns": 34635919067200,
+    "id": "stand",
+    "label": "Stand STATUS",
+    "box": [
+      268,
+      398,
+      319,
+      449
+    ],
+    "fine": [
+      257,
+      233,
+      317,
+      293
+    ]
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34636601905700,
+    "id": "stand",
+    "label": "Stand STATUS"
+  },
+  {
+    "event": "target_review",
+    "ns": 34639605164100,
+    "id": "case",
+    "label": "Case STATUS",
+    "box": [
+      505,
+      398,
+      555,
+      449
+    ],
+    "fine": [
+      527,
+      233,
+      587,
+      293
+    ]
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34640285447800,
+    "id": "case",
+    "label": "Case STATUS"
+  },
+  {
+    "event": "target_review",
+    "ns": 34640386165400,
+    "id": "lamp",
+    "label": "Lamp STATUS",
+    "box": [
+      386,
+      627,
+      436,
+      677
+    ],
+    "fine": [
+      392,
+      495,
+      452,
+      555
+    ]
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34641067364700,
+    "id": "lamp",
+    "label": "Lamp STATUS"
+  },
+  {
+    "event": "target_review",
+    "ns": 34641175349700,
+    "id": "cable",
+    "label": "Cable STATUS",
+    "box": [
+      622,
+      627,
+      672,
+      677
+    ],
+    "fine": [
+      662,
+      495,
+      722,
+      555
+    ]
+  },
+  {
+    "event": "target_confirmation",
+    "ns": 34641850799800,
+    "id": "cable",
+    "label": "Cable STATUS"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34642028530600,
+    "name": "raster-targets"
+  },
+  {
+    "event": "screenshot",
+    "ns": 34650652091000,
+    "name": "raster-proposal"
+  },
+  {
+    "event": "proposal_reviewed",
+    "ns": 34654383987600,
+    "app": "jspaint",
+    "proposal": "P001",
+    "decision": "Reviewed actual final chart: Stand green, Case red, Lamp red, Cable green; Cart HOLD unmarked"
+  },
+  {
+    "event": "proposal_approved",
+    "ns": 34654401515100,
+    "app": "jspaint",
+    "proposal": "P001"
+  },
+  {
+    "event": "raster_run",
+    "ns": 34654421529200
+  },
+  {
+    "event": "screenshot",
+    "ns": 34658615472500,
+    "name": "raster-final"
+  },
+  {
+    "event": "raster_verified",
+    "ns": 34665774122100,
+    "verified": 4
+  },
+  {
+    "event": "raster_export_requested",
+    "ns": 34665795333000
+  },
+  {
+    "event": "screenshot",
+    "ns": 34668473336300,
+    "name": "raster-export"
+  },
+  {
+    "event": "download",
+    "ns": 34668584796400,
+    "name": "raster-final-native.png",
+    "sha256": "8106aaa5b159f047d7af328806da38b73667f243c068610423ef76c8d7eb9dae"
+  },
+  {
+    "event": "raster_final_review",
+    "ns": 34682112546200,
+    "source": "proof/raster-final-native.png",
+    "observed": {
+      "Stand": "pure green",
+      "Case": "pure red",
+      "Cart": "white unmarked",
+      "Lamp": "pure red",
+      "Cable": "pure green"
+    },
+    "panelExportDownloaded": true
+  },
+  {
+    "event": "panel_closing",
+    "ns": 34682745595000
+  },
+  {
+    "event": "launcher_exited",
+    "ns": 34683242281500,
+    "code": 0
+  }
+]

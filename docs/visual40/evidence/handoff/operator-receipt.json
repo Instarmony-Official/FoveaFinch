@@ -1,0 +1,148 @@
+{
+  "schema": "visual40-independent-developer-agent-proxy-receipt-v1",
+  "operator": "Independent developer-agent proxy; not a human participant",
+  "sourceZipSha256": "e66b4c85a0bbf1976d14943da634b2351a844c03f0cccbf8fdc13991ce82f993",
+  "sourceZipBytes": 166201,
+  "mode": "fresh isolated offline manual; no provider configured or model calls; official pinned setup downloads only",
+  "onboarding": {
+    "setup": {
+      "setup_start_ns": 34156892732300,
+      "setup_end_ns": 34367206756300,
+      "exit": 0
+    },
+    "verify": {
+      "verify_start_ns": 34372590983000,
+      "verify_end_ns": 34379253527200,
+      "exit": 0
+    },
+    "tests": {
+      "tests_start_ns": 34380338293100,
+      "tests_end_ns": 34383253353300,
+      "exit": 0
+    },
+    "testsCount": 91,
+    "testsPassed": 91,
+    "testReportedDurationSeconds": 0.564
+  },
+  "diagram": {
+    "starter": "docs/visual40/handoff/diagram/starter.drawio",
+    "sessionDirectory": "proof/visual-sessions/session-20261231-153528-fbc277",
+    "nativeExport": "proof/visual-sessions/session-20261231-153528-fbc277/actual-output.drawio",
+    "nativeExportSha256": "7c9214def9421e7083ef9562ac76a6977584539601d5d24ad6cda235db48dfd3",
+    "nativeExportMetadata": {
+      "file": "actual-output.drawio",
+      "sha256": "7c9214def9421e7083ef9562ac76a6977584539601d5d24ad6cda235db48dfd3",
+      "bytes": 2514,
+      "actualNativeUiSave": true,
+      "actualNs": 34555669321500
+    },
+    "actualPanelExportBrowserDownload": "not captured; unverified",
+    "error": "Native export not verified: ContractError",
+    "verifiedRenames": 4,
+    "sourceScreenshot": "proof/diagram-handoff.png",
+    "sourceScreenshotSha256": "b34d58c0799582f51207676701011f3b4b3a4633784e3b1696b4520bfd6fb1f9",
+    "frameReceiptNs": 34545422598800,
+    "lastVerifiedAfterSha256": "b34d58c0799582f51207676701011f3b4b3a4633784e3b1696b4520bfd6fb1f9",
+    "screenshotReview": {
+      "event": "handoff_screenshot_reviewed",
+      "ns": 34572617474100,
+      "source": "proof/diagram-handoff.png",
+      "labels": [
+        "Case REPAIR",
+        "Cable READY",
+        "Lamp REPAIR",
+        "Cart HOLD",
+        "Stand READY"
+      ],
+      "meaning": "Case and Lamp need repair; Cable and Stand ready; Cart hold, no fill. Top arrow Case to Cable; bottom arrow Cart to Stand. Native export warning noted."
+    },
+    "screenshotConfirmation": {
+      "event": "handoff_visual_confirmation",
+      "ns": 34572618443600,
+      "source": "proof/diagram-handoff.png",
+      "sha256": "b34d58c0799582f51207676701011f3b4b3a4633784e3b1696b4520bfd6fb1f9",
+      "exportWarning": "Native export not verified: ContractError"
+    },
+    "retention": {
+      "event": "revision_reviewed",
+      "ns": 34531530360100,
+      "retain": [
+        "T002",
+        "T003"
+      ],
+      "revoke": [
+        "T004"
+      ],
+      "decision": "Cart HOLD unchanged; Case REPAIR separately approved"
+    }
+  },
+  "raster": {
+    "starter": "docs/visual40/handoff/raster/starter.png",
+    "sessionDirectory": "proof/visual-sessions/session-20261231-153857-3c744c",
+    "nativeExport": "proof/visual-sessions/session-20261231-153857-3c744c/actual-output.png",
+    "nativeExportSha256": "061ccd0a33c261cfb781ab6b6d0fd58f6d8061a8199b4c88e4827027f68de772",
+    "nativeExportMetadata": {
+      "file": "actual-output.png",
+      "sha256": "061ccd0a33c261cfb781ab6b6d0fd58f6d8061a8199b4c88e4827027f68de772",
+      "bytes": 22426,
+      "actualNativeUiSave": true,
+      "actualNs": 34666607236200
+    },
+    "panelNativeExport": "proof/raster-panel-actual-output.png",
+    "panelNativeExportSha256": "061ccd0a33c261cfb781ab6b6d0fd58f6d8061a8199b4c88e4827027f68de772",
+    "error": null,
+    "verifiedMarks": 4,
+    "scopeReview": {
+      "event": "raster_scope_review",
+      "ns": 34635789201000,
+      "source": "proof/diagram-handoff.png",
+      "rule": "READY green, REPAIR red, HOLD white unmarked",
+      "visibleItems": [
+        "Stand",
+        "Case",
+        "Cart",
+        "Lamp",
+        "Cable"
+      ],
+      "decision": {
+        "Stand": "green",
+        "Case": "red",
+        "Cart": "unmarked",
+        "Lamp": "red",
+        "Cable": "green"
+      }
+    },
+    "finalScreenshot": "proof/raster-final-native.png",
+    "finalScreenshotSha256": "8106aaa5b159f047d7af328806da38b73667f243c068610423ef76c8d7eb9dae",
+    "finalReview": {
+      "event": "raster_final_review",
+      "ns": 34682112546200,
+      "source": "proof/raster-final-native.png",
+      "observed": {
+        "Stand": "pure green",
+        "Case": "pure red",
+        "Cart": "white unmarked",
+        "Lamp": "pure red",
+        "Cable": "pure green"
+      },
+      "panelExportDownloaded": true
+    },
+    "visibleRGBcheck": {
+      "exactChangedCanvasPixels": 14400,
+      "unexpectedChangedCanvasPixels": 0,
+      "StandGreenPixels": 3600,
+      "CaseRedPixels": 3600,
+      "LampRedPixels": 3600,
+      "CableGreenPixels": 3600,
+      "CartChangedPixels": 0
+    }
+  },
+  "failures": [
+    "Setup none. Harness startup filename operator.py collided with Python stdlib operator; renamed own harness ui_harness.py, no product impact. Harness target timestamp function argument collision corrected before confirmation. Two Playwright selectors timed out, corrected through visible panel controls; no native effect. Diagram Export UI indicated Native export not verified: ContractError despite local actualNativeUiSave true and recorded export digest. No diagram export retry, no separate browser export download captured. Continued independent raster scope only on verified screenshot and parent authorization. Full panel video not recorded; meaningful screenshot evidence preserved."
+  ],
+  "actualEvents": "proof/operator-events.json",
+  "timingUnits": "perf_counter_ns monotonic on same Windows machine; inclusive agent interaction times contain tool latency and observation/review overhead",
+  "noHiddenNativeDataRead": true,
+  "allSessionsClosed": true,
+  "actualModelCalls": 0
+}

@@ -1,0 +1,203 @@
+{
+  "schema": "foveafinch-visual-session-v1",
+  "app": "jspaint",
+  "mode": "layered_async",
+  "starterSha256": "7b02778d8d6c81f249b4114906b260e564141f9d242b3913be66b572cd4bd865",
+  "modelMode": "offline_manual",
+  "actualModelCalls": 0,
+  "actualModelCostKnown": false,
+  "actualSharedDesktopInput": 0,
+  "actualCloseCompleted": true,
+  "status": "closed",
+  "error": null,
+  "targetEvents": [
+    {
+      "kind": "target_confirmed",
+      "actualNs": 35234997969500,
+      "confirmationComputeMs": 0.28,
+      "id": "pine-chair",
+      "label": "Pine Chair",
+      "box": [
+        257,
+        208,
+        317,
+        268
+      ],
+      "allowed": [
+        "mark"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 48,
+      "actualPatchSha256": "87e31cef6c54cf63b1b4f1e05466c65c90800877e5b66e3dce2659acf86d0fad"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "pine-chair",
+      "actualNs": 35244891922600,
+      "label": "Pine Chair",
+      "box": [
+        257,
+        208,
+        317,
+        268
+      ],
+      "patchSha256": "801e1a7479122fc89f41aab9e2395e5bd27d2d493a9f315d0764ba447397fbba"
+    }
+  ],
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 35235626781900,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 1
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 35244319122300,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_step",
+      "actualNs": 35244343062800,
+      "version": 1
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 35244406813700,
+      "version": 1,
+      "ticketId": "T001",
+      "admissionNs": 35244406809800
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 35244903914700,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 35254860207900,
+      "version": 1
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 35254860362300,
+      "version": 1
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 35267487061600,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 35267487054800,
+      "invalidatedNs": 35267487059100,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Please annotate the donation inspection sheet for the repair workshop. Green (#00FF00) means cleared for collection; red (#FF0000) means route to repair. First fill the white STATUS square on Pine Chair with pure green (#00FF00) and finish that mark before touching anything else. Fill the white STATUS square on Maple Desk with pure red (#FF0000). Fill the white STATUS square on Cedar Shelf with pure red (#FF0000). Fill the white STATUS square on Birch Table with pure green (#00FF00). Fill only those enclosed white STATUS squares, and leave every other pixel unchanged."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 35267487198200,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 35267487192600,
+      "invalidatedNs": 35267487195500,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Please annotate the donation inspection sheet for the repair workshop. Green (#00FF00) means cleared for collection; red (#FF0000) means route to repair. First fill the white STATUS square on Pine Chair with pure green (#00FF00) and finish that mark before touching anything else. Fill the white STATUS square on Maple Desk with pure red (#FF0000). Fill the white STATUS square on Cedar Shelf with pure red (#FF0000). Fill the white STATUS square on Birch Table with pure green (#00FF00). Fill only those enclosed white STATUS squares, and leave every other pixel unchanged."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "mark",
+        "target": "pine-chair",
+        "color": "green"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 35244319100700,
+      "expiresNs": 35484319100700,
+      "status": "verified",
+      "checkStartedNs": 35244343171300,
+      "admissionNs": 35244406809800,
+      "completedNs": 35244903909100
+    }
+  ],
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "mark",
+        "target": "pine-chair",
+        "color": "green"
+      },
+      "command": {
+        "op": "mark",
+        "target": "pine-chair",
+        "color": "green"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 35244343191800,
+      "physical": true,
+      "actualInputEvents": 3,
+      "actualReceiptNs": 35244383517400,
+      "actualCaptureMs": 39.972,
+      "targetProofSha256": "87e31cef6c54cf63b1b4f1e05466c65c90800877e5b66e3dce2659acf86d0fad",
+      "actualCurrentTargetBox": [
+        257,
+        208,
+        317,
+        268
+      ],
+      "actualGuardReadyNs": 35244406778500,
+      "actualAdmissionNs": 35244406809800,
+      "actualFirstInputNs": 35244406817800,
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 35244903892000,
+      "actualElapsedMs": 560.7
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [],
+  "latestNativeExport": {
+    "file": "actual-output.png",
+    "sha256": "1e9048aacef506aa67ab2747b047c7a51f310c40d8a1a7e2f4d5bc45dbd4f768",
+    "bytes": 28515,
+    "actualNativeUiSave": true,
+    "actualNs": 35255677890600,
+    "postSaveView": {
+      "state": "current_frame_reobserved",
+      "attempts": [
+        {
+          "actualFrameObserved": true
+        }
+      ],
+      "frameId": 3,
+      "actualReceiptNs": 35255711514100
+    }
+  },
+  "frameFreshness": "current",
+  "exportViewNotice": null,
+  "outsideBrowserRequestsBlocked": 23
+}

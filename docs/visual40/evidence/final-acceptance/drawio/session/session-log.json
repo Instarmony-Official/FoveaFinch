@@ -1,0 +1,227 @@
+{
+  "schema": "foveafinch-visual-session-v1",
+  "app": "drawio",
+  "mode": "layered_async",
+  "starterSha256": "5db9d4d75ba80b878bac83b26c4700ca0c697210e4f1ceea8d1b87dfeba79be6",
+  "modelMode": "offline_manual",
+  "actualModelCalls": 0,
+  "actualModelCostKnown": false,
+  "actualSharedDesktopInput": 0,
+  "actualCloseCompleted": true,
+  "status": "closed",
+  "error": null,
+  "targetEvents": [
+    {
+      "kind": "target_confirmed",
+      "actualNs": 35173269150100,
+      "confirmationComputeMs": 0.292,
+      "id": "stock",
+      "label": "Stock Check",
+      "box": [
+        687,
+        200,
+        832,
+        244
+      ],
+      "allowed": [
+        "rename"
+      ],
+      "frameId": 1,
+      "version": 1,
+      "selectionMs": 51,
+      "actualPatchSha256": "ff5420ffe7b83d68d7ce463966647a91c7c2798b055ae9fe8997c4be33c5b8e1"
+    },
+    {
+      "kind": "anchor_updated_after_verified_effect",
+      "id": "stock",
+      "actualNs": 35184040589800,
+      "label": "Safety Review",
+      "box": [
+        687,
+        200,
+        832,
+        244
+      ],
+      "patchSha256": "581661db10fd5ff35d3aa858e6e3a1ef38539facf9bec403f488cf289c622c60"
+    }
+  ],
+  "events": [
+    {
+      "kind": "proposal_prepared",
+      "actualNs": 35173869199700,
+      "version": 1,
+      "proposalId": "P001",
+      "origin": "manual_supplied",
+      "count": 1
+    },
+    {
+      "kind": "user_authorized_exact_contract",
+      "actualNs": 35182543416800,
+      "version": 1,
+      "proposalId": "P001",
+      "ticketIds": [
+        "T001"
+      ],
+      "origin": "manual_supplied"
+    },
+    {
+      "kind": "user_step",
+      "actualNs": 35182581499000,
+      "version": 1
+    },
+    {
+      "kind": "physical_macro_admitted",
+      "actualNs": 35183031047900,
+      "version": 1,
+      "ticketId": "T001",
+      "admissionNs": 35183031043300
+    },
+    {
+      "kind": "macro_finished",
+      "actualNs": 35184068200300,
+      "version": 1,
+      "ticketId": "T001",
+      "admitted": true,
+      "verified": true,
+      "endStatus": "verified",
+      "afterVersionChange": false
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 35191929226500,
+      "version": 1
+    },
+    {
+      "kind": "user_pause",
+      "actualNs": 35191929368500,
+      "version": 1
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 35193011352100,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 35193011343500,
+      "invalidatedNs": 35193011349300,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Please update the community tool-library handoff chart for new volunteers. First rename Stock Check to Safety Review and finish that edit before touching anything else. Make the Safety Review label bold. Rename Loan Desk to Checkout Desk. Rename Support Queue to Remote Help. Keep both existing directed arrows attached, all card positions and sizes, fill colors, and other styles unchanged."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 35206154689300,
+      "version": 3,
+      "previousVersion": 2,
+      "receivedNs": 35206154682400,
+      "invalidatedNs": 35206154686600,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Please update the community tool-library handoff chart for new volunteers. First rename Stock Check to Safety Review and finish that edit before touching anything else. Make the Safety Review label bold. Rename Loan Desk to Checkout Desk. Rename Support Queue to Remote Help. Keep both existing directed arrows attached, all card positions and sizes, fill colors, and other styles unchanged."
+    },
+    {
+      "kind": "user_cancel",
+      "actualNs": 35206154802700,
+      "version": 4,
+      "previousVersion": 3,
+      "receivedNs": 35206154797700,
+      "invalidatedNs": 35206154800000,
+      "invalidatedOldTicketIds": [],
+      "reticketedIds": [],
+      "retainedFrom": [],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Please update the community tool-library handoff chart for new volunteers. First rename Stock Check to Safety Review and finish that edit before touching anything else. Make the Safety Review label bold. Rename Loan Desk to Checkout Desk. Rename Support Queue to Remote Help. Keep both existing directed arrows attached, all card positions and sizes, fill colors, and other styles unchanged."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "stock",
+        "newLabel": "Safety Review"
+      },
+      "origin": "manual_supplied",
+      "olderTicketId": null,
+      "authorizedNs": 35182543400400,
+      "expiresNs": 35422543400400,
+      "status": "verified",
+      "checkStartedNs": 35182581625400,
+      "admissionNs": 35183031043300,
+      "completedNs": 35184068192700
+    }
+  ],
+  "edits": [
+    {
+      "ticketId": "T001",
+      "version": 1,
+      "operation": {
+        "op": "rename",
+        "target": "stock",
+        "newLabel": "Safety Review"
+      },
+      "command": {
+        "op": "rename",
+        "target": "stock",
+        "newLabel": "Safety Review"
+      },
+      "authorizedStableAfterRevision": false,
+      "actualStartedNs": 35182581657000,
+      "physical": true,
+      "actualInputEvents": 6,
+      "actualReceiptNs": 35183030886100,
+      "actualCaptureMs": 65.462,
+      "targetProofSha256": "ff5420ffe7b83d68d7ce463966647a91c7c2798b055ae9fe8997c4be33c5b8e1",
+      "actualCurrentTargetBox": [
+        687,
+        200,
+        832,
+        244
+      ],
+      "actualBeforeLabel": "Stock Check",
+      "actualGuardReadyNs": 35182965411600,
+      "actualAdmissionNs": 35183031043300,
+      "actualFirstInputNs": 35183031051700,
+      "actualAfterLabel": "Safety Review",
+      "ok": true,
+      "verifiedEffect": "current_relevant_pixel_proof",
+      "actualCompletedNs": 35184068168500,
+      "actualElapsedMs": 1486.512
+    }
+  ],
+  "modelCalls": [],
+  "modelEvents": [],
+  "latestNativeExport": {
+    "file": "actual-output.drawio",
+    "sha256": "ff7098e67575ecf5da7fc1d34382942921c9eef91d6e9a291079d11aebb135c6",
+    "bytes": 2538,
+    "actualNativeUiSave": true,
+    "actualNs": 35192710817300,
+    "postSaveView": {
+      "state": "last_verified_frame_only",
+      "attempts": [
+        {
+          "actualFrameObserved": false,
+          "errorType": "ContractError"
+        },
+        {
+          "actualFrameObserved": false,
+          "errorType": "ContractError"
+        },
+        {
+          "actualFrameObserved": false,
+          "errorType": "ContractError"
+        }
+      ],
+      "frameId": 3,
+      "actualReceiptNs": 35184040610800
+    }
+  },
+  "frameFreshness": "last_verified",
+  "exportViewNotice": "Native Save verified and downloadable. Current view could not be re-observed after Save; only the last verified frame is available. Open a new session for new input.",
+  "outsideBrowserRequestsBlocked": 0
+}
