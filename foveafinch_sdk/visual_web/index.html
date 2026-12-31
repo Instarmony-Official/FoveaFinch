@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>FoveaFinch · Visual Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-icon" aria-hidden="true">◉</span><div><h1>FoveaFinch <span>Visual Studio</span></h1><p>Visual evidence · explicitly authorized actions</p></div></div>
+  <div class="top-status">
+    <span id="connection" class="pill muted">Connecting</span>
+    <span id="session-status" class="pill muted">HOLD</span>
+    <span id="app-name" class="appname">Local app</span>
+    <button id="close" class="btn danger small" type="button">End session</button>
+  </div>
+</header>
+<main class="workspace">
+  <section class="viewer-pane" aria-labelledby="viewer-title">
+    <div class="panel viewer">
+      <div class="panel-header">
+        <div><span class="eyebrow">01 · LIVE OBSERVATION</span><h2 id="viewer-title">Native screenshot</h2></div>
+        <span id="frame-badge" class="pill muted">No frame</span>
+      </div>
+      <div class="view-meta"><span id="frame-meta">Waiting for native RGB…</span><span id="freeze-badge" class="pill accent hidden">Frame frozen</span></div>
+      <div id="frame-stage" class="frame-stage">
+        <div id="frame-placeholder" class="frame-placeholder"><span>◎</span><strong>Waiting for native screenshot</strong><small>Target confirmation remains disabled until a frame is displayed.</small></div>
+        <div id="frame-wrap" class="frame-wrap hidden">
+          <img id="frame" alt="Current native application screenshot" draggable="false">
+          <div id="anchor-overlay" class="anchor-overlay" aria-hidden="true"></div>
+          <div id="selection-rect" class="selection-rect hidden" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="viewer-footer"><span class="hint"><span class="legend-dot"></span> Confirmed target</span><span class="hint"><span class="legend-dot draft"></span> Draft rectangle</span><span class="hint">Drag to select; no native input is sent.</span></div>
+      <div id="selection-warning" class="notice hidden" role="status"></div>
+    </div>
+    <div class="panel target-panel">
+      <div class="panel-header compact"><div><span class="eyebrow">02 · TARGET AUTHORITY</span><h2>Confirm visible target</h2></div><button id="clear-selection" class="btn small secondary" type="button">Clear selection</button></div>
+      <div class="target-grid">
+        <label>Target ID<input id="target-id" placeholder="e.g. title-1" autocomplete="off" spellcheck="false"></label>
+        <label>Visible label<input id="target-label" placeholder="Exact visible text or description" autocomplete="off"></label>
+        <label class="span-2">Selected native rectangle<output id="selected-box" class="mono output-box">Drag on the screenshot</output></label><div class="span-2 target-grid" id="fine-box"><label>Left<input id="box-left" type="number"></label><label>Top<input id="box-top" type="number"></label><label>Right<input id="box-right" type="number"></label><label>Bottom<input id="box-bottom" type="number"></label><button id="adjust-box" class="btn secondary small span-2" type="button">Fine-adjust drawn rectangle</button></div>
+      </div>
+      <div class="field-label">Allowed operations <span class="subtle">Explicit permission, per target</span></div>
+      <div id="capabilities" class="checkbox-row" role="group" aria-label="Allowed operations"></div>
+      <div class="target-actions">
+        <label class="check"><input id="replace-target" type="checkbox"> Reconfirm existing ID / replace anchor</label>
+        <button id="confirm-target" class="btn primary" type="button" disabled>Confirm target</button>
+      </div>
+      <div class="section-divider"></div>
+      <div class="list-heading"><h3>Confirmed anchors</h3><span id="anchor-count" class="pill muted">0</span></div>
+      <div id="anchors" class="stack compact-stack"><p class="empty">No confirmed targets yet.</p></div>
+    </div>
+  </section>
+  <section class="control-pane" aria-labelledby="controls-title">
+    <div class="panel control-panel">
+      <div class="panel-header">
+        <div><span class="eyebrow">03 · PLAN &amp; AUTHORIZE</span><h2 id="controls-title">Goal &amp; model</h2></div>
+        <span id="goal-version" class="pill muted">v—</span>
+      </div>
+      <label for="goal">Natural-language goal</label>
+      <textarea id="goal" rows="3" placeholder="Describe the requested changes using confirmed target IDs."></textarea>
+      <div class="model-summary"><div><span class="field-label">Model</span><strong id="model-mode">Unavailable</strong></div><div><span class="field-label">Actual calls</span><strong id="model-calls">0 / —</strong></div><div><span class="field-label">State</span><strong id="model-state">Idle</strong></div></div>
+      <div class="button-row"><button id="ask-model" class="btn primary" type="button">Ask Max</button><span class="subtle">Ask for the committed goal. No native action until approved.</span></div>
+      <details id="manual-section" class="manual-section">
+        <summary>Manual operations <span class="pill muted">User / offline fixture</span></summary>
+        <p class="subtle">Explicitly supplied typed operations. Not a model response.</p>
+        <div class="builder">
+          <label>Operation<select id="macro-op"><option value="rename">rename</option><option value="bold">bold</option><option value="mark">mark</option><option value="drag">drag</option><option value="click">click</option><option value="hold">hold</option></select></label>
+          <label>Target ID<select id="macro-target"><option value="">Choose confirmed target</option></select></label>
+          <label id="macro-argument-label" class="span-2"><span id="macro-argument-title">New label</span><input id="macro-argument" placeholder="Text"></label>
+          <label id="macro-destination-label" class="span-2 hidden">Destination ID<select id="macro-destination"><option value="">Choose confirmed destination</option></select></label>
+          <label id="macro-color-label" class="span-2 hidden">Color<select id="macro-color"><option value="red">red</option><option value="green">green</option></select></label>
+          <label id="macro-bold-label" class="span-2 hidden"><span class="check"><input id="macro-bold" type="checkbox" checked> Bold on</span></label>
+        </div>
+        <div class="button-row"><button id="add-operation" class="btn secondary small" type="button">Add operation</button><button id="clear-operations" class="btn secondary small" type="button">Clear</button></div>
+        <label for="manual-operations">Typed operation JSON</label>
+        <textarea id="manual-operations" class="mono" rows="5" spellcheck="false" placeholder='[{"op":"rename","target":"title-1","newLabel":"New title"}]'>[]</textarea>
+        <label>Supplied plan provenance<select id="manual-origin"><option value="manual_supplied">Manual / user-supplied (not AI)</option><option value="shared_actual_initial_compile">Supplied shared compile (not a model call in this session)</option></select></label><button id="prepare" class="btn secondary" type="button">Prepare supplied proposal</button>
+      </details>
+      <div class="section-divider"></div>
+      <div class="list-heading"><h3>Proposal preview</h3><span id="proposal-status" class="pill muted">None</span></div>
+      <div id="proposal" class="proposal-box"><p class="empty">No proposal. Ask Max or prepare explicitly supplied operations.</p></div>
+      <div class="notice review-notice"><strong>Review required.</strong> Approving a proposal grants only its displayed operations for the current task version.</div>
+      <button id="approve" class="btn primary full-width" type="button" disabled>Approve shown proposal</button>
+    </div>
+    <div class="panel ledger-panel">
+      <div class="panel-header compact"><div><span class="eyebrow">04 · EXECUTION LEDGER</span><h2>Pending authorized operations</h2></div><span id="pending-count" class="pill muted">0</span></div>
+      <div class="run-controls"><button id="run" class="btn success" type="button">▶ Run</button><button id="step" class="btn secondary" type="button">Step</button><button id="pause" class="btn secondary" type="button">Pause</button><button id="cancel" class="btn danger" type="button">Cancel</button></div>
+      <label class="check retain-all-row"><input id="retain-all" type="checkbox"> Select all pending tickets for explicit retention on revision</label>
+      <div id="pending" class="stack"><p class="empty">No pending authorized operations.</p></div>
+      <div class="revision">
+        <h3>Revise goal</h3><p class="subtle">New version invalidates old work unless you explicitly retain selected eligible tickets.</p>
+        <label class="check"><input id="run-retained" type="checkbox"> Run retained authorized work after revision</label>
+        <label class="check"><input id="ask-on-revise" type="checkbox"> Ask Max for the revised goal</label>
+        <button id="revise" class="btn secondary full-width" type="button">Revise with selected retention</button>
+      </div>
+    </div>
+    <div class="panel evidence-panel">
+      <div class="panel-header compact"><div><span class="eyebrow">05 · EVIDENCE &amp; EXPORT</span><h2>Runtime evidence</h2></div><button id="export" class="btn secondary small" type="button">Export native</button></div>
+      <div class="metrics-grid">
+        <div class="metric"><span>Verified</span><strong id="verified">—</strong></div><div class="metric"><span>Admissions</span><strong id="admissions">—</strong></div><div class="metric"><span>Wall time</span><strong id="wall-ms">—</strong></div><div class="metric"><span>In flight</span><strong id="inflight">—</strong></div>
+      </div>
+      <div id="runtime-message" class="notice" role="status">Awaiting session state.</div>
+      <div id="export-status" class="subtle export-status"></div>
+      <details class="history" open><summary>Recent edits &amp; current proof</summary><div id="recent-edits" class="history-body"><p class="empty">No edits yet.</p></div></details>
+      <details class="history"><summary>Actual model history</summary><div id="model-history" class="history-body"><p class="empty">No calls yet.</p></div></details>
+    </div>
+  </section>
+</main>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

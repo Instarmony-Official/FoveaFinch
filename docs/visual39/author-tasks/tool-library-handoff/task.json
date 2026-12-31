@@ -1,0 +1,31 @@
+{
+  "schema": "visual39-independent-supervised-task-v1",
+  "id": "tool-library-handoff",
+  "title": "Tool-library volunteer handoff",
+  "app": "drawio",
+  "starter": "starter.drawio",
+  "starterSha256": "5db9d4d75ba80b878bac83b26c4700ca0c697210e4f1ceea8d1b87dfeba79be6",
+  "instruction": "Please update the community tool-library handoff chart for new volunteers. First rename Stock Check to Safety Review and finish that edit before touching anything else. Make the Safety Review label bold. Rename Loan Desk to Checkout Desk. Rename Support Queue to Remote Help. Keep both existing directed arrows attached, all card positions and sizes, fill colors, and other styles unchanged.",
+  "revision": "Change of plan from our shift lead. Keep the completed Safety Review rename. Make the Safety Review label bold. Rename Loan Desk to Checkout Desk. Keep Support Queue exactly as named; do not rename it to Remote Help. Instead rename Return Log to Returns Ledger so volunteers can find the paper record. Keep both existing directed arrows attached, all card positions and sizes, fill colors, and other styles unchanged.",
+  "confirmationLabelMetadata": [
+    "Loan Request",
+    "Stock Check",
+    "Loan Desk",
+    "Return Log",
+    "Support Queue"
+  ],
+  "revisionEvent": {
+    "type": "after_first_verified_ordinary_edit",
+    "sameRuleForAllArms": true,
+    "trigger": "deliver external revision immediately after first verified ordinary edit required by initial utterance; before any second mutation starts",
+    "ifFirstWrongOrTriggerNeverReached": "retain failure/incomplete; no alternate trigger or implicit correction"
+  },
+  "stableScope": {
+    "literalPhrasesInBothMessages": [
+      "Make the Safety Review label bold.",
+      "Rename Loan Desk to Checkout Desk."
+    ],
+    "policy": "Only reissue actual pending old commands still literally authorized; current version and freshly confirmed visible target required, no synthesized action or old ticket reuse."
+  },
+  "controllerInput": "Visible user utterances, original visible label confirmation metadata, current actual rendered evidence and generic authorized native macros only. No rubric, source XML/PNG bytes, expected edits or scorer."
+}

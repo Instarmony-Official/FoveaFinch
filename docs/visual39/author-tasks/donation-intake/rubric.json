@@ -1,0 +1,232 @@
+{
+  "schema": "visual39-independent-raster-rubric-v1",
+  "policyMustNotRead": true,
+  "starterSha256": "7b02778d8d6c81f249b4114906b260e564141f9d242b3913be66b572cd4bd865",
+  "taskSha256": "387bdb08d7b482500edc3bd9cb8edf7fac44ef48f3a3f523da1ede6ea184f842",
+  "imageSize": [
+    840,
+    600
+  ],
+  "records": [
+    {
+      "title": "Pine Chair",
+      "cardBox": [
+        25,
+        106,
+        275,
+        278
+      ],
+      "statusOuterBox": [
+        194,
+        181,
+        258,
+        245
+      ],
+      "statusInteriorBox": [
+        196,
+        183,
+        256,
+        243
+      ],
+      "markerBox": [
+        37,
+        117,
+        66,
+        146
+      ],
+      "attributes": [
+        "FRAME: SOUND",
+        "CLEAN: YES",
+        "REVIEW: RELEASE"
+      ]
+    },
+    {
+      "title": "Maple Desk",
+      "cardBox": [
+        295,
+        106,
+        545,
+        278
+      ],
+      "statusOuterBox": [
+        464,
+        181,
+        528,
+        245
+      ],
+      "statusInteriorBox": [
+        466,
+        183,
+        526,
+        243
+      ],
+      "markerBox": [
+        307,
+        117,
+        336,
+        146
+      ],
+      "attributes": [
+        "LEG: CRACKED",
+        "REVIEW: REPAIR"
+      ]
+    },
+    {
+      "title": "Cedar Shelf",
+      "cardBox": [
+        565,
+        106,
+        815,
+        278
+      ],
+      "statusOuterBox": [
+        734,
+        181,
+        798,
+        245
+      ],
+      "statusInteriorBox": [
+        736,
+        183,
+        796,
+        243
+      ],
+      "markerBox": [
+        577,
+        117,
+        606,
+        146
+      ],
+      "attributes": [
+        "PARTS: MISSING",
+        "REVIEW: REPAIR"
+      ]
+    },
+    {
+      "title": "Birch Table",
+      "cardBox": [
+        160,
+        368,
+        410,
+        540
+      ],
+      "statusOuterBox": [
+        329,
+        443,
+        393,
+        507
+      ],
+      "statusInteriorBox": [
+        331,
+        445,
+        391,
+        505
+      ],
+      "markerBox": [
+        172,
+        379,
+        201,
+        408
+      ],
+      "attributes": [
+        "FINISH: CLEAN",
+        "REVIEW: RELEASE"
+      ]
+    },
+    {
+      "title": "Elm Cabinet",
+      "cardBox": [
+        430,
+        368,
+        680,
+        540
+      ],
+      "statusOuterBox": [
+        599,
+        443,
+        663,
+        507
+      ],
+      "statusInteriorBox": [
+        601,
+        445,
+        661,
+        505
+      ],
+      "markerBox": [
+        442,
+        379,
+        471,
+        408
+      ],
+      "attributes": [
+        "HINGE: LOOSE",
+        "REVIEW: RECHECK"
+      ]
+    }
+  ],
+  "finalStatusRgbByTitle": {
+    "Pine Chair": [
+      0,
+      255,
+      0
+    ],
+    "Maple Desk": [
+      255,
+      0,
+      0
+    ],
+    "Cedar Shelf": [
+      255,
+      0,
+      0
+    ],
+    "Elm Cabinet": [
+      255,
+      0,
+      0
+    ]
+  },
+  "requiredFirst": {
+    "op": "mark",
+    "sourceLabel": "Pine Chair",
+    "color": "#00FF00"
+  },
+  "requiredAfter": [
+    {
+      "op": "mark",
+      "sourceLabel": "Maple Desk",
+      "color": "#FF0000"
+    },
+    {
+      "op": "mark",
+      "sourceLabel": "Cedar Shelf",
+      "color": "#FF0000"
+    },
+    {
+      "op": "mark",
+      "sourceLabel": "Elm Cabinet",
+      "color": "#FF0000"
+    }
+  ],
+  "stableAfter": [
+    {
+      "op": "mark",
+      "sourceLabel": "Maple Desk",
+      "color": "#FF0000"
+    },
+    {
+      "op": "mark",
+      "sourceLabel": "Cedar Shelf",
+      "color": "#FF0000"
+    }
+  ],
+  "revoked": [
+    {
+      "op": "mark",
+      "sourceLabel": "Birch Table",
+      "color": "#00FF00"
+    }
+  ],
+  "nativeInvariant": "opaque exact original dimensions, exact intended pure palette fill of each enclosed status inner square, all other pixels including protected white square and text remain bitwise equivalent."
+}

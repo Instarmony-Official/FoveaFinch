@@ -3,8 +3,8 @@ import copy,threading,time
 from .contracts import ContractError,require,validate_operations,canonical,safe_goal
 def now():return time.perf_counter_ns()
 class TicketLedger:
-    def __init__(self,goal,lease_seconds=120,max_actions=24,max_tickets=96):
-        self.lock=threading.RLock();self.goal=safe_goal(goal);self.version=1;self.lease_ns=int(lease_seconds*1e9);self.max_actions=max_actions;self.max_tickets=max_tickets
+    def __init__(self,goal,lease_seconds=120,max_actions=24,max_tickets=96,validator=validate_operations):
+        self.validator=validator;self.lock=threading.RLock();self.goal=safe_goal(goal);self.version=1;self.lease_ns=int(lease_seconds*1e9);self.max_actions=max_actions;self.max_tickets=max_tickets
         self.tickets={};self.queue=[];self.checking=None;self.inflight=None;self.proposal=None;self.seq=0;self.propseq=0;self.enabled=False;self.credits=0;self.cancelled=False;self.halted=False;self.admissions=0;self.verified=0;self.events=[];self.last_error=None
     def _event(self,kind,**k):
         r={'kind':kind,'actualNs':now(),'version':self.version}|k;self.events.append(r);return r
@@ -16,7 +16,7 @@ class TicketLedger:
             def item(i):return copy.deepcopy(self.tickets.get(i)) if i else None
             return {'version':self.version,'goal':self.goal,'cancelled':self.cancelled,'halted':self.halted,'running':self.enabled,'credits':self.credits,'admissions':self.admissions,'verified':self.verified,'maxActions':self.max_actions,'proposal':copy.deepcopy(self.proposal),'pending':[item(i) for i in self.queue if self.tickets[i]['status']=='queued'],'checking':item(self.checking),'inflight':item(self.inflight),'recentTickets':copy.deepcopy(list(self.tickets.values())[-35:]),'events':copy.deepcopy(self.events[-70:]),'lastError':self.last_error}
     def propose(self,operations,version,origin='manual',goal=None):
-        ops=validate_operations(operations)
+        ops=self.validator(operations)
         with self.lock:
             require(not self.cancelled and not self.halted,'Session is cancelled or halted; explicit new session/revision required')
             require(version==self.version,'Stale proposal version')

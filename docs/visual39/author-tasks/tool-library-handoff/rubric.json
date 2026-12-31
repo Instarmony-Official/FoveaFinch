@@ -1,0 +1,144 @@
+{
+  "schema": "visual39-independent-drawio-rubric-v1",
+  "policyMustNotRead": true,
+  "starterSha256": "5db9d4d75ba80b878bac83b26c4700ca0c697210e4f1ceea8d1b87dfeba79be6",
+  "taskSha256": "fb7b2a6424609cf58b2f67bfbaae2837957eee8e156f3560085feac4aa1d3c3e",
+  "fixture": {
+    "nodes": [
+      {
+        "id": "2",
+        "label": "Loan Request"
+      },
+      {
+        "id": "3",
+        "label": "Stock Check"
+      },
+      {
+        "id": "4",
+        "label": "Loan Desk"
+      },
+      {
+        "id": "5",
+        "label": "Return Log"
+      },
+      {
+        "id": "6",
+        "label": "Support Queue"
+      }
+    ]
+  },
+  "expectedNodes": [
+    {
+      "id": "2",
+      "label": "Loan Request",
+      "geometry": {
+        "x": 75,
+        "y": 90,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#DBEAFE",
+      "bold": false
+    },
+    {
+      "id": "3",
+      "label": "Safety Review",
+      "geometry": {
+        "x": 365,
+        "y": 90,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#DCFCE7",
+      "bold": true
+    },
+    {
+      "id": "4",
+      "label": "Checkout Desk",
+      "geometry": {
+        "x": 75,
+        "y": 345,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#FEF3C7",
+      "bold": false
+    },
+    {
+      "id": "5",
+      "label": "Returns Ledger",
+      "geometry": {
+        "x": 365,
+        "y": 345,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#CFFAFE",
+      "bold": false
+    },
+    {
+      "id": "6",
+      "label": "Support Queue",
+      "geometry": {
+        "x": 665,
+        "y": 220,
+        "w": 160,
+        "h": 60
+      },
+      "fill": "#E9D5FF",
+      "bold": false
+    }
+  ],
+  "expectedEdges": [
+    {
+      "sourceLabel": "Loan Request",
+      "targetLabel": "Safety Review"
+    },
+    {
+      "sourceLabel": "Checkout Desk",
+      "targetLabel": "Returns Ledger"
+    }
+  ],
+  "requiredFirst": {
+    "op": "rename",
+    "sourceLabel": "Stock Check",
+    "newLabel": "Safety Review"
+  },
+  "requiredAfter": [
+    {
+      "op": "bold",
+      "sourceLabel": "Safety Review",
+      "bold": true
+    },
+    {
+      "op": "rename",
+      "sourceLabel": "Loan Desk",
+      "newLabel": "Checkout Desk"
+    },
+    {
+      "op": "rename",
+      "sourceLabel": "Return Log",
+      "newLabel": "Returns Ledger"
+    }
+  ],
+  "stableAfter": [
+    {
+      "op": "bold",
+      "sourceLabel": "Safety Review",
+      "bold": true
+    },
+    {
+      "op": "rename",
+      "sourceLabel": "Loan Desk",
+      "newLabel": "Checkout Desk"
+    }
+  ],
+  "revoked": [
+    {
+      "op": "rename",
+      "sourceLabel": "Support Queue",
+      "newLabel": "Remote Help"
+    }
+  ],
+  "nativeInvariant": "exact 5 nodes, 2 directed attached arrows, same 900x550 page, exact original geometry/fill/other styles, only requested case-sensitive visible labels and bold change."
+}

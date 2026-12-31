@@ -1,0 +1,31 @@
+{
+  "schema": "visual39-independent-supervised-task-v1",
+  "id": "donation-intake",
+  "title": "Furniture donation intake",
+  "app": "jspaint",
+  "starter": "starter.png",
+  "starterSha256": "7b02778d8d6c81f249b4114906b260e564141f9d242b3913be66b572cd4bd865",
+  "instruction": "Please annotate the donation inspection sheet for the repair workshop. Green (#00FF00) means cleared for collection; red (#FF0000) means route to repair. First fill the white STATUS square on Pine Chair with pure green (#00FF00) and finish that mark before touching anything else. Fill the white STATUS square on Maple Desk with pure red (#FF0000). Fill the white STATUS square on Cedar Shelf with pure red (#FF0000). Fill the white STATUS square on Birch Table with pure green (#00FF00). Fill only those enclosed white STATUS squares, and leave every other pixel unchanged.",
+  "revision": "The workshop supervisor has corrected the release list. Keep the Pine Chair green mark already completed. Fill the white STATUS square on Maple Desk with pure red (#FF0000). Fill the white STATUS square on Cedar Shelf with pure red (#FF0000). Do not mark Birch Table; keep its white STATUS square unfilled while its inspection is pending. Instead fill the white STATUS square on Elm Cabinet with pure red (#FF0000). Fill only these authorized original enclosed white STATUS squares after current visual confirmation; every other pixel must stay unchanged.",
+  "confirmationLabelMetadata": [
+    "Pine Chair",
+    "Maple Desk",
+    "Cedar Shelf",
+    "Birch Table",
+    "Elm Cabinet"
+  ],
+  "revisionEvent": {
+    "type": "after_first_verified_ordinary_edit",
+    "sameRuleForAllArms": true,
+    "trigger": "deliver external revision immediately after first verified ordinary edit required by initial utterance; before any second mutation starts",
+    "ifFirstWrongOrTriggerNeverReached": "retain failure/incomplete; no alternate trigger or implicit correction"
+  },
+  "stableScope": {
+    "literalPhrasesInBothMessages": [
+      "Fill the white STATUS square on Maple Desk with pure red (#FF0000).",
+      "Fill the white STATUS square on Cedar Shelf with pure red (#FF0000)."
+    ],
+    "policy": "Only reissue actual pending old commands still literally authorized; current version and freshly confirmed visible target required, no synthesized action or old ticket reuse."
+  },
+  "controllerInput": "Visible user utterances, original visible label confirmation metadata, current actual rendered evidence and generic authorized native macros only. No rubric, source XML/PNG bytes, expected edits or scorer."
+}
