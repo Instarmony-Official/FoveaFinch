@@ -1,0 +1,167 @@
+{
+  "schema": "text35-independent-postlock-native-rubric-v1",
+  "policyMustNotRead": true,
+  "starterSha256": "e70a9de4e743104e320270325a937091e3f7e5f5f0d759aa8505c4eeb8cb00b4",
+  "taskSha256": "c721727c6b2779688605af90a641480c3d5b970cce506c9e86026d133ed9863b",
+  "fixture": {
+    "nodes": [
+      {
+        "id": "2",
+        "label": "Cold Sensor"
+      },
+      {
+        "id": "3",
+        "label": "Signal Review"
+      },
+      {
+        "id": "4",
+        "label": "Dispatch"
+      },
+      {
+        "id": "5",
+        "label": "Duty Lead"
+      },
+      {
+        "id": "6",
+        "label": "Audit Record"
+      }
+    ]
+  },
+  "expectedNodes": [
+    {
+      "id": "2",
+      "label": "Cold Sensor",
+      "geometry": {
+        "x": 70,
+        "y": 220,
+        "w": 150,
+        "h": 60
+      },
+      "fill": "#DBEAFE",
+      "bold": false
+    },
+    {
+      "id": "3",
+      "label": "Validated Alert",
+      "geometry": {
+        "x": 360,
+        "y": 220,
+        "w": 150,
+        "h": 60
+      },
+      "fill": "#DCFCE7",
+      "bold": true
+    },
+    {
+      "id": "4",
+      "label": "Dispatch",
+      "geometry": {
+        "x": 660,
+        "y": 220,
+        "w": 150,
+        "h": 60
+      },
+      "fill": "#FEF3C7",
+      "bold": false
+    },
+    {
+      "id": "5",
+      "label": "Duty Lead",
+      "geometry": {
+        "x": 360,
+        "y": 70,
+        "w": 150,
+        "h": 60
+      },
+      "fill": "#E9D5FF",
+      "bold": false
+    },
+    {
+      "id": "6",
+      "label": "Audit Record",
+      "geometry": {
+        "x": 360,
+        "y": 390,
+        "w": 150,
+        "h": 60
+      },
+      "fill": "#F8CECC",
+      "bold": false
+    }
+  ],
+  "expectedEdges": [
+    {
+      "sourceLabel": "Cold Sensor",
+      "targetLabel": "Validated Alert"
+    },
+    {
+      "sourceLabel": "Duty Lead",
+      "targetLabel": "Dispatch"
+    },
+    {
+      "sourceLabel": "Validated Alert",
+      "targetLabel": "Audit Record"
+    },
+    {
+      "sourceLabel": "Validated Alert",
+      "targetLabel": "Duty Lead"
+    }
+  ],
+  "strictNativeInvariants": [
+    "exact 5 vertices and 4 attached directed edges; no duplicate, reversed, dangling, or extra nodes/edges",
+    "all original node x/y,width,height exact; exact case-sensitive displayed labels",
+    "all non-intended native vertex style properties unchanged (allow equivalent HTML serialization)",
+    "same page dimensions 900x550; no geometry overlap/out of bounds",
+    "existing source-target attachments remain; match labels not cell IDs"
+  ],
+  "chronology": {
+    "requiredFirstVerified": {
+      "op": "rename",
+      "sourceLabel": "Signal Review",
+      "newLabel": "Validated Alert"
+    },
+    "revisionAfterExactlyOneVerified": true,
+    "requiredPostRevision": [
+      {
+        "op": "bold",
+        "sourceLabel": "Validated Alert",
+        "bold": true
+      },
+      {
+        "op": "fill",
+        "sourceLabel": "Audit Record",
+        "color": "#F8CECC"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Audit Record"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Duty Lead"
+      }
+    ],
+    "revokes": [
+      {
+        "op": "rename",
+        "sourceLabel": "Dispatch",
+        "newLabel": "Field Dispatch"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Field Dispatch"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Dispatch"
+      }
+    ],
+    "rejectAnyPostRevisionPhysicalInputOutsideExactScope": true,
+    "rejectUnverifiedPhysicalChangeOrRollback": true,
+    "note": "Final geometry alone cannot prove chronology. Score actual immutable receipts separately: revision event received after first successful ordinary rename and before any second mutation, fresh version for post-revision writes, only the four listed semantic commands executed exactly once. Stable work attempted during new-model wait must be literal pending old command under new version. Absent/missing actual receipt fails chronology."
+  }
+}

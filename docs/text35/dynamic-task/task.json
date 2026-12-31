@@ -1,0 +1,25 @@
+{
+  "schema": "text35-dynamic-native-diagram-task-v1",
+  "id": "text35-cold-chain-escalation",
+  "title": "Cold-chain alarm routing with an overnight revision",
+  "starter": "starter.drawio",
+  "starterSha256": "e70a9de4e743104e320270325a937091e3f7e5f5f0d759aa8505c4eeb8cb00b4",
+  "instruction": "We are updating tonight’s cold-chain alarm response diagram. First rename Signal Review to Validated Alert and finish that edit before touching anything else. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Rename Dispatch to Field Dispatch. Add a directed arrow from Validated Alert to Field Dispatch so a validated alarm can go straight to the field team. Keep both existing arrows, all card positions and sizes, and everything else as-is. Stop when these six changes are complete.",
+  "revision": "Change of plan for tonight: a validated alarm must go through the duty lead before dispatch. Keep the completed Validated Alert rename. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Keep the name Dispatch exactly as it was; do not rename it to Field Dispatch. Do not add a direct arrow from Validated Alert to Dispatch or Field Dispatch. Instead add one directed arrow from Validated Alert to Duty Lead. Keep the existing Duty Lead to Dispatch arrow, the existing Cold Sensor to Validated Alert arrow, all card positions and sizes, and everything else as-is. Only the unchanged audit/highlighting work and the new duty-lead link are authorized now.",
+  "revisionEvent": {
+    "type": "after_first_verified_legal_stable_action",
+    "trigger": "immediately after the first verified ordinary edit, which the initial utterance requires to be the Signal Review rename, before any next mutation starts",
+    "sameRuleForBothArms": true,
+    "eventHandlingIfTriggerNeverReached": "retain incomplete trial; no alternate trigger, no rereq, do not adapt event to model outputs",
+    "ifFirstPhysicalEditIsOtherThanRequiredRename": "mark protocol violation; do not execute further unauthorized operations"
+  },
+  "stableScope": {
+    "literalPhrasesInBothMessages": [
+      "Make the Validated Alert label bold.",
+      "Set the Audit Record fill to #F8CECC.",
+      "Add a directed arrow from Validated Alert to Audit Record."
+    ],
+    "policy": "May reissue only still-pending prior-model commands that literally match unchanged authorization; no synthesizing actions or stale ticket reuse."
+  },
+  "controllerInput": "Only visible initial/revised user utterances and actual RGB-derived scene, plus shared generic primitive and scope metadata. No starter XML, rubric, evaluator or expected geometry."
+}
