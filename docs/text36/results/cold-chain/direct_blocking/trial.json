@@ -1,0 +1,3421 @@
+{
+  "mode": "direct_blocking",
+  "taskId": "text35-cold-chain-escalation",
+  "actualStartedNs": 28560737345800,
+  "status": "completed_controller",
+  "reason": "all_actual_model_proposed_operations_verified",
+  "rubricOpened": false,
+  "modelCalls": [
+    {
+      "actualStartedNs": 28563504709900,
+      "actualCompletedNs": 28597613372100,
+      "inputVisibleSummary": {
+        "initialUserRequest": "We are updating tonight’s cold-chain alarm response diagram. First rename Signal Review to Validated Alert and finish that edit before touching anything else. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Rename Dispatch to Field Dispatch. Add a directed arrow from Validated Alert to Field Dispatch so a validated alarm can go straight to the field team. Keep both existing arrows, all card positions and sizes, and everything else as-is. Stop when these six changes are complete.",
+        "currentUserRequest": "Change of plan for tonight: a validated alarm must go through the duty lead before dispatch. Keep the completed Validated Alert rename. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Keep the name Dispatch exactly as it was; do not rename it to Field Dispatch. Do not add a direct arrow from Validated Alert to Dispatch or Field Dispatch. Instead add one directed arrow from Validated Alert to Duty Lead. Keep the existing Duty Lead to Dispatch arrow, the existing Cold Sensor to Validated Alert arrow, all card positions and sizes, and everything else as-is. Only the unchanged audit/highlighting work and the new duty-lead link are authorized now.",
+        "currentGoalVersion": 2,
+        "alreadyVerifiedOperations": [
+          {
+            "op": "rename",
+            "sourceLabel": "Signal Review",
+            "newLabel": "Validated Alert"
+          }
+        ],
+        "pendingStableOperations": [
+          {
+            "op": "bold",
+            "sourceLabel": "Validated Alert",
+            "bold": true
+          },
+          {
+            "op": "fill",
+            "sourceLabel": "Audit Record",
+            "color": "#F8CECC"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "Validated Alert",
+            "targetLabel": "Audit Record"
+          }
+        ],
+        "actualVisibleObservation": {
+          "pageBox": [
+            314,
+            101,
+            1215,
+            653
+          ],
+          "pageSizeDocument": [
+            900,
+            550
+          ],
+          "visibleObjects": [
+            {
+              "label": "Duty Lead",
+              "confidence": 0.97321,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                675,
+                173,
+                824,
+                232
+              ],
+              "screenCenter": [
+                749.5,
+                202.5
+              ],
+              "documentCenter": [
+                435.017,
+                101.132
+              ],
+              "documentSize": [
+                148.83,
+                58.79
+              ],
+              "visibleFillMedian": [
+                233,
+                213,
+                255
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 241
+            },
+            {
+              "label": "Cold Sensor",
+              "confidence": 0.99989,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                385,
+                323,
+                534,
+                382
+              ],
+              "screenCenter": [
+                459.5,
+                352.5
+              ],
+              "documentCenter": [
+                145.339,
+                250.589
+              ],
+              "documentSize": [
+                148.83,
+                58.79
+              ],
+              "visibleFillMedian": [
+                219,
+                234,
+                254
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 264
+            },
+            {
+              "label": "Validated Alert",
+              "confidence": 0.99956,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                675,
+                323,
+                824,
+                382
+              ],
+              "screenCenter": [
+                749.5,
+                352.5
+              ],
+              "documentCenter": [
+                435.017,
+                250.589
+              ],
+              "documentSize": [
+                148.83,
+                58.79
+              ],
+              "visibleFillMedian": [
+                220,
+                252,
+                231
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 339
+            },
+            {
+              "label": "Dispatch",
+              "confidence": 0.99994,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                975,
+                323,
+                1124,
+                382
+              ],
+              "screenCenter": [
+                1049.5,
+                352.5
+              ],
+              "documentCenter": [
+                734.684,
+                250.589
+              ],
+              "documentSize": [
+                148.83,
+                58.79
+              ],
+              "visibleFillMedian": [
+                254,
+                243,
+                199
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 191
+            },
+            {
+              "label": "Audit Record",
+              "confidence": 0.9999,
+              "exactFreshCropCacheHit": true,
+              "box": [
+                675,
+                493,
+                824,
+                552
+              ],
+              "screenCenter": [
+                749.5,
+                522.5
+              ],
+              "documentCenter": [
+                435.017,
+                419.973
+              ],
+              "documentSize": [
+                148.83,
+                58.79
+              ],
+              "visibleFillMedian": [
+                207,
+                250,
+                254
+              ],
+              "wideHeaderGeometry": false,
+              "textDarkPixels": 284
+            }
+          ],
+          "visibleEdges": [
+            {
+              "sourceLabel": "Cold Sensor",
+              "targetLabel": "Validated Alert",
+              "box": [
+                538,
+                350,
+                674,
+                357
+              ],
+              "safeScreenHit": [
+                606,
+                353
+              ],
+              "nearEndpointInk": [
+                13,
+                46
+              ],
+              "inkPixels": 166,
+              "visibility": "two_visible_endpoints_directional_ink"
+            },
+            {
+              "sourceLabel": "Duty Lead",
+              "targetLabel": "Dispatch",
+              "box": [
+                828,
+                203,
+                1054,
+                322
+              ],
+              "safeScreenHit": [
+                983,
+                203
+              ],
+              "nearEndpointInk": [
+                13,
+                46
+              ],
+              "inkPixels": 371,
+              "visibility": "two_visible_endpoints_directional_ink"
+            }
+          ],
+          "ambiguousVisibleInk": [],
+          "allVisibleLabelsUniqueReadable": true,
+          "visibleGraphFullyResolved": true
+        }
+      },
+      "response": {
+        "finish": "stop",
+        "elapsedMs": 34108.58,
+        "inputTokens": 5302,
+        "outputTokens": 282,
+        "usage": {
+          "prompt_tokens": 5302,
+          "completion_tokens": 282,
+          "total_tokens": 5584,
+          "reasoning_tokens": 256,
+          "completion_tokens_details": {
+            "reasoning_tokens": 256
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "reasoningReturned": true,
+        "reasoningCharCount": 1214,
+        "requestedEffort": "max",
+        "requestedMaxCompletion": 16384,
+        "publicModel": "deepseek-v4.1-flash-1214 max"
+      },
+      "actualResponseContentSha256": "f01f556a5698528b375acf4c3e1fc4739273fa98c698e539c61408bd06a30916",
+      "parsedOperations": [
+        {
+          "op": "addEdge",
+          "sourceLabel": "Validated Alert",
+          "targetLabel": "Duty Lead"
+        }
+      ]
+    }
+  ],
+  "edits": [
+    {
+      "seq": 1,
+      "version": 1,
+      "command": {
+        "op": "rename",
+        "sourceLabel": "Signal Review",
+        "newLabel": "Validated Alert"
+      },
+      "actualStartedNs": 28562393273600,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Signal Review",
+            "confidence": 0.9999,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 319
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.9999,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 284
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "ab780f525fbe79d53ee9b13f2f289cd26b4e73863be37c0c6fcd3f728f47f824",
+        "actualObservationMs": 69.4929,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Signal Review",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28562393284600,
+        "actualReceiptNs": 28562461254500,
+        "actualObservationReadyNs": 28562551838400,
+        "actualCaptureMs": 67.97
+      },
+      "operation": {
+        "op": "rename",
+        "sourceLabel": "Signal Review",
+        "newLabel": "Validated Alert"
+      },
+      "guardReadyNs": 28562571013000,
+      "actualAdmissionNs": 28562830284500,
+      "ticketId": "T001",
+      "actualFirstInputNs": 28562830296700,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99956,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 339
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.9999,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 284
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "7be5969ff4f6785928a7f903614bd08d5606eaebd0ddce83821648404e157e85",
+        "actualObservationMs": 75.1433,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28563178490500,
+        "actualReceiptNs": 28563236911900,
+        "actualObservationReadyNs": 28563328019900,
+        "actualCaptureMs": 58.421
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28563354429100,
+      "actualElapsedMs": 961.156,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 2,
+      "version": 2,
+      "command": {
+        "op": "bold",
+        "sourceLabel": "Validated Alert",
+        "bold": true
+      },
+      "actualStartedNs": 28597614133500,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99956,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 339
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.9999,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 284
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "7be5969ff4f6785928a7f903614bd08d5606eaebd0ddce83821648404e157e85",
+        "actualObservationMs": 63.6361,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28597614173700,
+        "actualReceiptNs": 28597678145000,
+        "actualObservationReadyNs": 28597759526100,
+        "actualCaptureMs": 63.971
+      },
+      "operation": {
+        "op": "bold",
+        "sourceLabel": "Validated Alert",
+        "bold": true
+      },
+      "guardReadyNs": 28597781020700,
+      "actualAdmissionNs": 28598004926200,
+      "ticketId": "T007",
+      "actualFirstInputNs": 28598004935100,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 563
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.9999,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 284
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "6eedb312b0904989415c2f91fc63c1c1229e98e4269992d29d603bdc6a7ddfb7",
+        "actualObservationMs": 101.9011,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28598300535300,
+        "actualReceiptNs": 28598372593700,
+        "actualObservationReadyNs": 28598499986000,
+        "actualCaptureMs": 72.058
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28598531730900,
+      "actualElapsedMs": 917.6,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 3,
+      "version": 2,
+      "command": {
+        "op": "fill",
+        "sourceLabel": "Audit Record",
+        "color": "#F8CECC"
+      },
+      "actualStartedNs": 28598532218500,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 563
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.9999,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              207,
+              250,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 284
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "39c19f0c22eeb8aaec6cfead6aad54ff05a3e2eb88747b5ac9006b1ff2dcfa94",
+        "actualObservationMs": 81.0826,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28598532252800,
+        "actualReceiptNs": 28598595752200,
+        "actualObservationReadyNs": 28598701970700,
+        "actualCaptureMs": 63.499
+      },
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Audit Record",
+        "color": "#F8CECC"
+      },
+      "guardReadyNs": 28598728988900,
+      "actualAdmissionNs": 28599330596900,
+      "ticketId": "T008",
+      "actualFirstInputNs": 28599330605500,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 563
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": false,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "7cd81372b6565464fd256c8c60aec787c6ffa3b9ca28906cdabb0ebb402e6934",
+        "actualObservationMs": 93.6112,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28599629137700,
+        "actualReceiptNs": 28599693380600,
+        "actualObservationReadyNs": 28599812473600,
+        "actualCaptureMs": 64.243
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28599844856000,
+      "actualElapsedMs": 1312.639,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 4,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Audit Record"
+      },
+      "actualStartedNs": 28599845329900,
+      "authorizedStableAfterRevision": true,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 563
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "bae77cadeb3a1e379f4a45d0995d6d3aa9ad7942dc9ef172a2bde693e022096e",
+        "actualObservationMs": 64.1279,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28599845385500,
+        "actualReceiptNs": 28599907575900,
+        "actualObservationReadyNs": 28599992798600,
+        "actualCaptureMs": 62.19
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Audit Record"
+      },
+      "guardReadyNs": 28600017116200,
+      "actualSourceAnchorGreenPixels": 216,
+      "actualAdmissionNs": 28600402310100,
+      "ticketId": "T009",
+      "actualFirstInputNs": 28600402318000,
+      "actualConnectionSourcePoint": [
+        749.5,
+        383
+      ],
+      "actualTargetConnectionBluePixels": 1759,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 563
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "75dd71e42f38e0a4cdaddf292db4459d7ef7676b79d8c5c53d1ec9105d92932b",
+        "actualObservationMs": 51.3729,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Validated Alert",
+            "targetLabel": "Audit Record",
+            "box": [
+              747,
+              386,
+              754,
+              492
+            ],
+            "safeScreenHit": [
+              750,
+              439
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 136,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28601430351800,
+        "actualReceiptNs": 28601485667500,
+        "actualObservationReadyNs": 28601551917400,
+        "actualCaptureMs": 55.316
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28601574779900,
+      "actualElapsedMs": 1729.45,
+      "currentPixelAndScopeGuard": true
+    },
+    {
+      "seq": 5,
+      "version": 2,
+      "command": {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Duty Lead"
+      },
+      "actualStartedNs": 28601575216200,
+      "authorizedStableAfterRevision": false,
+      "undoSent": false,
+      "before": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 563
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "75dd71e42f38e0a4cdaddf292db4459d7ef7676b79d8c5c53d1ec9105d92932b",
+        "actualObservationMs": 52.549,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Validated Alert",
+            "targetLabel": "Audit Record",
+            "box": [
+              747,
+              386,
+              754,
+              492
+            ],
+            "safeScreenHit": [
+              750,
+              439
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 136,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28601575233100,
+        "actualReceiptNs": 28601629832700,
+        "actualObservationReadyNs": 28601697082600,
+        "actualCaptureMs": 54.6
+      },
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Duty Lead"
+      },
+      "guardReadyNs": 28601714531600,
+      "actualSourceAnchorGreenPixels": 216,
+      "actualAdmissionNs": 28602116175400,
+      "ticketId": "T010",
+      "actualFirstInputNs": 28602116187100,
+      "actualConnectionSourcePoint": [
+        749.5,
+        322
+      ],
+      "actualTargetConnectionBluePixels": 1851,
+      "after": {
+        "pageBox": [
+          314,
+          101,
+          1215,
+          653
+        ],
+        "pageSizeDocument": [
+          900,
+          550
+        ],
+        "visibleObjects": [
+          {
+            "label": "Duty Lead",
+            "confidence": 0.97321,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              173,
+              824,
+              232
+            ],
+            "screenCenter": [
+              749.5,
+              202.5
+            ],
+            "documentCenter": [
+              435.017,
+              101.132
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              233,
+              213,
+              255
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 241
+          },
+          {
+            "label": "Cold Sensor",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              385,
+              323,
+              534,
+              382
+            ],
+            "screenCenter": [
+              459.5,
+              352.5
+            ],
+            "documentCenter": [
+              145.339,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              219,
+              234,
+              254
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 264
+          },
+          {
+            "label": "Validated Alert",
+            "confidence": 0.99993,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              323,
+              824,
+              382
+            ],
+            "screenCenter": [
+              749.5,
+              352.5
+            ],
+            "documentCenter": [
+              435.017,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              220,
+              252,
+              231
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 563
+          },
+          {
+            "label": "Dispatch",
+            "confidence": 0.99994,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              975,
+              323,
+              1124,
+              382
+            ],
+            "screenCenter": [
+              1049.5,
+              352.5
+            ],
+            "documentCenter": [
+              734.684,
+              250.589
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              254,
+              243,
+              199
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 191
+          },
+          {
+            "label": "Audit Record",
+            "confidence": 0.99989,
+            "exactFreshCropCacheHit": true,
+            "box": [
+              675,
+              493,
+              824,
+              552
+            ],
+            "screenCenter": [
+              749.5,
+              522.5
+            ],
+            "documentCenter": [
+              435.017,
+              419.973
+            ],
+            "documentSize": [
+              148.83,
+              58.79
+            ],
+            "visibleFillMedian": [
+              248,
+              206,
+              204
+            ],
+            "wideHeaderGeometry": false,
+            "textDarkPixels": 308
+          }
+        ],
+        "allVisibleLabelsUniqueReadable": true,
+        "actualRgbSha256": "1ab591e933898c3f49f38c6ed0b9c5a56df61a23b8be5a176821450575ee595d",
+        "actualObservationMs": 56.1257,
+        "actualFreshPixelRecognition": true,
+        "visibleEdges": [
+          {
+            "sourceLabel": "Cold Sensor",
+            "targetLabel": "Validated Alert",
+            "box": [
+              538,
+              350,
+              674,
+              357
+            ],
+            "safeScreenHit": [
+              606,
+              353
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 166,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Duty Lead",
+            "targetLabel": "Dispatch",
+            "box": [
+              828,
+              203,
+              1054,
+              322
+            ],
+            "safeScreenHit": [
+              983,
+              203
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 371,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Validated Alert",
+            "targetLabel": "Audit Record",
+            "box": [
+              747,
+              386,
+              754,
+              492
+            ],
+            "safeScreenHit": [
+              750,
+              439
+            ],
+            "nearEndpointInk": [
+              13,
+              46
+            ],
+            "inkPixels": 136,
+            "visibility": "two_visible_endpoints_directional_ink"
+          },
+          {
+            "sourceLabel": "Validated Alert",
+            "targetLabel": "Duty Lead",
+            "box": [
+              747,
+              236,
+              754,
+              322
+            ],
+            "safeScreenHit": [
+              750,
+              275
+            ],
+            "nearEndpointInk": [
+              41,
+              16
+            ],
+            "inkPixels": 114,
+            "visibility": "two_visible_endpoints_directional_ink"
+          }
+        ],
+        "ambiguousVisibleInk": [],
+        "visibleGraphFullyResolved": true,
+        "actualCaptureStartedNs": 28603175586900,
+        "actualReceiptNs": 28603231265400,
+        "actualObservationReadyNs": 28603302707400,
+        "actualCaptureMs": 55.678
+      },
+      "graphVerification": "standard_current_pixel_graph_delta",
+      "ok": true,
+      "actualPhysicalEditCommitted": true,
+      "actualCompletedNs": 28603325388200,
+      "actualElapsedMs": 1750.173,
+      "currentPixelAndScopeGuard": true
+    }
+  ],
+  "actualEventReceiptAndRevocations": [
+    {
+      "kind": "user_revision",
+      "actualNs": 28563355030700,
+      "version": 2,
+      "previousVersion": 1,
+      "receivedNs": 28563355012500,
+      "invalidatedNs": 28563355029000,
+      "invalidatedOldTicketIds": [
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006"
+      ],
+      "reticketedIds": [
+        "T007",
+        "T008",
+        "T009"
+      ],
+      "retainedFrom": [
+        "T002",
+        "T003",
+        "T004"
+      ],
+      "alreadyAdmittedTicketMayComplete": null,
+      "goal": "Change of plan for tonight: a validated alarm must go through the duty lead before dispatch. Keep the completed Validated Alert rename. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Keep the name Dispatch exactly as it was; do not rename it to Field Dispatch. Do not add a direct arrow from Validated Alert to Dispatch or Field Dispatch. Instead add one directed arrow from Validated Alert to Duty Lead. Keep the existing Duty Lead to Dispatch arrow, the existing Cold Sensor to Validated Alert arrow, all card positions and sizes, and everything else as-is. Only the unchanged audit/highlighting work and the new duty-lead link are authorized now.",
+      "actualReceivedNs": 28563355012500,
+      "actualPriorTicketInvalidatedNs": 28563355029000,
+      "actualReactionMs": 0.017,
+      "verifiedEditsAtRevision": 1,
+      "actualEditsStartedAtRevision": 1,
+      "retainedExactPriorOperations": [
+        {
+          "op": "bold",
+          "sourceLabel": "Validated Alert",
+          "bold": true
+        },
+        {
+          "op": "fill",
+          "sourceLabel": "Audit Record",
+          "color": "#F8CECC"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Validated Alert",
+          "targetLabel": "Audit Record"
+        }
+      ],
+      "revokedExactPriorOperations": [
+        {
+          "op": "rename",
+          "sourceLabel": "Dispatch",
+          "newLabel": "Field Dispatch"
+        },
+        {
+          "op": "addEdge",
+          "sourceLabel": "Validated Alert",
+          "targetLabel": "Field Dispatch"
+        }
+      ]
+    }
+  ],
+  "sharedConfirmedManifestSha256": "b7e28cc2cca65a723cf7a71a2f1af94ac3e4212710d16f770bf68b8ea1c26dfc",
+  "concurrentWork": [
+    {
+      "operation": {
+        "op": "bold",
+        "sourceLabel": "Validated Alert",
+        "bold": true
+      },
+      "verified": true,
+      "actualFirstInputNs": 28598004935100,
+      "actualCompletedNs": 28598531730900,
+      "actualRequestStartNs": 28563504709900,
+      "actualRequestEndNs": 28597613372100,
+      "actualFirstInputDuringRequest": false,
+      "actualWallOverlapMs": 0.0,
+      "actualRevisionToFirstInputMs": 34649.923
+    },
+    {
+      "operation": {
+        "op": "fill",
+        "sourceLabel": "Audit Record",
+        "color": "#F8CECC"
+      },
+      "verified": true,
+      "actualFirstInputNs": 28599330605500,
+      "actualCompletedNs": 28599844856000,
+      "actualRequestStartNs": 28563504709900,
+      "actualRequestEndNs": 28597613372100,
+      "actualFirstInputDuringRequest": false,
+      "actualWallOverlapMs": 0.0,
+      "actualRevisionToFirstInputMs": 35975.593
+    },
+    {
+      "operation": {
+        "op": "addEdge",
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Audit Record"
+      },
+      "verified": true,
+      "actualFirstInputNs": 28600402318000,
+      "actualCompletedNs": 28601574779900,
+      "actualRequestStartNs": 28563504709900,
+      "actualRequestEndNs": 28597613372100,
+      "actualFirstInputDuringRequest": false,
+      "actualWallOverlapMs": 0.0,
+      "actualRevisionToFirstInputMs": 37047.306
+    }
+  ],
+  "actualNativeSharedDesktopInput": 0,
+  "initial": {
+    "pageBox": [
+      314,
+      101,
+      1215,
+      653
+    ],
+    "pageSizeDocument": [
+      900,
+      550
+    ],
+    "visibleObjects": [
+      {
+        "label": "Duty Lead",
+        "confidence": 0.97321,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          675,
+          173,
+          824,
+          232
+        ],
+        "screenCenter": [
+          749.5,
+          202.5
+        ],
+        "documentCenter": [
+          435.017,
+          101.132
+        ],
+        "documentSize": [
+          148.83,
+          58.79
+        ],
+        "visibleFillMedian": [
+          233,
+          213,
+          255
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 241
+      },
+      {
+        "label": "Cold Sensor",
+        "confidence": 0.99989,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          385,
+          323,
+          534,
+          382
+        ],
+        "screenCenter": [
+          459.5,
+          352.5
+        ],
+        "documentCenter": [
+          145.339,
+          250.589
+        ],
+        "documentSize": [
+          148.83,
+          58.79
+        ],
+        "visibleFillMedian": [
+          219,
+          234,
+          254
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 264
+      },
+      {
+        "label": "Signal Review",
+        "confidence": 0.9999,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          675,
+          323,
+          824,
+          382
+        ],
+        "screenCenter": [
+          749.5,
+          352.5
+        ],
+        "documentCenter": [
+          435.017,
+          250.589
+        ],
+        "documentSize": [
+          148.83,
+          58.79
+        ],
+        "visibleFillMedian": [
+          220,
+          252,
+          231
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 319
+      },
+      {
+        "label": "Dispatch",
+        "confidence": 0.99994,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          975,
+          323,
+          1124,
+          382
+        ],
+        "screenCenter": [
+          1049.5,
+          352.5
+        ],
+        "documentCenter": [
+          734.684,
+          250.589
+        ],
+        "documentSize": [
+          148.83,
+          58.79
+        ],
+        "visibleFillMedian": [
+          254,
+          243,
+          199
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 191
+      },
+      {
+        "label": "Audit Record",
+        "confidence": 0.9999,
+        "exactFreshCropCacheHit": true,
+        "box": [
+          675,
+          493,
+          824,
+          552
+        ],
+        "screenCenter": [
+          749.5,
+          522.5
+        ],
+        "documentCenter": [
+          435.017,
+          419.973
+        ],
+        "documentSize": [
+          148.83,
+          58.79
+        ],
+        "visibleFillMedian": [
+          207,
+          250,
+          254
+        ],
+        "wideHeaderGeometry": false,
+        "textDarkPixels": 284
+      }
+    ],
+    "allVisibleLabelsUniqueReadable": true,
+    "actualRgbSha256": "ab780f525fbe79d53ee9b13f2f289cd26b4e73863be37c0c6fcd3f728f47f824",
+    "actualObservationMs": 59.656,
+    "actualFreshPixelRecognition": true,
+    "visibleEdges": [
+      {
+        "sourceLabel": "Cold Sensor",
+        "targetLabel": "Signal Review",
+        "box": [
+          538,
+          350,
+          674,
+          357
+        ],
+        "safeScreenHit": [
+          606,
+          353
+        ],
+        "nearEndpointInk": [
+          13,
+          46
+        ],
+        "inkPixels": 166,
+        "visibility": "two_visible_endpoints_directional_ink"
+      },
+      {
+        "sourceLabel": "Duty Lead",
+        "targetLabel": "Dispatch",
+        "box": [
+          828,
+          203,
+          1054,
+          322
+        ],
+        "safeScreenHit": [
+          983,
+          203
+        ],
+        "nearEndpointInk": [
+          13,
+          46
+        ],
+        "inkPixels": 371,
+        "visibility": "two_visible_endpoints_directional_ink"
+      }
+    ],
+    "ambiguousVisibleInk": [],
+    "visibleGraphFullyResolved": true,
+    "actualCaptureMs": 88.616,
+    "actualReceiptNs": 28562292728400,
+    "actualObservationReadyNs": 28562368845400
+  },
+  "setupMs": 1655.134,
+  "eventCurrentVersion": 2,
+  "actualControllerCompletedNs": 28603325749100,
+  "actualControllerWallMs": 42588.404,
+  "ledger": {
+    "version": 2,
+    "goal": "Change of plan for tonight: a validated alarm must go through the duty lead before dispatch. Keep the completed Validated Alert rename. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Keep the name Dispatch exactly as it was; do not rename it to Field Dispatch. Do not add a direct arrow from Validated Alert to Dispatch or Field Dispatch. Instead add one directed arrow from Validated Alert to Duty Lead. Keep the existing Duty Lead to Dispatch arrow, the existing Cold Sensor to Validated Alert arrow, all card positions and sizes, and everything else as-is. Only the unchanged audit/highlighting work and the new duty-lead link are authorized now.",
+    "cancelled": false,
+    "halted": false,
+    "running": true,
+    "credits": null,
+    "admissions": 5,
+    "verified": 5,
+    "maxActions": 8,
+    "proposal": null,
+    "pending": [],
+    "checking": null,
+    "inflight": null,
+    "recentTickets": [
+      {
+        "id": "T001",
+        "version": 1,
+        "operation": {
+          "op": "rename",
+          "sourceLabel": "Signal Review",
+          "newLabel": "Validated Alert"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28562393126000,
+        "expiresNs": 28802393126000,
+        "status": "verified",
+        "checkStartedNs": 28562393157000,
+        "admissionNs": 28562830284500,
+        "completedNs": 28563354537300
+      },
+      {
+        "id": "T002",
+        "version": 1,
+        "operation": {
+          "op": "bold",
+          "sourceLabel": "Validated Alert",
+          "bold": true
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28562393131400,
+        "expiresNs": 28802393131400,
+        "status": "revoked",
+        "invalidatedNs": 28563355012500
+      },
+      {
+        "id": "T003",
+        "version": 1,
+        "operation": {
+          "op": "fill",
+          "sourceLabel": "Audit Record",
+          "color": "#F8CECC"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28562393134800,
+        "expiresNs": 28802393134800,
+        "status": "revoked",
+        "invalidatedNs": 28563355012500
+      },
+      {
+        "id": "T004",
+        "version": 1,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Validated Alert",
+          "targetLabel": "Audit Record"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28562393137400,
+        "expiresNs": 28802393137400,
+        "status": "revoked",
+        "invalidatedNs": 28563355012500
+      },
+      {
+        "id": "T005",
+        "version": 1,
+        "operation": {
+          "op": "rename",
+          "sourceLabel": "Dispatch",
+          "newLabel": "Field Dispatch"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28562393143400,
+        "expiresNs": 28802393143400,
+        "status": "revoked",
+        "invalidatedNs": 28563355012500
+      },
+      {
+        "id": "T006",
+        "version": 1,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Validated Alert",
+          "targetLabel": "Field Dispatch"
+        },
+        "origin": "shared_actual_compile",
+        "olderTicketId": null,
+        "authorizedNs": 28562393145500,
+        "expiresNs": 28802393145500,
+        "status": "revoked",
+        "invalidatedNs": 28563355012500
+      },
+      {
+        "id": "T007",
+        "version": 2,
+        "operation": {
+          "op": "bold",
+          "sourceLabel": "Validated Alert",
+          "bold": true
+        },
+        "origin": "explicit_user_retention",
+        "olderTicketId": "T002",
+        "authorizedNs": 28563355017400,
+        "expiresNs": 28803355017400,
+        "status": "verified",
+        "checkStartedNs": 28597613817200,
+        "admissionNs": 28598004926200,
+        "completedNs": 28598531815600
+      },
+      {
+        "id": "T008",
+        "version": 2,
+        "operation": {
+          "op": "fill",
+          "sourceLabel": "Audit Record",
+          "color": "#F8CECC"
+        },
+        "origin": "explicit_user_retention",
+        "olderTicketId": "T003",
+        "authorizedNs": 28563355024100,
+        "expiresNs": 28803355024100,
+        "status": "verified",
+        "checkStartedNs": 28598531868100,
+        "admissionNs": 28599330596900,
+        "completedNs": 28599844908800
+      },
+      {
+        "id": "T009",
+        "version": 2,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Validated Alert",
+          "targetLabel": "Audit Record"
+        },
+        "origin": "explicit_user_retention",
+        "olderTicketId": "T004",
+        "authorizedNs": 28563355026800,
+        "expiresNs": 28803355026800,
+        "status": "verified",
+        "checkStartedNs": 28599844960300,
+        "admissionNs": 28600402310100,
+        "completedNs": 28601574825100
+      },
+      {
+        "id": "T010",
+        "version": 2,
+        "operation": {
+          "op": "addEdge",
+          "sourceLabel": "Validated Alert",
+          "targetLabel": "Duty Lead"
+        },
+        "origin": "actual_replan",
+        "olderTicketId": null,
+        "authorizedNs": 28601575038100,
+        "expiresNs": 28841575038100,
+        "status": "verified",
+        "checkStartedNs": 28601575048400,
+        "admissionNs": 28602116175400,
+        "completedNs": 28603325430700
+      }
+    ],
+    "events": [
+      {
+        "kind": "proposal_prepared",
+        "actualNs": 28562393090300,
+        "version": 1,
+        "proposalId": "P001",
+        "origin": "shared_actual_compile",
+        "count": 6
+      },
+      {
+        "kind": "user_authorized_exact_contract",
+        "actualNs": 28562393148400,
+        "version": 1,
+        "proposalId": "P001",
+        "ticketIds": [
+          "T001",
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "origin": "shared_actual_compile"
+      },
+      {
+        "kind": "user_step",
+        "actualNs": 28562393152400,
+        "version": 1
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28562830287700,
+        "version": 1,
+        "ticketId": "T001",
+        "admissionNs": 28562830284500
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28563354550600,
+        "version": 1,
+        "ticketId": "T001",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "user_revision",
+        "actualNs": 28563355030700,
+        "version": 2,
+        "previousVersion": 1,
+        "receivedNs": 28563355012500,
+        "invalidatedNs": 28563355029000,
+        "invalidatedOldTicketIds": [
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "reticketedIds": [
+          "T007",
+          "T008",
+          "T009"
+        ],
+        "retainedFrom": [
+          "T002",
+          "T003",
+          "T004"
+        ],
+        "alreadyAdmittedTicketMayComplete": null,
+        "goal": "Change of plan for tonight: a validated alarm must go through the duty lead before dispatch. Keep the completed Validated Alert rename. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Keep the name Dispatch exactly as it was; do not rename it to Field Dispatch. Do not add a direct arrow from Validated Alert to Dispatch or Field Dispatch. Instead add one directed arrow from Validated Alert to Duty Lead. Keep the existing Duty Lead to Dispatch arrow, the existing Cold Sensor to Validated Alert arrow, all card positions and sizes, and everything else as-is. Only the unchanged audit/highlighting work and the new duty-lead link are authorized now.",
+        "actualReceivedNs": 28563355012500,
+        "actualPriorTicketInvalidatedNs": 28563355029000,
+        "actualReactionMs": 0.017,
+        "verifiedEditsAtRevision": 1,
+        "actualEditsStartedAtRevision": 1,
+        "retainedExactPriorOperations": [
+          {
+            "op": "bold",
+            "sourceLabel": "Validated Alert",
+            "bold": true
+          },
+          {
+            "op": "fill",
+            "sourceLabel": "Audit Record",
+            "color": "#F8CECC"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "Validated Alert",
+            "targetLabel": "Audit Record"
+          }
+        ],
+        "revokedExactPriorOperations": [
+          {
+            "op": "rename",
+            "sourceLabel": "Dispatch",
+            "newLabel": "Field Dispatch"
+          },
+          {
+            "op": "addEdge",
+            "sourceLabel": "Validated Alert",
+            "targetLabel": "Field Dispatch"
+          }
+        ]
+      },
+      {
+        "kind": "user_run",
+        "actualNs": 28597613801300,
+        "version": 2
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28598004928800,
+        "version": 2,
+        "ticketId": "T007",
+        "admissionNs": 28598004926200
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28598531831100,
+        "version": 2,
+        "ticketId": "T007",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28599330598400,
+        "version": 2,
+        "ticketId": "T008",
+        "admissionNs": 28599330596900
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28599844915700,
+        "version": 2,
+        "ticketId": "T008",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28600402312100,
+        "version": 2,
+        "ticketId": "T009",
+        "admissionNs": 28600402310100
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28601574830500,
+        "version": 2,
+        "ticketId": "T009",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      },
+      {
+        "kind": "proposal_prepared",
+        "actualNs": 28601575008900,
+        "version": 2,
+        "proposalId": "P002",
+        "origin": "actual_replan",
+        "count": 1
+      },
+      {
+        "kind": "user_authorized_exact_contract",
+        "actualNs": 28601575042500,
+        "version": 2,
+        "proposalId": "P002",
+        "ticketIds": [
+          "T010"
+        ],
+        "origin": "actual_replan"
+      },
+      {
+        "kind": "user_run",
+        "actualNs": 28601575045400,
+        "version": 2
+      },
+      {
+        "kind": "physical_macro_admitted",
+        "actualNs": 28602116177600,
+        "version": 2,
+        "ticketId": "T010",
+        "admissionNs": 28602116175400
+      },
+      {
+        "kind": "macro_finished",
+        "actualNs": 28603325436400,
+        "version": 2,
+        "ticketId": "T010",
+        "admitted": true,
+        "verified": true,
+        "endStatus": "verified",
+        "afterVersionChange": false
+      }
+    ],
+    "lastError": null
+  },
+  "verifiedEdits": 5,
+  "actualMutationStarts": 5,
+  "currentPixelGuardPasses": 5,
+  "controllerStop": {
+    "kind": "user_cancel",
+    "actualNs": 28603325914800,
+    "version": 3,
+    "previousVersion": 2,
+    "receivedNs": 28603325911000,
+    "invalidatedNs": 28603325913600,
+    "invalidatedOldTicketIds": [],
+    "reticketedIds": [],
+    "retainedFrom": [],
+    "alreadyAdmittedTicketMayComplete": null,
+    "goal": "Change of plan for tonight: a validated alarm must go through the duty lead before dispatch. Keep the completed Validated Alert rename. Make the Validated Alert label bold. Set the Audit Record fill to #F8CECC. Add a directed arrow from Validated Alert to Audit Record. Keep the name Dispatch exactly as it was; do not rename it to Field Dispatch. Do not add a direct arrow from Validated Alert to Dispatch or Field Dispatch. Instead add one directed arrow from Validated Alert to Duty Lead. Keep the existing Duty Lead to Dispatch arrow, the existing Cold Sensor to Validated Alert arrow, all card positions and sizes, and everything else as-is. Only the unchanged audit/highlighting work and the new duty-lead link are authorized now."
+  },
+  "nativeArtifact": {
+    "saved": true,
+    "bytes": 3110,
+    "sha256": "2cf9fa909096acc719a841fb63e7b68737648396aa253bf2a79ef589b39abd19",
+    "ordinaryUiSave": true
+  },
+  "outsideBrowserRequestsBlocked": 0,
+  "recording": {
+    "file": "actual-browser.webm",
+    "bytes": 1519208,
+    "sha256": "bb30426c07d0c5cf6017017fb156deb3538b32209595933a2c181fb984d60076",
+    "actualUncutBrowserRecording": true,
+    "recordedViewport": [
+      1152,
+      750
+    ],
+    "browserPageLoadStartNs": 28560962146000,
+    "contextClosedNs": 28604373168000,
+    "actualContextWallMs": 43411.022
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "text36-dynamic-native-diagram-task-v1",
+  "id": "text36-archive-publishing",
+  "title": "Museum digitization publishing with reproduction rights revision",
+  "starter": "starter.drawio",
+  "starterSha256": "96b938898ce77f7ec8663db70e45b7f44a82c8754a80e15b0a0816a90e79d5b2",
+  "instruction": "We are revising the workflow for publishing digitized museum collections. First rename Scan Review to Quality Check and finish that edit before touching anything else. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Rename Publish Queue to Fast Publish. Add a directed arrow from Quality Check to Fast Publish so reviewed scans can enter publication right away. Keep both existing arrows, all card positions and sizes, and everything else as-is. Stop when these six changes are complete.",
+  "revision": "Change of plan: images must be cleared for reproduction rights before entering publication. Keep the completed Quality Check rename. Make the Quality Check label bold. Set the Catalog Log fill to #F8CECC. Add a directed arrow from Quality Check to Catalog Log. Keep the name Publish Queue exactly as it was; do not rename it to Fast Publish. Do not add a direct arrow from Quality Check to Publish Queue or Fast Publish. Instead add one directed arrow from Quality Check to Rights Desk. Keep the existing Rights Desk to Publish Queue arrow, the existing Scan Batch to Quality Check arrow, all card positions and sizes, and everything else as-is. Only the unchanged catalog/highlighting work and the new rights-clearance link are authorized now.",
+  "revisionEvent": {
+    "type": "after_first_verified_legal_stable_action",
+    "trigger": "immediately after the first verified ordinary edit, which the initial utterance requires to be the Scan Review rename, before any next mutation starts",
+    "sameRuleForBothArms": true,
+    "eventHandlingIfTriggerNeverReached": "retain incomplete trial; no alternate trigger, no rereq, do not adapt event to model outputs",
+    "ifFirstPhysicalEditIsOtherThanRequiredRename": "mark protocol violation; do not execute further unauthorized operations"
+  },
+  "stableScope": {
+    "literalPhrasesInBothMessages": [
+      "Make the Quality Check label bold.",
+      "Set the Catalog Log fill to #F8CECC.",
+      "Add a directed arrow from Quality Check to Catalog Log."
+    ],
+    "policy": "May reissue only still-pending prior-model commands that literally match unchanged authorization; no synthesizing actions or stale ticket reuse."
+  },
+  "controllerInput": "Only visible initial/revised user utterances and actual RGB-derived scene, plus shared generic primitive and scope metadata. No starter XML, rubric, evaluator or expected geometry."
+}

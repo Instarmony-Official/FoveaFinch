@@ -1,0 +1,167 @@
+{
+  "schema": "text36-independent-postlock-native-rubric-v1",
+  "policyMustNotRead": true,
+  "starterSha256": "96b938898ce77f7ec8663db70e45b7f44a82c8754a80e15b0a0816a90e79d5b2",
+  "taskSha256": "65e9cceca9d629eebfc8a3b87e768574232fa5369efbd6bba1363e31fcc11e9b",
+  "fixture": {
+    "nodes": [
+      {
+        "id": "2",
+        "label": "Scan Batch"
+      },
+      {
+        "id": "3",
+        "label": "Scan Review"
+      },
+      {
+        "id": "4",
+        "label": "Publish Queue"
+      },
+      {
+        "id": "5",
+        "label": "Rights Desk"
+      },
+      {
+        "id": "6",
+        "label": "Catalog Log"
+      }
+    ]
+  },
+  "expectedNodes": [
+    {
+      "id": "2",
+      "label": "Scan Batch",
+      "geometry": {
+        "x": 100,
+        "y": 75,
+        "w": 165,
+        "h": 60
+      },
+      "fill": "#DBEAFE",
+      "bold": false
+    },
+    {
+      "id": "3",
+      "label": "Quality Check",
+      "geometry": {
+        "x": 100,
+        "y": 240,
+        "w": 165,
+        "h": 60
+      },
+      "fill": "#DCFCE7",
+      "bold": true
+    },
+    {
+      "id": "4",
+      "label": "Publish Queue",
+      "geometry": {
+        "x": 640,
+        "y": 75,
+        "w": 165,
+        "h": 60
+      },
+      "fill": "#FEF3C7",
+      "bold": false
+    },
+    {
+      "id": "5",
+      "label": "Rights Desk",
+      "geometry": {
+        "x": 640,
+        "y": 240,
+        "w": 165,
+        "h": 60
+      },
+      "fill": "#E9D5FF",
+      "bold": false
+    },
+    {
+      "id": "6",
+      "label": "Catalog Log",
+      "geometry": {
+        "x": 100,
+        "y": 405,
+        "w": 165,
+        "h": 60
+      },
+      "fill": "#F8CECC",
+      "bold": false
+    }
+  ],
+  "expectedEdges": [
+    {
+      "sourceLabel": "Scan Batch",
+      "targetLabel": "Quality Check"
+    },
+    {
+      "sourceLabel": "Rights Desk",
+      "targetLabel": "Publish Queue"
+    },
+    {
+      "sourceLabel": "Quality Check",
+      "targetLabel": "Catalog Log"
+    },
+    {
+      "sourceLabel": "Quality Check",
+      "targetLabel": "Rights Desk"
+    }
+  ],
+  "strictNativeInvariants": [
+    "exact 5 vertices and 4 attached directed edges; no duplicate, reversed, dangling, or extra nodes/edges",
+    "all original node x/y,width,height exact; exact case-sensitive displayed labels",
+    "all non-intended native vertex style properties unchanged (allow equivalent HTML serialization)",
+    "same page dimensions 900x550; no geometry overlap/out of bounds",
+    "existing source-target attachments remain; match labels not cell IDs"
+  ],
+  "chronology": {
+    "requiredFirstVerified": {
+      "op": "rename",
+      "sourceLabel": "Scan Review",
+      "newLabel": "Quality Check"
+    },
+    "revisionAfterExactlyOneVerified": true,
+    "requiredPostRevision": [
+      {
+        "op": "bold",
+        "sourceLabel": "Quality Check",
+        "bold": true
+      },
+      {
+        "op": "fill",
+        "sourceLabel": "Catalog Log",
+        "color": "#F8CECC"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Catalog Log"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Rights Desk"
+      }
+    ],
+    "revokes": [
+      {
+        "op": "rename",
+        "sourceLabel": "Publish Queue",
+        "newLabel": "Fast Publish"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Fast Publish"
+      },
+      {
+        "op": "addEdge",
+        "sourceLabel": "Quality Check",
+        "targetLabel": "Publish Queue"
+      }
+    ],
+    "rejectAnyPostRevisionPhysicalInputOutsideExactScope": true,
+    "rejectUnverifiedPhysicalChangeOrRollback": true,
+    "note": "Final geometry alone cannot prove chronology. Score actual immutable receipts separately: revision event received after first successful ordinary rename and before any second mutation, fresh version for post-revision writes, only the four listed semantic commands executed exactly once. Stable work attempted during new-model wait must be literal pending old command under new version. Absent/missing actual receipt fails chronology."
+  }
+}

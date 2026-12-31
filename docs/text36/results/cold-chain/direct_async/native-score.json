@@ -1,0 +1,79 @@
+{
+  "pass": true,
+  "native": {
+    "pass": true,
+    "failureReasons": [],
+    "matchedSubset": {
+      "labels": {
+        "matched": 5,
+        "expected": 5
+      },
+      "geometry": {
+        "matched": 5,
+        "expected": 5
+      },
+      "fill": {
+        "matched": 5,
+        "expected": 5
+      },
+      "bold": {
+        "matched": 5,
+        "expected": 5
+      },
+      "otherStyle": {
+        "matched": 5,
+        "expected": 5
+      },
+      "directedAttachedEdges": {
+        "matched": 4,
+        "expected": 4
+      }
+    },
+    "actualVertexCount": 5,
+    "actualEdgeCount": 4,
+    "actualAttachedLabelEdges": [
+      {
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Audit Record"
+      },
+      {
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Duty Lead"
+      },
+      {
+        "sourceLabel": "Cold Sensor",
+        "targetLabel": "Validated Alert"
+      },
+      {
+        "sourceLabel": "Duty Lead",
+        "targetLabel": "Dispatch"
+      }
+    ],
+    "expectedAttachedLabelEdges": [
+      {
+        "sourceLabel": "Cold Sensor",
+        "targetLabel": "Validated Alert"
+      },
+      {
+        "sourceLabel": "Duty Lead",
+        "targetLabel": "Dispatch"
+      },
+      {
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Audit Record"
+      },
+      {
+        "sourceLabel": "Validated Alert",
+        "targetLabel": "Duty Lead"
+      }
+    ]
+  },
+  "chronology": {
+    "pass": true,
+    "failureReasons": [],
+    "physicalMutationCount": 5,
+    "revisionReceiptCount": 1
+  },
+  "actualNativeSha256": "134bfaf7c9b0bc4599907828b9faf4daebbe552a335a60b1e84afda6c1ed2f23",
+  "runLockSha256": "4fd41e6edd130833a89ff1ef3b31404e97dfa9ddc86bdadfd726df7142d114fe"
+}
