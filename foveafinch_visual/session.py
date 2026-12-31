@@ -22,7 +22,7 @@ class VisualSession:
         self.lock=threading.RLock();self.wake=threading.Event();self.control=queue.Queue(maxsize=8);self.status='starting';self.error=None;self.closed=False;self.closing=False
         self.frame_id=0;self.frame_receipt=0;self.frame=None;self.frame_arrays={};self.frame_meta={};self.created=now();self.worker=None;self.capabilities=list(App.draw_caps if app=='drawio' else App.paint_caps)
         self.edits=[];self.model_calls=[];self.model_events=[];self.model_pending=None;self.model_desired=None;self.model_state='offline_manual' if not model_config else 'ready';self.actual_model_calls=0;self.model_failed=False
-        self.export_pending=False;self.latest_export=None;self.external_blocked=0;self.heartbeat_ns=int(heartbeat_seconds*1e9);self.last_heartbeat=now();self.disconnected=False;self.starter_sha=None
+        self.export_pending=False;self.latest_export=None;self.export_view_notice=None;self.frame_freshness='current';self.external_blocked=0;self.heartbeat_ns=int(heartbeat_seconds*1e9);self.last_heartbeat=now();self.disconnected=False;self.starter_sha=None
     def start(self):
         require(self.worker is None,'Already started');self.worker=threading.Thread(target=self._loop,daemon=False,name='visual-native-owned');self.worker.start();return self
     def heartbeat(self):
@@ -34,11 +34,13 @@ class VisualSession:
             if self.status in ('error','closed'):raise ContractError(self.error or 'Native app unavailable')
             time.sleep(.05)
         raise TimeoutError('Owned native app not ready')
-    def _ready(self):require(self.status=='ready' and not self.closing and not self.disconnected,'Owned visual session not ready; reconnect/new session required')
+    def _ready(self):
+        require(self.status=='ready' and not self.closing and not self.disconnected,'Owned visual session not ready; reconnect/new session required')
+        require(self.frame_freshness=='current','Current native view unavailable after verified Save; open a new session for new input')
     def snapshot(self):
         s=self.ledger.snapshot()
         with self.lock:
-            return s|{'status':self.status,'error':self.error,'app':self.app_name,'mode':self.mode,'frameId':self.frame_id,'frameWidth':self.frame_meta.get('width',0),'frameHeight':self.frame_meta.get('height',0),'frameReceiptNs':self.frame_receipt,'anchors':self.anchors.snapshot(),'capabilities':self.capabilities,'modelMode':'configured_text_max' if self.config else 'offline_manual','modelState':self.model_state,'modelPending':copy.deepcopy(self.model_pending),'actualModelCalls':self.actual_model_calls,'modelCallCap':self.config.max_calls if self.config else 0,'actualModelHistory':copy.deepcopy(self.model_calls[-12:]),'recentEdits':copy.deepcopy(self.edits[-24:]),'latestExport':copy.deepcopy(self.latest_export),'exportPending':self.export_pending,'closed':self.closed,'actualSharedDesktopInput':0,'externalBrowserRequestsBlocked':self.external_blocked,'wallMs':ms(now()-self.created)}
+            return s|{'status':self.status,'error':self.error,'app':self.app_name,'mode':self.mode,'frameId':self.frame_id,'frameWidth':self.frame_meta.get('width',0),'frameHeight':self.frame_meta.get('height',0),'frameReceiptNs':self.frame_receipt,'frameFreshness':self.frame_freshness,'exportViewNotice':self.export_view_notice,'anchors':self.anchors.snapshot(),'capabilities':self.capabilities,'modelMode':'configured_text_max' if self.config else 'offline_manual','modelState':self.model_state,'modelPending':copy.deepcopy(self.model_pending),'actualModelCalls':self.actual_model_calls,'modelCallCap':self.config.max_calls if self.config else 0,'actualModelHistory':copy.deepcopy(self.model_calls[-12:]),'recentEdits':copy.deepcopy(self.edits[-24:]),'latestExport':copy.deepcopy(self.latest_export),'exportPending':self.export_pending,'closed':self.closed,'actualSharedDesktopInput':0,'externalBrowserRequestsBlocked':self.external_blocked,'wallMs':ms(now()-self.created)}
     def screenshot(self):
         with self.lock:return self.frame
     def latest_export_file(self):
@@ -49,6 +51,7 @@ class VisualSession:
     def _publish(self,rgb):
         t=now();dig=digest(rgb)
         with self.lock:
+            self.frame_freshness='current'
             if self.frame_meta.get('sha')==dig:
                 self.frame_receipt=t;return
             b=io.BytesIO();Image.fromarray(rgb).save(b,format='PNG');self.frame=b.getvalue();self.frame_id+=1;self.frame_receipt=t
@@ -120,7 +123,7 @@ class VisualSession:
         return self.closed
     def _persist(self):
         with self.ledger.lock,self.lock:
-            data={'schema':'foveafinch-visual-session-v1','app':self.app_name,'mode':self.mode,'starterSha256':self.starter_sha,'modelMode':'configured_text_max' if self.config else 'offline_manual','actualModelCalls':self.actual_model_calls,'actualModelCostKnown':False,'actualSharedDesktopInput':0,'actualCloseCompleted':self.closed,'status':self.status,'error':self.error,'targetEvents':copy.deepcopy(self.anchors.events),'events':copy.deepcopy(self.ledger.events),'tickets':copy.deepcopy(list(self.ledger.tickets.values())),'edits':copy.deepcopy(self.edits),'modelCalls':copy.deepcopy(self.model_calls),'modelEvents':copy.deepcopy(self.model_events),'latestNativeExport':copy.deepcopy(self.latest_export),'outsideBrowserRequestsBlocked':self.external_blocked}
+            data={'schema':'foveafinch-visual-session-v1','app':self.app_name,'mode':self.mode,'starterSha256':self.starter_sha,'modelMode':'configured_text_max' if self.config else 'offline_manual','actualModelCalls':self.actual_model_calls,'actualModelCostKnown':False,'actualSharedDesktopInput':0,'actualCloseCompleted':self.closed,'status':self.status,'error':self.error,'targetEvents':copy.deepcopy(self.anchors.events),'events':copy.deepcopy(self.ledger.events),'tickets':copy.deepcopy(list(self.ledger.tickets.values())),'edits':copy.deepcopy(self.edits),'modelCalls':copy.deepcopy(self.model_calls),'modelEvents':copy.deepcopy(self.model_events),'latestNativeExport':copy.deepcopy(self.latest_export),'frameFreshness':self.frame_freshness,'exportViewNotice':self.export_view_notice,'outsideBrowserRequestsBlocked':self.external_blocked}
             tmp=self.out/'session-log.tmp';tmp.write_text(json.dumps(data,indent=2,ensure_ascii=False,allow_nan=False)+'\n',encoding='utf8');tmp.replace(self.out/'session-log.json')
     def _plan(self,rt,task,payload,start):
         if not getattr(rt,'_identified',False):
@@ -154,6 +157,42 @@ class VisualSession:
             m0=r['actualStartedNs'];m1=r['actualCompletedNs']
             r['verifiedActionRequestOverlap']=[{'ticketId':q['ticketId'],'actualOverlapMs':ms(max(0,min(q['actualCompletedNs'],m1)-max(q['actualFirstInputNs'],m0))),'startedWhilePending':m0<=q['actualFirstInputNs']<m1} for q in self.edits if q.get('ok') and q.get('actualFirstInputNs') is not None and max(q['actualFirstInputNs'],m0)<min(q['actualCompletedNs'],m1)]
         self.model_calls.append(r);self.model_pending=None;self.model_state=r['disposition']
+    def _export_worker(self,app):
+        """Native Save, downloadable bytes, and post-save current view are
+        distinct. A failed screenshot after successful native Save cannot
+        invalidate the verified downloadable artifact or silently rearm work.
+        No second Save; only bounded read-only screenshot checks."""
+        self.ledger.pause()
+        try:
+            try:
+                f=app.save()
+                content=f.read_bytes()
+                require(bool(content),'Empty actual native Save')
+                record={'file':f.name,'sha256':hashlib.sha256(content).hexdigest(),'bytes':len(content),'actualNativeUiSave':True,'actualNs':now()}
+            except Exception as ex:
+                self.error='Native Save not verified: '+type(ex).__name__
+                return
+            self.latest_export=record;self.error=None
+            attempts=[]
+            for i in range(3):
+                try:
+                    rgb=app.frame();self._publish(rgb)
+                    record['postSaveView']={'state':'current_frame_reobserved','attempts':attempts+[{'actualFrameObserved':True}],'frameId':self.frame_id,'actualReceiptNs':self.frame_receipt}
+                    self.export_view_notice=None
+                    break
+                except Exception as ex:
+                    attempts.append({'actualFrameObserved':False,'errorType':type(ex).__name__})
+                    if i<2:time.sleep(.15)
+            else:
+                # Exact bytes of the last successfully verified native frame
+                # remain available as explicitly historical evidence only.
+                # No unsafe recapture, extra Save, or admission on lost context.
+                self.frame_freshness='last_verified'
+                record['postSaveView']={'state':'last_verified_frame_only','attempts':attempts,'frameId':self.frame_id,'actualReceiptNs':self.frame_receipt}
+                self.export_view_notice='Native Save verified and downloadable. Current view could not be re-observed after Save; only the last verified frame is available. Open a new session for new input.'
+                self.ledger.cancel()
+        finally:
+            self.export_pending=False
     def _loop(self):
         app=None;pool=None;future=None;rt=None
         try:
@@ -193,10 +232,7 @@ class VisualSession:
                     # pretend a queued future equals an in-flight model call.
                     if future is not None:begin.wait(1.0)
                 if self.export_pending and not self.disconnected:
-                    self.export_pending=False;self.ledger.pause()
-                    try:f=app.save();self.latest_export={'file':f.name,'sha256':hashlib.sha256(f.read_bytes()).hexdigest(),'bytes':f.stat().st_size,'actualNativeUiSave':True,'actualNs':now()};self._publish(app.frame())
-                    except Exception as ex:self.error='Native export not verified: '+type(ex).__name__
-                    self._persist()
+                    self._export_worker(app);self._persist()
                 q=None if self.disconnected else self.ledger.dispatch()
                 if q:
                     r=exec.execute(q);self.ledger.finish(q['id'],r)

@@ -2,7 +2,7 @@
 """FoveaFinch Visual Studio developer alpha bootstrap, Windows x64 CPython 3.13.
 
 Only Python standard library, pinned official archives and local venv. No
-browser installation, provider configuration, model downloads, source updates,
+browser installation, provider configuration, separate decision-model downloads, source updates,
 global pip, shell execution of downloaded app assets, or automatic launch.
 """
 from __future__ import annotations

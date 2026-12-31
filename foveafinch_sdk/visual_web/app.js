@@ -80,10 +80,12 @@
     txt($("inflight"), Array.isArray(s.inflight) ? s.inflight.length : s.inflight ? "Yes" : "No");
     const error = s.lastError || s.error;
     if (error) notice($("runtime-message"), str(error), "error");
+    else if (s.exportViewNotice) notice($("runtime-message"),str(s.exportViewNotice),"warning");
     else if (s.cancelled || s.halted) notice($("runtime-message"), "HOLD: no active native execution. Review the current evidence and task version.", "warning");
     else if (s.checking) notice($("runtime-message"), "Checking live visual proof before admitting another operation.", "warning");
     else notice($("runtime-message"), "Session " + str(s.status, "ready") + " · task version " + str(s.version) + " · " + (s.running ? "execution running" : "awaiting explicit action"), s.running ? "good" : "");
-    txt($("export-status"), s.latestExport ? "Latest native export: " + str(s.latestExport.filename ?? s.latestExport.name ?? s.latestExport.file ?? s.latestExport) : "No native export yet.");
+    txt($("export-status"), s.latestExport ? "Verified native Save: "+str(s.latestExport.file)+" · "+str(s.latestExport.bytes)+" bytes · SHA-256 "+str(s.latestExport.sha256) : s.exportPending ? "Native Save in progress…" : "No native export yet.");
+    txt($("download-frame"),s.frameFreshness==="last_verified"?"Download last verified frame":"Download current frame");
     renderCapabilities(); renderAnchors(); renderPending(); renderProposal(); renderHistory();
     renderFrameMeta(); renderAnchorOverlay(); updateControls();
   }
@@ -338,30 +340,42 @@
   $("download-frame").addEventListener("click", async () => {
     try {
       if(!displayed || !state || state.running || state.checking || state.inflight || !same(displayed.frameId,state.frameId)) throw Error("Wait for the current verified native view.");
-      const expected={frameId:displayed.frameId,version:state.version};
+      const expected={frameId:displayed.frameId,version:state.version,freshness:state.frameFreshness};
       const res=await fetch("/api/frame",{headers:headers(),credentials:"same-origin",cache:"no-store"});
       if(!res.ok || !same(res.headers.get("X-FF-Frame-Id"),expected.frameId))throw Error("Native frame changed. Review the latest view before downloading.");
       const bytes=await res.blob(),current=await api("/api/state");
-      if(!same(current.frameId,expected.frameId)||!same(current.version,expected.version)||current.running||current.checking||current.inflight)throw Error("Native state changed. Download the newly reviewed frame instead.");
-      const url=URL.createObjectURL(bytes),a=node("a");a.href=url;a.download="native-frame-v"+expected.version+"-f"+expected.frameId+".png";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
-      toast("Actual current native PNG downloaded, not an edited illustration.");
+      if(!same(current.frameId,expected.frameId)||!same(current.version,expected.version)||!same(current.frameFreshness,expected.freshness)||current.running||current.checking||current.inflight)throw Error("Native state changed. Download the newly reviewed frame instead.");
+      const url=URL.createObjectURL(bytes),a=node("a");a.href=url;a.download=(expected.freshness==="last_verified"?"last-verified-frame-v":"native-frame-v")+expected.version+"-f"+expected.frameId+".png";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
+      toast(expected.freshness==="last_verified"?"Last verified actual native PNG downloaded; not a currently reobserved frame.":"Actual current native PNG downloaded, not an edited illustration.");
     }catch(e){toast(safeError(e),true);}
   });
+  async function downloadNative() {
+    const st=await api("/api/state");
+    if(!st.latestExport || !st.latestExport.actualNativeUiSave || st.exportPending)throw Error("No completed verified native Save yet.");
+    const response=await fetch("/api/export",{headers:headers(),credentials:"same-origin",cache:"no-store"});
+    if(!response.ok)throw Error("Verified native file could not be downloaded. Use Download saved native again; no additional Save will run.");
+    const data=await response.blob();
+    if(data.size!==Number(st.latestExport.bytes))throw Error("Native download byte length mismatch.");
+    const hash=new Uint8Array(await crypto.subtle.digest("SHA-256",await data.arrayBuffer()));
+    const hex=Array.from(hash,x=>x.toString(16).padStart(2,"0")).join("");
+    if(hex!==st.latestExport.sha256)throw Error("Native download SHA-256 mismatch.");
+    const url=URL.createObjectURL(data),a=node("a");
+    a.href=url;a.download=String(st.latestExport.file).replace(/[^A-Za-z0-9._-]/g,"_");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
+    toast("Verified native file downloaded; SHA-256 matched.");
+  }
+  $("download-native").addEventListener("click",()=>{void downloadNative().catch(e=>toast(safeError(e),true));});
   $("export").addEventListener("click", async () => {
     try {
       await action("export",{version:state?.version},{quiet:true});
-      let until=Date.now()+15000,st=null;
-      while(Date.now()<until){st=await api("/api/state");if(st.latestExport)break;if(st.error&&!st.exportPending)throw Error(st.error);await new Promise(r=>setTimeout(r,250));}
-      if(!st||!st.latestExport)throw Error("Native export not yet verified");
-      const response=await fetch("/api/export",{headers:headers(),credentials:"same-origin",cache:"no-store"});
-      if(!response.ok)throw Error("Native export download failed ("+response.status+")");
-      const type=response.headers.get("Content-Type")||"";
-      if(type.includes("application/json")&&!response.headers.get("Content-Disposition")){const body=await response.json();if(body?.ok===false)throw Error(str(body.error,"Native export unavailable"));throw Error("Native export endpoint did not return a downloadable file.");}
-      const data=await response.blob(),url=URL.createObjectURL(data),a=node("a");
-      const cd=response.headers.get("Content-Disposition")||"", match=cd.match(/filename\*?=(?:UTF-8''|")?([^";]+)/i);
-      let filename="native-export.bin";if(match){try{filename=decodeURIComponent(match[1].trim());}catch{filename=match[1].trim();}}filename=filename.replace(/[\\/:*?"<>|]/g,"_");
-      a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
-      toast("Native export downloaded.");
+      let until=Date.now()+20000,st=null;
+      while(Date.now()<until){
+        st=await api("/api/state");
+        if(st.latestExport&&!st.exportPending)break;
+        if(st.error&&!st.exportPending&&!st.latestExport)throw Error(st.error);
+        await new Promise(r=>setTimeout(r,250));
+      }
+      if(!st || !st.latestExport || st.exportPending)throw Error("Native Save has not resolved. Wait for Verified native Save, then Download saved native; do not repeat the Save.");
+      await downloadNative();
     }catch(e){toast(safeError(e),true);}
   });
   $("close").addEventListener("click", () => fire("end_session",{version:state?.version},{success:"Session ended."}));
@@ -382,7 +396,8 @@
     $("revise").disabled=blocked||!$("goal").value.trim();
     $("retain-all").disabled=blocked||!arr(state?.pending).length;
     $("download-frame").disabled=blocked||!displayed||!same(displayed?.frameId,state?.frameId)||Boolean(state?.running)||Boolean(state?.checking)||Boolean(state?.inflight);
-    $("export").disabled=blocked||Boolean(state?.running)||Boolean(state?.checking);
+    $("export").disabled=blocked||Boolean(state?.running)||Boolean(state?.checking)||Boolean(state?.exportPending)||Boolean(state?.latestExport);
+    $("download-native").disabled=blocked||!state?.latestExport||Boolean(state?.exportPending);
     $("close").disabled=blocked;
   }
   window.addEventListener("beforeunload", () => {if(blobURL)URL.revokeObjectURL(blobURL);});

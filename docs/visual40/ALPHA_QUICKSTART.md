@@ -1,15 +1,15 @@
 # FoveaFinch Visual Studio — Developer Alpha
 
-**See actual pixels. Choose and approve what may change. Correct the goal without replaying revoked work.** A compact local source package for real supervised editing in original draw.io and JS Paint, not an autonomous OS agent. No model is used by default.
+**See actual pixels. Choose and approve what may change. Correct the goal without replaying revoked work.** A compact local source package for real supervised editing in original draw.io and JS Paint, not an autonomous OS agent. No high-level planner/API request is made by default. The local CPU OCR verifier uses the bundled OCR assets of the installed RapidOCR dependency.
 
 - Project: https://github.com/Instarmony-Official/FoveaFinch
 - Earlier genuine text-Max cross-app evidence: https://github.com/Instarmony-Official/FoveaFinch/blob/c6adad03507a39a0358f39ba576c820a2ceac7ee/docs/visual39/RESULTS.md
-- License: Apache-2.0. See LICENSE, NOTICE, SECURITY.md. Editor and dependency licenses remain with their upstream authors.
+- License: Apache-2.0. See LICENSE, NOTICE, SECURITY.md. Editor and dependency licenses remain with their upstream authors; see docs/visual40/ALPHA_THIRD_PARTY.md and the original editor licenses.
 - This compact source ZIP contains the local Visual Studio runtime, two default disposable examples, a new cross-app handoff example, and exact setup locks; not the entire research repository, earlier SDK, app bundles, model weights or credentials.
 
 ## 1. Prerequisites and clean install
 
-Windows x64; installed **64-bit CPython 3.13** (tested 3.13.7), Edge for draw.io and Chrome for JS Paint. Python and browsers are prerequisites and will **not** be installed or updated by this tool. CPU only; no API, GPU, paid service, previous FoveaFinch checkout or developer cache required.
+Windows x64; installed **64-bit CPython 3.13** (tested 3.13.7), Edge for draw.io and Chrome for JS Paint. Python and browsers are prerequisites and will **not** be installed or updated by this tool. CPU only; local OCR may run; no high-level model API, GPU, paid service, previous FoveaFinch checkout or developer cache required.
 
 Extract this source ZIP into a **fresh writable folder**. Do not install over an existing FoveaFinch environment. The one-time setup downloads approximately 226.4 MB of pinned official dependency and editor archives, verifies SHA-256 before using them, extracts safely, and creates an isolated Python virtual environment. Keep roughly 1 GB local free space. All installation files stay in this folder; no global package or system settings changes. Default setup performs only the listed explicit official HTTPS downloads; afterward the offline editor requires no external service.
 
@@ -53,7 +53,7 @@ Native original stays unchanged; one native Save export per session creates a se
 
 ### How to edit safely
 
-1. **Select:** on the left actual native screenshot, drag a rectangle around the colored interior of a readable diagram card or complete enclosed pure-white rectangle inside a status square. Use the visible Left/Top/Right/Bottom fields and Fine-adjust drawn rectangle if one-pixel precision is needed. Label it from visible evidence, give it a unique simple ID, choose allowed capabilities, Confirm target. No native input occurs until you separately approve a plan.
+1. **Select:** on the left actual native screenshot, drag a rectangle around the colored interior of a readable diagram card or complete enclosed pure-white rectangle inside a status square. Use the visible Left/Top/Right/Bottom fields and Fine-adjust drawn rectangle if one-pixel precision is needed. For a raster status square, use the exact visible **item name alone** as its label (for example Stand, not Stand STATUS); the selected rectangle itself identifies the status square. Give it a unique simple ID, choose allowed capabilities, Confirm target. No native input occurs until you separately approve a plan.
 2. **Review:** expand Manual operations. Use the operation builder or enter a typed JSON array. Example after confirming my-card with rename and bold:
 
 ~~~json
@@ -69,7 +69,7 @@ For a confirmed entire blank status square with mark allowed:
 
 3. **Approve / run:** Prepare, explicitly review and Approve shown proposal. Step once or Run. The native worker checks exact fresh relevant target pixels, supported visual controls, authorized action/version and then actual ordinary mouse/key effects. A HOLD or unverified physical change means review current evidence. A target after an identity or pixel mismatch requires explicit current reconfirmation, not silent automatic rebind.
 4. **Revise:** change natural-language goal, check only still-authorized pending tickets, select Run retained authorized work after revision if appropriate, click Revise with selected retention. Old version is revoked and selected stable work reticketed. New operations get their own separately reviewed/approved proposal. Cancel revokes all not-yet-admitted work. An already admitted atomic multi-input gesture may complete and verify; it cannot be interrupted at arbitrary individual keystrokes.
-5. **Handoff:** after the verified last operation, use Export native for the ordinary native Save result, and Download current frame for the **actual current displayed native screenshot PNG**. That button verifies frame/version stability, not a decorative redraw. You can inspect it as visible evidence for a new local app session, then explicitly select/approve new targets. No DOM or hidden native data is sent between apps.
+5. **Handoff:** after the verified last operation, use Export native for the ordinary native Save. A verified saved filename, byte count and SHA-256 appear. If the automatic browser download is missed, click **Download saved native**: this validates and downloads the same bytes, never executes Save again. Download current frame saves the actual displayed native screenshot PNG. If the native view cannot be re-observed after a successful Save, the button explicitly says **Download last verified frame**; this is historical last verified evidence, not a currently reobserved view. Pending work is revoked and new input requires another session. Use that verified final screenshot for the handoff only if you confirm it depicts the final reviewed chart; HOLD if unsure. No DOM or hidden native data is sent between apps.
 6. End session. Create another fresh session for new work or if an unverified physical mutation halted the old one.
 
 **Offline manual mode does not convert natural language into a plan.** The free-text instruction communicates scope; you supply or approve actual typed operations. Supported operations are deliberately narrow: draw.io visible rename, set bold, guarded click/drag to explicitly selected blank region and HOLD; JS Paint exact enclosed red/green fill, guarded click and HOLD. The fixed original UI profiles reject unclear geometry and unverified effects. No arbitrary OS input, general document reasoning, autonomous visual grounding, or claims of human time savings.
@@ -82,7 +82,7 @@ The bundle contains **newly authored synthetic originals** and visible goals, no
 .\Open-FoveaFinch-Visual.cmd --app drawio --starter "docs\visual40\handoff\diagram\starter.drawio"
 ~~~
 
-Confirm the actual visible item cards and prepare the initial scope. Step once as instructed. After the first verified action, use the separate revision text from that visible task file. Retain only unchanged pending operations, revoke the changed one and separately prepare the new work. Verify visible result, Export native and Download current frame. Review the **actual final screenshot** of the reviewed equipment chart.
+Confirm the actual visible item cards and prepare the initial scope. Step once as instructed. After the first verified action, use the separate revision text from that visible task file. Retain only unchanged pending operations, revoke the changed one and separately prepare the new work. Verify visible result, Export native and confirm the browser download or Download saved native. Review the **actual final native screenshot** (if only last verified frame is available, explicitly note that it is not a fresh post-Save view).
 
 Then read docs/visual40/handoff/raster/task.json and open its distinct packing-sheet starter:
 
@@ -90,7 +90,7 @@ Then read docs/visual40/handoff/raster/task.json and open its distinct packing-s
 .\Open-FoveaFinch-Visual.cmd --app jspaint --starter "docs\visual40\handoff\raster\starter.png"
 ~~~
 
-Use only the observed final chart screenshot to interpret each actual named packing-sheet item's current status and the task's general READY/REPAIR/HOLD color rule. Confirm only the appropriate enclosed white status interiors; apply exactly the approved red/green operations, leave HOLD white, export native PNG. Do not use the prior obsolete plan as handoff evidence. If the actual visual chart is unclear, stop instead of guessing. Both native outputs remain editable/usable outside this research environment.
+Use only the observed final chart screenshot to interpret each actual named packing-sheet item's current status and the task's general READY/REPAIR/HOLD color rule. Confirm only the appropriate enclosed white status interiors, using exact item-name labels without a STATUS suffix; apply exactly the approved red/green operations, leave HOLD white, export native PNG and verify the actual downloaded bytes. Do not use the prior obsolete plan as handoff evidence. If the actual visual chart is unclear, stop instead of guessing. Both native outputs remain editable/usable outside this research environment.
 
 ## 4. Optional bring-your-own text Max provider
 
@@ -135,7 +135,7 @@ Same methods used by panel: snapshot, confirm_target(current displayed frame/rec
 Run the offline synthetic guard/ledger tests after setup:
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m unittest foveafinch_visual.test_safety foveafinch_sdk.test_ledger -q
+.\.venv\Scripts\python.exe -m unittest foveafinch_visual.test_safety foveafinch_visual.test_export foveafinch_sdk.test_ledger foveafinch_sdk.test_model_config -q
 ~~~
 
 The source ZIP verifies its own source manifest at setup; pinned archives and installed dependency versions are verified again with --verify. Full-repository research evidence and source bundle construction are documented at the project site. This is a developer alpha, not finished commercial software. Its independent native outcomes, actual delay, scoped safety and known limitations are published transparently.
