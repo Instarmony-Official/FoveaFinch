@@ -1,0 +1,292 @@
+[
+  {
+    "kind": "actual_panel_ready",
+    "actualNs": 32830698933600,
+    "elapsedMs": 3834.463
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "loan-request",
+    "label": "Loan Request",
+    "box": [
+      390,
+      193,
+      549,
+      252
+    ],
+    "allowed": [
+      "rename",
+      "bold"
+    ],
+    "actualStartedNs": 32830844949700,
+    "actualCompletedNs": 32831896576400,
+    "elapsedMs": 1051.627,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "stock-check",
+    "label": "Stock Check",
+    "box": [
+      680,
+      193,
+      839,
+      252
+    ],
+    "allowed": [
+      "rename",
+      "bold"
+    ],
+    "actualStartedNs": 32832269595700,
+    "actualCompletedNs": 32833218892900,
+    "elapsedMs": 949.297,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "support-queue",
+    "label": "Support Queue",
+    "box": [
+      980,
+      323,
+      1139,
+      382
+    ],
+    "allowed": [
+      "rename",
+      "bold"
+    ],
+    "actualStartedNs": 32833593074600,
+    "actualCompletedNs": 32834537083000,
+    "elapsedMs": 944.009,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "loan-desk",
+    "label": "Loan Desk",
+    "box": [
+      390,
+      448,
+      549,
+      507
+    ],
+    "allowed": [
+      "rename",
+      "bold"
+    ],
+    "actualStartedNs": 32834914990800,
+    "actualCompletedNs": 32835924213900,
+    "elapsedMs": 1009.223,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "return-log",
+    "label": "Return Log",
+    "box": [
+      680,
+      448,
+      839,
+      507
+    ],
+    "allowed": [
+      "rename",
+      "bold"
+    ],
+    "actualStartedNs": 32836299812400,
+    "actualCompletedNs": 32837237334100,
+    "elapsedMs": 937.522,
+    "version": 1
+  },
+  {
+    "kind": "actual_panel_prepare",
+    "elapsedMs": 63.038,
+    "origin": "manual_supplied",
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "rename",
+          "target": "stock-check",
+          "newLabel": "Safety Review"
+        },
+        {
+          "op": "bold",
+          "target": "stock-check",
+          "bold": true
+        },
+        {
+          "op": "rename",
+          "target": "loan-desk",
+          "newLabel": "Checkout Desk"
+        },
+        {
+          "op": "rename",
+          "target": "support-queue",
+          "newLabel": "Remote Help"
+        }
+      ],
+      "createdNs": 32837663096900
+    }
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32837663689500,
+    "actualCompletedNs": 32837902964300,
+    "elapsedMs": 239.275,
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "rename",
+          "target": "stock-check",
+          "newLabel": "Safety Review"
+        },
+        {
+          "op": "bold",
+          "target": "stock-check",
+          "bold": true
+        },
+        {
+          "op": "rename",
+          "target": "loan-desk",
+          "newLabel": "Checkout Desk"
+        },
+        {
+          "op": "rename",
+          "target": "support-queue",
+          "newLabel": "Remote Help"
+        }
+      ],
+      "createdNs": 32837663096900
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_step",
+    "actualStartedNs": 32837902971900,
+    "elapsedMs": 1500.991,
+    "newEdits": 1
+  },
+  {
+    "kind": "actual_user_proxy_revision",
+    "actualStartedNs": 32839529753100,
+    "actualCompletedNs": 32839813019500,
+    "elapsedMs": 283.267,
+    "version": 2,
+    "priorPending": [
+      {
+        "id": "T002",
+        "version": 1,
+        "operation": {
+          "op": "bold",
+          "target": "stock-check",
+          "bold": true
+        },
+        "origin": "manual_supplied",
+        "olderTicketId": null,
+        "authorizedNs": 32837900929500,
+        "expiresNs": 33077900929500,
+        "status": "queued"
+      },
+      {
+        "id": "T003",
+        "version": 1,
+        "operation": {
+          "op": "rename",
+          "target": "loan-desk",
+          "newLabel": "Checkout Desk"
+        },
+        "origin": "manual_supplied",
+        "olderTicketId": null,
+        "authorizedNs": 32837900935100,
+        "expiresNs": 33077900935100,
+        "status": "queued"
+      },
+      {
+        "id": "T004",
+        "version": 1,
+        "operation": {
+          "op": "rename",
+          "target": "support-queue",
+          "newLabel": "Remote Help"
+        },
+        "origin": "manual_supplied",
+        "olderTicketId": null,
+        "authorizedNs": 32837900938300,
+        "expiresNs": 33077900938300,
+        "status": "queued"
+      }
+    ],
+    "retained": [
+      {
+        "op": "bold",
+        "target": "stock-check",
+        "bold": true
+      },
+      {
+        "op": "rename",
+        "target": "loan-desk",
+        "newLabel": "Checkout Desk"
+      }
+    ]
+  },
+  {
+    "kind": "actual_panel_prepare",
+    "elapsedMs": 50.647,
+    "origin": "manual_supplied",
+    "proposal": {
+      "id": "P002",
+      "version": 2,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "rename",
+          "target": "return-log",
+          "newLabel": "Returns Ledger"
+        }
+      ],
+      "createdNs": 32841886394900
+    }
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32841889582800,
+    "actualCompletedNs": 32842136358100,
+    "elapsedMs": 246.776,
+    "proposal": {
+      "id": "P002",
+      "version": 2,
+      "origin": "manual_supplied",
+      "operations": [
+        {
+          "op": "rename",
+          "target": "return-log",
+          "newLabel": "Returns Ledger"
+        }
+      ],
+      "createdNs": 32841886394900
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_run",
+    "actualStartedNs": 32842136363000,
+    "elapsedMs": 1179.554,
+    "newEdits": 1
+  },
+  {
+    "kind": "actual_panel_native_export",
+    "actualNs": 32844486008800,
+    "elapsedMs": 1052.223,
+    "file": "panel-download.drawio",
+    "sha256": "60b8efa30600ab1a5251afecea5f9b9b29e4a466b568ba2f8affada77f2b39bf",
+    "bytes": 2557,
+    "verifiedNativeUiDownload": true
+  }
+]
