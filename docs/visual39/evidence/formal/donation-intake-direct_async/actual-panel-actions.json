@@ -1,0 +1,269 @@
+[
+  {
+    "kind": "actual_panel_ready",
+    "actualNs": 32670056053700,
+    "elapsedMs": 4252.862
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "pine-chair",
+    "label": "Pine Chair",
+    "box": [
+      257,
+      208,
+      317,
+      268
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32670213880600,
+    "actualCompletedNs": 32671170625100,
+    "elapsedMs": 956.745,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "maple-desk",
+    "label": "Maple Desk",
+    "box": [
+      527,
+      208,
+      587,
+      268
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32671542336500,
+    "actualCompletedNs": 32672497674600,
+    "elapsedMs": 955.338,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "cedar-shelf",
+    "label": "Cedar Shelf",
+    "box": [
+      797,
+      208,
+      857,
+      268
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32672875003400,
+    "actualCompletedNs": 32673813318000,
+    "elapsedMs": 938.315,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "birch-table",
+    "label": "Birch Table",
+    "box": [
+      392,
+      470,
+      452,
+      530
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32674180090600,
+    "actualCompletedNs": 32675066024400,
+    "elapsedMs": 885.934,
+    "version": 1
+  },
+  {
+    "kind": "explicit_panel_confirm",
+    "target": "elm-cabinet",
+    "label": "Elm Cabinet",
+    "box": [
+      662,
+      470,
+      722,
+      530
+    ],
+    "allowed": [
+      "mark"
+    ],
+    "actualStartedNs": 32675440266600,
+    "actualCompletedNs": 32676342261700,
+    "elapsedMs": 901.995,
+    "version": 1
+  },
+  {
+    "kind": "actual_panel_prepare",
+    "elapsedMs": 54.261,
+    "origin": "shared_actual_initial_compile",
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "shared_actual_initial_compile",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "pine-chair",
+          "color": "green"
+        },
+        {
+          "op": "mark",
+          "target": "maple-desk",
+          "color": "red"
+        },
+        {
+          "op": "mark",
+          "target": "cedar-shelf",
+          "color": "red"
+        },
+        {
+          "op": "mark",
+          "target": "birch-table",
+          "color": "green"
+        }
+      ],
+      "createdNs": 32676768131300
+    }
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32676769086900,
+    "actualCompletedNs": 32677026947200,
+    "elapsedMs": 257.86,
+    "proposal": {
+      "id": "P001",
+      "version": 1,
+      "origin": "shared_actual_initial_compile",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "pine-chair",
+          "color": "green"
+        },
+        {
+          "op": "mark",
+          "target": "maple-desk",
+          "color": "red"
+        },
+        {
+          "op": "mark",
+          "target": "cedar-shelf",
+          "color": "red"
+        },
+        {
+          "op": "mark",
+          "target": "birch-table",
+          "color": "green"
+        }
+      ],
+      "createdNs": 32676768131300
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_step",
+    "actualStartedNs": 32677026950200,
+    "elapsedMs": 702.566,
+    "newEdits": 1
+  },
+  {
+    "kind": "actual_user_proxy_revision",
+    "actualStartedNs": 32677855444000,
+    "actualCompletedNs": 32678192849100,
+    "elapsedMs": 337.405,
+    "version": 2,
+    "priorPending": [
+      {
+        "id": "T002",
+        "version": 1,
+        "operation": {
+          "op": "mark",
+          "target": "maple-desk",
+          "color": "red"
+        },
+        "origin": "shared_actual_initial_compile",
+        "olderTicketId": null,
+        "authorizedNs": 32677024615000,
+        "expiresNs": 32917024615000,
+        "status": "queued"
+      },
+      {
+        "id": "T003",
+        "version": 1,
+        "operation": {
+          "op": "mark",
+          "target": "cedar-shelf",
+          "color": "red"
+        },
+        "origin": "shared_actual_initial_compile",
+        "olderTicketId": null,
+        "authorizedNs": 32677024619300,
+        "expiresNs": 32917024619300,
+        "status": "queued"
+      },
+      {
+        "id": "T004",
+        "version": 1,
+        "operation": {
+          "op": "mark",
+          "target": "birch-table",
+          "color": "green"
+        },
+        "origin": "shared_actual_initial_compile",
+        "olderTicketId": null,
+        "authorizedNs": 32677024622400,
+        "expiresNs": 32917024622400,
+        "status": "queued"
+      }
+    ],
+    "retained": [
+      {
+        "op": "mark",
+        "target": "maple-desk",
+        "color": "red"
+      },
+      {
+        "op": "mark",
+        "target": "cedar-shelf",
+        "color": "red"
+      }
+    ]
+  },
+  {
+    "kind": "explicit_panel_review_approval",
+    "actualStartedNs": 32711620825600,
+    "actualCompletedNs": 32711819221900,
+    "elapsedMs": 198.397,
+    "proposal": {
+      "id": "P002",
+      "version": 2,
+      "origin": "actual_text_max_proposal",
+      "operations": [
+        {
+          "op": "mark",
+          "target": "elm-cabinet",
+          "color": "red"
+        }
+      ],
+      "createdNs": 32711510661000
+    },
+    "review": "developer-proxy review against visible goal; not physical user timing"
+  },
+  {
+    "kind": "panel_run",
+    "actualStartedNs": 32711819225900,
+    "elapsedMs": 730.251,
+    "newEdits": 1
+  },
+  {
+    "kind": "actual_panel_native_export",
+    "actualNs": 32713910657000,
+    "elapsedMs": 1248.479,
+    "file": "panel-download.png",
+    "sha256": "fd57809341edf64876e1317c7e743c3d93d3255fca13c82cfb5a67c0e5664d25",
+    "bytes": 28465,
+    "verifiedNativeUiDownload": true
+  }
+]
